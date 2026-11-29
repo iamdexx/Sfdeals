@@ -1,8 +1,8 @@
 {
  "as_of": "2026-11-29",
- "updated": "2026-11-29T01:03:07Z",
- "count": 149858,
- "hot": 22688,
+ "updated": "2026-11-29T06:27:10Z",
+ "count": 149862,
+ "hot": 22692,
  "leads": [
   {
    "tag": "252456300",
@@ -29494,6 +29494,96 @@
       "tag": "192190700",
       "addr": "2827 N ORKNEY ST",
       "kind": "ROW 2 STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "884000207",
+   "cid": "884000207",
+   "addr": "2836 KENSINGTON AVE",
+   "zip": "19134",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "METROPOLY LLC",
+   "careof": "",
+   "mail": "1626 FITZWATER ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19146",
+   "occ": null,
+   "landuse": "WAREHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 900,
+   "year": 1935,
+   "value": 58500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-10-25",
+   "sale_price": 27500,
+   "home_state": "PA",
+   "mkt": 58500,
+   "score": 130,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "884000207",
+      "addr": "2836 KENSINGTON AVE",
+      "case": "CF-2022-125963",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884000207",
+      "addr": "2836 KENSINGTON AVE",
+      "case": "CF-2022-125963",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884000207",
+      "addr": "2836 KENSINGTON AVE",
+      "case": "CF-2022-125963",
+      "kind": "EXTERIOR WALLS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "871512100",
+      "addr": "2836 KENSINGTON AVE",
+      "kind": null
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
      }
     ]
    },
@@ -216789,63 +216879,6 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "213134600",
       "addr": "672 JAMESTOWN AVE",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "213134700",
-   "cid": "213134700",
-   "addr": "674 JAMESTOWN AVE",
-   "zip": "19128",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "ALBATROSOV ANDREW",
-   "careof": "",
-   "mail": "674 JAMESTOWN ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19128",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1363,
-   "year": 1950,
-   "value": 355300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-02-16",
-   "sale_price": 345000,
-   "home_state": "PA",
-   "mkt": 355300,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "213134700",
-      "addr": "674 JAMESTOWN AVE",
-      "case": "627249",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "213134700",
-      "addr": "674 JAMESTOWN AVE",
       "kind": "ROW B/GAR 2STY MASONRY"
      }
     ]
