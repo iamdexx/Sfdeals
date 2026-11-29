@@ -1,8 +1,8 @@
 {
  "as_of": "2026-11-29",
- "updated": "2026-11-29T06:28:20Z",
- "count": 128644,
- "hot": 1966,
+ "updated": "2026-11-29T19:50:01Z",
+ "count": 128651,
+ "hot": 1979,
  "leads": [
   {
    "tag": "12690-010-0450",
@@ -2071,77 +2071,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "07332-019-0030",
-   "cid": "07332-019-0030",
-   "addr": "140 HORACE ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "MATHIS ETTA MAE EST OF",
-   "careof": "",
-   "mail": "1220 NORWOOD ST GONZALES TX",
-   "mail_city": "Gonzales",
-   "mail_state": "TX",
-   "mail_zip": "78629",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1156,
-   "year": 1940,
-   "value": 94020,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 94020,
-   "score": 90,
-   "why": [
-    "absentee",
-    "city absentee owner registration case",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002351196",
-      "addr": "140 HORACE ST SAN ANTONIO TX",
-      "case": 102002351196,
-      "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ],
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "390892",
-      "addr": "140 HORACE ST SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Prior Municpal court cases filed",
-      "owed": 22135.36
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "390892",
-      "addr": "140 HORACE ST SAN ANTONIO TX",
-      "owed": 22135.36
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "07105-041-0130",
    "cid": "07105-041-0130",
    "addr": "1411 SANTA MONICA SAN ANTONIO TX",
@@ -3711,6 +3640,64 @@
       "tag": "126578",
       "addr": "1328 RIVAS ST SAN ANTONIO TX",
       "owed": 402.84
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "07332-019-0030",
+   "cid": "07332-019-0030",
+   "addr": "140 HORACE ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MATHIS ETTA MAE EST OF",
+   "careof": "",
+   "mail": "1220 NORWOOD ST GONZALES TX",
+   "mail_city": "Gonzales",
+   "mail_state": "TX",
+   "mail_zip": "78629",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1156,
+   "year": 1940,
+   "value": 94020,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 94020,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "390892",
+      "addr": "140 HORACE ST SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": "Prior Municpal court cases filed",
+      "owed": 22135.36
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "390892",
+      "addr": "140 HORACE ST SAN ANTONIO TX",
+      "owed": 22135.36
      }
     ]
    },
@@ -6718,6 +6705,66 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "09007-013-0140",
+   "cid": "09007-013-0140",
+   "addr": "156 HERMINE BLVD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "SANDOVAL CALEB R",
+   "careof": "",
+   "mail": "628 W ELSMERE PL SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78212",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 888,
+   "year": 1934,
+   "value": 139020,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 139020,
+   "score": 75,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "on the city vacant building registry"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944672",
+      "addr": "156 HERMINE BLVD SAN ANTONIO TX",
+      "case": 202002944672,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ],
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "431112",
+      "addr": "156 HERMINE BLVD SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": "Prior Municpal court cases filed",
+      "owed": null
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "01358-003-0030",
    "cid": "01358-003-0030",
    "addr": "1710 BURNET ST SAN ANTONIO TX",
@@ -6815,9 +6862,29 @@
       "sig": "vacant_case",
       "weight": 25,
       "label": "vacant and overgrown property case (city)",
+      "tag": "202002950303",
+      "addr": "2220 GUADALUPE ST SAN ANTONIO TX",
+      "case": 202002950303,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     },
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
       "tag": "202002801693",
       "addr": "2220 GUADALUPE ST SAN ANTONIO TX",
       "case": 202002801693,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     },
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002950325",
+      "addr": "2220 GUADALUPE ST SAN ANTONIO TX",
+      "case": 202002950325,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -7981,65 +8048,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "08151-013-0110",
-   "cid": "08151-013-0110",
-   "addr": "4002 SAN FERNANDO ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "PENA ESTHER ETAL",
-   "careof": "",
-   "mail": "4002 SAN FERNANDO ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78237",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 924,
-   "year": 1959,
-   "value": 92730,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 92730,
-   "score": 65,
-   "why": [
-    "dangerous premises case (city code enforcement)",
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "dangerous premises case (city code enforcement)",
-      "tag": "202002639738",
-      "addr": "4002 SAN FERNANDO ST SAN ANTONIO TX",
-      "case": 202002639738,
-      "kind": "Dangerous Premise BSB Processed",
-      "status": "OPEN"
-     }
-    ],
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002860162",
-      "addr": "4002 SAN FERNANDO ST SAN ANTONIO TX",
-      "case": 202002860162,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "01620-021-0010",
    "cid": "01620-021-0010",
    "addr": "409 NOPAL ST SAN ANTONIO TX",
@@ -8625,6 +8633,66 @@
       "status": "Pending",
       "kind": "In VBP Inventory more than 3 months",
       "owed": null
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "03434-029-0290",
+   "cid": "03434-029-0290",
+   "addr": "1023 W THEO AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MEDINA CESAR ALBERTO",
+   "careof": "",
+   "mail": "1823 PETERSON AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78224",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 976,
+   "year": 1946,
+   "value": 148200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 148200,
+   "score": 60,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002945217",
+      "addr": "1023 W THEO AVE SAN ANTONIO TX",
+      "case": 202002945217,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ],
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002935456",
+      "addr": "1023 W THEO AVE SAN ANTONIO TX",
+      "case": 202002935456,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
      }
     ]
    },
@@ -9222,9 +9290,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002845329",
+      "tag": "202002845213",
       "addr": "123 ESMERALDA DR SAN ANTONIO TX",
-      "case": 202002845329,
+      "case": 202002845213,
       "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
@@ -9232,9 +9300,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002845213",
+      "tag": "202002845329",
       "addr": "123 ESMERALDA DR SAN ANTONIO TX",
-      "case": 202002845213,
+      "case": 202002845329,
       "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
@@ -9252,20 +9320,20 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002845456",
+      "tag": "202002845488",
       "addr": "123 ESMERALDA DR SAN ANTONIO TX",
-      "case": 202002845456,
-      "kind": "Property Structure Concerns(Structure Exterior)",
+      "case": 202002845488,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002845488",
+      "tag": "202002845456",
       "addr": "123 ESMERALDA DR SAN ANTONIO TX",
-      "case": 202002845488,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "case": 202002845456,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
      {
@@ -9317,66 +9385,6 @@
       "tag": "202002845365",
       "addr": "123 ESMERALDA DR SAN ANTONIO TX",
       "case": 202002845365,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "06462-000-0070",
-   "cid": "06462-000-0070",
-   "addr": "127 DUMOULIN AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "BRYANT LAWANDA C",
-   "careof": "",
-   "mail": "7324 BOOKER BAY SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78244",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1410,
-   "year": 1948,
-   "value": 214160,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 214160,
-   "score": 60,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002882454",
-      "addr": "127 DUMOULIN AVE SAN ANTONIO TX",
-      "case": 202002882454,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002370608",
-      "addr": "127 DUMOULIN AVE SAN ANTONIO TX",
-      "case": 102002370608,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -9536,20 +9544,20 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102002520941",
+      "tag": "102002414244",
       "addr": "1342 W HARLAN AVE SAN ANTONIO TX",
-      "case": 102002520941,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "case": 102002414244,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102002414244",
+      "tag": "102002520941",
       "addr": "1342 W HARLAN AVE SAN ANTONIO TX",
-      "case": 102002414244,
-      "kind": "Property Structure Concerns(Structure Exterior)",
+      "case": 102002520941,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
      {
@@ -11686,136 +11694,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "08867-011-0150",
-   "cid": "08867-011-0150",
-   "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "LIRA LEO",
-   "careof": "",
-   "mail": "30042 VIOLET SKY WAY KATY TX",
-   "mail_city": "Katy",
-   "mail_state": "TX",
-   "mail_zip": "77494",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 584,
-   "year": 1965,
-   "value": 91610,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 91610,
-   "score": 60,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "102002122259",
-      "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
-      "case": 102002122259,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     },
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002925070",
-      "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
-      "case": 202002925070,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002920603",
-      "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
-      "case": 202002920603,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "12846-001-0030",
-   "cid": "12846-001-0030",
-   "addr": "3611 SOUTHPORT DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "URESTE MANUEL G",
-   "careof": "",
-   "mail": "823 KEATS ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78211",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1247,
-   "year": 1957,
-   "value": 174130,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 174130,
-   "score": 60,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "102002333998",
-      "addr": "3611 SOUTHPORT DR SAN ANTONIO TX",
-      "case": 102002333998,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002925722",
-      "addr": "3611 SOUTHPORT DR SAN ANTONIO TX",
-      "case": 202002925722,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "00396-029-0100",
    "cid": "00396-029-0100",
    "addr": "417 E EVERGREEN ST SAN ANTONIO TX",
@@ -12846,16 +12724,6 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002773849",
-      "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
-      "case": 202002773849,
-      "kind": "Property Structure Concerns(Structure Interior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
       "tag": "202002774162",
       "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
       "case": 202002774162,
@@ -12876,10 +12744,10 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002773748",
+      "tag": "202002773786",
       "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
-      "case": 202002773748,
-      "kind": "Property Structure Concerns(Structure Exterior)",
+      "case": 202002773786,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
      {
@@ -12896,20 +12764,30 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002773786",
+      "tag": "202002773751",
       "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
-      "case": 202002773786,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "case": 202002773751,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002773751",
+      "tag": "202002773748",
       "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
-      "case": 202002773751,
+      "case": 202002773748,
       "kind": "Property Structure Concerns(Structure Exterior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002773849",
+      "addr": "718 JOHN PAGE DR SAN ANTONIO TX",
+      "case": 202002773849,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
     ],
@@ -14403,9 +14281,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102002108845",
+      "tag": "102001917057",
       "addr": "4931 MESA BONITA SAN ANTONIO TX",
-      "case": 102002108845,
+      "case": 102001917057,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
@@ -14413,9 +14291,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102001917057",
+      "tag": "102002108845",
       "addr": "4931 MESA BONITA SAN ANTONIO TX",
-      "case": 102001917057,
+      "case": 102002108845,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
@@ -14679,16 +14557,6 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002795223",
-      "addr": "7023 QUANTUM LOOP SAN ANTONIO TX",
-      "case": 202002795223,
-      "kind": "Property Structure Concerns(Structure Exterior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
       "tag": "202002644386",
       "addr": "7023 QUANTUM LOOP SAN ANTONIO TX",
       "case": 202002644386,
@@ -14723,6 +14591,16 @@
       "addr": "7023 QUANTUM LOOP SAN ANTONIO TX",
       "case": 202002644388,
       "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002795223",
+      "addr": "7023 QUANTUM LOOP SAN ANTONIO TX",
+      "case": 202002795223,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      }
     ]
@@ -14879,6 +14757,54 @@
       "addr": "718 S MESQUITE ST SAN ANTONIO TX",
       "case": 102002267971,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "02183-001-0120",
+   "cid": "02183-001-0120",
+   "addr": "819 N COLORADO ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "HERNANDEZ TRINIDAD M L/E",
+   "careof": "",
+   "mail": "26541 CAMPESINO MISSION VIEJO CA",
+   "mail_city": "Mission Viejo",
+   "mail_state": "CA",
+   "mail_zip": "92691",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 735,
+   "year": 1940,
+   "value": 85110,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 85110,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002949811",
+      "addr": "819 N COLORADO ST SAN ANTONIO TX",
+      "case": 202002949811,
+      "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
     ]
@@ -17701,53 +17627,6 @@
       "addr": "1540 N CENTER SAN ANTONIO TX",
       "status": "Hold",
       "kind": "N/A",
-      "owed": null
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "09007-013-0140",
-   "cid": "09007-013-0140",
-   "addr": "156 HERMINE BLVD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "SANDOVAL CALEB R",
-   "careof": "",
-   "mail": "628 W ELSMERE PL SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78212",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 888,
-   "year": 1934,
-   "value": 139020,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 139020,
-   "score": 50,
-   "why": [
-    "absentee",
-    "on the city vacant building registry"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "431112",
-      "addr": "156 HERMINE BLVD SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Prior Municpal court cases filed",
       "owed": null
      }
     ]
@@ -25768,20 +25647,20 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002885965",
+      "tag": "202002886000",
       "addr": "1312 MADRID ST SAN ANTONIO TX",
-      "case": 202002885965,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "case": 202002886000,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002886000",
+      "tag": "202002885965",
       "addr": "1312 MADRID ST SAN ANTONIO TX",
-      "case": 202002886000,
-      "kind": "Property Structure Concerns(Structure Exterior)",
+      "case": 202002885965,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
      {
@@ -25835,20 +25714,20 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002615733",
+      "tag": "202002640562",
       "addr": "1315 BITTERLAKE SAN ANTONIO TX",
-      "case": 202002615733,
-      "kind": "Property Structure Concerns(Water/Sewer Leak)",
+      "case": 202002640562,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002640562",
+      "tag": "202002615733",
       "addr": "1315 BITTERLAKE SAN ANTONIO TX",
-      "case": 202002640562,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "case": 202002615733,
+      "kind": "Property Structure Concerns(Water/Sewer Leak)",
       "status": "OPEN"
      }
     ]
@@ -26139,6 +26018,66 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "16900-014-0040",
+   "cid": "16900-014-0040",
+   "addr": "14102 PRESTWOOD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "URIBE JOSE R & RITA M",
+   "careof": "",
+   "mail": "2740 WAR ADMIRAL SCHERTZ TX",
+   "mail_city": "Schertz",
+   "mail_state": "TX",
+   "mail_zip": "78108",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1260,
+   "year": 1982,
+   "value": 212530,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 212530,
+   "score": 45,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "city absentee owner registration case"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002939361",
+      "addr": "14102 PRESTWOOD SAN ANTONIO TX",
+      "case": 202002939361,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ],
+    "absentee_reg": [
+     {
+      "sig": "absentee_reg",
+      "weight": 10,
+      "label": "city absentee owner registration case",
+      "tag": "102002511563",
+      "addr": "14102 PRESTWOOD SAN ANTONIO TX",
+      "case": 102002511563,
+      "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "06105-003-0140",
    "cid": "06105-003-0140",
    "addr": "1411 ELVIRA ST SAN ANTONIO TX",
@@ -26410,16 +26349,6 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002866946",
-      "addr": "14343 JUDSON RD SAN ANTONIO TX",
-      "case": 202002866946,
-      "kind": "Property Structure Concerns(Structure Exterior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
       "tag": "202002866976",
       "addr": "14343 JUDSON RD SAN ANTONIO TX",
       "case": 202002866976,
@@ -26434,6 +26363,76 @@
       "addr": "14343 JUDSON RD SAN ANTONIO TX",
       "case": 202002867069,
       "kind": "Property Structure Concerns(Structure Exterior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002866946",
+      "addr": "14343 JUDSON RD SAN ANTONIO TX",
+      "case": 202002866946,
+      "kind": "Property Structure Concerns(Structure Exterior)",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "01684-002-0230",
+   "cid": "01684-002-0230",
+   "addr": "1444 STEVES AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "DELGADO SELENE DENISSE GARCIA ETAL",
+   "careof": "",
+   "mail": "115 LIBERTY ST #3 SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78223",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1710,
+   "year": 1949,
+   "value": 182210,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 182210,
+   "score": 45,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "city absentee owner registration case"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002951049",
+      "addr": "1444 STEVES AVE SAN ANTONIO TX",
+      "case": 202002951049,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ],
+    "absentee_reg": [
+     {
+      "sig": "absentee_reg",
+      "weight": 10,
+      "label": "city absentee owner registration case",
+      "tag": "102002253158",
+      "addr": "1444 STEVES AVE SAN ANTONIO TX",
+      "case": 102002253158,
+      "kind": "Absentee Property Owner Registration Required",
       "status": "OPEN"
      }
     ]
@@ -27103,20 +27102,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102001900534",
+      "tag": "102001247592",
       "addr": "16619 PARKSTONE BLVD SAN ANTONIO TX",
-      "case": 102001900534,
-      "kind": "Junk Vehicle",
+      "case": 102001247592,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102001247592",
+      "tag": "102001900534",
       "addr": "16619 PARKSTONE BLVD SAN ANTONIO TX",
-      "case": 102001247592,
-      "kind": "Overgrown Yard/Trash",
+      "case": 102001900534,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      }
     ]
@@ -27765,6 +27764,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "14314-001-0010",
+   "cid": "14314-001-0010",
+   "addr": "202 ESTATE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "FERNANDEZ EDWIN PEREZ & HUERTA CAROLINA MARTINEZ",
+   "careof": "",
+   "mail": "3042 JAMES LOVELL DR KIRBY TX",
+   "mail_city": "Kirby",
+   "mail_state": "TX",
+   "mail_zip": "78219",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1648,
+   "year": 1970,
+   "value": 122500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 122500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002950820",
+      "addr": "202 ESTATE DR SAN ANTONIO TX",
+      "case": 202002950820,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "02113-007-0261",
    "cid": "02113-007-0261",
    "addr": "2025 W POPLAR ST SAN ANTONIO TX",
@@ -28097,6 +28143,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "02087-001-0300",
+   "cid": "02087-001-0300",
+   "addr": "221 MCLEOD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "HERNANDEZ MARIA F & DELAROSA EZEQUIEL & DELAROSA JAVIER  ETAL",
+   "careof": "",
+   "mail": "4015 CALLAGHAN RD SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78201",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 945,
+   "year": 1950,
+   "value": 66790,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 66790,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944242",
+      "addr": "221 MCLEOD SAN ANTONIO TX",
+      "case": 202002944242,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "08638-004-0770",
    "cid": "08638-004-0770",
    "addr": "222 TESLA DR SAN ANTONIO TX",
@@ -28250,6 +28343,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "02087-001-0290",
+   "cid": "02087-001-0290",
+   "addr": "227 MCLEOD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "KIDD ISAIAH & ESSIE LEE",
+   "careof": "",
+   "mail": "8407 BANDERA RD STE 103 SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78250",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1058,
+   "year": 1956,
+   "value": 65910,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 65910,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944342",
+      "addr": "227 MCLEOD SAN ANTONIO TX",
+      "case": 202002944342,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "02874-000-0291",
    "cid": "02874-000-0291",
    "addr": "229 FORREST AVE SAN ANTONIO TX",
@@ -28329,16 +28469,6 @@
    ],
    "signals": {
     "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002929228",
-      "addr": "2306 SPICEWOOD SAN ANTONIO TX",
-      "case": 202002929228,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     },
      {
       "sig": "vacant_case",
       "weight": 25,
@@ -28639,77 +28769,6 @@
       "addr": "2435 E COMMERCE ST SAN ANTONIO TX",
       "case": 202002740361,
       "kind": "Property Structure Concerns(Structure Interior)",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "02330-020-0011",
-   "cid": "02330-020-0011",
-   "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "FT BUILDER SERVICES LLC",
-   "careof": "",
-   "mail": "3435 THOUSAND OAKS DR STE 106 SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78247",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1560,
-   "year": 2021,
-   "value": 119850,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 119850,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open structure code case (city)",
-    "overgrown yard or junk vehicle case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002920096",
-      "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
-      "case": 202002920096,
-      "kind": "Property Structure Concerns(Structure Exterior)",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002920099",
-      "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
-      "case": 202002920099,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     },
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002920090",
-      "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
-      "case": 202002920090,
-      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -29909,53 +29968,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "07424-002-0010",
-   "cid": "07424-002-0010",
-   "addr": "350 JOE BLANKS ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "JARAMILLO ROBERTO",
-   "careof": "",
-   "mail": "4038 GAGE CROSSING SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78253",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1128,
-   "year": 1949,
-   "value": 135120,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 135120,
-   "score": 45,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002836680",
-      "addr": "350 JOE BLANKS ST SAN ANTONIO TX",
-      "case": 202002836680,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "06943-000-0060",
    "cid": "06943-000-0060",
    "addr": "3518 SAN LUIS ST SAN ANTONIO TX",
@@ -29995,6 +30007,100 @@
       "tag": "202002818614",
       "addr": "3518 SAN LUIS ST SAN ANTONIO TX",
       "case": 202002818614,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "08867-011-0150",
+   "cid": "08867-011-0150",
+   "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "LIRA LEO",
+   "careof": "",
+   "mail": "30042 VIOLET SKY WAY KATY TX",
+   "mail_city": "Katy",
+   "mail_state": "TX",
+   "mail_zip": "77494",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 584,
+   "year": 1965,
+   "value": 91610,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 91610,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "102002122259",
+      "addr": "355 N SAN FELIPE AVE SAN ANTONIO TX",
+      "case": 102002122259,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "12846-001-0030",
+   "cid": "12846-001-0030",
+   "addr": "3611 SOUTHPORT DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "URESTE MANUEL G",
+   "careof": "",
+   "mail": "823 KEATS ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78211",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1247,
+   "year": 1957,
+   "value": 174130,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 174130,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "102002333998",
+      "addr": "3611 SOUTHPORT DR SAN ANTONIO TX",
+      "case": 102002333998,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -30961,53 +31067,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "16611-010-0120",
-   "cid": "16611-010-0120",
-   "addr": "4147 SUNRISE GLADE DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "HORNER CLYDE L",
-   "careof": "",
-   "mail": "9203 COUNTY ROAD 1186 TAFT TX",
-   "mail_city": "Taft",
-   "mail_state": "TX",
-   "mail_zip": "78390",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 962,
-   "year": 1985,
-   "value": 123530,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 123530,
-   "score": 45,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002819584",
-      "addr": "4147 SUNRISE GLADE DR SAN ANTONIO TX",
-      "case": 202002819584,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "03099-002-1020",
    "cid": "03099-002-1020",
    "addr": "420 E CRAIG PL SAN ANTONIO TX",
@@ -31484,9 +31543,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002497596",
+      "tag": "102002503615",
       "addr": "4326 EULALEE DR SAN ANTONIO TX",
-      "case": 102002497596,
+      "case": 102002503615,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -31494,9 +31553,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002503615",
+      "tag": "102002497596",
       "addr": "4326 EULALEE DR SAN ANTONIO TX",
-      "case": 102002503615,
+      "case": 102002497596,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -31740,9 +31799,29 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
+      "tag": "202002617155",
+      "addr": "502 CHALMERS AVE SAN ANTONIO TX",
+      "case": 202002617155,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
       "tag": "102002563268",
       "addr": "502 CHALMERS AVE SAN ANTONIO TX",
       "case": 102002563268,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002617172",
+      "addr": "502 CHALMERS AVE SAN ANTONIO TX",
+      "case": 202002617172,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
@@ -31755,25 +31834,52 @@
       "case": 202002617260,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
-     },
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "15465-067-0120",
+   "cid": "15465-067-0120",
+   "addr": "506 KERNAN DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "RODRIGUEZ MARIANO V",
+   "careof": "",
+   "mail": "142 MEADOW PARK ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78227",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1278,
+   "year": 1972,
+   "value": 153570,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 153570,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002617155",
-      "addr": "502 CHALMERS AVE SAN ANTONIO TX",
-      "case": 202002617155,
-      "kind": "Property Structure Concerns(Structure Interior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002617172",
-      "addr": "502 CHALMERS AVE SAN ANTONIO TX",
-      "case": 202002617172,
-      "kind": "Property Structure Concerns(Structure Interior)",
+      "tag": "202002937995",
+      "addr": "506 KERNAN DR SAN ANTONIO TX",
+      "case": 202002937995,
+      "kind": "Property Structure Concerns(Water/Sewer Leak)",
       "status": "OPEN"
      }
     ]
@@ -32398,6 +32504,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "02181-001-0210",
+   "cid": "02181-001-0210",
+   "addr": "539 RUIZ ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "CATER PATRICIA",
+   "careof": "",
+   "mail": "PO BOX 830532 SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78283",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1240,
+   "year": 1900,
+   "value": 134660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 134660,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944629",
+      "addr": "539 RUIZ ST SAN ANTONIO TX",
+      "case": 202002944629,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "09218-015-0430",
    "cid": "09218-015-0430",
    "addr": "540 W HERMOSA DR SAN ANTONIO TX",
@@ -32635,16 +32788,6 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002835029",
-      "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
-      "case": 202002835029,
-      "kind": "Property Structure Concerns(Structure Exterior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
       "tag": "202002835097",
       "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
       "case": 202002835097,
@@ -32655,19 +32798,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002835100",
+      "tag": "202002835029",
       "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
-      "case": 202002835100,
-      "kind": "Property Structure Concerns(Structure Interior)",
-      "status": "OPEN"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002835033",
-      "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
-      "case": 202002835033,
+      "case": 202002835029,
       "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      },
@@ -32688,6 +32821,26 @@
       "tag": "202002835133",
       "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
       "case": 202002835133,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002835033",
+      "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
+      "case": 202002835033,
+      "kind": "Property Structure Concerns(Structure Exterior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002835100",
+      "addr": "567 LINCOLNSHIRE DR SAN ANTONIO TX",
+      "case": 202002835100,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
@@ -32783,53 +32936,6 @@
       "tag": "202002926520",
       "addr": "5819 SUN BAY SAN ANTONIO TX",
       "case": 202002926520,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "15791-001-0220",
-   "cid": "15791-001-0220",
-   "addr": "5834 CASTLE YARD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GIGGIE BERNIECE G",
-   "careof": "",
-   "mail": "5437 EISENHAUER RD # 412 SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78218",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1196,
-   "year": 1970,
-   "value": 163580,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 163580,
-   "score": 45,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002813897",
-      "addr": "5834 CASTLE YARD SAN ANTONIO TX",
-      "case": 202002813897,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -34868,6 +34974,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "15850-019-0320",
+   "cid": "15850-019-0320",
+   "addr": "9407 BEAR CREEK DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "JIMENEZ JOSE A",
+   "careof": "",
+   "mail": "1713 HIGH RIDGE RD BENBROOK TX",
+   "mail_city": "Benbrook",
+   "mail_state": "TX",
+   "mail_zip": "76126",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1204,
+   "year": 1973,
+   "value": 175800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 175800,
+   "score": 45,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002941952",
+      "addr": "9407 BEAR CREEK DR SAN ANTONIO TX",
+      "case": 202002941952,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "15859-072-0250",
    "cid": "15859-072-0250",
    "addr": "9606 VALE SAN ANTONIO TX",
@@ -35319,6 +35472,52 @@
       "addr": "1218 HAYS ST SAN ANTONIO TX",
       "case": 202002866109,
       "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "07787-001-0050",
+   "cid": "07787-001-0050",
+   "addr": "123 BEATRICE AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "RIVERA CARLOS & ANTONIA L",
+   "careof": "",
+   "mail": "123 BEATRICE AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78214",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1188,
+   "year": 1930,
+   "value": 166950,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 166950,
+   "score": 40,
+   "why": [
+    "dangerous premises case (city code enforcement)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous premises case (city code enforcement)",
+      "tag": "202002941181",
+      "addr": "123 BEATRICE AVE SAN ANTONIO TX",
+      "case": 202002941181,
+      "kind": "DP Emergency Demolition",
       "status": "OPEN"
      }
     ]
@@ -36128,134 +36327,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "12490-001-0110",
-   "cid": "12490-001-0110",
-   "addr": "1839 KENDALIA AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "TORRES RAMIRO",
-   "careof": "",
-   "mail": "1839 KENDALIA AVE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78224",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1342,
-   "year": 1957,
-   "value": 140000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 140000,
-   "score": 40,
-   "why": [
-    "open structure code case (city)",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002926146",
-      "addr": "1839 KENDALIA AVE SAN ANTONIO TX",
-      "case": 202002926146,
-      "kind": "Property Structure Concerns(Structure Exterior)",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002905122",
-      "addr": "1839 KENDALIA AVE SAN ANTONIO TX",
-      "case": 202002905122,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "02422-002-0410",
-   "cid": "02422-002-0410",
-   "addr": "1909 EL PASO ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "FLORES ANGEL FELIX",
-   "careof": "",
-   "mail": "1909 EL PASO ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78207",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1274,
-   "year": 1930,
-   "value": 124120,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 124120,
-   "score": 40,
-   "why": [
-    "open structure code case (city)",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002909861",
-      "addr": "1909 EL PASO ST SAN ANTONIO TX",
-      "case": 202002909861,
-      "kind": "Property Structure Concerns(Structure Interior)",
-      "status": "OPEN"
-     }
-    ],
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002909859",
-      "addr": "1909 EL PASO ST SAN ANTONIO TX",
-      "case": 202002909859,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     },
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002909857",
-      "addr": "1909 EL PASO ST SAN ANTONIO TX",
-      "case": 202002909857,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "01604-019-0243",
    "cid": "01604-019-0243",
    "addr": "204 COOPER ST SAN ANTONIO TX",
@@ -36680,6 +36751,65 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "02327-007-0020",
+   "cid": "02327-007-0020",
+   "addr": "2806 BUENA VISTA ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "RIOS AMAILIA Y HERNANDEZ EST OF",
+   "careof": "",
+   "mail": "2806 BUENA VISTA ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78207",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1575,
+   "year": 1916,
+   "value": 111230,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 111230,
+   "score": 40,
+   "why": [
+    "vacant and overgrown property case (city)",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002941656",
+      "addr": "2806 BUENA VISTA ST SAN ANTONIO TX",
+      "case": 202002941656,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ],
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002937129",
+      "addr": "2806 BUENA VISTA ST SAN ANTONIO TX",
+      "case": 202002937129,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "14432-001-0550",
    "cid": "14432-001-0550",
    "addr": "2901 CUMBRE DR SAN ANTONIO TX",
@@ -37041,6 +37171,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "08151-013-0110",
+   "cid": "08151-013-0110",
+   "addr": "4002 SAN FERNANDO ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PENA ESTHER ETAL",
+   "careof": "",
+   "mail": "4002 SAN FERNANDO ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78237",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 924,
+   "year": 1959,
+   "value": 92730,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 92730,
+   "score": 40,
+   "why": [
+    "dangerous premises case (city code enforcement)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous premises case (city code enforcement)",
+      "tag": "202002639738",
+      "addr": "4002 SAN FERNANDO ST SAN ANTONIO TX",
+      "case": 202002639738,
+      "kind": "Dangerous Premise BSB Processed",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "16612-003-0160",
    "cid": "16612-003-0160",
    "addr": "4063 SUNRISE PASS SAN ANTONIO TX",
@@ -37176,6 +37352,65 @@
       "addr": "4154 JUDIVAN SAN ANTONIO TX",
       "case": 102002343221,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "07762-015-0050",
+   "cid": "07762-015-0050",
+   "addr": "418 E HART AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "GIDEON FLOYD H",
+   "careof": "",
+   "mail": "418 E HART AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78214",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 648,
+   "year": 1947,
+   "value": 62390,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 62390,
+   "score": 40,
+   "why": [
+    "vacant and overgrown property case (city)",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "102002401667",
+      "addr": "418 E HART AVE SAN ANTONIO TX",
+      "case": 102002401667,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ],
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002935836",
+      "addr": "418 E HART AVE SAN ANTONIO TX",
+      "case": 202002935836,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -37801,6 +38036,55 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "13664-100-0000",
+   "cid": "13664-100-0000",
+   "addr": "5455 ROWLEY RD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "SAQC PARTNERS LLC & KEMP MILL I LLC & KEMP MILL II LLC",
+   "careof": "",
+   "mail": "1213 W MOREHEAD ST STE 530 CHARLOTTE NC",
+   "mail_city": "Charlotte",
+   "mail_state": "NC",
+   "mail_zip": "28208",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 2007,
+   "value": 2128360,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 2128360,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "open structure code case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002949181",
+      "addr": "5455 ROWLEY RD SAN ANTONIO TX",
+      "case": 202002949181,
+      "kind": "Property Structure Concerns(Water/Sewer Leak)",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "14626-006-0220",
    "cid": "14626-006-0220",
    "addr": "5711 GILLIS DR SAN ANTONIO TX",
@@ -37890,6 +38174,55 @@
       "addr": "626 DENVER BLVD SAN ANTONIO TX",
       "case": 102002303374,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "06379-021-0070",
+   "cid": "06379-021-0070",
+   "addr": "627 CANTON SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "OMAEZE VENTURES LLC",
+   "careof": "",
+   "mail": "1104 MERGANSER CT UPPER MARLBORO MD",
+   "mail_city": "Upper Marlboro",
+   "mail_state": "MD",
+   "mail_zip": "20774",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1182,
+   "year": 1940,
+   "value": 162010,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 162010,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant and overgrown property case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002941112",
+      "addr": "627 CANTON SAN ANTONIO TX",
+      "case": 202002941112,
+      "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
     ]
@@ -40348,6 +40681,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "14349-001-0010",
+   "cid": "14349-001-0010",
+   "addr": "1203 DEBRA ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PILAR ERNESTO & ERICA",
+   "careof": "",
+   "mail": "9526 CLAMP AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78221",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1038,
+   "year": 1971,
+   "value": 127650,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 127650,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002931657",
+      "addr": "1203 DEBRA ST SAN ANTONIO TX",
+      "case": 202002931657,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "01254-013-0232",
    "cid": "01254-013-0232",
    "addr": "1204 E GRAYSON ST SAN ANTONIO TX",
@@ -40982,6 +41362,53 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "06462-000-0070",
+   "cid": "06462-000-0070",
+   "addr": "127 DUMOULIN AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "BRYANT LAWANDA C",
+   "careof": "",
+   "mail": "7324 BOOKER BAY SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78244",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1410,
+   "year": 1948,
+   "value": 214160,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 214160,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "102002370608",
+      "addr": "127 DUMOULIN AVE SAN ANTONIO TX",
+      "case": 102002370608,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "01413-115-0180",
    "cid": "01413-115-0180",
    "addr": "127 FREDONIA ST SAN ANTONIO TX",
@@ -41499,6 +41926,53 @@
       "status": "Pending",
       "kind": "Within 90 day initial notice period",
       "owed": null
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "17356-001-0180",
+   "cid": "17356-001-0180",
+   "addr": "13107 FEATHER RIDGE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "HUERTA ALEJANDRO& HUERTA FATIMA K",
+   "careof": "",
+   "mail": "5103 SPRING ASH SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78247",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1286,
+   "year": 1985,
+   "value": 180000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 180000,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002951995",
+      "addr": "13107 FEATHER RIDGE DR SAN ANTONIO TX",
+      "case": 202002951995,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
      }
     ]
    },
@@ -42787,9 +43261,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002040459",
+      "tag": "102002033477",
       "addr": "1506 SANTA MONICA SAN ANTONIO TX",
-      "case": 102002040459,
+      "case": 102002033477,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -42797,9 +43271,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002033477",
+      "tag": "102002040459",
       "addr": "1506 SANTA MONICA SAN ANTONIO TX",
-      "case": 102002033477,
+      "case": 102002040459,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -42854,9 +43328,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002916955",
+      "tag": "202002926237",
       "addr": "1507 BARCLAY ST SAN ANTONIO TX",
-      "case": 202002916955,
+      "case": 202002926237,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -42864,9 +43338,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002926237",
+      "tag": "202002916955",
       "addr": "1507 BARCLAY ST SAN ANTONIO TX",
-      "case": 202002926237,
+      "case": 202002916955,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -43394,9 +43868,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002716324",
+      "tag": "202002716286",
       "addr": "1610 STEVES AVE SAN ANTONIO TX",
-      "case": 202002716324,
+      "case": 202002716286,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -43404,9 +43878,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002716286",
+      "tag": "202002716324",
       "addr": "1610 STEVES AVE SAN ANTONIO TX",
-      "case": 202002716286,
+      "case": 202002716324,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -43874,9 +44348,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002885241",
+      "tag": "202002865575",
       "addr": "1737 SAN FRANCISCO SAN ANTONIO TX",
-      "case": 202002885241,
+      "case": 202002865575,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -43884,9 +44358,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002865575",
+      "tag": "202002885241",
       "addr": "1737 SAN FRANCISCO SAN ANTONIO TX",
-      "case": 202002865575,
+      "case": 202002885241,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -44310,9 +44784,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002542145",
+      "tag": "102002559256",
       "addr": "1951 CINCINNATI AVE SAN ANTONIO TX",
-      "case": 102002542145,
+      "case": 102002559256,
       "kind": "Junk Vehicle",
       "status": "OPEN"
      },
@@ -44330,9 +44804,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002559256",
+      "tag": "102002542145",
       "addr": "1951 CINCINNATI AVE SAN ANTONIO TX",
-      "case": 102002559256,
+      "case": 102002542145,
       "kind": "Junk Vehicle",
       "status": "OPEN"
      },
@@ -45783,53 +46257,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "06913-000-0070",
-   "cid": "06913-000-0070",
-   "addr": "2226 E CROCKETT ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "CROFF REGINA L",
-   "careof": "",
-   "mail": "7054 JAMIE LYN BLVD SCHERTZ TX",
-   "mail_city": "Schertz",
-   "mail_state": "TX",
-   "mail_zip": "78154",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 860,
-   "year": 1949,
-   "value": 88790,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 88790,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002928490",
-      "addr": "2226 E CROCKETT ST SAN ANTONIO TX",
-      "case": 202002928490,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "09211-011-0090",
    "cid": "09211-011-0090",
    "addr": "2226 TEXAS AVE SAN ANTONIO TX",
@@ -46150,9 +46577,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002923182",
+      "tag": "202002923151",
       "addr": "227 E VILLARET BLVD SAN ANTONIO TX",
-      "case": 202002923182,
+      "case": 202002923151,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -46160,9 +46587,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002923151",
+      "tag": "202002923182",
       "addr": "227 E VILLARET BLVD SAN ANTONIO TX",
-      "case": 202002923151,
+      "case": 202002923182,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -46899,9 +47326,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002918635",
+      "tag": "202002918679",
       "addr": "2458 W HUISACHE AVE SAN ANTONIO TX",
-      "case": 202002918635,
+      "case": 202002918679,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -46909,9 +47336,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002918679",
+      "tag": "202002918635",
       "addr": "2458 W HUISACHE AVE SAN ANTONIO TX",
-      "case": 202002918679,
+      "case": 202002918635,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -47144,9 +47571,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102001956497",
+      "tag": "102002136865",
       "addr": "2611 CHIHUAHUA ST SAN ANTONIO TX",
-      "case": 102001956497,
+      "case": 102002136865,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -47154,9 +47581,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002136865",
+      "tag": "102001956497",
       "addr": "2611 CHIHUAHUA ST SAN ANTONIO TX",
-      "case": 102002136865,
+      "case": 102001956497,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -47358,53 +47785,6 @@
       "status": "Registered",
       "kind": null,
       "owed": null
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "03627-028-0330",
-   "cid": "03627-028-0330",
-   "addr": "2707 RUIZ ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GARCIA RICHARD B & LUCY T",
-   "careof": "",
-   "mail": "2231 BUFFALO SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78221",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 992,
-   "year": 1998,
-   "value": 120540,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 120540,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002133470",
-      "addr": "2707 RUIZ ST SAN ANTONIO TX",
-      "case": 102002133470,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
      }
     ]
    },
@@ -47849,6 +48229,53 @@
       "addr": "3025 COLIMA ST SAN ANTONIO TX",
       "case": 202002898731,
       "kind": "Junk Vehicle",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10249-012-0400",
+   "cid": "10249-012-0400",
+   "addr": "303 CORLISS SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PADRON NOE G & JULIANA H",
+   "careof": "",
+   "mail": "303 HUB AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78220",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 840,
+   "year": 1962,
+   "value": 103290,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 103290,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002931080",
+      "addr": "303 CORLISS SAN ANTONIO TX",
+      "case": 202002931080,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -48434,53 +48861,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "13539-004-0090",
-   "cid": "13539-004-0090",
-   "addr": "3235 COLONY DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GONZALEZ RENE E",
-   "careof": "",
-   "mail": "7500 CALLAGHAN RD APT 249 SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78229",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1572,
-   "year": 1966,
-   "value": 220000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 220000,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002849392",
-      "addr": "3235 COLONY DR SAN ANTONIO TX",
-      "case": 202002849392,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "06153-004-0160",
    "cid": "06153-004-0160",
    "addr": "324 LORRAINE AVE SAN ANTONIO TX",
@@ -48766,6 +49146,63 @@
       "tag": "102001946532",
       "addr": "3315 W LAUREL SAN ANTONIO TX",
       "case": 102001946532,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10678-001-0260",
+   "cid": "10678-001-0260",
+   "addr": "3319 MARTIN LUTHER KING DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "FLYE KENNETH RAY",
+   "careof": "",
+   "mail": "602 S ELLISON DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 616,
+   "year": 1953,
+   "value": 75680,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 75680,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002930998",
+      "addr": "3319 MARTIN LUTHER KING DR SAN ANTONIO TX",
+      "case": 202002930998,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     },
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002930972",
+      "addr": "3319 MARTIN LUTHER KING DR SAN ANTONIO TX",
+      "case": 202002930972,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -49423,9 +49860,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002716262",
+      "tag": "202002714610",
       "addr": "400 AVONDALE AVE SAN ANTONIO TX",
-      "case": 202002716262,
+      "case": 202002714610,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -49433,9 +49870,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002714610",
+      "tag": "202002716262",
       "addr": "400 AVONDALE AVE SAN ANTONIO TX",
-      "case": 202002714610,
+      "case": 202002716262,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -50541,9 +50978,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002921714",
+      "tag": "202002921737",
       "addr": "430 FERRIS AVE SAN ANTONIO TX",
-      "case": 202002921714,
+      "case": 202002921737,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -50551,9 +50988,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002921737",
+      "tag": "202002921714",
       "addr": "430 FERRIS AVE SAN ANTONIO TX",
-      "case": 202002921737,
+      "case": 202002921714,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -51278,19 +51715,113 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002061619",
+      "tag": "102002065112",
       "addr": "4703 LORD RD SAN ANTONIO TX",
-      "case": 102002061619,
-      "kind": "Junk Vehicle",
+      "case": 102002065112,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002065112",
+      "tag": "102002061619",
       "addr": "4703 LORD RD SAN ANTONIO TX",
-      "case": 102002065112,
+      "case": 102002061619,
+      "kind": "Junk Vehicle",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "17738-023-0170",
+   "cid": "17738-023-0170",
+   "addr": "4814 CASTLE ROSE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MONTESDEOCA ALEJANDRO",
+   "careof": "",
+   "mail": "10007 MOON GROVE PASS SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78239",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1006,
+   "year": 1971,
+   "value": 157240,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 157240,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002938236",
+      "addr": "4814 CASTLE ROSE SAN ANTONIO TX",
+      "case": 202002938236,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "18239-020-0210",
+   "cid": "18239-020-0210",
+   "addr": "4814 FLYING HOOVES SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "WALKER JUAN",
+   "careof": "",
+   "mail": "215 ILLG AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78211",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1418,
+   "year": 2022,
+   "value": 234790,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 234790,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002931574",
+      "addr": "4814 FLYING HOOVES SAN ANTONIO TX",
+      "case": 202002931574,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -52018,16 +52549,6 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002490527",
-      "addr": "526 FITCH ST SAN ANTONIO TX",
-      "case": 102002490527,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     },
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
       "tag": "102002478424",
       "addr": "526 FITCH ST SAN ANTONIO TX",
       "case": 102002478424,
@@ -52038,9 +52559,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002926145",
+      "tag": "102002490527",
       "addr": "526 FITCH ST SAN ANTONIO TX",
-      "case": 202002926145,
+      "case": 102002490527,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -52051,6 +52572,16 @@
       "tag": "202002926218",
       "addr": "526 FITCH ST SAN ANTONIO TX",
       "case": 202002926218,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     },
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002926145",
+      "addr": "526 FITCH ST SAN ANTONIO TX",
+      "case": 202002926145,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -52418,20 +52949,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002383132",
+      "tag": "102002383133",
       "addr": "5412 GAVILAN DR SAN ANTONIO TX",
-      "case": 102002383132,
-      "kind": "Overgrown Yard/Trash",
+      "case": 102002383133,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002383133",
+      "tag": "102002383132",
       "addr": "5412 GAVILAN DR SAN ANTONIO TX",
-      "case": 102002383133,
-      "kind": "Junk Vehicle",
+      "case": 102002383132,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -52475,20 +53006,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002902355",
+      "tag": "202002902353",
       "addr": "542 CORLISS SAN ANTONIO TX",
-      "case": 202002902355,
-      "kind": "Junk Vehicle",
+      "case": 202002902353,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002902353",
+      "tag": "202002902355",
       "addr": "542 CORLISS SAN ANTONIO TX",
-      "case": 202002902353,
-      "kind": "Overgrown Yard/Trash",
+      "case": 202002902355,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      }
     ]
@@ -52871,9 +53402,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002924199",
+      "tag": "202002924226",
       "addr": "5903 WOODGREEN SAN ANTONIO TX",
-      "case": 202002924199,
+      "case": 202002924226,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -52881,9 +53412,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002924226",
+      "tag": "202002924199",
       "addr": "5903 WOODGREEN SAN ANTONIO TX",
-      "case": 202002924226,
+      "case": 202002924199,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -53119,53 +53650,6 @@
       "tag": "102002454531",
       "addr": "6110 MONTEREY ST SAN ANTONIO TX",
       "case": 102002454531,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "00399-027-0180",
-   "cid": "00399-027-0180",
-   "addr": "612 E EVERGREEN ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GARZA MARY C",
-   "careof": "",
-   "mail": "123 COLLEEN DR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78228",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1008,
-   "year": 1948,
-   "value": 252600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 252600,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002824896",
-      "addr": "612 E EVERGREEN ST SAN ANTONIO TX",
-      "case": 202002824896,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -53833,9 +54317,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002178723",
+      "tag": "102002193792",
       "addr": "646 SW 38TH ST SAN ANTONIO TX",
-      "case": 102002178723,
+      "case": 102002193792,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -53843,9 +54327,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002193792",
+      "tag": "102002178723",
       "addr": "646 SW 38TH ST SAN ANTONIO TX",
-      "case": 102002193792,
+      "case": 102002178723,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -53940,6 +54424,53 @@
       "tag": "202002898078",
       "addr": "655 CORLISS SAN ANTONIO TX",
       "case": 202002898078,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "08305-017-0111",
+   "cid": "08305-017-0111",
+   "addr": "667 N SAN HORACIO AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "RODRIGUEZ ANGELINA",
+   "careof": "",
+   "mail": "221 1/2 LUTHER ST HOUSTON TX",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77076",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 816,
+   "year": 1958,
+   "value": 108660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 108660,
+   "score": 35,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002931541",
+      "addr": "667 N SAN HORACIO AVE SAN ANTONIO TX",
+      "case": 202002931541,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -55046,110 +55577,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "06088-002-0140",
-   "cid": "06088-002-0140",
-   "addr": "811 INDIANA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GIBSON PAMELA CLARK",
-   "careof": "",
-   "mail": "1552 PARKFIELD CIRCLE ROUND ROCK TX",
-   "mail_city": "Round Rock",
-   "mail_state": "TX",
-   "mail_zip": "78664",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 884,
-   "year": 1978,
-   "value": 126350,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 126350,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002871366",
-      "addr": "811 INDIANA ST SAN ANTONIO TX",
-      "case": 202002871366,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "11880-000-0750",
-   "cid": "11880-000-0750",
-   "addr": "8111 SCOTTSHILL SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "MOLINA MARY CHRISTINE",
-   "careof": "",
-   "mail": "110 PINEWOOD LN SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78216",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1428,
-   "year": 1981,
-   "value": 169060,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 169060,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002874928",
-      "addr": "8111 SCOTTSHILL SAN ANTONIO TX",
-      "case": 202002874928,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     },
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002874929",
-      "addr": "8111 SCOTTSHILL SAN ANTONIO TX",
-      "case": 202002874929,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "10359-003-0330",
    "cid": "10359-003-0330",
    "addr": "815 CRAVENS AVE SAN ANTONIO TX",
@@ -55378,53 +55805,6 @@
       "tag": "202002716364",
       "addr": "831 CHICAGO BLVD SAN ANTONIO TX",
       "case": 202002716364,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "06088-002-0200",
-   "cid": "06088-002-0200",
-   "addr": "835 INDIANA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "FLORES ALAINEY & FLORES CODY",
-   "careof": "",
-   "mail": "1970 BROKEN OAK SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78232",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 805,
-   "year": 1980,
-   "value": 130620,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 130620,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002865335",
-      "addr": "835 INDIANA ST SAN ANTONIO TX",
-      "case": 202002865335,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -56021,53 +56401,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "01409-000-0060",
-   "cid": "01409-000-0060",
-   "addr": "934 IOWA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "REZA MARTHA",
-   "careof": "",
-   "mail": "111 DUBLIN AVE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78223",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1171,
-   "year": 1930,
-   "value": 159500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 159500,
-   "score": 35,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002894666",
-      "addr": "934 IOWA ST SAN ANTONIO TX",
-      "case": 202002894666,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "07217-062-0010",
    "cid": "07217-062-0010",
    "addr": "938 EDISON DR SAN ANTONIO TX",
@@ -56151,9 +56484,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002887060",
+      "tag": "202002650210",
       "addr": "939 CHALMERS AVE SAN ANTONIO TX",
-      "case": 202002887060,
+      "case": 202002650210,
       "kind": "Junk Vehicle",
       "status": "OPEN"
      },
@@ -56161,9 +56494,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002650210",
+      "tag": "202002887060",
       "addr": "939 CHALMERS AVE SAN ANTONIO TX",
-      "case": 202002650210,
+      "case": 202002887060,
       "kind": "Junk Vehicle",
       "status": "OPEN"
      }
@@ -57369,6 +57702,54 @@
       "addr": "1047 E HIGHLAND BLVD SAN ANTONIO TX",
       "case": 102002498639,
       "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "15910-054-0080",
+   "cid": "15910-054-0080",
+   "addr": "1050 FILLMORE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "BAF ASSETS LLC",
+   "careof": "",
+   "mail": "3903 S CONGRESS AVE #40298 AUSTIN TX",
+   "mail_city": "Austin",
+   "mail_state": "TX",
+   "mail_zip": "78704",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1426,
+   "year": 1981,
+   "value": 180901,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 180901,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open structure code case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002931690",
+      "addr": "1050 FILLMORE DR SAN ANTONIO TX",
+      "case": 202002931690,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      }
     ]
@@ -59354,53 +59735,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "16900-014-0040",
-   "cid": "16900-014-0040",
-   "addr": "14102 PRESTWOOD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "URIBE JOSE R & RITA M",
-   "careof": "",
-   "mail": "2740 WAR ADMIRAL SCHERTZ TX",
-   "mail_city": "Schertz",
-   "mail_state": "TX",
-   "mail_zip": "78108",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1260,
-   "year": 1982,
-   "value": 212530,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 212530,
-   "score": 30,
-   "why": [
-    "absentee",
-    "city absentee owner registration case"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002511563",
-      "addr": "14102 PRESTWOOD SAN ANTONIO TX",
-      "case": 102002511563,
-      "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "06572-039-0050",
    "cid": "06572-039-0050",
    "addr": "1418 HICKS AVE SAN ANTONIO TX",
@@ -59732,46 +60066,47 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "01684-002-0230",
-   "cid": "01684-002-0230",
-   "addr": "1444 STEVES AVE SAN ANTONIO TX",
+   "tag": "15859-059-1100",
+   "cid": "15859-059-1100",
+   "addr": "1450 ASHMORE SAN ANTONIO TX",
    "zip": "",
    "county": "Bexar County",
    "muni": "",
-   "owner": "DELGADO SELENE DENISSE GARCIA ETAL",
+   "owner": "LIN-DAV LLC",
    "careof": "",
-   "mail": "115 LIBERTY ST #3 SAN ANTONIO TX",
+   "mail": "24102 MIDDLE FRK SAN ANTONIO TX",
    "mail_city": "San Antonio",
    "mail_state": "TX",
-   "mail_zip": "78223",
+   "mail_zip": "78258",
    "occ": null,
    "landuse": "A1",
    "units": 1,
    "sqft": null,
-   "res_sqft": 1710,
-   "year": 1949,
-   "value": 182210,
+   "res_sqft": 1056,
+   "year": 1984,
+   "value": 123000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 182210,
+   "mkt": 123000,
    "score": 30,
    "why": [
     "absentee",
-    "city absentee owner registration case"
+    "vacant and overgrown property case (city)",
+    "investor owned"
    ],
    "signals": {
-    "absentee_reg": [
+    "vacant_case": [
      {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002253158",
-      "addr": "1444 STEVES AVE SAN ANTONIO TX",
-      "case": 102002253158,
-      "kind": "Absentee Property Owner Registration Required",
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002933102",
+      "addr": "1450 ASHMORE SAN ANTONIO TX",
+      "case": 202002933102,
+      "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
     ]
@@ -60145,6 +60480,16 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
+      "tag": "202002930659",
+      "addr": "16407 DRUM OAK SAN ANTONIO TX",
+      "case": 202002930659,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
       "tag": "102002236700",
       "addr": "16407 DRUM OAK SAN ANTONIO TX",
       "case": 102002236700,
@@ -60381,9 +60726,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102002575610",
+      "tag": "102002563473",
       "addr": "1738 LEE HALL SAN ANTONIO TX",
-      "case": 102002575610,
+      "case": 102002563473,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      },
@@ -60391,9 +60736,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "102002563473",
+      "tag": "102002575610",
       "addr": "1738 LEE HALL SAN ANTONIO TX",
-      "case": 102002563473,
+      "case": 102002575610,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
@@ -62262,54 +62607,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "06913-000-0030",
-   "cid": "06913-000-0030",
-   "addr": "2210 E CROCKETT ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "MISSION CITY PROPERTIES LLC",
-   "careof": "",
-   "mail": "21750 HARDY OAK BLVD PMB602982 SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78256",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1125,
-   "year": 1939,
-   "value": 180680,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 180680,
-   "score": 30,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002851233",
-      "addr": "2210 E CROCKETT ST SAN ANTONIO TX",
-      "case": 202002851233,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "02398-007-0040",
    "cid": "02398-007-0040",
    "addr": "2223 SAN FERNANDO ST SAN ANTONIO TX",
@@ -62590,6 +62887,54 @@
       "addr": "2436 W WOODLAWN AVE SAN ANTONIO TX",
       "case": 102002271619,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "02330-020-0011",
+   "cid": "02330-020-0011",
+   "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "FT BUILDER SERVICES LLC",
+   "careof": "",
+   "mail": "3435 THOUSAND OAKS DR STE 106 SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78247",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1560,
+   "year": 2021,
+   "value": 119850,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 119850,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open structure code case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002951368",
+      "addr": "2502 BUENA VISTA ST SAN ANTONIO TX",
+      "case": 202002951368,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      }
     ]
@@ -62880,6 +63225,102 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "10246-008-0200",
+   "cid": "10246-008-0200",
+   "addr": "278 CORLISS SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "AMHERST GROUP PROPERTIES LLC",
+   "careof": "",
+   "mail": "401 CONGRESS AVE 33RD FLR AUSTIN TX",
+   "mail_city": "Austin",
+   "mail_state": "TX",
+   "mail_zip": "78701",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1896,
+   "year": 2023,
+   "value": 277000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 277000,
+   "score": 30,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002931135",
+      "addr": "278 CORLISS SAN ANTONIO TX",
+      "case": 202002931135,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "02327-007-0050",
+   "cid": "02327-007-0050",
+   "addr": "2818 BUENA VISTA ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "ASCEND REAL ESTATE HOLDINGS LLC",
+   "careof": "",
+   "mail": "9563 FM 1560 N SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78254",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1301,
+   "year": 1916,
+   "value": 95770,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 95770,
+   "score": 30,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002937113",
+      "addr": "2818 BUENA VISTA ST SAN ANTONIO TX",
+      "case": 202002937113,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "06909-000-0100",
    "cid": "06909-000-0100",
    "addr": "2822 E HOUSTON ST SAN ANTONIO TX",
@@ -63015,54 +63456,6 @@
       "addr": "3003 COCONINO DR SAN ANTONIO TX",
       "case": 102002521211,
       "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "03037-001-0130",
-   "cid": "03037-001-0130",
-   "addr": "3007 BUENA VISTA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "PINKEY JAYA LLC",
-   "careof": "",
-   "mail": "17751 MAUI SANDS SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78256",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1216,
-   "year": 1940,
-   "value": 98200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 98200,
-   "score": 30,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002928512",
-      "addr": "3007 BUENA VISTA ST SAN ANTONIO TX",
-      "case": 202002928512,
-      "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
     ]
@@ -63440,6 +63833,64 @@
       "addr": "315 N RICHTER ST SAN ANTONIO TX",
       "case": 102002173660,
       "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "03072-001-0220",
+   "cid": "03072-001-0220",
+   "addr": "318 VINE ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "CHAPAWU PROPERTIES LLC",
+   "careof": "",
+   "mail": "2242 E COMMERCE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78203",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 980,
+   "year": 1945,
+   "value": 105000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 105000,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open structure code case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002940031",
+      "addr": "318 VINE ST SAN ANTONIO TX",
+      "case": 202002940031,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002940048",
+      "addr": "318 VINE ST SAN ANTONIO TX",
+      "case": 202002940048,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
     ]
@@ -64170,6 +64621,54 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "10678-001-0200",
+   "cid": "10678-001-0200",
+   "addr": "3343 MARTIN LUTHER KING DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "RCGA LLC",
+   "careof": "",
+   "mail": "14643 DALLAS PKWY STE 775 DALLAS TX",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75254",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1305,
+   "year": 2022,
+   "value": 196961,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 196961,
+   "score": 30,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002930835",
+      "addr": "3343 MARTIN LUTHER KING DR SAN ANTONIO TX",
+      "case": 202002930835,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "07634-009-0390",
    "cid": "07634-009-0390",
    "addr": "335 HOT WELLS BLVD SAN ANTONIO TX",
@@ -64843,54 +65342,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "16612-005-0520",
-   "cid": "16612-005-0520",
-   "addr": "4034 CORAL SUNRISE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "MAROON DOOR PROPERTIES LLC",
-   "careof": "",
-   "mail": "14439 NW MILITARY HWY STE 108-411 SHAVANO PARK TX",
-   "mail_city": "Shavano Park",
-   "mail_state": "TX",
-   "mail_zip": "78231",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1089,
-   "year": 1982,
-   "value": 137000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 137000,
-   "score": 30,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002786713",
-      "addr": "4034 CORAL SUNRISE SAN ANTONIO TX",
-      "case": 202002786713,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "06754-012-0120",
    "cid": "06754-012-0120",
    "addr": "404 CERALVO ST SAN ANTONIO TX",
@@ -65405,54 +65856,6 @@
       "tag": "102002140088",
       "addr": "413 E DREXEL AVE SAN ANTONIO TX",
       "case": 102002140088,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "11475-035-0080",
-   "cid": "11475-035-0080",
-   "addr": "4131 CULEBRA RD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "TEXMOR LLC",
-   "careof": "",
-   "mail": "19515 CRESTA ALTO SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78256",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 976,
-   "year": 1954,
-   "value": 193210,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 193210,
-   "score": 30,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002886088",
-      "addr": "4131 CULEBRA RD SAN ANTONIO TX",
-      "case": 202002886088,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -67014,53 +67417,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "13093-003-0350",
-   "cid": "13093-003-0350",
-   "addr": "506 WIMBERLY BLVD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "SHEPPARD JAMES & NANCY",
-   "careof": "",
-   "mail": "106 S PALO ALTO DR FLORESVILLE TX",
-   "mail_city": "Floresville",
-   "mail_state": "TX",
-   "mail_zip": "78114",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 942,
-   "year": 1963,
-   "value": 131140,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 131140,
-   "score": 30,
-   "why": [
-    "absentee",
-    "city absentee owner registration case"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002296262",
-      "addr": "506 WIMBERLY BLVD SAN ANTONIO TX",
-      "case": 102002296262,
-      "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "15619-004-0420",
    "cid": "15619-004-0420",
    "addr": "5111 HILLBURN DR SAN ANTONIO TX",
@@ -67769,54 +68125,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "08905-009-0110",
-   "cid": "08905-009-0110",
-   "addr": "542 FAY AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "MAR HOMES LLC",
-   "careof": "",
-   "mail": "187 PENNY STONE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78223",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 864,
-   "year": 1926,
-   "value": 91050,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 91050,
-   "score": 30,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "102002580338",
-      "addr": "542 FAY AVE SAN ANTONIO TX",
-      "case": 102002580338,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "10336-018-0110",
    "cid": "10336-018-0110",
    "addr": "542 LINCOLNSHIRE DR SAN ANTONIO TX",
@@ -67947,9 +68255,9 @@
       "sig": "absentee_reg",
       "weight": 10,
       "label": "city absentee owner registration case",
-      "tag": "102002414969",
+      "tag": "102002414842",
       "addr": "5502 HAVENCREST DR SAN ANTONIO TX",
-      "case": 102002414969,
+      "case": 102002414842,
       "kind": "Absentee Property Owner Registration Required",
       "status": "OPEN"
      },
@@ -67957,9 +68265,9 @@
       "sig": "absentee_reg",
       "weight": 10,
       "label": "city absentee owner registration case",
-      "tag": "102002414842",
+      "tag": "102002414969",
       "addr": "5502 HAVENCREST DR SAN ANTONIO TX",
-      "case": 102002414842,
+      "case": 102002414969,
       "kind": "Absentee Property Owner Registration Required",
       "status": "OPEN"
      }
@@ -68506,16 +68814,6 @@
    ],
    "signals": {
     "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002929151",
-      "addr": "615 DORIE ST SAN ANTONIO TX",
-      "case": 202002929151,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     },
      {
       "sig": "vacant_case",
       "weight": 25,
@@ -70679,9 +70977,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002922653",
+      "tag": "202002922628",
       "addr": "9254 VILLAGE BROWN SAN ANTONIO TX",
-      "case": 202002922653,
+      "case": 202002922628,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -70689,9 +70987,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002922628",
+      "tag": "202002922653",
       "addr": "9254 VILLAGE BROWN SAN ANTONIO TX",
-      "case": 202002922628,
+      "case": 202002922653,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -71605,6 +71903,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "13397-004-0280",
+   "cid": "13397-004-0280",
+   "addr": "1308 FONTAINE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "THOMPSON VALERIE I",
+   "careof": "",
+   "mail": "1308 FONTAINE DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78219",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1871,
+   "year": 1964,
+   "value": 254770,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 254770,
+   "score": 25,
+   "why": [
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002939986",
+      "addr": "1308 FONTAINE DR SAN ANTONIO TX",
+      "case": 202002939986,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "10786-006-0030",
    "cid": "10786-006-0030",
    "addr": "132 VISTA RD SAN ANTONIO TX",
@@ -71874,6 +72218,52 @@
       "addr": "1414 BAILEY AVE SAN ANTONIO TX",
       "case": 202002705596,
       "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "07850-000-4161",
+   "cid": "07850-000-4161",
+   "addr": "1434 W PYRON AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "LEDESMA MARIA DEL REFUGIO",
+   "careof": "",
+   "mail": "1434 W PYRON AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78211",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1080,
+   "year": 1940,
+   "value": 141340,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 141340,
+   "score": 25,
+   "why": [
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002933692",
+      "addr": "1434 W PYRON AVE SAN ANTONIO TX",
+      "case": 202002933692,
+      "kind": "Property Structure Concerns(Water/Sewer Leak)",
       "status": "OPEN"
      }
     ]
@@ -72386,6 +72776,98 @@
       "addr": "1814 GUADALUPE ST SAN ANTONIO TX",
       "case": 202002773775,
       "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "12490-001-0110",
+   "cid": "12490-001-0110",
+   "addr": "1839 KENDALIA AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "TORRES RAMIRO",
+   "careof": "",
+   "mail": "1839 KENDALIA AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78224",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1342,
+   "year": 1957,
+   "value": 140000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 140000,
+   "score": 25,
+   "why": [
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002926146",
+      "addr": "1839 KENDALIA AVE SAN ANTONIO TX",
+      "case": 202002926146,
+      "kind": "Property Structure Concerns(Structure Exterior)",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "02422-002-0410",
+   "cid": "02422-002-0410",
+   "addr": "1909 EL PASO ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "FLORES ANGEL FELIX",
+   "careof": "",
+   "mail": "1909 EL PASO ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78207",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1274,
+   "year": 1930,
+   "value": 124120,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 124120,
+   "score": 25,
+   "why": [
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002909861",
+      "addr": "1909 EL PASO ST SAN ANTONIO TX",
+      "case": 202002909861,
+      "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
     ]
@@ -73446,9 +73928,9 @@
       "sig": "vacant_case",
       "weight": 25,
       "label": "vacant and overgrown property case (city)",
-      "tag": "102001802017",
+      "tag": "202002947699",
       "addr": "2715 BUENA VISTA ST SAN ANTONIO TX",
-      "case": 102001802017,
+      "case": 202002947699,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -74140,18 +74622,18 @@
    "mkt": 145110,
    "score": 25,
    "why": [
-    "open structure code case (city)"
+    "vacant and overgrown property case (city)"
    ],
    "signals": {
-    "housing_case": [
+    "vacant_case": [
      {
-      "sig": "housing_case",
+      "sig": "vacant_case",
       "weight": 25,
-      "label": "open structure code case (city)",
-      "tag": "202002924294",
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944791",
       "addr": "343 MYRICK BLVD SAN ANTONIO TX",
-      "case": 202002924294,
-      "kind": "Property Structure Concerns(Structure Exterior)",
+      "case": 202002944791,
+      "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
     ]
@@ -74582,52 +75064,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "07762-015-0050",
-   "cid": "07762-015-0050",
-   "addr": "418 E HART AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GIDEON FLOYD H",
-   "careof": "",
-   "mail": "418 E HART AVE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78214",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 648,
-   "year": 1947,
-   "value": 62390,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 62390,
-   "score": 25,
-   "why": [
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "102002401667",
-      "addr": "418 E HART AVE SAN ANTONIO TX",
-      "case": 102002401667,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "02514-001-0200",
    "cid": "02514-001-0200",
    "addr": "419 MERIDA ST SAN ANTONIO TX",
@@ -74896,6 +75332,52 @@
       "tag": "202002749636",
       "addr": "4318 WILDT RD SAN ANTONIO TX",
       "case": 202002749636,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10479-005-0180",
+   "cid": "10479-005-0180",
+   "addr": "435 DARBY BLVD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "BENAVIDES BEATRICE",
+   "careof": "",
+   "mail": "435 DARBY BLVD SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78207",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1182,
+   "year": 1953,
+   "value": 119720,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 119720,
+   "score": 25,
+   "why": [
+    "vacant and overgrown property case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002944540",
+      "addr": "435 DARBY BLVD SAN ANTONIO TX",
+      "case": 202002944540,
       "kind": "Vacant/Overgrown Property",
       "status": "OPEN"
      }
@@ -76746,52 +77228,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "00654-002-0130",
-   "cid": "00654-002-0130",
-   "addr": "719 INDIANA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "LEON FERNANDO P",
-   "careof": "",
-   "mail": "719 INDIANA ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78210",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1264,
-   "year": 1920,
-   "value": 163730,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 163730,
-   "score": 25,
-   "why": [
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002885054",
-      "addr": "719 INDIANA ST SAN ANTONIO TX",
-      "case": 202002885054,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "00647-004-0190",
    "cid": "00647-004-0190",
    "addr": "723 VIRGINIA BLVD SAN ANTONIO TX",
@@ -76919,6 +77355,16 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
+      "tag": "202002915316",
+      "addr": "7500 CALLAGHAN RD SAN ANTONIO TX",
+      "case": 202002915316,
+      "kind": "Property Structure Concerns(Structure Interior)",
+      "status": "OPEN"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
       "tag": "202002914893",
       "addr": "7500 CALLAGHAN RD SAN ANTONIO TX",
       "case": 202002914893,
@@ -76929,9 +77375,9 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open structure code case (city)",
-      "tag": "202002915316",
+      "tag": "202002949380",
       "addr": "7500 CALLAGHAN RD SAN ANTONIO TX",
-      "case": 202002915316,
+      "case": 202002949380,
       "kind": "Property Structure Concerns(Structure Interior)",
       "status": "OPEN"
      }
@@ -77491,6 +77937,52 @@
       "addr": "935 STEVES AVE SAN ANTONIO TX",
       "case": 202002896527,
       "kind": "Vacant/Overgrown Property",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "15850-019-0310",
+   "cid": "15850-019-0310",
+   "addr": "9403 BEAR CREEK DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MCDUFFIE CATHERINE",
+   "careof": "",
+   "mail": "9403 BEAR CREEK DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1098,
+   "year": 1974,
+   "value": 180700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 180700,
+   "score": 25,
+   "why": [
+    "open structure code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open structure code case (city)",
+      "tag": "202002941954",
+      "addr": "9403 BEAR CREEK DR SAN ANTONIO TX",
+      "case": 202002941954,
+      "kind": "Property Structure Concerns(Structure Exterior)",
       "status": "OPEN"
      }
     ]
@@ -78157,6 +78649,54 @@
       "tag": "202002913531",
       "addr": "126 COLGLAZIER AVE SAN ANTONIO TX",
       "case": 202002913531,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "17358-003-0010",
+   "cid": "17358-003-0010",
+   "addr": "13030 FEATHER RIDGE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "WAKE THREE PROPERTIES INC",
+   "careof": "",
+   "mail": "17020 SAN PEDRO AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78232",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1481,
+   "year": 1986,
+   "value": 183100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 183100,
+   "score": 20,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002951992",
+      "addr": "13030 FEATHER RIDGE DR SAN ANTONIO TX",
+      "case": 202002951992,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -79185,6 +79725,54 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "08483-026-0113",
+   "cid": "08483-026-0113",
+   "addr": "2113 SANTA MONICA SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "DELAFIELD INVESTMENTS LLC",
+   "careof": "",
+   "mail": "PO BOX 591044 SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78259",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1278,
+   "year": 1940,
+   "value": 175000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 175000,
+   "score": 20,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002937806",
+      "addr": "2113 SANTA MONICA SAN ANTONIO TX",
+      "case": 202002937806,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "08473-036-0120",
    "cid": "08473-036-0120",
    "addr": "2115 W OLMOS DR SAN ANTONIO TX",
@@ -79270,9 +79858,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002884730",
+      "tag": "202002886782",
       "addr": "213 W HARLAN AVE SAN ANTONIO TX",
-      "case": 202002884730,
+      "case": 202002886782,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -79280,9 +79868,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002886782",
+      "tag": "202002884730",
       "addr": "213 W HARLAN AVE SAN ANTONIO TX",
-      "case": 202002886782,
+      "case": 202002884730,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -79427,54 +80015,6 @@
       "tag": "202002874769",
       "addr": "2314 PALO ALTO RD SAN ANTONIO TX",
       "case": 202002874769,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "03888-004-0210",
-   "cid": "03888-004-0210",
-   "addr": "235 NELSON AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "SA DBX LLC-SERIES 131",
-   "careof": "",
-   "mail": "8430 FOUNTAIN CIR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78229",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1305,
-   "year": 1920,
-   "value": 252000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 252000,
-   "score": 20,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002886717",
-      "addr": "235 NELSON AVE SAN ANTONIO TX",
-      "case": 202002886717,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -80253,6 +80793,102 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "16611-010-0580",
+   "cid": "16611-010-0580",
+   "addr": "4151 SUNRISE CREST DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "HURLEY PATRICK JOSEPH TRUST",
+   "careof": "",
+   "mail": "951 S ALAMO ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78205",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1020,
+   "year": 1984,
+   "value": 121000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 121000,
+   "score": 20,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002950574",
+      "addr": "4151 SUNRISE CREST DR SAN ANTONIO TX",
+      "case": 202002950574,
+      "kind": "Junk Vehicle",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10565-048-0050",
+   "cid": "10565-048-0050",
+   "addr": "419 PILGRIM DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "CRIGLER INVESTMENTS LP",
+   "careof": "",
+   "mail": "126 W MANDALAY SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78212",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1274,
+   "year": 1953,
+   "value": 175000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 175000,
+   "score": 20,
+   "why": [
+    "absentee",
+    "overgrown yard or junk vehicle case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002945072",
+      "addr": "419 PILGRIM DR SAN ANTONIO TX",
+      "case": 202002945072,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "15849-006-0130",
    "cid": "15849-006-0130",
    "addr": "430 CENTRO HERMOSA SAN ANTONIO TX",
@@ -80541,54 +81177,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "17731-016-0040",
-   "cid": "17731-016-0040",
-   "addr": "4834 CASTLE CROSS SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "ALAMO CITY HOUSEBUYER INC",
-   "careof": "",
-   "mail": "13423 BLANCO RD #193 SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78216",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1152,
-   "year": 1970,
-   "value": 160000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 160000,
-   "score": 20,
-   "why": [
-    "absentee",
-    "overgrown yard or junk vehicle case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002824511",
-      "addr": "4834 CASTLE CROSS SAN ANTONIO TX",
-      "case": 202002824511,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "17738-027-0080",
    "cid": "17738-027-0080",
    "addr": "4918 HEATHER PASS SAN ANTONIO TX",
@@ -80818,9 +81406,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002928376",
+      "tag": "202002928375",
       "addr": "5210 EFRON SAN ANTONIO TX",
-      "case": 202002928376,
+      "case": 202002928375,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -80828,9 +81416,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002928375",
+      "tag": "202002928376",
       "addr": "5210 EFRON SAN ANTONIO TX",
-      "case": 202002928375,
+      "case": 202002928376,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -80972,9 +81560,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002899902",
+      "tag": "202002889363",
       "addr": "5679 WOOD OAK SAN ANTONIO TX",
-      "case": 202002899902,
+      "case": 202002889363,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -80982,9 +81570,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002889363",
+      "tag": "202002899902",
       "addr": "5679 WOOD OAK SAN ANTONIO TX",
-      "case": 202002889363,
+      "case": 202002899902,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -81126,9 +81714,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002898081",
+      "tag": "202002898084",
       "addr": "658 CORLISS SAN ANTONIO TX",
-      "case": 202002898081,
+      "case": 202002898084,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -81136,9 +81724,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002898084",
+      "tag": "202002898081",
       "addr": "658 CORLISS SAN ANTONIO TX",
-      "case": 202002898084,
+      "case": 202002898081,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -81992,9 +82580,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002412057",
+      "tag": "102002412074",
       "addr": "102 ST CHARLES SAN ANTONIO TX",
-      "case": 102002412057,
+      "case": 102002412074,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -82002,9 +82590,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002412074",
+      "tag": "102002412057",
       "addr": "102 ST CHARLES SAN ANTONIO TX",
-      "case": 102002412074,
+      "case": 102002412057,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -82064,52 +82652,6 @@
       "addr": "1020 BURNET ST SAN ANTONIO TX",
       "case": 102002263647,
       "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "08945-000-4700",
-   "cid": "08945-000-4700",
-   "addr": "1022 MCCAULEY BLVD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "CUEVAS JESSICA G & JESUS EDUARDO",
-   "careof": "",
-   "mail": "1022 MCCAULEY BLVD SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78221",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1248,
-   "year": 1957,
-   "value": 185860,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 185860,
-   "score": 15,
-   "why": [
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002928695",
-      "addr": "1022 MCCAULEY BLVD SAN ANTONIO TX",
-      "case": 202002928695,
-      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -82340,9 +82882,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002503993",
+      "tag": "102002503963",
       "addr": "106 MANNING SAN ANTONIO TX",
-      "case": 102002503993,
+      "case": 102002503963,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -82350,9 +82892,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002503963",
+      "tag": "102002503993",
       "addr": "106 MANNING SAN ANTONIO TX",
-      "case": 102002503963,
+      "case": 102002503993,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -82690,9 +83232,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002135194",
+      "tag": "202002811961",
       "addr": "10810 AIRMEN DR SAN ANTONIO TX",
-      "case": 102002135194,
+      "case": 202002811961,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -82700,9 +83242,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002811961",
+      "tag": "102002135194",
       "addr": "10810 AIRMEN DR SAN ANTONIO TX",
-      "case": 202002811961,
+      "case": 102002135194,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -82887,6 +83429,52 @@
       "tag": "202002831502",
       "addr": "110 KILLARNEY DR SAN ANTONIO TX",
       "case": 202002831502,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "15859-042-0200",
+   "cid": "15859-042-0200",
+   "addr": "1100 S ELLISON DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "TEA AMANDA WU & SHANTAL",
+   "careof": "",
+   "mail": "1100 S ELLISON DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1887,
+   "year": 1981,
+   "value": 248690,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 248690,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002950451",
+      "addr": "1100 S ELLISON DR SAN ANTONIO TX",
+      "case": 202002950451,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -83735,6 +84323,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "15859-026-0310",
+   "cid": "15859-026-0310",
+   "addr": "1220 CHURING DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PEREZ RAYMUNDO & MORALES SERENA",
+   "careof": "",
+   "mail": "1220 CHURING DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1232,
+   "year": 1973,
+   "value": 113110,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 113110,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002936693",
+      "addr": "1220 CHURING DR SAN ANTONIO TX",
+      "case": 202002936693,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "07929-007-0100",
    "cid": "07929-007-0100",
    "addr": "1222 CHALMERS AVE SAN ANTONIO TX",
@@ -84079,6 +84713,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "11193-006-0290",
+   "cid": "11193-006-0290",
+   "addr": "127 PIMA ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MARCHAN JOSE ANGEL III & ROSA LETICIA CALVILLO MARCHAN",
+   "careof": "",
+   "mail": "127 PIMA ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78211",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1313,
+   "year": 1950,
+   "value": 108560,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 108560,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002936655",
+      "addr": "127 PIMA ST SAN ANTONIO TX",
+      "case": 202002936655,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "17267-005-0430",
    "cid": "17267-005-0430",
    "addr": "13014 CAVERN PARK DR SAN ANTONIO TX",
@@ -84117,52 +84797,6 @@
       "tag": "102000576127",
       "addr": "13014 CAVERN PARK DR SAN ANTONIO TX",
       "case": 102000576127,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "02754-060-0240",
-   "cid": "02754-060-0240",
-   "addr": "1303 FULTON AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "CEDILLO JOSE M & FLORENCIA",
-   "careof": "",
-   "mail": "1303 FULTON AVE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78201",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1574,
-   "year": 1939,
-   "value": 223240,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 223240,
-   "score": 15,
-   "why": [
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002741891",
-      "addr": "1303 FULTON AVE SAN ANTONIO TX",
-      "case": 202002741891,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -84781,54 +85415,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "07734-004-1680",
-   "cid": "07734-004-1680",
-   "addr": "139 TARRANT SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "EPTEPT LLC",
-   "careof": "",
-   "mail": "177 GABRIEL MEADOWS DR HUTTO TX",
-   "mail_city": "Hutto",
-   "mail_state": "TX",
-   "mail_zip": "78634",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 784,
-   "year": 1947,
-   "value": 125010,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 125010,
-   "score": 15,
-   "why": [
-    "absentee",
-    "city absentee owner registration case",
-    "investor owned"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002296472",
-      "addr": "139 TARRANT SAN ANTONIO TX",
-      "case": 102002296472,
-      "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "07800-006-0060",
    "cid": "07800-006-0060",
    "addr": "139 W HARLAN AVE SAN ANTONIO TX",
@@ -85297,52 +85883,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "07335-016-0390",
-   "cid": "07335-016-0390",
-   "addr": "143 ZILLA ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "TREVINO STEVE G",
-   "careof": "",
-   "mail": "143 ZILLA ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78212",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1012,
-   "year": 2005,
-   "value": 203330,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 203330,
-   "score": 15,
-   "why": [
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002753966",
-      "addr": "143 ZILLA ST SAN ANTONIO TX",
-      "case": 202002753966,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "13829-002-0220",
    "cid": "13829-002-0220",
    "addr": "14338 OAK SHADOWS SAN ANTONIO TX",
@@ -85424,9 +85964,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002900310",
+      "tag": "202002892300",
       "addr": "1447 BARCLAY ST SAN ANTONIO TX",
-      "case": 202002900310,
+      "case": 202002892300,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -85434,9 +85974,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002892300",
+      "tag": "202002900310",
       "addr": "1447 BARCLAY ST SAN ANTONIO TX",
-      "case": 202002892300,
+      "case": 202002900310,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -85681,52 +86221,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "02419-001-0410",
-   "cid": "02419-001-0410",
-   "addr": "1521 EL PASO ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "GAITAN GUADALUPE ETAL",
-   "careof": "",
-   "mail": "1521 EL PASO ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78207",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1066,
-   "year": 1930,
-   "value": 94910,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 94910,
-   "score": 15,
-   "why": [
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002773802",
-      "addr": "1521 EL PASO ST SAN ANTONIO TX",
-      "case": 202002773802,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "01670-001-0110",
    "cid": "01670-001-0110",
    "addr": "1610 HOEFGEN AVE SAN ANTONIO TX",
@@ -85810,9 +86304,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002913765",
+      "tag": "202002913742",
       "addr": "1619 DE VALLE SAN ANTONIO TX",
-      "case": 202002913765,
+      "case": 202002913742,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -85820,9 +86314,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002913742",
+      "tag": "202002913765",
       "addr": "1619 DE VALLE SAN ANTONIO TX",
-      "case": 202002913742,
+      "case": 202002913765,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -86664,9 +87158,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002866107",
+      "tag": "202002866058",
       "addr": "214 LA MANDA BLVD SAN ANTONIO TX",
-      "case": 202002866107,
+      "case": 202002866058,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -86674,9 +87168,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002866058",
+      "tag": "202002866107",
       "addr": "214 LA MANDA BLVD SAN ANTONIO TX",
-      "case": 202002866058,
+      "case": 202002866107,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -86730,20 +87224,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002055778",
+      "tag": "102002055783",
       "addr": "214 LAWTON ST SAN ANTONIO TX",
-      "case": 102002055778,
-      "kind": "Junk Vehicle",
+      "case": 102002055783,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002055783",
+      "tag": "102002055778",
       "addr": "214 LAWTON ST SAN ANTONIO TX",
-      "case": 102002055783,
-      "kind": "Overgrown Yard/Trash",
+      "case": 102002055778,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      }
     ]
@@ -87090,9 +87584,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002917808",
+      "tag": "202002917863",
       "addr": "2231 LEE HALL SAN ANTONIO TX",
-      "case": 202002917808,
+      "case": 202002917863,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -87100,9 +87594,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002917863",
+      "tag": "202002917808",
       "addr": "2231 LEE HALL SAN ANTONIO TX",
-      "case": 202002917863,
+      "case": 202002917808,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -87804,6 +88298,52 @@
       "addr": "246 HOLMGREEN RD SAN ANTONIO TX",
       "case": 102002281518,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10863-011-0130",
+   "cid": "10863-011-0130",
+   "addr": "250 GALWAY ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "POLLOCK BETTY J L/E",
+   "careof": "",
+   "mail": "250 GALWAY ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78223",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2410,
+   "year": 1954,
+   "value": 265580,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 265580,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002951609",
+      "addr": "250 GALWAY ST SAN ANTONIO TX",
+      "case": 202002951609,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -89103,6 +89643,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "10678-001-0220",
+   "cid": "10678-001-0220",
+   "addr": "3335 MARTIN LUTHER KING DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "GUEVARA ANGELICA",
+   "careof": "",
+   "mail": "3335 MARTIN LUTHER KING DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78220",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 972,
+   "year": 1952,
+   "value": 131690,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 131690,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002930846",
+      "addr": "3335 MARTIN LUTHER KING DR SAN ANTONIO TX",
+      "case": 202002930846,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "09263-003-0220",
    "cid": "09263-003-0220",
    "addr": "337 LAVERNE AVE SAN ANTONIO TX",
@@ -89246,6 +89832,52 @@
       "addr": "344 TOMROB DR SAN ANTONIO TX",
       "case": 102002281285,
       "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
+   "tag": "10198-017-0330",
+   "cid": "10198-017-0330",
+   "addr": "355 ELAND DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "VAZQUEZ MANUEL F",
+   "careof": "",
+   "mail": "355 ELAND DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78213",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 868,
+   "year": 1952,
+   "value": 150810,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 150810,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002938181",
+      "addr": "355 ELAND DR SAN ANTONIO TX",
+      "case": 202002938181,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -89564,9 +90196,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002781683",
+      "tag": "202002781653",
       "addr": "413 AVONDALE AVE SAN ANTONIO TX",
-      "case": 202002781683,
+      "case": 202002781653,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -89574,9 +90206,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002781653",
+      "tag": "202002781683",
       "addr": "413 AVONDALE AVE SAN ANTONIO TX",
-      "case": 202002781653,
+      "case": 202002781683,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -89926,54 +90558,6 @@
       "addr": "423 GILLETTE BLVD SAN ANTONIO TX",
       "case": 202002866401,
       "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
-   "tag": "13279-004-0310",
-   "cid": "13279-004-0310",
-   "addr": "423 TIDEWIND ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "KINNISVARA LLC",
-   "careof": "",
-   "mail": "193 LANTANA VISTA SPRING BRANCH TX",
-   "mail_city": "Spring Branch",
-   "mail_state": "TX",
-   "mail_zip": "78070",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1609,
-   "year": 1969,
-   "value": 149620,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 149620,
-   "score": 15,
-   "why": [
-    "absentee",
-    "city absentee owner registration case",
-    "investor owned"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002296159",
-      "addr": "423 TIDEWIND ST SAN ANTONIO TX",
-      "case": 102002296159,
-      "kind": "Absentee Property Owner Registration Required",
       "status": "OPEN"
      }
     ]
@@ -90987,52 +91571,6 @@
    "as_of": "2026-11-29"
   },
   {
-   "tag": "17731-016-0030",
-   "cid": "17731-016-0030",
-   "addr": "4838 CASTLE CROSS SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "JENNINGS YOLANDA R",
-   "careof": "",
-   "mail": "4838 CASTLE CROSS SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78218",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1392,
-   "year": 1970,
-   "value": 194650,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 194650,
-   "score": 15,
-   "why": [
-    "overgrown yard or junk vehicle case (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002860863",
-      "addr": "4838 CASTLE CROSS SAN ANTONIO TX",
-      "case": 202002860863,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     }
-    ]
-   },
-   "as_of": "2026-11-29"
-  },
-  {
    "tag": "12029-001-0150",
    "cid": "12029-001-0150",
    "addr": "4911 CLARK AVE SAN ANTONIO TX",
@@ -91414,20 +91952,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002787416",
+      "tag": "202002787449",
       "addr": "507 DORIE ST SAN ANTONIO TX",
-      "case": 202002787416,
-      "kind": "Overgrown Yard/Trash",
+      "case": 202002787449,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002787449",
+      "tag": "202002787416",
       "addr": "507 DORIE ST SAN ANTONIO TX",
-      "case": 202002787449,
-      "kind": "Junk Vehicle",
+      "case": 202002787416,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -91562,9 +92100,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102000486512",
+      "tag": "102000486467",
       "addr": "5102 CIEN DR SAN ANTONIO TX",
-      "case": 102000486512,
+      "case": 102000486467,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -91572,9 +92110,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102000486467",
+      "tag": "102000486512",
       "addr": "5102 CIEN DR SAN ANTONIO TX",
-      "case": 102000486467,
+      "case": 102000486512,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -92400,16 +92938,6 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002911844",
-      "addr": "543 E MALLY BLVD SAN ANTONIO TX",
-      "case": 202002911844,
-      "kind": "Overgrown Yard/Trash",
-      "status": "OPEN"
-     },
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "overgrown yard or junk vehicle case (city)",
       "tag": "102002155561",
       "addr": "543 E MALLY BLVD SAN ANTONIO TX",
       "case": 102002155561,
@@ -92423,6 +92951,16 @@
       "tag": "102002155614",
       "addr": "543 E MALLY BLVD SAN ANTONIO TX",
       "case": 102002155614,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     },
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002911844",
+      "addr": "543 E MALLY BLVD SAN ANTONIO TX",
+      "case": 202002911844,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -92652,20 +93190,20 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002902259",
+      "tag": "202002902294",
       "addr": "559 CORLISS SAN ANTONIO TX",
-      "case": 202002902259,
-      "kind": "Overgrown Yard/Trash",
+      "case": 202002902294,
+      "kind": "Junk Vehicle",
       "status": "OPEN"
      },
      {
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002902294",
+      "tag": "202002902259",
       "addr": "559 CORLISS SAN ANTONIO TX",
-      "case": 202002902294,
-      "kind": "Junk Vehicle",
+      "case": 202002902259,
+      "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
     ]
@@ -93009,6 +93547,52 @@
    "as_of": "2026-11-29"
   },
   {
+   "tag": "15848-011-0480",
+   "cid": "15848-011-0480",
+   "addr": "602 CORMORANT SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "CURTIS JUSTIN",
+   "careof": "",
+   "mail": "602 CORMORANT SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2496,
+   "year": 2010,
+   "value": 279450,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 279450,
+   "score": 15,
+   "why": [
+    "overgrown yard or junk vehicle case (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "overgrown yard or junk vehicle case (city)",
+      "tag": "202002939781",
+      "addr": "602 CORMORANT SAN ANTONIO TX",
+      "case": 202002939781,
+      "kind": "Overgrown Yard/Trash",
+      "status": "OPEN"
+     }
+    ]
+   },
+   "as_of": "2026-11-29"
+  },
+  {
    "tag": "07040-004-0100",
    "cid": "07040-004-0100",
    "addr": "602 HOOVER AVE SAN ANTONIO TX",
@@ -93278,9 +93862,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002443838",
+      "tag": "102002431571",
       "addr": "610 ESSEX ST SAN ANTONIO TX",
-      "case": 102002443838,
+      "case": 102002431571,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -93288,9 +93872,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "102002431571",
+      "tag": "102002443838",
       "addr": "610 ESSEX ST SAN ANTONIO TX",
-      "case": 102002431571,
+      "case": 102002443838,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      }
@@ -95673,9 +96257,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002678135",
+      "tag": "202002678138",
       "addr": "823 HOOVER AVE SAN ANTONIO TX",
-      "case": 202002678135,
+      "case": 202002678138,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -95683,9 +96267,9 @@
       "sig": "nuisance",
       "weight": 15,
       "label": "overgrown yard or junk vehicle case (city)",
-      "tag": "202002678138",
+      "tag": "202002678135",
       "addr": "823 HOOVER AVE SAN ANTONIO TX",
-      "case": 202002678138,
+      "case": 202002678135,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN"
      },
@@ -98209,5 +98793,5 @@
    "as_of": "2026-11-29"
   }
  ],
- "absentee_only": 126678
+ "absentee_only": 126672
 }
