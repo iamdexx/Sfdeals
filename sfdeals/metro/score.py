@@ -33,6 +33,10 @@ def derived(p, rules, today_ms):
 def run(key):
     cfg = metros.METROS[key]
     parcels = load("parcels.json.gz", []) or []
+    if not parcels:  # the pull failed (or never ran on this runner): keep the last good leads file instead of publishing an empty one
+        prev = load("leads.json", {}) or {}
+        print(f"{key} score: no parcels, keeping previous leads.json ({prev.get('hot', 0)} hot)")
+        return prev.get("hot", 0), prev.get("count", 0)
     phones = load("phones.json", {}) or {}
     sig = defaultdict(lambda: defaultdict(list))
     by_addr = {p["addr"]: p["tag"] for p in parcels if p["addr"]}
