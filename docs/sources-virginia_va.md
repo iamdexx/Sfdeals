@@ -11,7 +11,9 @@ Working, free, unattended:
   `PROPERTY MAINTENANCE` weeds, trash and junk (last year). Date windows use `CURRENT_TIMESTAMP - INTERVAL 'n' DAY`, which the hosted layer accepts.
 - City Treasurer delinquent real estate taxes `.../Delinquent_Real_Estate_Taxes_view/FeatureServer/0` (13,640 bill rows, 2,735 lots). `GPIN` matches the owner layer (some rows have trailing spaces, stripped by the reader).
   One row per unpaid installment, with tax year and total due. Signals: any bill of $250 or more, plus a second signal for bills from 2023 or earlier.
-- Test run: 19,512 signal rows, 118,389 parcels, 5,596 hot of 23,424 leads, median assessed value of the top hot leads $299,900, about 100 seconds end to end.
+- Test run: 19,403 signal rows, 118,389 parcels, 5,545 hot of 23,388 leads, median assessed value of the top hot leads $299,350, about 100 seconds end to end.
+- Tax signals map no address on purpose: a bill whose GPIN is not in the owner layer is dropped instead of being pinned on another parcel at the same street address.
+- The parcel pull fetches tax-bill GPINs by id without the property class filter, so some commercial, office and land parcels with back taxes show up as leads (up to about 160 of the top 2,500). Needs an engine change to fix.
   Hot leads by signal (top 2,500): back taxes 1,422, weeds/trash/junk 1,008, housing code 334, unsafe structure 219, old back taxes 172, fire damage 51.
 
 Gotchas:

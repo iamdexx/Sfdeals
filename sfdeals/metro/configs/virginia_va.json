@@ -93,7 +93,6 @@
      "where": "Total_Delinquent_Amount_Due >= 250",
      "map": {
       "tag": "GPIN",
-      "addr": "Situs_Address",
       "tax_year": "Tax_Year",
       "owed": "Total_Delinquent_Amount_Due"
      }
@@ -106,7 +105,6 @@
      "where": "Tax_Year <= '2023' AND Total_Delinquent_Amount_Due >= 100",
      "map": {
       "tag": "GPIN",
-      "addr": "Situs_Address",
       "tax_year": "Tax_Year",
       "owed": "Total_Delinquent_Amount_Due"
      }
