@@ -1,0 +1,129 @@
+{
+ "name": "San Jose, CA",
+ "short": "San Jose",
+ "state": "CA",
+ "min_value": 0,
+ "counties": [
+  {
+   "name": "Santa Clara County",
+   "parcels": {
+    "url": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Parcels_Public_View/FeatureServer/0",
+    "page": 2000,
+    "order": "OBJECTID_1",
+    "where": "1=0",
+    "map": {
+     "tag": "APN",
+     "addr": "Situs_Address_Full",
+     "owner": "APNdashed",
+     "year": "Year_Built"
+    },
+    "addr_strip": "\\s+(SAN JOSE|SANTA CLARA|SUNNYVALE|MOUNTAIN VIEW|PALO ALTO|MILPITAS|CUPERTINO|CAMPBELL|LOS GATOS|SARATOGA|LOS ALTOS HILLS|LOS ALTOS|MORGAN HILL|GILROY|MONTE SERENO|SAN MARTIN|STANFORD|ALVISO|COYOTE)\\s+CA(\\s+[\\d-]+)?\\s*$"
+   },
+   "signals": [
+    {
+     "name": "vacant",
+     "weight": 35,
+     "label": "on the city vacant building list",
+     "url": "https://geo.sanjoseca.gov/server/rest/services/PLN/PLN_PermitsAndComplaints/MapServer/1",
+     "where": "CASESTATUS = 'OPEN' AND DISPOSITION NOT IN ('In compliance','No violations found','Complaint Withdrawn','Duplicate','Insufficient Evidence') AND PROGRAM = 'Vacant Building' AND UPPER(DESCRIPTION) NOT LIKE '%COMMERCIAL%'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "APN",
+      "addr": "LOCATION",
+      "case": "CASENUMBER",
+      "type": "VIOLATIONTYPE",
+      "opened": "OPENDATE",
+      "desc": "DESCRIPTION"
+     }
+    },
+    {
+     "name": "housing",
+     "weight": 25,
+     "label": "open housing code case (city)",
+     "url": "https://geo.sanjoseca.gov/server/rest/services/PLN/PLN_PermitsAndComplaints/MapServer/1",
+     "where": "CASESTATUS = 'OPEN' AND DISPOSITION NOT IN ('In compliance','No violations found','Complaint Withdrawn','Duplicate','Insufficient Evidence') AND PROGRAM IN ('General','CDBG','Special') AND VIOLATIONTYPE IN ('Housing','Health & Safety')",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "APN",
+      "addr": "LOCATION",
+      "case": "CASENUMBER",
+      "type": "VIOLATIONTYPE",
+      "opened": "OPENDATE",
+      "desc": "DESCRIPTION"
+     }
+    },
+    {
+     "name": "building",
+     "weight": 15,
+     "label": "open building code case, work without permits (city)",
+     "url": "https://geo.sanjoseca.gov/server/rest/services/PLN/PLN_PermitsAndComplaints/MapServer/1",
+     "where": "CASESTATUS = 'OPEN' AND DISPOSITION NOT IN ('In compliance','No violations found','Complaint Withdrawn','Duplicate','Insufficient Evidence') AND PROGRAM IN ('General','CDBG','Special') AND VIOLATIONTYPE = 'Building' AND UPPER(DESCRIPTION) NOT LIKE '%COMMERCIAL%' AND UPPER(DESCRIPTION) NOT LIKE '%BUSINESS%' AND UPPER(DESCRIPTION) NOT LIKE '%RESTAURANT%' AND UPPER(DESCRIPTION) NOT LIKE '%STORE%' AND UPPER(DESCRIPTION) NOT LIKE '%WAREHOUSE%' AND UPPER(DESCRIPTION) NOT LIKE '%INDUSTRIAL%' AND UPPER(DESCRIPTION) NOT LIKE '%TENANT IMPROVEMENT%' AND UPPER(DESCRIPTION) NOT LIKE '%OFFICE%' AND UPPER(DESCRIPTION) NOT LIKE '%SHOP%' AND UPPER(DESCRIPTION) NOT LIKE '%CHURCH%' AND UPPER(DESCRIPTION) NOT LIKE '%ADU AMNESTY%'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "APN",
+      "addr": "LOCATION",
+      "case": "CASENUMBER",
+      "type": "VIOLATIONTYPE",
+      "opened": "OPENDATE",
+      "desc": "DESCRIPTION"
+     }
+    },
+    {
+     "name": "blight",
+     "weight": 20,
+     "label": "open blight case (city)",
+     "url": "https://geo.sanjoseca.gov/server/rest/services/PLN/PLN_PermitsAndComplaints/MapServer/1",
+     "where": "CASESTATUS = 'OPEN' AND DISPOSITION NOT IN ('In compliance','No violations found','Complaint Withdrawn','Duplicate','Insufficient Evidence') AND PROGRAM IN ('General','CDBG','Special','Veh Abate/ Private Prop') AND VIOLATIONTYPE IN ('Blight','Nuisance','Lawn Parking','Living in Trailer','Solid Waste') AND UPPER(DESCRIPTION) NOT LIKE '%DUMPING CAMERA%'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "APN",
+      "addr": "LOCATION",
+      "case": "CASENUMBER",
+      "type": "VIOLATIONTYPE",
+      "opened": "OPENDATE",
+      "desc": "DESCRIPTION"
+     }
+    },
+    {
+     "name": "weeds",
+     "weight": 15,
+     "label": "on the city weed abatement list",
+     "url": "https://geo.sanjoseca.gov/server/rest/services/PLN/PLN_PermitsAndComplaints/MapServer/26",
+     "where": "SITUSHOUSENUMBER IS NOT NULL AND SITUSHOUSENUMBER <> '0'",
+     "map": {
+      "tag": "APN",
+      "year": "PROGRAMYEAR"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://asr.santaclaracounty.gov/"
+  }
+ ],
+ "ui": {
+  "name": "San Jose",
+  "st": "CA",
+  "q": " San Jose CA",
+  "sigs": [
+   "all",
+   "vacant",
+   "housing",
+   "building",
+   "blight",
+   "weed"
+  ],
+  "lookup": "Parcel number (APN) {tag}: <a href=\"https://asr.santaclaracounty.gov/\" target=\"_blank\">County Assessor</a> \u00b7 <a href=\"https://dtac.santaclaracounty.gov/\" target=\"_blank\">Tax Collector</a> \u00b7 <a href=\"https://sjpermits.org/permits/\" target=\"_blank\">City permits and code cases</a>",
+  "title_cos": "Chicago Title, First American Title, Old Republic Title, all in San Jose",
+  "title_call": "Chicago Title or First American Title",
+  "law": "California lets you assign a purchase contract; say in the contract that you may assign it, and market only your contract, never the house. Foreclosure here is non-judicial (trustee sale). Once a notice of default is recorded on a house the owner lives in, the Home Equity Sales Contract Act applies: a specific contract form and a 5 business day right to cancel.",
+  "groups": "\"San Jose Real Estate Investors Association (SJREI)\", \"Bay Area Wealth Builders (BAWB)\", \"Bay Area Wholesale Deals\"",
+  "prefc": "<b>Open code cases</b>: the City of San Jose posts every open code enforcement case. Every lead here has one: a house on the vacant building list, a housing or blight case, or work done without permits that the owner now has to fix or legalize. The county does not publish owner names, mailing addresses or values online, so the card shows the parcel number (APN) where the owner would be and no lead is marked absentee. Look the owner up by address or APN before you call. A few leads are shops or small apartment buildings, because the public data has no land use code to filter them out.",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Santa Clara County does not publish owner names or sale prices in its public parcel data, so there is no buyer list here yet.",
+  "buyers_empty": "No buyer list for San Jose yet: the county does not publish owner names in its public parcel data. Meet buyers at SJREI and BAWB meetings.",
+  "repairs": "Repairs, San Jose rough numbers per house: cosmetic 30-50k, kitchen+baths 50-90k, roof 18-35k, HVAC 12-20k, sewer line 10-25k, legalize or remove unpermitted work 20-80k, full gut 150-250k.",
+  "sources": "City of San Jose open code enforcement cases and weed abatement list, Santa Clara County Planning public parcel layer (situs address, year built). No owner names, mailing addresses, land use or values are published.",
+  "contracts": "mo"
+ }
+}
