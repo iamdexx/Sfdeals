@@ -30,7 +30,7 @@ If after a real search no distress layer exists, ship the metro with parcels onl
 - `where`: residential land use AND a server-side absentee filter (mailing zip differs, or state differs, or no homestead) so the pull stays under
   ~300k rows / 10 minutes. Parcels that carry a signal are fetched by id afterwards, so the filter never hides them.
 - `map`: tag, addr (may be a list of fields), zip, muni, owner, mail, mail_city, mail_state, mail_zip, landuse, units, year, res_sqft, value,
-  sale_date, sale_price. Use `addr_strip` if the situs address carries a trailing city/state. Use `occ_field` for a homestead/owner-occupied field.
+  sale_date, sale_price. Use `addr_strip` if the situs address carries a trailing city/state. Use `occ_field` for a homestead/owner-occupied field. Put the residential-only part of `where` (land use class, not the absentee part) in `res_where` so parcels fetched by signal id keep that filter; without it apartments and commercial parcels with a code case reach the hot list.
 - `signals`: name, weight (demolish/condemned 40-45, tax sale 45, tax delinquent 30-35, housing code case 25, nuisance 15, vacant 15-30), label
   (short, plain English, no jargon), url, optional `where`, `map` with tag and addr plus any extra fields you want on the card.
 - `derived`: rules on parcel fields (see tpa.json). `min_value`: a value floor that drops lots and shells (40000-80000 depending on the market).

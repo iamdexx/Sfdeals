@@ -97,7 +97,10 @@ def run(key):
             idf = spec["map"]["tag"]
             for i in range(0, len(missing), 200):
                 ids = ",".join("'%s'" % t.replace("'", "") for t in missing[i:i + 200])
-                for a in arcgis(spec["url"], "%s IN (%s)" % (idf, ids), fields(spec), **kw):
+                w = "%s IN (%s)" % (idf, ids)
+                if spec.get("res_where"):  # keep the land-use filter on the by-id backfill so a code case on a strip mall does not make the call list
+                    w = "(%s) AND (%s)" % (w, spec["res_where"])
+                for a in arcgis(spec["url"], w, fields(spec), **kw):
                     r = row(a, spec, c["name"], cfg["state"])
                     if r["tag"] not in seen:
                         seen.add(r["tag"]); out.append(r)

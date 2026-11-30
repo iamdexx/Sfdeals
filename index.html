@@ -71,10 +71,11 @@ async function loadMarkets(){
       const o=document.createElement('option');o.value=k;o.textContent=u.name+', '+u.st;$('#mkt').appendChild(o)}}catch(e){}
   const qm=new URLSearchParams(location.search).get('m');if(MARKETS[qm])localStorage.sfdeals_market=qm;
   mk=MARKETS[localStorage.sfdeals_market]?localStorage.sfdeals_market:'sf';MK=MARKETS[mk];
-  document.title=MK.name+' Deals';$('#mkt').value=mk;}
+  document.title=MK.name+' Deals';$('#mkt').value=mk;
+  S=JSON.parse(localStorage[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');}
 function setMarket(m){localStorage.sfdeals_market=m;location.hash='';location.reload()}
 const T=s=>s.replace(/Sioux Falls/g,MK.name);
-const S=JSON.parse(localStorage[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');
+let S=JSON.parse(localStorage[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');
 const save=()=>localStorage[MK.key]=JSON.stringify(S);
 const crm=t=>S.crm[t]||(S.crm[t]={status:'new',log:[],next:'',notes:'',phone:''});
 let lastList=[];const WEAK=['absentee','out of state','investor owned'];const stack=l=>l.why.filter(w=>!WEAK.includes(w)).length;
