@@ -1,0 +1,91 @@
+{
+ "name": "New Orleans, LA",
+ "short": "New Orleans",
+ "state": "LA",
+ "min_value": 60000,
+ "counties": [
+  {
+   "name": "Orleans Parish",
+   "parcels": {
+    "url": "https://gis.nola.gov/arcgis/rest/services/GovernmentServices/LandBaseServices/MapServer/0",
+    "page": 2000,
+    "where": "CNTASSDVAL >= 60000 AND CNTASSDVAL > LNDVALUE AND CNTASSDVAL < 1500000 AND UNIT IS NULL AND (PSTLSTATE <> 'LA' OR PSTLADDRESS NOT LIKE CONCAT('%', CONCAT(SITUS_NUM, ' %')))",
+    "map": {
+     "tag": "TAXBILLID",
+     "addr": "SITEADDR",
+     "zip": "SITEZIP",
+     "owner": "OWNERNME1",
+     "mail": "PSTLADDRESS",
+     "mail_city": "PSTLCITY",
+     "mail_state": "PSTLSTATE",
+     "mail_zip": "PSTLZIP5",
+     "value": "CNTASSDVAL"
+    },
+    "extra": [
+     "OBJECTID",
+     "PRPRTYDSCRP"
+    ]
+   },
+   "signals": [
+    {
+     "name": "upkeep_complaint",
+     "weight": 20,
+     "label": "open property upkeep complaint with code enforcement (311, last 2 years)",
+     "url": "https://gis.nola.gov/arcgis/rest/services/apps/Open311Cases/MapServer/0",
+     "page": 1000,
+     "where": "Request_Type = 'Property Maintenance' AND Responsible_Agency = 'Department of Code Enforcement' AND Date_Created >= CURRENT_TIMESTAMP - 730",
+     "map": {
+      "tag": "Service_Request",
+      "addr": "Address",
+      "case": "Service_Request",
+      "opened": "Date_Created",
+      "status": "Status",
+      "oid": "OBJECTID"
+     }
+    },
+    {
+     "name": "rental_complaint",
+     "weight": 20,
+     "label": "open rental condition complaint (Healthy Homes, 311)",
+     "url": "https://gis.nola.gov/arcgis/rest/services/apps/Open311Cases/MapServer/0",
+     "page": 1000,
+     "where": "Request_Type = 'Healthy Homes' AND Status <> 'Wrong Agency'",
+     "map": {
+      "tag": "Service_Request",
+      "addr": "Address",
+      "case": "Service_Request",
+      "opened": "Date_Created",
+      "status": "Status",
+      "oid": "OBJECTID"
+     }
+    }
+   ],
+   "lookup": "https://property.nola.gov/"
+  }
+ ],
+ "ui": {
+  "name": "New Orleans",
+  "st": "LA",
+  "q": " New Orleans LA",
+  "sigs": [
+   "all",
+   "upkeep complaint",
+   "rental condition",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "Tax bill {tag}. Search {addr} on the <a href=\"https://property.nola.gov/\" target=\"_blank\">city property viewer</a> or the <a href=\"https://nolaassessor.com/\" target=\"_blank\">Orleans Parish Assessor</a>",
+  "title_cos": "Crescent Title, Bayou Title, Delta Title, all in New Orleans and Metairie",
+  "title_call": "Crescent Title or Bayou Title",
+  "law": "Louisiana closings are passed before a notary, so use a title company or closing attorney. You can assign a purchase agreement; say in writing that you may assign it and market only your contract, not the house. Foreclosure is judicial here and ends in a sheriff's sale, and inherited houses often need a succession opened before anyone can sell.",
+  "groups": "\"New Orleans Real Estate Investors Association (NOREIA)\", \"New Orleans real estate investors\", \"Louisiana wholesale deals\"",
+  "prefc": "<b>311 complaints</b>: someone reported the property to the city for overgrowth, trash, an open or falling down building, or bad rental conditions, and Code Enforcement has not closed it yet. It is a complaint, not a ruling, so drive by before you call. Look up the tax bill number with the city to see unpaid taxes.",
+  "sos": "<a href=\"https://coraweb.sos.la.gov/commercialsearch/commercialsearch.aspx\" target=\"_blank\">Louisiana SOS search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, most active first. Look up the owner on the Louisiana Secretary of State and call.",
+  "buyers_empty": "The city parcel layer has no sale dates or prices, so there is no buyer list for New Orleans yet.",
+  "repairs": "Repairs, New Orleans rough numbers per house: cosmetic 15-25k, kitchen+baths 30-50k, roof 12-20k, AC 7-12k, foundation leveling 8-20k, termite and rot repair 5-15k, full gut 80-130k.",
+  "sources": "City of New Orleans tax parcel layer (owner, mailing address, assessor value), City of New Orleans 311 open cases routed to Code Enforcement",
+  "contracts": "mo"
+ }
+}
