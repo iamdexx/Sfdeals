@@ -9,14 +9,17 @@
    "parcels": {
     "url": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0",
     "page": 2000,
-    "where": "PUSE = '0100' AND CURREXEMPT = 0 AND MAILADDR1 <> LONGNAME AND LNAMEOWNER NOT LIKE '%CONFIDENTIAL%'",
+    "where": "PUSE = '0100' AND CURREXEMPT = 0 AND MAILADDR1 <> LONGNAME AND MAILADDR2 <> LONGNAME AND LNAMEOWNER NOT LIKE '%CONFIDENTIAL%'",
     "map": {
      "tag": "RE_NOSPACE",
      "addr": "LONGNAME",
      "zip": "ZIPCODE",
      "muni": "ADDRCITY",
      "owner": "LNAMEOWNER",
-     "mail": "MAILADDR1",
+     "mail": [
+      "MAILADDR1",
+      "MAILADDR2"
+     ],
      "mail_city": "MAILCITY",
      "mail_state": "MAILSTATE",
      "mail_zip": "MAILZIP",
@@ -25,7 +28,6 @@
      "sale_price": "CAMA_VAL"
     },
     "extra": [
-     "MAILADDR2",
      "CURREXEMPT",
      "SALESLYY",
      "SALESLMM",
