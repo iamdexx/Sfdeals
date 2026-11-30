@@ -1,0 +1,107 @@
+{
+ "name": "Raleigh, NC",
+ "short": "Raleigh",
+ "state": "NC",
+ "min_value": 80000,
+ "counties": [
+  {
+   "name": "Wake County",
+   "parcels": {
+    "url": "https://maps.wakegov.com/arcgis/rest/services/Property/Parcels/MapServer/0",
+    "page": 2000,
+    "where": "TYPE_USE_DECODE = 'SINGLFAM' AND (ADDR1 <> SITE_ADDRESS OR CITY = 'RAL')",
+    "map": {
+     "tag": "REID",
+     "addr": "SITE_ADDRESS",
+     "zip": "ZIPNUM",
+     "muni": "CITY_DECODE",
+     "owner": "OWNER",
+     "mail": "ADDR1",
+     "mail_city": "ADDR2",
+     "landuse": "TYPE_USE_DECODE",
+     "units": "TOTUNITS",
+     "year": "YEAR_BUILT",
+     "res_sqft": "HEATEDAREA",
+     "value": "TOTAL_VALUE_ASSD",
+     "sale_date": "SALE_DATE",
+     "sale_price": "TOTSALPRICE"
+    }
+   },
+   "signals": [
+    {
+     "name": "fire",
+     "weight": 30,
+     "label": "building fire in the last 2 years (fire dept)",
+     "url": "https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Fire_Incidents_Public/FeatureServer/0",
+     "where": "dispatch_date_time > CURRENT_TIMESTAMP - 730 AND (incident_type_description = 'Building fire' OR incident_type_name IN ('Structural Involvement','Room and Contents Fire'))",
+     "addr_strip": "(\\s+\\w+ Raleigh)?\\s+(Raleigh|Wake Forest|Cary|Garner|Knightdale|Morrisville|Apex|Durham|Rolesville|Wendell|Zebulon),\\s*NC.*$",
+     "map": {
+      "tag": "incident_number",
+      "addr": "address",
+      "case": "incident_number",
+      "opened": "dispatch_date_time"
+     }
+    },
+    {
+     "name": "unsafe_housing",
+     "weight": 25,
+     "label": "unsafe housing complaint (city)",
+     "url": "https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Ask_Raleigh_Requests/FeatureServer/0",
+     "page": 1000,
+     "where": "SERVICE = 'Unsafe Housing Conditions'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "NUMBER",
+      "addr": "ADDRESS",
+      "case": "NUMBER",
+      "status": "STATUS",
+      "opened": "APPLIED_DATE"
+     }
+    },
+    {
+     "name": "nuisance",
+     "weight": 15,
+     "label": "nuisance complaint (city)",
+     "url": "https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Ask_Raleigh_Requests/FeatureServer/0",
+     "page": 1000,
+     "where": "SERVICE = 'Public Nuisance'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "NUMBER",
+      "addr": "ADDRESS",
+      "case": "NUMBER",
+      "status": "STATUS",
+      "opened": "APPLIED_DATE"
+     }
+    }
+   ],
+   "lookup": "https://services.wake.gov/realestate/Account.asp?id={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Raleigh",
+  "st": "NC",
+  "q": " Raleigh NC",
+  "sigs": [
+   "all",
+   "fire",
+   "unsafe housing",
+   "nuisance",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://services.wake.gov/realestate/Account.asp?id={tag}\" target=\"_blank\">County property record</a>",
+  "title_cos": "Hankin & Pack, Moore & Alphin, Smith Debnam, all closing attorneys in Raleigh",
+  "title_call": "Hankin & Pack or Moore & Alphin",
+  "law": "North Carolina is an attorney-closing state: a licensed NC attorney must handle the closing, so your title company is a law firm. You can assign a purchase contract; tell the seller in writing that you may assign it and never market the house itself. Foreclosures go through the Clerk of Court by power of sale, with a 10 day upset bid period after the sale.",
+  "groups": "\"TREIA (Triangle Real Estate Investors Association)\", \"Raleigh Real Estate Investors\", \"NC Wholesale Deals\"",
+  "prefc": "<b>City complaints</b>: Raleigh posts every unsafe housing and nuisance complaint filed with the city, and the fire department posts every building fire. An unsafe housing complaint means someone reported the house as unfit to live in; a fire often leaves an owner with a house they cannot afford to repair.",
+  "sos": "<a href=\"https://www.sosnc.gov/online_services/search/by_title/_Business_Registration\" target=\"_blank\">NC SOS search</a>",
+  "buyers_h": "Active cash buyers (county sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the NC Secretary of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Raleigh rough numbers per house: cosmetic 15-25k, kitchen+baths 30-55k, roof 12-20k, HVAC 8-14k, crawlspace and moisture 5-15k, full gut 70-110k.",
+  "sources": "Wake County parcel layer (owner, mailing address, value, year built, sale), City of Raleigh service requests (unsafe housing and nuisance complaints), Raleigh Fire Department incidents",
+  "contracts": "mo"
+ }
+}
