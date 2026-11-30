@@ -40,21 +40,42 @@ jobs:
         timeout-minutes: 40
         env:
           TRACERFY_API_KEY: ${{ secrets.TRACERFY_API_KEY }}
-      - name: commit data
+      - name: keep data
         if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-${{ matrix.market }}
+          path: |
+            data/markets.json
+            data/${{ matrix.market }}
+            !data/${{ matrix.market }}/*parcels*.json.gz
+            !data/${{ matrix.market }}/signals.json*
+          if-no-files-found: ignore
+          retention-days: 2
+  commit:
+    # one commit for the whole run instead of every matrix job racing to push main
+    needs: pull
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { pattern: data-*, path: data, merge-multiple: true }
+      - name: commit data
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add data/${{ matrix.market }} data/markets.json
+          git add data
           git diff --cached --quiet && exit 0
-          git commit -m "data: ${{ matrix.market }} pull $(date -u +%FT%H:%MZ)"
-          for i in $(seq 1 15); do
+          git commit -m "data: heartbeat $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4 5; do
             git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && exit 0
-            sleep $((RANDOM % 40 + 5))
+            sleep 10
           done
           exit 1
   site:
-    needs: pull
+    needs: commit
     if: always()
     runs-on: ubuntu-latest
     env:
