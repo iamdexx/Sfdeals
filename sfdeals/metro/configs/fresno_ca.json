@@ -47,7 +47,7 @@
      "order": "folderrsn",
      "page": 1000,
      "where": "statuscode <> 5 AND indate >= DATE '2022-01-01' AND propertylocation IS NOT NULL",
-     "addr_strip": "(\\s+(FRESNO|CLOVIS|SANGER|SELMA|REEDLEY|KERMAN))?(\\s+(AVE|AVENUE|ST|STREET|RD|ROAD|DR|DRIVE|WAY|LN|LANE|CT|COURT|BLVD|PL|CIR))?\\s*$",
+     "addr_strip": "(\\s+(AVE|AVENUE|ST|STREET|RD|ROAD|DR|DRIVE|WAY|LN|LANE|CT|COURT|BLVD|PL|CIR))?(\\s+(FRESNO|CLOVIS|SANGER|SELMA|REEDLEY|KERMAN|CARUTHERS|RIVERDALE|AUBERRY))?\\s*$",
      "map": {
       "tag": "folderrsn",
       "addr": "propertylocation",
