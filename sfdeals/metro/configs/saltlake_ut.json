@@ -1,0 +1,106 @@
+{
+ "name": "Salt Lake City, UT",
+ "short": "Salt Lake City",
+ "state": "UT",
+ "min_value": 80000,
+ "counties": [
+  {
+   "name": "Salt Lake County",
+   "parcels": {
+    "url": "https://apps.saltlakecounty.gov/arcgis/rest/services/Land/MapServer/1",
+    "page": 2000,
+    "where": "property_type = '111' AND own_addr NOT LIKE CONCAT(prop_location,'%')",
+    "map": {
+     "tag": "parcel_id",
+     "addr": "prop_location",
+     "owner": "own_name",
+     "mail": "own_addr",
+     "mail_city": "own_citystate",
+     "mail_zip": "own_zip",
+     "landuse": "property_type",
+     "units": "num_housing_units",
+     "year": "year_built",
+     "res_sqft": "total_sq_ft",
+     "value": "total_full_mkt"
+    },
+    "extra": [
+     "own_name"
+    ]
+   },
+   "signals": [
+    {
+     "name": "boarded",
+     "weight": 40,
+     "label": "boarded up building (city list, 2024)",
+     "url": "https://maps.slc.gov/server/rest/services/Hosted/Boarded_Vacant_Last5Years_Geocoded/FeatureServer/9",
+     "order": "objectid",
+     "where": "user_status IN ('Boarded','Active')",
+     "map": {
+      "tag": "user_parcel",
+      "addr": "user_address",
+      "case": "user_record",
+      "status": "user_status",
+      "opened": "user_record_date"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 25,
+     "label": "registered vacant building (city list, 2024)",
+     "url": "https://maps.slc.gov/server/rest/services/Hosted/Boarded_Vacant_Last5Years_Geocoded/FeatureServer/9",
+     "order": "objectid",
+     "where": "user_status = 'Vacant'",
+     "map": {
+      "tag": "user_parcel",
+      "addr": "user_address",
+      "case": "user_record",
+      "status": "user_status",
+      "opened": "user_record_date"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is the estate of someone who died",
+     "field": "own_name",
+     "contains": "ESTATE OF"
+    },
+    {
+     "name": "estate_open",
+     "weight": 25,
+     "label": "owner of record is an unnamed estate",
+     "field": "own_name",
+     "contains": "ESTATE NOT IDENTIFIED"
+    }
+   ],
+   "lookup": "https://apps.saltlakecounty.gov/assessor/new/valuationInfoExpanded.cfm?parcel_id={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Salt Lake City",
+  "st": "UT",
+  "q": " Salt Lake City UT",
+  "sigs": [
+   "all",
+   "boarded",
+   "vacant",
+   "estate",
+   "absentee"
+  ],
+  "lookup": "<a href=\"https://apps.saltlakecounty.gov/assessor/new/valuationInfoExpanded.cfm?parcel_id={tag}\" target=\"_blank\">County Assessor record</a>",
+  "title_cos": "Cottonwood Title, Meridian Title, US Title Insurance Agency, all in the Salt Lake valley",
+  "title_call": "Cottonwood Title or Meridian Title",
+  "law": "Utah lets you assign a purchase contract. Tell the seller in writing that you may assign it, and market only your contract, never the house itself. Utah forecloses without a court: a notice of default is recorded, then a trustee sale about four months later. Sale prices are not public record here.",
+  "groups": "\"Utah REIA\", \"Salt Lake Real Estate Investors Association\", \"Utah Wholesale Real Estate Deals\"",
+  "prefc": "<b>Boarded or vacant</b>: Salt Lake City makes owners register a building that is boarded up or sitting empty and pay a yearly fee. The list here is the city's 2024 snapshot, so drive by before you call. <b>Estate</b> means the county still lists a late owner's estate as the owner.",
+  "sos": "<a href=\"https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch\" target=\"_blank\">Utah business search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Utah does not publish sale prices or dates, so the county data cannot show who is buying. Ask your title company for recent cash closings, or look up LLC owners on the Utah business search.",
+  "buyers_empty": "Utah does not publish sale data, so there is no buyer list for this market yet.",
+  "repairs": "Repairs, Salt Lake rough numbers per house: cosmetic 20-30k, kitchen+baths 35-55k, roof 12-20k, furnace and AC 8-15k, sewer line 8-15k, full gut 70-120k.",
+  "sources": "Salt Lake County Assessor parcel layer (owner, mailing address, market value, year built), Salt Lake City boarded and vacant building list (2024 snapshot)",
+  "contracts": "mo"
+ }
+}
