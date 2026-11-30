@@ -11,14 +11,14 @@ Status: parcels plus one signal read from the parcel layer (estates). No open co
 - Max 1,000 rows per page, pagination works, order by `OBJECTID`.
 - Fields used: `PPN_TEXT` (12 digit parcel number, text), `PROPERTYADDRESS`, `PROPADDRESSCITY`, `OWNERNAME1`, `OWNERNAME2`, `OWNERADDRESS`, `OWNERCITY`, `OWNERSTATE`, `OWNERZIPCODE`, `PROPERTYCLASS`, `SEVTRIBUNAL1` (state equalized value, half of market).
 - Not on the layer: year built, living area, sale date, sale price, homestead (PRE) flag. So no cash buyer list and no `occ_field`.
-- Filter: `PROPERTYCLASS = '401' AND SEVTRIBUNAL1 >= 25000 AND (OWNERSTATE <> 'MI' OR OWNERZIPCODE NOT LIKE CONCAT(SUBSTRING(PROPADDRESSSTATE_ZIPCODE,3,5),'%'))`. 24,355 distinct parcels, pull takes about 30 seconds.
+- Filter: `PROPERTYCLASS = '401' AND SEVTRIBUNAL1 >= 25000 AND (OWNERSTATE <> 'MI' OR OWNERZIPCODE NOT LIKE CONCAT(SUBSTRING(PROPADDRESSSTATE_ZIPCODE,3,5),'%'))`. 24,352 distinct parcels, pull takes about 30 seconds.
 - `min_value` is 40000 assessed, about 80,000 market.
 
 ### Signal: estate (weight 25)
-Same layer, `where` on the owner name: ends in ` ESTATE`, or has ` ESTATE &`, `ESTATE OF `, ` LIFE ESTATE`, and is not `REAL ESTATE`. 152 rows, 145 hot after the value floor. It is a signal layer rather than a `derived` rule because `derived` only supports `contains`, and `contains ESTATE` also hits about 240 "REAL ESTATE LLC" owners.
+Same layer, `where` on the owner name: ends in ` ESTATE`, or has ` ESTATE &` or `ESTATE OF `, and is not `REAL ESTATE` or `LIFE ESTATE` (a life estate holder is alive). 147 rows, 142 hot after the value floor. It is a signal layer rather than a `derived` rule because `derived` only supports `contains`, and `contains ESTATE` also hits about 240 "REAL ESTATE LLC" owners.
 
 ## Result
-145 hot, 19,918 total leads, median assessed value of hot leads 127,100. Signals: estate 152.
+142 hot, 19,916 total leads, median assessed value of hot leads 127,100. Signals: estate 147.
 
 ## Gotchas
 - String fields are space padded (`'401  '`, owner names to 35 chars). Equality and `LIKE '% ESTATE'` still work server side.
