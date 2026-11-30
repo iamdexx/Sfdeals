@@ -87,7 +87,7 @@ def run(key):
     failed = []
     for c in cfg["counties"]:
         spec = c["parcels"]
-        kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID")}
+        kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID"), "paging": spec.get("paging", "offset")}
         try:
             for a in arcgis(spec["url"], spec["where"], fields(spec), **kw):
                 r = row(a, spec, c["name"], cfg["state"])
