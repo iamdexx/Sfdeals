@@ -2,7 +2,7 @@
 
 Status: parcels only, plus two rules read off the owner name. No code enforcement, tax or foreclosure layer is wired: every one found is either on a server the pipeline cannot reach, needs a login, or has no parcel id. Cash buyer list is empty because the parcel layer has no sale date or price.
 
-Test run: 80,106 parcels pulled in about 1 minute, 78,223 scored, 437 hot (226 estate, 211 life estate, 80 of them out of state). No value field, so no median value.
+Test run: 80,106 parcels pulled in about 1 minute, 78,223 scored, 496 hot (273 estate, 224 life estate, 92 of them out of state). No value field, so no median value.
 
 ## Working source
 
@@ -19,7 +19,7 @@ Gotchas
 - Because `mail` never equals `addr`, a parcel fetched by id for a future signal would always read as absentee. Fix the float issue before adding signals.
 - `OWN_ADDR1` is almost always empty (574 of 243,885); the mailing address lives in the split fields. `OWN_ADDR2` is a care-of name.
 - PO boxes: usually `OWN_ADRSTR = 'PO BOX 284'`, but about 2,400 rows show only `PO BOX` with the number lost upstream.
-- Estate owners are written `NAME (ESTATE OF)` (754 single family, 226 absentee). Do not match plain `ESTATE`: it hits `REAL ESTATE LLC`. Life estates are `(LE)` (1,121 single family).
+- Estate owners are written `NAME (ESTATE OF)` (754 single family, 226 absentee). Do not match plain `ESTATE`: it hits `REAL ESTATE LLC`. Life estates are `(LE)` (1,121 single family). Both markers can sit in `OWNER_EXT` when the name overflows, so each rule is listed twice, once per field.
 
 ## Dead ends and parked
 - `scgis.shelbycountytn.gov` (Shelby County ArcGIS, `serverlow` and `serverhigh`): public, no login, but the server only speaks legacy TLS renegotiation. Python (`urllib`, `requests`) refuses with `unsafe legacy renegotiation disabled`; only curl with a custom OpenSSL config gets through. Needs a shared-code change, so nothing here is wired. Layers worth having once it is reachable:

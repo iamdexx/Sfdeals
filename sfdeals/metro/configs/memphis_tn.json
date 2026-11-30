@@ -49,10 +49,24 @@
      "contains": "(ESTATE OF)"
     },
     {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is the estate of someone who died",
+     "field": "OWNER_EXT",
+     "contains": "(ESTATE OF)"
+    },
+    {
      "name": "life_estate",
      "weight": 15,
      "label": "life estate, tax mail goes to another address",
      "field": "OWNER",
+     "contains": "(LE)"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "OWNER_EXT",
      "contains": "(LE)"
     }
    ],
@@ -65,7 +79,7 @@
   "q": " Memphis TN",
   "sigs": [
    "all",
-   "estate",
+   "estate of someone who died",
    "life estate",
    "absentee",
    "out of state"
