@@ -1,0 +1,141 @@
+{
+ "name": "Birmingham, AL",
+ "short": "Birmingham",
+ "state": "AL",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Jefferson County",
+   "parcels": {
+    "url": "https://jccgis.jccal.org/server/rest/services/Basemap/Parcels/MapServer/0",
+    "page": 2000,
+    "where": "Cls = 'R' AND BLDG_IND = 'YES' AND Bldg_Number > 0",
+    "map": {
+     "tag": "PID",
+     "addr": [
+      "ADDR_PSPR"
+     ],
+     "zip": "ZIP",
+     "muni": "Property_City",
+     "owner": [
+      "OWNERNAME"
+     ],
+     "mail": [
+      "PROP_MAIL"
+     ],
+     "mail_city": [
+      "CITYMAIL"
+     ],
+     "mail_state": [
+      "STATE_Mail"
+     ],
+     "mail_zip": [
+      "ZIP_MAIL"
+     ],
+     "landuse": "Cls",
+     "value": "PrevParcelTotal"
+    },
+    "extra": [
+     "TAX_CODE",
+     "ADDR_APR",
+     "CITY"
+    ]
+   },
+   "signals": [
+    {
+     "name": "condemn_posted",
+     "weight": 40,
+     "label": "condemnation notice posted or about to be (city)",
+     "url": "https://gisweb.birminghamal.gov/arcgis/rest/services/Condemnation/ComplaintInsp/MapServer/0",
+     "where": "InspStatus IN ('Posted','Will Post')",
+     "map": {
+      "tag": "OBJECTID",
+      "addr": "Address",
+      "status": "InspStatus"
+     }
+    },
+    {
+     "name": "condemned",
+     "weight": 45,
+     "label": "open condemnation case (city)",
+     "url": "https://gisweb.birminghamal.gov/arcgis/rest/services/Condemnation/Residential_Exception_Inspection/MapServer/0",
+     "where": "CaseStatus NOT IN ('CLO','DEM','VOI') AND (Inspection_Status IS NULL OR Inspection_Status NOT IN (50,60))",
+     "addr_strip": "\\s{2,}.*$|\\s+\\d{5}$",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "CaseNo",
+      "status": "CaseStatus"
+     }
+    },
+    {
+     "name": "demo_requested",
+     "weight": 40,
+     "label": "inspector asked for demolition (city housing inspection)",
+     "url": "https://gisweb.birminghamal.gov/arcgis/rest/services/CommunityDevelopment/housing_inspections/MapServer/0",
+     "page": 1000,
+     "where": "INSPECTION_ACTION = 'action7' AND INSPECTION_DATE >= DATE '2022-01-01' AND INSPECTION_CASE_ABATED IS NULL",
+     "map": {
+      "tag": "OBJECTID",
+      "addr": "PROPERTY_ADDRESS",
+      "date": "INSPECTION_DATE",
+      "note": "HOUSING_PROGRAM_ACTIVITIES"
+     }
+    },
+    {
+     "name": "housing_notice",
+     "weight": 25,
+     "label": "housing code notice, not marked fixed (city inspection)",
+     "url": "https://gisweb.birminghamal.gov/arcgis/rest/services/CommunityDevelopment/housing_inspections/MapServer/0",
+     "page": 1000,
+     "where": "INSPECTION_ACTION IN ('action0','action1','action2','action3','action4','action5') AND INSPECTION_DATE >= DATE '2023-01-01' AND INSPECTION_CASE_ABATED IS NULL",
+     "map": {
+      "tag": "OBJECTID",
+      "addr": "PROPERTY_ADDRESS",
+      "date": "INSPECTION_DATE",
+      "note": "HOUSING_PROGRAM_ACTIVITIES"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "taxsale",
+     "weight": 45,
+     "label": "sold to the State for unpaid taxes (county tax code)",
+     "field": "TAX_CODE",
+     "in": [
+      "3"
+     ]
+    }
+   ],
+   "lookup": "https://eringcapture.jccal.org/caportal/CA_PropertyTaxSearch.aspx"
+  }
+ ],
+ "ui": {
+  "name": "Birmingham",
+  "st": "AL",
+  "q": " Birmingham AL",
+  "sigs": [
+   "all",
+   "condemnation",
+   "demolition",
+   "housing code",
+   "unpaid taxes",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://eringcapture.jccal.org/caportal/CA_PropertyTaxSearch.aspx\" target=\"_blank\">County property tax search</a> (search parcel {tag})",
+  "title_cos": "Jefferson Title, Land Title Company of Alabama, Reli Title, all in Birmingham",
+  "title_call": "Jefferson Title or Reli Title",
+  "law": "Alabama foreclosures are usually non-judicial (power of sale), so they move fast. You can assign a purchase contract; tell the seller in writing that you may assign it, market the contract and not the house, and ask a local closing attorney about current licensing rules for wholesalers.",
+  "groups": "\"Alabama REIA\", \"Birmingham Real Estate Investors\", \"Birmingham Wholesale Deals\"",
+  "prefc": "<b>Condemnation and housing cases</b>: the city posts its condemnation cases and housing inspections. A condemnation case means the city may tear the house down and bill the owner. <b>Sold to the State</b> means the taxes went unpaid and nobody bid at the tax sale; the owner can still redeem, so confirm with the county before you make an offer.",
+  "sos": "<a href=\"https://arc-sos.state.al.us/CGI/CORPNAME.MBR/INPUT\" target=\"_blank\">AL SOS search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "The county parcel layer has no sale dates or prices, so there is no buyer list for Birmingham yet.",
+  "buyers_empty": "No buyer list yet: the county does not publish sale records in its parcel data.",
+  "repairs": "Repairs, Birmingham rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 8-15k, HVAC 6-10k, foundation and crawlspace 5-15k, full gut 50-90k.",
+  "sources": "Jefferson County parcel layer (owner, mailing address, value, tax code), City of Birmingham condemnation cases and housing inspections",
+  "contracts": "mo"
+ }
+}
