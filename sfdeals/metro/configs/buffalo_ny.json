@@ -1,0 +1,157 @@
+{
+ "name": "Buffalo, NY",
+ "short": "Buffalo",
+ "state": "NY",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Erie County",
+   "parcels": {
+    "url": "https://gis.buffalony.gov/server/rest/services/Tax/Parcels_20262027/MapServer/0",
+    "page": 2000,
+    "where": "Property_Class_Code IN ('210','215','220','230') AND (Mail_Zipcode <> Zipcode OR Mail3 NOT LIKE CONCAT(House_Number, ' %'))",
+    "map": {
+     "tag": "Print_Key",
+     "addr": "Address",
+     "zip": "Zipcode",
+     "owner": "Owner1",
+     "mail": "Mail3",
+     "mail_city": "Mail4",
+     "mail_zip": "Mail_Zipcode",
+     "landuse": "Property_Class_Code",
+     "units": "Number_of_Units",
+     "year": "Year_Built",
+     "res_sqft": "Total_Living_Area",
+     "value": "Total_Value",
+     "sale_price": "Sale_Price"
+    },
+    "extra": [
+     "Overall_Condition_Description",
+     "Deed_Type_Description"
+    ]
+   },
+   "signals": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "executor deed in the last 2 years (estate)",
+     "url": "https://gis.buffalony.gov/server/rest/services/PermitsInspections/INFOR_MapDrawer/MapServer/1",
+     "order": "GDB_ARCHIVE_OID",
+     "where": "PROPCLASS IN ('210','215','220','230') AND DEEDDATE < DATE '2100-01-01' AND DEEDDATE >= CURRENT_TIMESTAMP - 730 AND DEEDTYPE = 'E' AND (MAILZIP5 <> PROPZIP5 OR MAIL3 NOT LIKE CONCAT(CAST(HSENOFR AS VARCHAR(10)), ' %'))",
+     "map": {
+      "tag": "PRINTKEY",
+      "deed_date": "DEEDDATE",
+      "deed_type": "DEED_TYPE_DESC",
+      "price": "SALEPRICE"
+     }
+    },
+    {
+     "name": "foreclosure_deed",
+     "weight": 20,
+     "label": "foreclosure or tax sale deed in the last 2 years",
+     "url": "https://gis.buffalony.gov/server/rest/services/PermitsInspections/INFOR_MapDrawer/MapServer/1",
+     "order": "GDB_ARCHIVE_OID",
+     "where": "PROPCLASS IN ('210','215','220','230') AND DEEDDATE < DATE '2100-01-01' AND DEEDDATE >= CURRENT_TIMESTAMP - 730 AND DEEDTYPE IN ('F','T') AND (MAILZIP5 <> PROPZIP5 OR MAIL3 NOT LIKE CONCAT(CAST(HSENOFR AS VARCHAR(10)), ' %'))",
+     "map": {
+      "tag": "PRINTKEY",
+      "deed_date": "DEEDDATE",
+      "deed_type": "DEED_TYPE_DESC",
+      "price": "SALEPRICE"
+     }
+    },
+    {
+     "name": "quitclaim",
+     "weight": 15,
+     "label": "quit claim transfer in the last year",
+     "url": "https://gis.buffalony.gov/server/rest/services/PermitsInspections/INFOR_MapDrawer/MapServer/1",
+     "order": "GDB_ARCHIVE_OID",
+     "where": "PROPCLASS IN ('210','215','220','230') AND DEEDDATE < DATE '2100-01-01' AND DEEDDATE >= CURRENT_TIMESTAMP - 365 AND DEEDTYPE = 'Q' AND (MAILZIP5 <> PROPZIP5 OR MAIL3 NOT LIKE CONCAT(CAST(HSENOFR AS VARCHAR(10)), ' %'))",
+     "map": {
+      "tag": "PRINTKEY",
+      "deed_date": "DEEDDATE",
+      "deed_type": "DEED_TYPE_DESC",
+      "price": "SALEPRICE"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "condition",
+     "weight": 35,
+     "label": "building condition poor (city assessor)",
+     "field": "Overall_Condition_Description",
+     "in": [
+      "Poor"
+     ]
+    },
+    {
+     "name": "condition_fair",
+     "weight": 15,
+     "label": "building condition fair, below normal (city assessor)",
+     "field": "Overall_Condition_Description",
+     "in": [
+      "Fair"
+     ]
+    }
+   ],
+   "lookup": "https://gis.buffalony.gov/server/rest/services/Tax/Parcels_20262027/MapServer/0/query?where=Print_Key%3D%27{tag}%27&outFields=*&returnGeometry=false&f=pjson"
+  },
+  {
+   "name": "Erie County",
+   "parcels": {
+    "url": "https://gis.buffalony.gov/server/rest/services/Tax/Parcels_20262027/MapServer/0",
+    "page": 2000,
+    "where": "Property_Class_Code IN ('210','215','220','230') AND NOT (Mail_Zipcode <> Zipcode OR Mail3 NOT LIKE CONCAT(House_Number, ' %')) AND Overall_Condition IN ('1','2')",
+    "map": {
+     "tag": "Print_Key",
+     "addr": "Address",
+     "zip": "Zipcode",
+     "owner": "Owner1",
+     "mail": "Address",
+     "mail_city": "Mail4",
+     "mail_zip": "Mail_Zipcode",
+     "landuse": "Property_Class_Code",
+     "units": "Number_of_Units",
+     "year": "Year_Built",
+     "res_sqft": "Total_Living_Area",
+     "value": "Total_Value",
+     "sale_price": "Sale_Price"
+    },
+    "extra": [
+     "Overall_Condition_Description",
+     "Deed_Type_Description"
+    ]
+   },
+   "signals": [],
+   "derived": [],
+   "lookup": "https://gis.buffalony.gov/server/rest/services/Tax/Parcels_20262027/MapServer/0/query?where=Print_Key%3D%27{tag}%27&outFields=*&returnGeometry=false&f=pjson"
+  }
+ ],
+ "ui": {
+  "name": "Buffalo",
+  "st": "NY",
+  "q": " Buffalo NY",
+  "sigs": [
+   "all",
+   "condition poor",
+   "condition fair",
+   "executor",
+   "foreclosure",
+   "quit claim",
+   "absentee"
+  ],
+  "lookup": "<a href=\"https://gis.buffalony.gov/server/rest/services/Tax/Parcels_20262027/MapServer/0/query?where=Print_Key%3D%27{tag}%27&outFields=*&returnGeometry=false&f=pjson\" target=\"_blank\">City parcel record (raw data)</a> \u00b7 <a href=\"https://buffalo.oarsystem.com/assessment/main.asp?swis=140200\" target=\"_blank\">Buffalo assessment roll search</a>",
+  "title_cos": "Four Corners Abstract, Ticor Title and Chicago Title, all in Buffalo",
+  "title_call": "a Buffalo real estate attorney, or Four Corners Abstract for the title search",
+  "law": "New York is an attorney state: both sides use a lawyer and the attorney holds the deposit, so your closing agent is a real estate attorney, not a title company. You can assign a purchase contract; put the assignment right in the contract and never market the house itself. Foreclosure is judicial and slow (often 2 to 3 years), so owners behind on taxes or a mortgage have time to sell to you.",
+  "groups": "\"WNY Real Estate Investors\", \"Buffalo Real Estate Investors\", \"Buffalo Wholesale Deals\"",
+  "prefc": "<b>Condition poor or fair</b> is the City of Buffalo assessor's own rating of the house, below normal. <b>Executor deed</b> means the house passed through an estate in the last 2 years, and the heirs often want to sell. <b>Foreclosure or tax sale deed</b> and <b>quit claim</b> are recent transfers that often end in a quick resale. Leads cover the City of Buffalo only for now.",
+  "sos": "<a href=\"https://apps.dos.ny.gov/publicInquiry/\" target=\"_blank\">NY Department of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, most active first. Look up the owner on the NY Department of State and call.",
+  "buyers_empty": "The city parcel layer does not publish sale dates, so there is no buyer list for Buffalo yet.",
+  "repairs": "Repairs, Buffalo rough numbers per house: cosmetic 12-20k, kitchen+baths 25-45k, roof 10-18k, furnace or boiler 6-12k, old wiring and plumbing 10-25k, full gut 70-120k.",
+  "sources": "City of Buffalo 2026-27 tax parcel layer (owner, mailing address, assessed value, building condition, last sale price) and the city permit system parcel layer (deed type and date)",
+  "contracts": "mo"
+ }
+}
