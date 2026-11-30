@@ -29,6 +29,7 @@ Two parcel entries, both named Erie County, on the same layer:
   - Order by `GDB_ARCHIVE_OID`. Ordering by `OBJECTID` returns error 500.
   - Large pages fail at random (about 1 in 6 requests at 2000 rows, error 500 "Error performing query operation"). Small result sets (under about 600 rows) were 20 for 20. That is why it is used for small signal pulls and not as the parcel source.
   - 72 residential rows carry a year 9999 placeholder deed date, so the filter caps `DEEDDATE < DATE '2100-01-01'`.
+  - This layer is newer than the tax roll. About 30 signaled parcels were sold after the roll was set, so the lead still shows the previous owner and mailing address from the tax layer. Check the lookup link before calling.
   - Signals are limited to absentee parcels on purpose. The pipeline fetches signaled parcels by id through the first parcel entry, which would mark owner-occupied houses absentee because of the missing street suffix.
 
 ### Derived
