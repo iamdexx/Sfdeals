@@ -10,7 +10,8 @@ Result of the test run: 67,895 leads, 1,181 hot, median value 383,375. Leads car
 
 Gotchas:
 - The parcel layer metadata reports no `objectIdField`, but `OBJECTID` exists and paging works.
-- Mailing address is split: `ADDR1` street, `ADDR2` "CITY ST ZIP" in one string (mapped to `mail_city`; there is no separate state or zip field). Some owners put a c/o line in `ADDR1` and the street in `ADDR2`. PO box mailings show as absentee.
+- Mailing address is split: `ADDR1` street, `ADDR2` "CITY ST ZIP" in one string. About 5.7k single family parcels use three lines (c/o or suite in `ADDR1`/`ADDR2`, "CITY ST ZIP" in `ADDR3`), so `mail_city` maps `ADDR2` + `ADDR3` to keep the full locality. PO box mailings show as absentee.
+- There is no separate mailing state field, so `mail_state` is empty, no lead gets the "out of state" points, and that filter is left out of `ui.sigs`. About 21.6k single family parcels have a non NC mailing line. Fixing it needs the engine to parse the state out of the locality string.
 - Fire addresses carry a tail like `Raleigh, NC 27610`, sometimes with a district first (`Southeast Raleigh Raleigh, NC`). `addr_strip` on the fire signal removes it. 168 of 392 fire rows match a parcel; the rest are apartments, commercial buildings and intersections.
 - Service requests are complaints, not confirmed violations, so the labels say "complaint".
 - Signals are Raleigh only. Cary, Apex, Wake Forest and the other towns get absentee and cash buyers only.

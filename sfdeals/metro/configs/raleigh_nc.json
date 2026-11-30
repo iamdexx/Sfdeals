@@ -17,7 +17,10 @@
      "muni": "CITY_DECODE",
      "owner": "OWNER",
      "mail": "ADDR1",
-     "mail_city": "ADDR2",
+     "mail_city": [
+      "ADDR2",
+      "ADDR3"
+     ],
      "landuse": "TYPE_USE_DECODE",
      "units": "TOTUNITS",
      "year": "YEAR_BUILT",
@@ -87,8 +90,7 @@
    "fire",
    "unsafe housing",
    "nuisance",
-   "absentee",
-   "out of state"
+   "absentee"
   ],
   "lookup": "<a href=\"https://services.wake.gov/realestate/Account.asp?id={tag}\" target=\"_blank\">County property record</a>",
   "title_cos": "Hankin & Pack, Moore & Alphin, Smith Debnam, all closing attorneys in Raleigh",
