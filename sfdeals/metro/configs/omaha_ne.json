@@ -1,0 +1,205 @@
+{
+ "name": "Omaha, NE",
+ "short": "Omaha",
+ "state": "NE",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Douglas County",
+   "parcels": {
+    "url": "https://gis.dogis.org/arcgis/rest/services/Accela_Dynamic/MapServer/1",
+    "page": 2000,
+    "where": "CLASS = 'R' AND (ADDRESS2 NOT LIKE CONCAT(HOUSE,' %') OR PIN LIKE '0%')",
+    "map": {
+     "tag": "PIN",
+     "addr": "PROPERTY_A",
+     "zip": "PROP_ZIP",
+     "muni": "PROP_CITY",
+     "owner": "OWNER_NAME",
+     "mail": "ADDRESS2",
+     "mail_city": "OWNER_CITY",
+     "mail_state": "OWNER_STAT",
+     "mail_zip": "OWNER_ZIP",
+     "landuse": "DCAACCTYPE",
+     "year": "BLDG_YRBLT",
+     "res_sqft": "BLDG_SF",
+     "value": "TOTAL_VALU"
+    },
+    "extra": [
+     "CONDITION",
+     "BLDG_DESC"
+    ]
+   },
+   "signals": [
+    {
+     "name": "taxsale",
+     "weight": 45,
+     "label": "unpaid taxes, lien offered at the county tax sale",
+     "url": "https://dcgis.org/server/rest/services/Hosted/DC_Tax_Lien_Auction_(View)/FeatureServer/0",
+     "where": "propclass = 'R'",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "amount": "cert_amt2",
+      "year": "tax_sale_year",
+      "taxpayer": "taxpayer"
+     }
+    },
+    {
+     "name": "county_lien",
+     "weight": 40,
+     "label": "county holds the tax lien, years unpaid",
+     "url": "https://dcgis.org/server/rest/services/Hosted/DC_Tax_Liens_view/FeatureServer/0",
+     "where": "class IN ('Residential','Rural Res <=20')",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "addr": "address",
+      "amount": "amt",
+      "year": "year"
+     }
+    },
+    {
+     "name": "demolish",
+     "weight": 45,
+     "label": "demolition order issued (city)",
+     "url": "https://dcgis.org/server/rest/services/Hosted/Omaha_Planned_Demolition_view/FeatureServer/0",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "parcel_number",
+      "addr": "property_address",
+      "case": "b1_alt_id",
+      "kind": "structure_type",
+      "status": "demo_order_status",
+      "link": "link"
+     }
+    },
+    {
+     "name": "demolish",
+     "weight": 45,
+     "label": "demolition order issued (city)",
+     "url": "https://dcgis.org/server/rest/services/Hosted/Omaha_Contracted_Demolitions_view/FeatureServer/0",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "parcel_number",
+      "addr": "property_address",
+      "case": "b1_alt_id",
+      "kind": "structure_type",
+      "status": "demo_order_status",
+      "link": "link"
+     }
+    },
+    {
+     "name": "vacated",
+     "weight": 30,
+     "label": "ordered vacated by city housing inspector",
+     "url": "https://dcgis.org/server/rest/services/Hosted/Omaha_Code_Violations_view/FeatureServer/0",
+     "where": "vacant = 'Yes'",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "addr": "originaladdress1",
+      "case": "permitnum",
+      "status": "statuscurrent",
+      "link": "link",
+      "reason": "vacate_reason"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open housing code case (city)",
+     "url": "https://dcgis.org/server/rest/services/Hosted/Omaha_Code_Violations_view/FeatureServer/0",
+     "where": "objectid <= 1000",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "addr": "originaladdress1",
+      "case": "permitnum",
+      "status": "statuscurrent",
+      "link": "link"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open housing code case (city)",
+     "url": "https://dcgis.org/server/rest/services/Hosted/Omaha_Code_Violations_view/FeatureServer/0",
+     "where": "objectid > 1000",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "addr": "originaladdress1",
+      "case": "permitnum",
+      "status": "statuscurrent",
+      "link": "link"
+     }
+    },
+    {
+     "name": "weeds",
+     "weight": 15,
+     "label": "weed nuisance notice this year (county)",
+     "url": "https://dcgis.org/server/rest/services/Hosted/DC_Weed_Nuisance_current_year_view/FeatureServer/0",
+     "where": "pin IS NOT NULL",
+     "page": 1000,
+     "order": "objectid",
+     "map": {
+      "tag": "pin",
+      "addr": "property_address",
+      "year": "year"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "condition",
+     "weight": 35,
+     "label": "building condition poor or worn out (assessor)",
+     "field": "CONDITION",
+     "in": [
+      "Poor",
+      "Worn Out"
+     ]
+    }
+   ],
+   "lookup": "https://beacon.schneidercorp.com/Application.aspx?AppID=1221&LayerID=37105&PageTypeID=4&PageID=14212&KeyValue={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Omaha",
+  "st": "NE",
+  "q": " Omaha NE",
+  "sigs": [
+   "all",
+   "tax sale",
+   "county holds",
+   "demolition",
+   "vacated",
+   "housing code",
+   "condition poor",
+   "weed",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://beacon.schneidercorp.com/Application.aspx?AppID=1221&amp;LayerID=37105&amp;PageTypeID=4&amp;PageID=14212&amp;KeyValue={tag}\" target=\"_blank\">Assessor record</a> \u00b7 <a href=\"https://payments.dctreasurer.org/taxinfo.xhtml?parc={tag}\" target=\"_blank\">Treasurer taxes</a>",
+  "title_cos": "TitleCore National, Nebraska Title Company, Ambassador Title Services, all in Omaha",
+  "title_call": "TitleCore National or Nebraska Title Company",
+  "law": "Nebraska treats publicly marketing your interest in a purchase contract as real estate broker work, so without a license assign only to buyers already on your list or do a double closing, and tell the seller in writing that you may assign. Most Nebraska home loans are deeds of trust, so foreclosure is usually a trustee sale with no court case.",
+  "groups": "\"Omaha REIA\", \"Metro Omaha Property Owners Association\", \"Omaha Real Estate Investors\"",
+  "prefc": "<b>Tax sale</b>: every house on the Treasurer's yearly tax lien sale list has unpaid taxes; an investor who buys the lien can foreclose after 3 years, so the owner is on a clock. <b>County holds</b> means nobody bought the lien and the county attorney is selling it. <b>Demolition</b>, <b>vacated</b> and <b>housing code</b> come from Omaha housing inspectors' open cases.",
+  "sos": "<a href=\"https://www.nebraska.gov/sos/corp/corpsearch.cgi\" target=\"_blank\">Nebraska SOS search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "The county parcel layer has no sale dates or prices, so there is no buyer list for Omaha yet. Build yours from the LLC owners on the absentee list, the Omaha rental registry and local investor meetings; look each one up on the Nebraska Secretary of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Omaha rough numbers per house: cosmetic 12-22k, kitchen+baths 25-45k, roof 10-18k (hail is common), furnace and AC 7-13k, foundation or wet basement 8-25k, full gut 55-95k.",
+  "sources": "Douglas County parcel layer (owner, mailing address, value, build year, building condition), Douglas County Treasurer tax lien sale list and county held tax liens, City of Omaha open housing code cases and demolition orders, county weed nuisance notices",
+  "contracts": "mo"
+ }
+}
