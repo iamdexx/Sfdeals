@@ -75,7 +75,7 @@
      "weight": 15,
      "label": "weeds, trash or junk case in the last year (city)",
      "url": "https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Code_Enforcement_Cases_/FeatureServer/0",
-     "where": "Case_Type = 'PROPERTY MAINTENANCE' AND Violation <> 'No Violation' AND Violation NOT LIKE '%GRAFFITI%' AND Open_Date >= CURRENT_TIMESTAMP - INTERVAL '365' DAY",
+     "where": "Case_Type = 'PROPERTY MAINTENANCE' AND Violation IN ('SEC. 23-50b WEEDS AND GRASS','SEC. 23-50a TRASH, GARBAGE, LITTER','SEC. 23-48 JUNK') AND Open_Date >= CURRENT_TIMESTAMP - INTERVAL '365' DAY",
      "map": {
       "tag": "Address",
       "addr": "Address",
