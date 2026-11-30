@@ -31,14 +31,14 @@ Base `https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/`
 | condemned (45) | `Current_Condemnations/FeatureServer/0` | 2,645 | 2,562 | none |
 | fire (35) | `Complaint_Violation_Notices/FeatureServer/0` | 62,242 | 568 | active, type Fire Damage |
 | housing_case (25) | same | | 6,362 | active, maintenance, hazardous, vacate types |
-| vacant (20) | same | | 986 | active, Failure to Register, citation starts with VACANT |
+| vacant_viol (20) | same | | 986 | active, Failure to Register, citation starts with VACANT |
 | boardup (20) | `Boardup_Permits/FeatureServer/0` | 20,652 | 2,125 | filed in the last 730 days |
 
 - Violations: `DW_Parcel`, `ADDRESS`, `V_PERMIT_ID`, `TYPE_OF_VIOLATION`, `RECORD_STATUS`, `ISSUE_DATE`, `ACTIVE_VIOLATION`, `VIOLATION_CITATIONS`.
 - Condemnations: `DW_Parcel`, `Address`, `Condemnation_Date`. Board ups: `DW_Parcel`, `PRIMARY_ADDRESS`, `PERMIT_ID`, `FILE_DATE`.
-- Derived from the parcel layer: tax_lien (45), foreclosure (35), tax_delq (30).
+- Derived from the parcel layer: tax_lien (45), tax_foreclosure (35), tax_delq (30). The names `vacant` and `foreclosure` are avoided because `index.html` renders those two as a vacant registry entry and a sheriff sale card.
 
-Signal counts in the top 2,500 leads: tax_delq 2,009, foreclosure 1,574, housing_case 620, condemned 602, boardup 393, vacant 277, tax_lien 131, fire 81. Median value of those leads is $63,200.
+Signal counts in the top 2,500 leads: tax_delq 2,009, tax_foreclosure 1,574, housing_case 620, condemned 602, boardup 393, vacant_viol 277, tax_lien 131, fire 81. Median value of those leads is $63,200.
 
 ## Gotchas
 - The key is spelled `clevelan_oh` on purpose (it matches the metro list).
