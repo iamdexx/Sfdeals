@@ -1,0 +1,178 @@
+{
+ "name": "Indianapolis, IN",
+ "short": "Indianapolis",
+ "state": "IN",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Marion County",
+   "parcels": {
+    "url": "https://gis.indy.gov/server/rest/services/MapIndy/MapIndyProperty/MapServer/10",
+    "page": 1000,
+    "where": "PROPERTY_SUB_CLASS IN (510,511,520,521,530,550) AND ASSESSORYEAR_IMPTOTAL > 0 AND (OWNERSTATE <> 'IN' OR OWNERADDRESS NOT LIKE CONCAT(STNUMBER, ' %'))",
+    "map": {
+     "tag": "PARCEL_C",
+     "addr": [
+      "STNUMBER",
+      "PRE_DIR",
+      "STREET_NAME",
+      "SUFFIX",
+      "SUF_DIR"
+     ],
+     "zip": "ZIPCODE",
+     "muni": "CITY",
+     "owner": "FULLOWNERNAME",
+     "mail": "OWNERADDRESS",
+     "mail_city": "OWNERCITY",
+     "mail_state": "OWNERSTATE",
+     "mail_zip": "OWNERZIP",
+     "landuse": "PROPERTY_SUB_CLASS_DESCRIPTION",
+     "value": "ASSESSORYEAR_TOTALAV"
+    }
+   },
+   "signals": [
+    {
+     "name": "taxsale",
+     "weight": 45,
+     "label": "at county tax sale, owner can still redeem",
+     "url": "https://gis.indy.gov/server/rest/services/TaxSaleViewer/TaxSaleParcels_BuildingBlocks/MapServer/0",
+     "page": 1000,
+     "where": "STATUSNAME IN ('Sold','County Lien') AND STATUSDATE >= CURRENT_TIMESTAMP - 400",
+     "map": {
+      "tag": "PARCEL_I",
+      "status": "STATUSNAME",
+      "tax_year": "TAXYEAR",
+      "min_bid": "MINIMUMBID",
+      "status_date": "STATUSDATE"
+     }
+    },
+    {
+     "name": "tax_plan",
+     "weight": 30,
+     "label": "behind on property taxes, on a payment plan",
+     "url": "https://gis.indy.gov/server/rest/services/TaxSaleViewer/TaxSaleParcels_BuildingBlocks/MapServer/0",
+     "page": 1000,
+     "where": "STATUSNAME = 'Payment Plan' AND STATUSDATE >= CURRENT_TIMESTAMP - 730",
+     "map": {
+      "tag": "PARCEL_I",
+      "status": "STATUSNAME",
+      "tax_year": "TAXYEAR",
+      "min_bid": "MINIMUMBID",
+      "status_date": "STATUSDATE"
+     }
+    },
+    {
+     "name": "demolish",
+     "weight": 45,
+     "label": "demolition order (city code enforcement)",
+     "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_NonSpatial/MapServer/1",
+     "page": 1000,
+     "where": "casetype LIKE '%Demolition%' AND casestatus IN ('Affirmed to Bid','In Violation','Hearing Pending','NOV Approved')",
+     "map": {
+      "tag": "casenumber",
+      "addr": "streetaddress",
+      "case": "casenumber",
+      "kind": "casetype",
+      "status": "casestatus",
+      "opened": "opendate",
+      "link": "link"
+     }
+    },
+    {
+     "name": "repair_order",
+     "weight": 30,
+     "label": "unsafe building repair order (city)",
+     "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_NonSpatial/MapServer/1",
+     "page": 1000,
+     "where": "casetype LIKE '%Repair%' AND casestatus IN ('In Violation','Hearing')",
+     "map": {
+      "tag": "casenumber",
+      "addr": "streetaddress",
+      "case": "casenumber",
+      "kind": "casetype",
+      "status": "casestatus",
+      "opened": "opendate",
+      "link": "link"
+     }
+    },
+    {
+     "name": "vacant_order",
+     "weight": 30,
+     "label": "vacant, city ordered it boarded up",
+     "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_NonSpatial/MapServer/1",
+     "page": 1000,
+     "where": "casetype LIKE '%Vacan%' AND casestatus IN ('In Violation','NOV Issued','Contractor Notified','Not Secure','Open')",
+     "map": {
+      "tag": "casenumber",
+      "addr": "streetaddress",
+      "case": "casenumber",
+      "kind": "casetype",
+      "status": "casestatus",
+      "opened": "opendate",
+      "link": "link"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open building code case (city)",
+     "url": "https://gis.indy.gov/server/rest/services/OpenData/OpenData_NonSpatial/MapServer/1",
+     "page": 1000,
+     "where": "casetype = 'Enforcement/Violation/Building/NA' AND casestatus IN ('Inspections','DCE Legal Review','Collections','OCC Legal','Supervisor Review','Open') AND opendate >= CURRENT_TIMESTAMP - 1095",
+     "map": {
+      "tag": "casenumber",
+      "addr": "streetaddress",
+      "case": "casenumber",
+      "kind": "casetype",
+      "status": "casestatus",
+      "opened": "opendate",
+      "link": "link"
+     }
+    },
+    {
+     "name": "abandoned",
+     "weight": 20,
+     "label": "on the city abandoned and vacant list",
+     "url": "https://gis.indy.gov/server/rest/services/MapIndy/MapIndyProperty/MapServer/11",
+     "page": 1000,
+     "map": {
+      "tag": "PARCEL_I",
+      "addr": "ADDRESS",
+      "status": "STATUS"
+     }
+    }
+   ],
+   "lookup": "https://maps.indy.gov/MapIndy/"
+  }
+ ],
+ "ui": {
+  "name": "Indianapolis",
+  "st": "IN",
+  "q": " Indianapolis IN",
+  "sigs": [
+   "all",
+   "tax sale",
+   "payment plan",
+   "demolition",
+   "repair order",
+   "boarded",
+   "building code",
+   "abandoned",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://maps.indy.gov/MapIndy/\" target=\"_blank\">MapIndy</a> (search parcel {tag}) \u00b7 <a href=\"https://www.indy.gov/activity/pay-your-property-taxes\" target=\"_blank\">County Treasurer</a>",
+  "title_cos": "Near North Title Group, Meridian Title, First American Title, all in Indianapolis",
+  "title_call": "Near North Title or Meridian Title",
+  "law": "Indiana lets you assign a purchase contract; say in the contract that you may assign it and market only your contract, not the house. Indiana is a judicial foreclosure state, so foreclosures go through the county court and end in a sheriff sale. Tax sale owners get one year to redeem.",
+  "groups": "\"Central Indiana Real Estate Investors Association (CIREIA)\", \"Indianapolis Real Estate Investors\", \"Indiana Wholesale Deals\"",
+  "prefc": "<b>Tax sale</b>: the county sold the tax lien at its fall sale. The owner has one year to pay it off or lose the house, so they need cash or a buyer now. <b>Repair and demolition orders</b> come from city inspectors who found the building unsafe.",
+  "sos": "<a href=\"https://bsd.sos.in.gov/publicbusinesssearch\" target=\"_blank\">Indiana SOS search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Marion County does not publish sale dates or prices in its parcel data, so there is no buyer list here yet.",
+  "buyers_empty": "No buyer list for Indianapolis yet. Meet buyers at CIREIA meetings and the county tax sale.",
+  "repairs": "Repairs, Indianapolis rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 9-15k, furnace and AC 8-12k, foundation or basement water 5-20k, full gut 50-90k.",
+  "sources": "Marion County parcel layer (owner, mailing address, property class, assessed value), Marion County Treasurer tax sale parcels, City of Indianapolis code enforcement cases, city abandoned and vacant list",
+  "contracts": "mo"
+ }
+}
