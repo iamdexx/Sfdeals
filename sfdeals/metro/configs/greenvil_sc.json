@@ -1,0 +1,120 @@
+{
+ "name": "Greenville, SC",
+ "short": "Greenville",
+ "state": "SC",
+ "min_value": 60000,
+ "counties": [
+  {
+   "name": "Greenville County",
+   "parcels": {
+    "url": "https://www.gcgis.org/arcgis3/rest/services/GreenvilleNJ/QueryLayers/MapServer/0",
+    "page": 2000,
+    "where": "LANDUSE = '1100' AND IMPROVED = 'YES' AND RRETCD = '9' AND NOT (STREET LIKE CONCAT(STRNUM, ' %') AND POSITION(LOCATE IN STREET) > 0) AND GIS_ACRES >= 0.06",
+    "map": {
+     "tag": "PIN",
+     "addr": [
+      "STRNUM",
+      "STRPRE",
+      "LOCATE",
+      "STRTYP",
+      "STRSUF"
+     ],
+     "owner": "OWNAM1",
+     "mail": "STREET",
+     "mail_city": "CITY",
+     "mail_state": "STATE",
+     "mail_zip": "ZIP5",
+     "landuse": "LANDUSE",
+     "res_sqft": "SQFEET",
+     "value": "FAIRMKTVAL",
+     "sale_price": "SLPRICE",
+     "sale_date": "DEEDDATE"
+    }
+   },
+   "signals": [
+    {
+     "name": "estate_deed",
+     "weight": 25,
+     "label": "estate deed to heirs in the last 3 years",
+     "url": "https://www.gcgis.org/arcgis3/rest/services/GreenvilleNJ/Sales/MapServer/0",
+     "where": "PROPTYPE = 'RESIDENTIAL' AND IMPROVED = 'YES' AND SALETYPE = 'DEED OF DISTRIBUTION' AND SALEDATE > CURRENT_TIMESTAMP - 1095",
+     "map": {
+      "tag": "STREET",
+      "addr": "STREET",
+      "pin": "PIN",
+      "deed": "SALETYPE",
+      "deed_date": "SALEDATE",
+      "from": "SELLNAME",
+      "to": "PURNAME"
+     }
+    },
+    {
+     "name": "estate_owner",
+     "weight": 25,
+     "label": "owner of record is an estate",
+     "url": "https://www.gcgis.org/arcgis3/rest/services/GreenvilleNJ/QueryLayers/MapServer/0",
+     "where": "LANDUSE = '1100' AND IMPROVED = 'YES' AND (OWNAM1 LIKE '%(ESTATE)%' OR OWNAM1 LIKE '%ESTATE OF%') AND RRETCD = '9' AND NOT (STREET LIKE CONCAT(STRNUM, ' %') AND POSITION(LOCATE IN STREET) > 0) AND GIS_ACRES >= 0.06",
+     "map": {
+      "tag": "PIN",
+      "owner_of_record": "OWNAM1",
+      "care_of": "NAMECO"
+     }
+    },
+    {
+     "name": "quitclaim",
+     "weight": 15,
+     "label": "quit claim transfer in the last 3 years",
+     "url": "https://www.gcgis.org/arcgis3/rest/services/GreenvilleNJ/Sales/MapServer/0",
+     "where": "PROPTYPE = 'RESIDENTIAL' AND IMPROVED = 'YES' AND SALETYPE = 'QUITCLAIM' AND SALEDATE > CURRENT_TIMESTAMP - 1095",
+     "map": {
+      "tag": "STREET",
+      "addr": "STREET",
+      "pin": "PIN",
+      "deed": "SALETYPE",
+      "deed_date": "SALEDATE",
+      "from": "SELLNAME",
+      "to": "PURNAME"
+     }
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, the owner may have passed or moved",
+     "url": "https://www.gcgis.org/arcgis3/rest/services/GreenvilleNJ/QueryLayers/MapServer/0",
+     "where": "LANDUSE = '1100' AND IMPROVED = 'YES' AND (OWNAM1 LIKE '%(LIFE-ESTATE%' OR OWNAM1 LIKE '%(LIFE ESTATE%') AND RRETCD = '9' AND NOT (STREET LIKE CONCAT(STRNUM, ' %') AND POSITION(LOCATE IN STREET) > 0) AND GIS_ACRES >= 0.06",
+     "map": {
+      "tag": "PIN",
+      "owner_of_record": "OWNAM1",
+      "care_of": "NAMECO"
+     }
+    }
+   ],
+   "lookup": "https://www.greenvillecounty.org/appsas400/RealProperty/"
+  }
+ ],
+ "ui": {
+  "name": "Greenville",
+  "st": "SC",
+  "q": " Greenville SC",
+  "sigs": [
+   "all",
+   "estate",
+   "quit claim",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://www.greenvillecounty.org/appsas400/RealProperty/\" target=\"_blank\">County property record</a> (enter Map No. {tag})",
+  "title_cos": "SC closings are done by attorneys. Ask a local investor group for a Greenville closing attorney who handles assignments and double closes",
+  "title_call": "an investor friendly Greenville closing attorney",
+  "law": "South Carolina is an attorney-closing state: a licensed SC attorney must supervise the closing, so your title company is a law firm. You can assign a purchase contract; say in the contract that you may assign it and market only your contract, not the house. Foreclosures go through the court (Master in Equity sales).",
+  "groups": "\"Greenville SC Real Estate Investors\", \"Upstate SC Real Estate Investors\", \"SC Wholesale Deals\"",
+  "prefc": "<b>Deed signals</b>: the county labels every deed. An estate deed means the house passed to heirs, who often live elsewhere and want to sell. A quit claim often means a divorce, a family handoff or a title cleanup. The county takes over a year to label deeds, so check the county record first: the house may have sold again since.",
+  "sos": "<a href=\"https://businessfilings.sc.gov/BusinessFiling/Entity/Search\" target=\"_blank\">SC SOS search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the SC Secretary of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Greenville rough numbers per house: cosmetic 15-25k, kitchen+baths 30-45k, roof 10-18k, HVAC 8-12k, crawlspace and moisture 5-15k, full gut 55-90k.",
+  "sources": "Greenville County tax parcel layer (owner, mailing address, 4% or 6% tax ratio, value, last deed) and the county assessor sales layer (deed type for every transfer)",
+  "contracts": "mo"
+ }
+}
