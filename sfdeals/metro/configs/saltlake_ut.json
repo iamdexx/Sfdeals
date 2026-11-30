@@ -9,7 +9,7 @@
    "parcels": {
     "url": "https://apps.saltlakecounty.gov/arcgis/rest/services/Land/MapServer/1",
     "page": 2000,
-    "where": "property_type = '111' AND own_addr NOT LIKE CONCAT(prop_location,'%')",
+    "where": "property_type = '111' AND (own_addr NOT LIKE CONCAT(prop_location,'%') OR own_name LIKE '%ESTATE OF%' OR own_name LIKE '%ESTATE NOT IDENTIFIED%')",
     "map": {
      "tag": "parcel_id",
      "addr": "prop_location",

@@ -1,6 +1,6 @@
 # Salt Lake City, UT (saltlake_ut) sources
 
-Salt Lake County only. Run: 28,642 parcels pulled, 28,369 leads, 33 hot, about 35 seconds.
+Salt Lake County only. Run: 28,643 parcels pulled, 28,370 leads, 34 hot, about 35 seconds.
 
 ## Working
 
@@ -8,10 +8,10 @@ Salt Lake County only. Run: 28,642 parcels pulled, 28,369 leads, 33 hot, about 3
 `https://apps.saltlakecounty.gov/arcgis/rest/services/Land/MapServer/1` (layer "Parcels", about 399,069 rows, text id `parcel_id`, 14 digits no dashes, `OBJECTID` paging).
 
 - `property_type = '111'` is single family: about 225,154 rows. Other residential codes seen: 119 (PUD house), 106, 103, 112, 113, 116 to 118. Only 111 is pulled so far.
-- Absentee filter: `own_addr NOT LIKE CONCAT(prop_location,'%')` leaves about 28,642 rows. `own_addr` is space padded, so a plain `<>` does not work. `+` concatenation and `RTRIM()` both return errors; `CONCAT()` works.
+- Absentee filter: `own_addr NOT LIKE CONCAT(prop_location,'%')` leaves about 28,642 rows. The `where` also keeps the two estate owner names so an estate whose tax mail still goes to the house is not dropped. `own_addr` is space padded, so a plain `<>` does not work. `+` concatenation and `RTRIM()` both return errors; `CONCAT()` works.
 - Fields used: `prop_location` (situs, no city or zip), `own_name`, `own_addr`, `own_citystate`, `own_zip`, `property_type`, `num_housing_units`, `year_built`, `total_sq_ft`, `total_full_mkt` (market value).
 - Median market value of the absentee pull: $525,300. `min_value` is 80000.
-- Derived signals from `own_name`: `ESTATE OF` (3 hot) and `ESTATE NOT IDENTIFIED` (5 hot). A bare `ESTATE` match is wrong: it hits "REAL ESTATE" company names.
+- Derived signals from `own_name`: `ESTATE OF` (3 hot) and `ESTATE NOT IDENTIFIED` (6 hot). A bare `ESTATE` match is wrong: it hits "REAL ESTATE" company names.
 - Lookup page: `https://apps.saltlakecounty.gov/assessor/new/valuationInfoExpanded.cfm?parcel_id={tag}` (returns 200).
 
 ### Boarded and vacant buildings: Salt Lake City Civil Enforcement
