@@ -1,0 +1,32 @@
+# Cincinnati (Hamilton County, OH) sources
+
+All on the CAGIS ArcGIS server, `https://cagisonline.hamilton-co.org/arcgis/rest/services` (free, no login, no CAPTCHA).
+
+Working, free, unattended:
+- Hamilton County Auditor table `COUNTYWIDE/HCE_Parcels_With_Auditor_Data/MapServer/3` ("Auditor Attributes", 239k rows with `CLASS = 510` single family). Owner, owner address split into street, city, state, zip (`OWNAD1`, `OWNADCITY`, `OWNADSTATE`, `OWNADZIP`), situs as `ADDRNO` + `ADDRST` + `ADDRSF`, `MKT_TOTAL_VAL`, last sale (`SALDAT` epoch ms, `SALAMT`, deed type `INSTTY`), taxes (`ANNUAL_TAXES`, `TAXES_PAID`, `DELQ_TAXES`, `DELQ_TAXES_PD`).
+  - It is a table with no object id, so paging needs `"order": "PARCELID"` and `"page": 1000` (maxRecordCount 1000).
+  - Absentee filter: `RED_25_FLAG = 'N'` (no owner occupancy tax credit, 44.7k) and the owner address not starting with the house number. Pull is about 29k rows, the whole run takes about 1 minute.
+  - `MLADR*` is the tax bill mailing address and is often the mortgage company, so the owner address fields are used instead.
+  - 24k rows have every value field null (secondary parcels of a group); the filter drops them.
+  - No year built, living area, situs zip or city on this table, so the "real house" test is the street number only.
+- Behind on taxes: same table, `CLASS = 510 AND DELQ_TAXES - DELQ_TAXES_PD >= 500` (2,038). `DELQ_TAXES` alone is not the balance: 9.3k of the 11.6k rows with `DELQ_TAXES >= 500` have paid it in full (`DELQ_TAXES_PD`).
+- City of Cincinnati `Cincinnati/CodeEnforcement/MapServer/0` vacant building cases (1,047; `PARCEL` is space padded, 12 characters, matches `PARCELID`). `NOTATION = 'CONDEMNATION'` is the condemned signal (387 after dropping `DUPLICAT`), the rest are orders to keep or make the building vacant (527).
+- `Cincinnati/CodeEnforcement/MapServer/1` hazardous buildings (620, most already razed). Only the three live statuses are used (207). No parcel id, so it matches by address and only reaches parcels already pulled (152 matched).
+- `Cincinnati/VacantBuildingLicenses/MapServer/1` vacant foreclosed property registry (744, `PARCEL_NO`): 554 "foreclosure filed, still occupied", 190 vacant. `MapServer/0` vacant building maintenance licenses (66, 44 residential).
+- Deed type rules on the parcel record: executor, administrator, fiduciary, probate and certificate of transfer deeds (estate), sheriff and private selling officer deeds, quit claims, all within 2 years.
+
+Gotchas:
+- The four city layers fail with "Failed to execute query" for any `outFields` list that leaves out `ESRI_OID`, so every signal map carries `"oid": "ESRI_OID"` and `"order": "ESRI_OID"`.
+- `COUNTYWIDE/AuditorParcelInformation/MapServer/15` has the same fields with geometry, but most counts and queries on it fail and `SALDAT` is an Excel day number. Not used.
+- The auditor record page is `https://wedge.hcauditor.org/view/re/<PARCELID without its first 0, plus 00>`, which a `{tag}` link cannot build, so the card links to the auditor search and shows the parcel number.
+- Known gap: about 160 of the 3,766 hot leads are owner occupied but labeled absentee, because the owner address is a spelling or suffix variant of the house address (`CR` vs `CIR`, `SEVENTY-SECOND` vs `72ND`, missing suffix). They are all on the list for a real signal. Fixing it needs fuzzy matching in the scorer.
+- City signal layers cover every building type, so about 6% of the hot list is two and three family or small apartment buildings.
+- Bulk portfolio sales put the whole portfolio price on each parcel (the top cash buyer shows a typical price of 10.5M).
+
+Dead ends:
+- `EACTIVITIES/eActCincOpenPMCE/MapServer/0-7` (40.9k open building code cases, 61k property cases, 1.3k demolition program) and `EACTIVITIES/eActHamOpenHCBI` (county cases): no parcel id and the address is split into number, direction and padded street name, which `signals.py` cannot join.
+- `FORECL_FLAG` on the auditor table is 'N' for every row, `DLNQDT` is always null.
+- `Cincinnati/PLAP_Law_Referrals` has 1 row.
+- Hamilton County Clerk of Courts foreclosure dockets and the sheriff sale list: not on ArcGIS, not searched further.
+
+Next: the eActivities code cases once the engine can join address parts, Hamilton County sheriff sale list and treasurer tax lien sale list, then Butler County (auditor ArcGIS) as the second county, and Kenton and Boone PVA data for the Kentucky side.
