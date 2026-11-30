@@ -1,0 +1,135 @@
+{
+ "name": "Milwaukee, WI",
+ "short": "Milwaukee",
+ "state": "WI",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Milwaukee County",
+   "parcels": {
+    "url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
+    "page": 2000,
+    "where": "LAND_USE_GP IN (1,2) AND OWN_OCPD IS NULL",
+    "map": {
+     "tag": "TAXKEY",
+     "addr": [
+      "HOUSE_NR_LO",
+      "SDIR",
+      "STREET",
+      "STTYPE"
+     ],
+     "zip": "GEO_ZIP_CODE",
+     "owner": "OWNER_NAME_1",
+     "mail": "OWNER_MAIL_ADDR",
+     "mail_city": "OWNER_CITY_STATE",
+     "mail_zip": "OWNER_ZIP",
+     "landuse": "LAND_USE",
+     "units": "NR_UNITS",
+     "year": "YR_BUILT",
+     "res_sqft": "BLDG_AREA",
+     "value": "C_A_TOTAL",
+     "sale_date": "CONVEY_DATE"
+    },
+    "extra": [
+     "CONVEY_TYPE",
+     "CONVEY_DATE",
+     "OWN_OCPD",
+     "OWNER_NAME_2"
+    ]
+   },
+   "signals": [
+    {
+     "name": "sheriff_sale",
+     "weight": 45,
+     "label": "sheriff foreclosure sale scheduled (county)",
+     "url": "https://services2.arcgis.com/s1wgJQKbKJihhhaT/arcgis/rest/services/Foreclosed_Parcels/FeatureServer/25",
+     "where": "Purchaser = 'NULL'",
+     "map": {
+      "tag": "MCLIO_TAXKEY",
+      "addr": "ADDRESS_MCLIO",
+      "case": "Case_No",
+      "sale_date": "Sale_Date",
+      "plaintiff": "Plaintiff",
+      "defendant": "Defendant",
+      "status": "Comment"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "registered vacant building (city)",
+     "url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/StrongNeighborhood/StrongNeighborhood/MapServer/0",
+     "where": "LANDUSE IN (8810,8811,8820)",
+     "map": {
+      "tag": "PARCELNBR",
+      "addr": "ADDRFULLLINE",
+      "opened": "DATEOPENED",
+      "status": "RECSTATUS"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "estate deed in the last 2 years",
+     "field": "CONVEY_TYPE",
+     "in": [
+      "PR"
+     ],
+     "since_field": "CONVEY_DATE",
+     "since_days": 730
+    }
+   ],
+   "lookup": "https://assessments.milwaukee.gov/SearchResults.asp?SearchParcel={tag}"
+  },
+  {
+   "name": "Milwaukee County suburbs",
+   "parcels": {
+    "url": "https://lio.milwaukeecountywi.gov/arcgis/rest/services/PropertyInfo/Parcels_EagleView/MapServer/0",
+    "page": 2000,
+    "where": "DESCRIPTION = 'RESIDENTIAL' AND MUNINAME <> 'Milwaukee' AND OwnerZip <> PAR_ZIP",
+    "map": {
+     "tag": "TAXKEY",
+     "addr": "ADDRESS",
+     "zip": "PAR_ZIP",
+     "muni": "MUNINAME",
+     "owner": "OWNERNAME1",
+     "mail": "OWNERADDR",
+     "mail_city": "OwnerCtySt",
+     "mail_zip": "OwnerZip",
+     "landuse": "DESCRIPTION",
+     "units": "DWELLING_CNT",
+     "value": "ASSESSEDVALUE"
+    }
+   },
+   "signals": [],
+   "lookup": "https://pp-milwaukee-co-wi-fb.app.landnav.com/login/index/?ReturnUrl=/Search/RealEstate/Search/ParcelRedirect?ParcelNumber={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Milwaukee",
+  "st": "WI",
+  "q": " Milwaukee WI",
+  "sigs": [
+   "all",
+   "sheriff",
+   "vacant",
+   "estate",
+   "absentee"
+  ],
+  "lookup": "<a href=\"https://assessments.milwaukee.gov/SearchResults.asp?SearchParcel={tag}\" target=\"_blank\">City assessor record</a>",
+  "title_cos": "Knight Barry Title, Merit Title, Prism Title, all in the Milwaukee area",
+  "title_call": "Knight Barry Title or Merit Title",
+  "law": "Wisconsin forecloses in court: after the judgment the owner gets a redemption period (usually 3 to 6 months), then the sheriff sells the house and a judge confirms the sale. Wisconsin law (Act 208, 2024) makes a wholesaler tell the seller in writing, before the contract is signed, that you are a wholesaler; if you skip it the seller can cancel. You can assign the contract; give your buyer the same written notice.",
+  "groups": "\"Milwaukee REIA\", \"Milwaukee Real Estate Investors\", \"Wisconsin Wholesale Deals\"",
+  "prefc": "<b>Sheriff sale</b>: the county sheriff lists every foreclosure sale on the calendar. The owner can still sell until the sale is held, so the sale date is your deadline. <b>Vacant</b>: the city makes owners register a building that sits empty for 30 days and charges a fee that goes up each time it is renewed.",
+  "sos": "<a href=\"https://apps.dfi.wi.gov/apps/corpSearch/search.aspx\" target=\"_blank\">WI DFI business search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the city sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the WI DFI business search and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Milwaukee rough numbers per house: cosmetic 12-20k, kitchen+baths 25-45k, roof 10-18k, furnace or boiler 6-12k, wet basement or foundation 8-25k, lead paint and old wiring 5-15k, full gut 60-100k.",
+  "sources": "City of Milwaukee master property file (owner, mailing address, owner occupied flag, value, build year, last deed), Milwaukee County parcels for the suburbs, Milwaukee County Sheriff foreclosure sales, City of Milwaukee vacant building registry",
+  "contracts": "mo"
+ }
+}
