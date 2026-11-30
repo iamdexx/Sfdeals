@@ -7,7 +7,7 @@
   {
    "name": "Multnomah County",
    "parcels": {
-    "url": "https://services5.arcgis.com/x7DNZL1YqNQVNykA/arcgis/rest/services/Multnomah_County_Taxlot_Parcels_DEV/FeatureServer/0",
+    "url": "https://services5.arcgis.com/x7DNZL1YqNQVNykA/arcgis/rest/services/Multnomah_County_Taxlot_Parcels/FeatureServer/0",
     "page": 2000,
     "where": "IMPTYPE IN ('SFR','DPX','TPX','FPX','ROW','MFG') AND (STATE <> 'OR' OR SUBSTRING(ZIP,1,5) <> SITUSZIP OR ZIP IS NULL OR ZIP = '')",
     "map": {
@@ -33,7 +33,8 @@
      "DEED_DATE",
      "PROPCLASS",
      "ALTACCTNUM"
-    ]
+    ],
+    "order": "OBJECTID_1"
    },
    "signals": [
     {

@@ -84,19 +84,27 @@ def run(key):
     cfg = metros.METROS[key]
     want = {s["tag"] for s in load("signals.json.gz", []) or []}
     out, seen = [], set()
+    failed = []
     for c in cfg["counties"]:
         spec = c["parcels"]
-        for a in arcgis(spec["url"], spec["where"], fields(spec), page=spec.get("page", 2000)):
-            r = row(a, spec, c["name"], cfg["state"])
-            if r["tag"] not in seen:
-                seen.add(r["tag"]); out.append(r)
-        missing = sorted(t for t in want if t not in seen)
-        idf = spec["map"]["tag"]
-        for i in range(0, len(missing), 200):
-            ids = ",".join("'%s'" % t.replace("'", "") for t in missing[i:i + 200])
-            for a in arcgis(spec["url"], "%s IN (%s)" % (idf, ids), fields(spec), page=spec.get("page", 2000)):
+        kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID")}
+        try:
+            for a in arcgis(spec["url"], spec["where"], fields(spec), **kw):
                 r = row(a, spec, c["name"], cfg["state"])
                 if r["tag"] not in seen:
                     seen.add(r["tag"]); out.append(r)
+            missing = sorted(t for t in want if t not in seen)
+            idf = spec["map"]["tag"]
+            for i in range(0, len(missing), 200):
+                ids = ",".join("'%s'" % t.replace("'", "") for t in missing[i:i + 200])
+                for a in arcgis(spec["url"], "%s IN (%s)" % (idf, ids), fields(spec), **kw):
+                    r = row(a, spec, c["name"], cfg["state"])
+                    if r["tag"] not in seen:
+                        seen.add(r["tag"]); out.append(r)
+        except Exception as e:  # noqa: BLE001  one county's server being down must not blank the metro
+            print(f"{key} parcels: {c['name']} failed: {str(e)[:200]}")
+            failed.append(c["name"])
+    if failed and not out:
+        raise RuntimeError(f"{key}: every parcel source failed: {failed}")
     save("parcels.json.gz", out)
     return len(out)

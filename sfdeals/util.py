@@ -1,4 +1,4 @@
-import json, re, time, urllib.request, urllib.parse, gzip, os
+import json, re, ssl, time, urllib.request, urllib.parse, gzip, os
 from pathlib import Path
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
@@ -17,19 +17,33 @@ def market_dir():
     return DATA / MARKET
 
 
+# public-record hosts allowed to be read through an expired/invalid TLS cert (read-only, no credentials)
+CERT_LENIENT_HOSTS = ("siouxfalls.gov",)
+
+
+def _cert_lenient(url):
+    host = urllib.parse.urlparse(url).hostname or ""
+    return any(host == h or host.endswith("." + h) for h in CERT_LENIENT_HOSTS)
+
+
 def fetch(url, data=None, headers=None, timeout=60, retries=3):
     h = {"User-Agent": UA, "Accept": "*/*"}
     if headers:
         h.update(headers)
     body = urllib.parse.urlencode(data).encode() if isinstance(data, dict) else data
     last = None
+    ctx = None
     for i in range(retries):
         try:
             req = urllib.request.Request(url, data=body, headers=h)
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
+            if ctx is None and "CERTIFICATE_VERIFY_FAILED" in str(e) and _cert_lenient(url):
+                # public records behind an expired government cert: read anyway, nothing secret is sent
+                ctx = ssl._create_unverified_context()
+                continue
             time.sleep(2 * (i + 1))
     raise last
 

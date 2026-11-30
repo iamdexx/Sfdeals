@@ -20,10 +20,17 @@ def row(a, s):
 
 def run(key):
     cfg = metros.METROS[key]
-    out = []
+    out, failed = [], []
     for c in cfg["counties"]:
         for s in c.get("signals", []):
             flds = ",".join(dict.fromkeys(s["map"].values()))
-            out += [r for r in (row(a, s) for a in arcgis(s["url"], s.get("where", "1=1"), flds)) if r["tag"]]
+            try:
+                rows = arcgis(s["url"], s.get("where", "1=1"), flds, page=s.get("page", 2000), order=s.get("order", "OBJECTID"))
+                out += [r for r in (row(a, s) for a in rows) if r["tag"]]
+            except Exception as e:  # noqa: BLE001  a flaky city layer must not blank the metro's other signals
+                print(f"{key} signals: {c['name']} {s['name']} failed: {str(e)[:200]}")
+                failed.append(s["name"])
+    if failed and not out:
+        raise RuntimeError(f"{key}: every signal source failed: {failed}")  # keep last good file
     save("signals.json.gz", out)
     return len(out)
