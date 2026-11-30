@@ -8,15 +8,15 @@ Working, free, unattended:
 - Providence `.../Vacant_Properties_Layer/FeatureServer/0` (722 rows, 2023; 407 are use code 01 or 02). Has `PROPID`. `objectIdField` is `OID`.
 - City of Cranston `arcgisserver.cranstonri.org/arcgis/rest/services/Parcels/FeatureServer/54` (36,632 parcels, same RIGIS format with `CAMAExtract_` prefixes, 2026 tax roll, sales through October 2026). `CAMAExtract_StateUse` 01 and 02 are 1 to 4 family (23,766). Id is `CAMAExtract_PropID` (`15-1418-0`). No situs zip field. `NumUnits` is -99 when unknown, so it is not mapped.
 
-Test run (2026-11-29, 9 seconds): 9,869 parcels, 1,096 signal rows, 9,561 leads, 1,149 hot (905 Providence, 244 Cranston), median assessed value $328,600. Hot by signal: open code violation 533, vacant list 394, estate 244, abandoned 15, condemned 11.
+Test run (2026-11-29, 9 seconds): 10,690 parcels, 1,096 signal rows, 9,582 leads, 1,151 hot (905 Providence, 246 Cranston), median assessed value $328,600. Hot by signal: open code violation 533, vacant list 394, estate 246, abandoned 15, condemned 11.
 
 Gotchas:
 - The Providence signal lists are old (2023 and early 2024) and the city has not refreshed them. The labels carry the year. A case that was open then may be closed now.
 - The violation layer has no land use field, and parcels with a signal are fetched by id whatever their use. About 100 of the 905 Providence hot leads are apartments, mixed use, commercial or industrial (`landuse` on the card says so). One of the top 10 on the test run was a $5.5M commercial building owned by the Providence Redevelopment Agency. A land use filter on signal fetched parcels needs an engine change.
 - No homestead or owner occupied flag on either layer. Absentee is mailing street vs situs street. The `where` drops rows where the first two characters match and the mailing address contains characters 5 to 7 of the situs, which catches `36 Gallatin St` vs `36-38 Gallatin St`, `466 Broadway St` vs `466 BROADWAY` and doubled spaces. A house fetched because it has a signal skips that filter, so an owner occupied two family with a range mailing address can still show as absentee (22 of 536 absentee hot leads on the test run).
 - Providence owner names are mixed case and often "Last First". Mailing fields mix upper and title case; compare with `UPPER()`.
-- Cranston estate rule is `contains " ESTATE"` on owner 1. It also hits life estates (24 of 244) and companies with REAL ESTATE in the name (23, they also get the investor owned tag). The `where` keeps owner occupied true estates only (not life estates or real estate companies).
-- Cash buyers come from Cranston only. Providence sale dates stop in May 2025, outside the 18 month window. One buyer on the test run.
+- Cranston estate rule is `contains " ESTATE"` on owner 1. It also hits life estates (24 of 246) and companies with REAL ESTATE in the name (23, they also get the investor owned tag). The `where` keeps owner occupied true estates only (not life estates or real estate companies).
+- Cash buyers come from Cranston only. Providence sale dates stop in May 2025, outside the 18 month window. The Cranston `where` also pulls every house sold in the last 550 days for $10,000 or more (977 rows), so a buyer whose mailing address is the house itself still counts. Two buyers on the test run.
 - `webgis.providenceri.gov/server/rest/services` (the city's own ArcGIS Server, holds `Tax/Parcels/MapServer/10`) times out from cloud addresses. The ArcGIS Online copies above are used instead.
 
 Dead ends:

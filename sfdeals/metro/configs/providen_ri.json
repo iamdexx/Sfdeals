@@ -103,7 +103,7 @@
    "parcels": {
     "url": "https://arcgisserver.cranstonri.org/arcgis/rest/services/Parcels/FeatureServer/54",
     "page": 2000,
-    "where": "CAMAExtract_StateUse IN ('01','02') AND (NOT (SUBSTRING(CAMAExtract_OwnerAddress,1,2) = SUBSTRING(CAMAExtract_ParcAddress,1,2) AND UPPER(CAMAExtract_OwnerAddress) LIKE '%' || UPPER(SUBSTRING(CAMAExtract_ParcAddress,5,3)) || '%') OR (CAMAExtract_Owner1 LIKE '% ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%LIFE ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%REAL ESTATE%'))",
+    "where": "CAMAExtract_StateUse IN ('01','02') AND (NOT (SUBSTRING(CAMAExtract_OwnerAddress,1,2) = SUBSTRING(CAMAExtract_ParcAddress,1,2) AND UPPER(CAMAExtract_OwnerAddress) LIKE '%' || UPPER(SUBSTRING(CAMAExtract_ParcAddress,5,3)) || '%') OR (CAMAExtract_Owner1 LIKE '% ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%LIFE ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%REAL ESTATE%') OR (CAMAExtract_LastSaleDate > CURRENT_TIMESTAMP - INTERVAL '550' DAY AND CAMAExtract_LastSalePrice >= 10000))",
     "map": {
      "tag": "CAMAExtract_PropID",
      "addr": "CAMAExtract_ParcAddress",
