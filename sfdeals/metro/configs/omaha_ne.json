@@ -9,7 +9,7 @@
    "parcels": {
     "url": "https://gis.dogis.org/arcgis/rest/services/Accela_Dynamic/MapServer/1",
     "page": 2000,
-    "where": "CLASS = 'R' AND (ADDRESS2 NOT LIKE CONCAT(HOUSE,' %') OR PIN LIKE '0%')",
+    "where": "CLASS = 'R' AND (ADDRESS2 NOT LIKE CONCAT(HOUSE,' %') OR PIN LIKE '0%' OR CONDITION IN ('Poor','Worn Out'))",
     "map": {
      "tag": "PIN",
      "addr": "PROPERTY_A",
