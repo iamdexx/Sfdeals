@@ -1,0 +1,133 @@
+{
+ "name": "Kansas City, MO",
+ "short": "Kansas City",
+ "state": "MO",
+ "min_value": 8000,
+ "counties": [
+  {
+   "name": "Kansas City, MO",
+   "parcels": {
+    "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/PV_Parcels/MapServer/0",
+    "page": 2000,
+    "where": "LANDUSECODE = 1111 AND OWN_ADDR <> ADDRESS AND (OWN_STATE <> 'MO' OR OWN_ADDR NOT LIKE CAST(ADDR AS VARCHAR(10)) || ' %')",
+    "map": {
+     "tag": "KIVAPIN",
+     "addr": "ADDRESS",
+     "owner": "OWN_NAME",
+     "mail": "OWN_ADDR",
+     "mail_city": "OWN_CITY",
+     "mail_state": "OWN_STATE",
+     "mail_zip": "OWN_ZIP",
+     "landuse": "LANDUSECODE",
+     "value": "ASSESSED_IMPROVE_VALUE"
+    }
+   },
+   "signals": [
+    {
+     "name": "dangerous",
+     "weight": 45,
+     "label": "dangerous building case (city)",
+     "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
+     "where": "CASETYPE = 'NPD - Dangerous Buildings'",
+     "map": {
+      "tag": "PARCELNUMBER",
+      "addr": "ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "CASETYPE",
+      "status": "CASESTATUS",
+      "opened": "OPENEDDATE"
+     }
+    },
+    {
+     "name": "fire",
+     "weight": 35,
+     "label": "fire damage case (city)",
+     "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
+     "where": "CASETYPE = 'CPIN - Fire Damage'",
+     "map": {
+      "tag": "PARCELNUMBER",
+      "addr": "ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "CASETYPE",
+      "status": "CASESTATUS",
+      "opened": "OPENEDDATE"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "vacant: board up, open to entry or unregistered vacant (city)",
+     "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
+     "where": "CASETYPE = 'NPD - Board Up' OR DESCRIPTION LIKE '%Failure to Register Vacant%' OR DESCRIPTION LIKE '%Open to Entry%'",
+     "map": {
+      "tag": "PARCELNUMBER",
+      "addr": "ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "CASETYPE",
+      "status": "CASESTATUS",
+      "opened": "OPENEDDATE"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open property maintenance case (city)",
+     "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
+     "where": "CASETYPE = 'NPD - Property Violations' AND DESCRIPTION LIKE '%Other Property Maintenance%'",
+     "map": {
+      "tag": "PARCELNUMBER",
+      "addr": "ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "CASETYPE",
+      "status": "CASESTATUS",
+      "opened": "OPENEDDATE"
+     }
+    },
+    {
+     "name": "nuisance_case",
+     "weight": 15,
+     "label": "open nuisance case: weeds, trash or junk (city)",
+     "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
+     "where": "CASETYPE = 'NPD - Property Violations' AND DESCRIPTION NOT LIKE '%Other Property Maintenance%' AND DESCRIPTION NOT LIKE '%Failure to Register Vacant%' AND DESCRIPTION NOT LIKE '%Open to Entry%'",
+     "map": {
+      "tag": "PARCELNUMBER",
+      "addr": "ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "CASETYPE",
+      "status": "CASESTATUS",
+      "opened": "OPENEDDATE"
+     }
+    }
+   ],
+   "lookup": "https://maps.kcmo.org/apps/parcelviewer/"
+  }
+ ],
+ "ui": {
+  "name": "Kansas City",
+  "st": "MO",
+  "q": " Kansas City MO",
+  "sigs": [
+   "all",
+   "dangerous building",
+   "fire damage",
+   "vacant",
+   "property maintenance",
+   "nuisance",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://maps.kcmo.org/apps/parcelviewer/\" target=\"_blank\">City parcel viewer</a> (search {addr}) \u00b7 <a href=\"https://jcgis.jacksongov.org/parcelviewer/\" target=\"_blank\">Jackson County parcel viewer</a> \u00b7 <a href=\"https://compasskc.kcmo.org/EnerGov_Prod/SelfService\" target=\"_blank\">City code cases</a>",
+  "title_cos": "Coffelt Land Title, McCaffree-Short Title, Security 1st Title, all in the Kansas City area",
+  "title_call": "Coffelt Land Title or McCaffree-Short Title",
+  "law": "Missouri lets you assign your own purchase contract. Never advertise the house itself, only your contract, and tell the seller in writing that you may assign it. Missouri foreclosures are mostly non-judicial trustee sales, with about 20 days of newspaper notice and no court.",
+  "groups": "\"MAREI Mid-America Association of Real Estate Investors\", \"KCREI\", \"Kansas City Wholesale Deals\"",
+  "prefc": "<b>Code cases</b>: Kansas City posts every open code case. A dangerous building case means an inspector found the house unsafe and it can end in a demolition order. Fire damage, board up and unregistered vacant cases point to empty houses. The value on each card is the assessed value of the building only, about 19 percent of market value in Missouri, so multiply by 5 for a rough market value.",
+  "sos": "<a href=\"https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx\" target=\"_blank\">MO SOS search</a>",
+  "buyers_h": "Cash buyers",
+  "buyers_note": "Missouri does not publish sale prices, so there is no buyer list from public records here. Build your own: every \"We Buy Houses\" sign is a buyer, and so is every LLC on recent sold listings. Look up LLC owners on the Missouri Secretary of State site.",
+  "buyers_empty": "No buyer list here. Missouri does not publish sale prices.",
+  "repairs": "Repairs, Kansas City rough numbers per house: cosmetic 15-25k, kitchen+baths 30-50k, roof 10-18k, furnace+AC 8-12k, foundation and basement water 5-20k, full gut 60-100k.",
+  "sources": "City of Kansas City parcel layer (owner, mailing address, land use, assessed value) and open code cases (dangerous buildings, fire damage, board up, property violations)",
+  "contracts": "mo"
+ }
+}
