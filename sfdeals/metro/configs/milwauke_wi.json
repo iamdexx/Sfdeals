@@ -9,7 +9,7 @@
    "parcels": {
     "url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
     "page": 2000,
-    "where": "LAND_USE_GP IN (1,2) AND (OWN_OCPD IS NULL OR CONVEY_TYPE = 'PR')",
+    "where": "LAND_USE_GP IN (1,2) AND (OWN_OCPD IS NULL OR (CONVEY_TYPE = 'PR' AND CONVEY_DATE >= CURRENT_TIMESTAMP - 730))",
     "map": {
      "tag": "TAXKEY",
      "addr": [
