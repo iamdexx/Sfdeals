@@ -9,7 +9,7 @@
    "parcels": {
     "url": "https://milwaukeemaps.milwaukee.gov/arcgis/rest/services/property/parcels_mprop/MapServer/2",
     "page": 2000,
-    "where": "LAND_USE_GP IN (1,2) AND OWN_OCPD IS NULL",
+    "where": "LAND_USE_GP IN (1,2) AND (OWN_OCPD IS NULL OR CONVEY_TYPE = 'PR')",
     "map": {
      "tag": "TAXKEY",
      "addr": [
@@ -43,7 +43,7 @@
      "weight": 45,
      "label": "sheriff foreclosure sale scheduled (county)",
      "url": "https://services2.arcgis.com/s1wgJQKbKJihhhaT/arcgis/rest/services/Foreclosed_Parcels/FeatureServer/25",
-     "where": "Purchaser = 'NULL'",
+     "where": "Purchaser = 'NULL' AND Sale_Date >= CURRENT_TIMESTAMP - 1 AND (Comment IS NULL OR UPPER(Comment) NOT LIKE '%CANCEL%')",
      "map": {
       "tag": "MCLIO_TAXKEY",
       "addr": "ADDRESS_MCLIO",
