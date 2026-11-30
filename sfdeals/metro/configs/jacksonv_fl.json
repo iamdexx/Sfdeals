@@ -1,0 +1,77 @@
+{
+ "name": "Jacksonville, FL",
+ "short": "Jacksonville",
+ "state": "FL",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Duval County",
+   "parcels": {
+    "url": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0",
+    "page": 2000,
+    "where": "PUSE = '0100' AND CURREXEMPT = 0 AND MAILADDR1 <> LONGNAME AND LNAMEOWNER NOT LIKE '%CONFIDENTIAL%'",
+    "map": {
+     "tag": "RE_NOSPACE",
+     "addr": "LONGNAME",
+     "zip": "ZIPCODE",
+     "muni": "ADDRCITY",
+     "owner": "LNAMEOWNER",
+     "mail": "MAILADDR1",
+     "mail_city": "MAILCITY",
+     "mail_state": "MAILSTATE",
+     "mail_zip": "MAILZIP",
+     "landuse": "PUSE",
+     "value": "TOT_BLD_VA",
+     "sale_price": "CAMA_VAL"
+    },
+    "extra": [
+     "MAILADDR2",
+     "CURREXEMPT",
+     "SALESLYY",
+     "SALESLMM",
+     "TOT_LND_VA"
+    ]
+   },
+   "signals": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate (owner has died)",
+     "url": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0",
+     "where": "PUSE = '0100' AND (LNAMEOWNER LIKE '% ESTATE' OR LNAMEOWNER LIKE '% ESTATE ET AL' OR LNAMEOWNER LIKE '% ESTATE OF%') AND LNAMEOWNER NOT LIKE '%LIFE%' AND LNAMEOWNER NOT LIKE '%REAL ESTATE%'",
+     "map": {
+      "tag": "RE_NOSPACE",
+      "addr": "LONGNAME",
+      "kind": "LNAMEOWNER"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Jacksonville",
+  "st": "FL",
+  "q": " Jacksonville FL",
+  "sigs": [
+   "all",
+   "estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://paopropertysearch.coj.net/Basic/Detail.aspx?RE={tag}\" target=\"_blank\">Property Appraiser</a> \u00b7 <a href=\"https://taxcollector.jacksonville.gov/taxes/property-taxes\" target=\"_blank\">Tax Collector (search the RE number)</a>",
+  "title_cos": "Watson Title Services, Landmark Title, Gibraltar Title Services, all in Jacksonville",
+  "title_call": "Watson Title Services or Landmark Title",
+  "law": "Florida lets you assign a purchase contract. Never market the house itself, only your contract, and put the assignment right in the contract. Florida is a judicial foreclosure state, so lis pendens filings are public at the Duval Clerk of Courts.",
+  "groups": "\"Jacksonville Real Estate Investors Association (JaxREIA)\", \"Jacksonville Real Estate Investors\", \"Florida Wholesale Deals\"",
+  "prefc": "<b>No homestead</b>: Florida owners file a homestead exemption on the house they live in. Every lead here has no exemption and a mailing address somewhere else, so it is a rental, a second home or an inherited house. <b>Estate</b>: the appraiser lists the owner as an estate, so the owner has died and the heirs or a personal representative decide what happens to the house.",
+  "sos": "<a href=\"https://search.sunbiz.org/Inquiry/CorporationSearch/ByName\" target=\"_blank\">Sunbiz search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on Sunbiz and call.",
+  "buyers_empty": "No buyer list for Jacksonville yet. The city parcel layer has no usable sale date.",
+  "repairs": "Repairs, Jacksonville rough numbers per house: cosmetic 12-22k, kitchen+baths 25-45k, roof 12-22k (insurance needs it), AC 7-12k, full gut 55-90k.",
+  "sources": "City of Jacksonville parcel layer with Duval County Property Appraiser data (owner, mailing address, exemption amount, building value, last sale price)",
+  "contracts": "mo"
+ }
+}
