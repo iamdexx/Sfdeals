@@ -12,7 +12,7 @@ Test run: 80,106 parcels pulled in about 1 minute, 78,223 scored, 437 hot (226 e
 - Fields used: `PARID` (text, e.g. `068071 D00046`, same as `PARCELID`), `PAR_ADDR1` (full situs, trailing space), `PAR_ZIP`, `MUNI`, `OWNER`, `OWNER_EXT`, `OWN_ADRSTR`/`OWN_ADRSUF`/`OWN_ADRPREDIR`/`OWN_ADRPOSTDIR`, `OWN_CITY`, `OWN_STATE`, `OWN_ZIP`, `LANDUSE`, `LUC`, `LIVUNIT`.
 - Single family is `LUC = '062'` (243,885). `LANDUSE = 'SINGLE-FAMILY'` is wider (276,843, includes other LUC codes). `CLASS = 'R'` is 308,217.
 - Absentee filter: `OWN_STATE <> 'TN' OR OWN_ZIP <> PAR_ZIP OR OWN_ADRNO <> PAR_ADRNO OR OWN_ADRNO IS NULL` gives about 80k of the 243,885 houses. `OWN_ADRNO IS NULL` (9,557) is PO boxes and rural routes. Out of state alone is 32,158.
-- No value, year built, living area, sale date, sale price or homestead field. Tennessee has no homestead flag on the roll. So `min_value` is 0 (a floor would drop everything) and the "real house" test relies on the land use code and a non-zero house number.
+- No value, year built, living area, sale date, sale price or homestead field. So `min_value` is 0 (a floor would drop everything) and the "real house" test relies on the land use code and a non-zero house number.
 
 Gotchas
 - `OWN_ADRNO` and `PAR_ADRNO` are Double and come back as `10143.0`. `norm_addr` drops the dot and turns that into `101430`, so the mailing house number cannot go in `mail` without showing a wrong number. `mail` is the street only (`ARCTIC BLVD`); the raw number is kept in `x.OWN_ADRNO`. A one-line fix in `parcels.pick()` (print whole floats as ints) would let the number back in. Absentee is still right because the server filter already compares the numbers.
@@ -38,5 +38,5 @@ Gotchas
 ## Next
 - Allow legacy TLS for `scgis.shelbycountytn.gov` in `util.fetch` (or find the same layers on another host), then add Foreclosures (weight 30-35, tag `PARID`) and the Environmental Court housing and NPA cases (25 and 40).
 - Fix the float house number so `mail` is complete.
-- Find value, year built and sale data: the Assessor sells a CAMA export; check for a public `CERT` table with `RTOTAPR` or similar.
+- Find value, year built and sale data: none of it is in this layer; look for a public assessor table keyed by `PARID`.
 - DeSoto County, MS and Crittenden County, AR not started.
