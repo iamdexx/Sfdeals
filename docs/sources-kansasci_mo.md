@@ -23,8 +23,8 @@ Scope: the City of Kansas City, MO (mostly Jackson County, with parts of Clay, P
 - Signals used (rows at the time of the run):
   - `dangerous` (45): `CASETYPE = 'NPD - Dangerous Buildings'`, 356
   - `fire` (35): `CASETYPE = 'CPIN - Fire Damage'`, 93
-  - `vacant` (30): `NPD - Board Up`, or a description with "Failure to Register Vacant" or "Open to Entry", 70
-  - `housing_case` (25): `NPD - Property Violations` with "Other Property Maintenance" in the description, 2,169
+  - `vacant_case` (30): `NPD - Board Up`, or a description with "Failure to Register Vacant" or "Open to Entry", 70
+  - `housing_case` (25): `NPD - Property Violations` with "Other Property Maintenance" in the description and no vacancy wording, 2,162
   - `nuisance_case` (15): the remaining `NPD - Property Violations` (weeds, litter, outside storage, junk vehicles, graffiti), 5,316
 - Permit and development compliance case types are left out.
 

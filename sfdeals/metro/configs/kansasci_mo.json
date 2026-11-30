@@ -54,7 +54,7 @@
      }
     },
     {
-     "name": "vacant",
+     "name": "vacant_case",
      "weight": 30,
      "label": "vacant: board up, open to entry or unregistered vacant (city)",
      "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
@@ -73,7 +73,7 @@
      "weight": 25,
      "label": "open property maintenance case (city)",
      "url": "https://maps2.kcmo.org/kcgis/rest/services/ParcelViewer/CodeCases/MapServer/0",
-     "where": "CASETYPE = 'NPD - Property Violations' AND DESCRIPTION LIKE '%Other Property Maintenance%'",
+     "where": "CASETYPE = 'NPD - Property Violations' AND DESCRIPTION LIKE '%Other Property Maintenance%' AND DESCRIPTION NOT LIKE '%Failure to Register Vacant%' AND DESCRIPTION NOT LIKE '%Open to Entry%'",
      "map": {
       "tag": "PARCELNUMBER",
       "addr": "ADDRESS",
