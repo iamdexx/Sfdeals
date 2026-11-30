@@ -1,0 +1,103 @@
+{
+ "name": "Tucson, AZ",
+ "short": "Tucson",
+ "state": "AZ",
+ "min_value": 60000,
+ "counties": [
+  {
+   "name": "Pima County",
+   "parcels": {
+    "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/IT/Parcels/MapServer/0",
+    "page": 2000,
+    "where": "PARCEL_USE LIKE '01%' AND (JURIS_OL = 'TUCSON' OR ADDRESS NOT LIKE CONCAT(SUBSTRING(SITE_ADDRESS,1,8),'%') OR STATE_PROVINCE <> 'AZ')",
+    "map": {
+     "tag": "PARCEL",
+     "addr": "SITE_ADDRESS",
+     "zip": "SITE_ZIP",
+     "muni": "SITE_ZIPCITY",
+     "owner": "ADDRESSEE",
+     "mail": "ADDRESS",
+     "mail_city": "CITY",
+     "mail_state": "STATE_PROVINCE",
+     "mail_zip": "POSTAL_CODE",
+     "landuse": "PARCEL_USE",
+     "value": "FCV"
+    }
+   },
+   "signals": [
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "vacant or neglected building case (city)",
+     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Vacant/Nuisance Buildings','VANS Program','Lien Foreclosure Program')",
+     "map": {
+      "tag": "CASENUMBER",
+      "addr": "MainAddress",
+      "kind": "casetype",
+      "status": "status",
+      "note": "DESCRIPTION",
+      "parcel": "PARCEL"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "housing or building code case (city)",
+     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Minimum  Housing','Building')",
+     "map": {
+      "tag": "CASENUMBER",
+      "addr": "MainAddress",
+      "kind": "casetype",
+      "status": "status",
+      "note": "DESCRIPTION",
+      "parcel": "PARCEL"
+     }
+    },
+    {
+     "name": "nuisance_case",
+     "weight": 15,
+     "label": "property upkeep case (city)",
+     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype = 'Property Maintenance'",
+     "map": {
+      "tag": "CASENUMBER",
+      "addr": "MainAddress",
+      "kind": "casetype",
+      "status": "status",
+      "note": "DESCRIPTION",
+      "parcel": "PARCEL"
+     }
+    }
+   ],
+   "lookup": "https://gis.pima.gov/maps/detail.cfm?p={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Tucson",
+  "st": "AZ",
+  "q": " Tucson AZ",
+  "sigs": [
+   "all",
+   "vacant",
+   "housing or building",
+   "upkeep",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://gis.pima.gov/maps/detail.cfm?p={tag}\" target=\"_blank\">County parcel record</a> \u00b7 <a href=\"https://pro.tucsonaz.gov/parcel_search/{tag}\" target=\"_blank\">City permits and code cases</a>",
+  "title_cos": "Title Security Agency, Pioneer Title, Stewart Title, all in Tucson",
+  "title_call": "Title Security Agency or Pioneer Title",
+  "law": "Arizona lets you assign a purchase contract. Since 2022 you must tell the seller in writing, before signing, that you are a wholesaler. Never market the house itself. Foreclosures here are trustee sales, no court.",
+  "groups": "\"Tucson Real Estate Investors Association\", \"Tucson Real Estate Investors\", \"Arizona Wholesale Deals\"",
+  "prefc": "<b>Code cases</b>: the City of Tucson posts every code enforcement case. A vacant building case means an inspector found the house empty and neglected. A housing or building case means unsafe or unfit conditions. The owner is facing fines or repairs they often cannot afford. Cases outside the city limits are not listed.",
+  "sos": "<a href=\"https://ecorp.azcc.gov/EntitySearch/Index\" target=\"_blank\">AZ Corp Commission search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, most active first. Look up the owner on the Arizona Corporation Commission and call.",
+  "buyers_empty": "Pima County does not publish sale prices in its open parcel data, so there is no buyer list here yet. Ask at a Tucson investor meetup.",
+  "repairs": "Repairs, Tucson rough numbers per house: cosmetic 15-25k, kitchen+baths 30-45k, roof 10-18k, AC 8-14k, pool repair 5-15k, full gut 55-90k.",
+  "sources": "Pima County Assessor parcels as published by the City of Tucson (owner, mailing address, land use, full cash value), City of Tucson code enforcement cases",
+  "contracts": "mo"
+ }
+}
