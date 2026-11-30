@@ -53,7 +53,7 @@
      }
     },
     {
-     "name": "foreclosure",
+     "name": "foreclosure_filed",
      "weight": 40,
      "label": "foreclosure filed, still occupied (city registry)",
      "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/VacantBuildingLicenses/MapServer/1",
@@ -168,9 +168,9 @@
      "since_days": 730
     },
     {
-     "name": "sheriff",
+     "name": "foreclosure_deed",
      "weight": 20,
-     "label": "sold at sheriff sale in the last 2 years",
+     "label": "foreclosure sale deed in the last 2 years",
      "field": "INSTTY",
      "in": [
       "SD - Sheriff's Deed",
@@ -208,7 +208,6 @@
    "demolition",
    "vacant",
    "estate",
-   "sheriff sale",
    "quit claim",
    "absentee",
    "out of state"
