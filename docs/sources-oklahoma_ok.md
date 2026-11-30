@@ -11,7 +11,7 @@ Test run: 84,247 parcels pulled in about 1 minute, 83,897 leads, 10,088 hot, med
 
 - 338,938 parcels, 298,506 with `accttype='Residential'`. `objectIdField` is `OBJECTID`, `maxRecordCount` 2000.
 - Whole county, not just Oklahoma City: Oklahoma City 185,158, Edmond 37,927, Midwest City 21,913, Del City 8,345, Bethany 6,564 and smaller towns (`locationcity`).
-- Fields used: `accountno` (tag, text, like R142761345), `location` (situs with the city on the end, removed by `addr_strip`), `locationcity`, `name1` (owner), `mailingaddress1`, `city`, `state`, `zipcode` (mailing), `currentmarket`, `landvalue`, `currentaccountadjustments`, `saledate`, `SalesValidity`, `SalePrice`, `RecordedDate`.
+- Fields used: `accountno` (tag, text, like R142761345), `location` (situs with the city on the end), `locationcity`, `name1` (owner), `mailingaddress1`, `city`, `state`, `zipcode` (mailing), `currentmarket`, `landvalue`, `currentaccountadjustments`, `saledate`, `SalesValidity`, `SalePrice`, `RecordedDate`.
 - `currentaccountadjustments` is the exemption amount taken off the assessed value. Zero or null means no homestead exemption. It is the `occ_field`. 187,953 residential parcels have zero.
 - `saledate` is only the YEAR of the last sale (integer, like 1982). It cannot feed `sale_date`, so it is used in `derived` rules as a list of years.
 - `RecordedDate` (text, YYYY-MM-DD) and `SalePrice` are filled only for the last few weeks of deeds (837 and 471 rows on the test day). They are mapped to `sale_date` and `sale_price`, so buyers.json works but is short (5 buyers), and large prices are multi parcel package deals.
@@ -30,6 +30,7 @@ Derived signal counts in the pull:
 | owner is "LIFE ESTATE" | 7 |
 
 Gotchas:
+- The city is kept on the end of the address (`1001 LAPWING RD EDMOND`) and `ui.q` is just ` OK`, because the layer has no situs zip and 45% of the houses are outside Oklahoma City. Map and Zillow links then go to the right town, and unit numbers stay on the address. `addr_strip` only removes the non-town tails (UNINCORPORATED, OKLAHOMA COUNTY, UNKNOWN). Absentee comes from the exemption field, not from comparing addresses. A future signal layer matched by address would need the same city suffix.
 - The quit claim rule has no date limit, because the layer has no full deed date. Weight is kept at 15.
 - About 175 owners end in " EST" (estate), but a `contains` rule on that also matches "REAL ESTATE LLC" and "WEST", so it is not used.
 - A few parcels are repeated in the layer (same `accountno` twice).

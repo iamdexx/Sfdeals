@@ -24,7 +24,7 @@
      "sale_price": "SalePrice",
      "sale_date": "RecordedDate"
     },
-    "addr_strip": "\\s+(OKLAHOMA CITY|EDMOND|MIDWEST CITY|DEL CITY|BETHANY|CHOCTAW|VILLAGE|WARR ACRES|HARRAH|SPENCER|NICHOLS HILLS|JONES|NICOMA PARK|LUTHER|FOREST PARK|VALLEY BROOK|OKLAHOMA COUNTY|ARCADIA|LAKE ALUMA|NEWALLA|UNINCORPORATED|UNKNOWN)\\s*$",
+    "addr_strip": "\\s+(UNINCORPORATED|OKLAHOMA COUNTY|UNKNOWN)\\s*$",
     "occ_field": "currentaccountadjustments",
     "extra": [
      "saledate",
@@ -186,7 +186,7 @@
  "ui": {
   "name": "Oklahoma City",
   "st": "OK",
-  "q": " Oklahoma City OK",
+  "q": " OK",
   "sigs": [
    "all",
    "before 1996",
