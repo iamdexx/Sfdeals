@@ -1,7 +1,7 @@
 # Fresno, CA (fresno_ca) sources
 
 Principal county only: Fresno County (1,017,162 people). Status: live, 2 signal layers.
-Last run: 55,766 parcels pulled in about 30 seconds, 55,388 leads, 516 hot (295 city lien, 164 county code case, 58 life estate),
+Last run: 55,766 parcels pulled in about 30 seconds, 55,388 leads, 517 hot (295 city lien, 165 county code case, 58 life estate),
 median assessed value of hot leads $211,000.
 
 ## Working sources
@@ -26,9 +26,9 @@ Gotchas
 - Mailing city, state and zip are one string, so `mail_state` and `mail_zip` are not mapped and "out of state" never fires. The card shows the whole string as the city.
 - When `ADDRESS3` is filled (342 houses) `ADDRESS1` is a care-of line or a PO box and the city moves to `ADDRESS3`.
 - Parcels fetched by id because they carry a signal skip the absentee filter. If the mailing street is written differently from the situs
-  ("109 W BROWNING AVE" vs "109 W BROWNING", "SAMPSON" vs "SAMSON") the engine calls the owner absentee when they live there. 20 of the 516 hot leads.
+  ("109 W BROWNING AVE" vs "109 W BROWNING", "SAMPSON" vs "SAMSON") the engine calls the owner absentee when they live there. 20 of the 517 hot leads.
 - No year built, living area, unit count or sale price. Without a building field the engine cannot tell a house from a lot, so liened
-  non-residential parcels over the $40,000 floor show as hot: 105 of 516 (50 are use code 000).
+  non-residential parcels over the $40,000 floor show as hot: 105 of 517 (50 are use code 000).
 - Values are Prop 13 assessed values, far below market for long-held houses. `min_value` 40000.
 - No sale price, so the cash buyer list is empty.
 
@@ -46,7 +46,7 @@ https://gisprod10.co.fresno.ca.us/server/rest/services/Hosted/Public_Records_Vio
 - Fields: `folderrsn` (object id and case number), `indate`, `statuscode`, `propertylocation`, `violationdescription`.
 - `statuscode`: 5 = 9,346 rows, 13 = 1,716, 6 = 402, 22 = 132. No domain is published. 5 is treated as closed and everything else as open.
   This is a guess from the counts and worth confirming with the county.
-- Config filter: not status 5, opened since 2022-01-01: 1,230 cases, 164 matched a single family parcel.
+- Config filter: not status 5, opened since 2022-01-01: 1,230 cases, 165 matched a single family parcel.
 - No APN, so it joins on address. `addr_strip` removes a trailing street type and postal city ("3342 S GREENWOOD AVE SANGER") so it lines up with the assessor's situs.
   The county uses one address grid, but the same number and street name in two towns would cross match.
 - This hosted layer does not accept `LIKE '[1-9]%'`.
