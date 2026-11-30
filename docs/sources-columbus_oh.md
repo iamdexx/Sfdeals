@@ -14,6 +14,9 @@ Gotchas:
 - `RESFLRAREA` is empty on the parcel layer; living area is `RESFLRAREA_AG`. `COND` and `GRADE` are empty too.
 - `PSTLADDRES` is the tax bill address (mortgage servicers such as CoreLogic), not the owner. Do not use it.
 - `BuildingZoning/MapServer/23` and `24` also carry Delaware and Fairfield County parcels (14 digit ids) for the parts of Columbus outside Franklin.
+- The delinquent tax layer has no property class field. Of its 6,244 rows over $1,000, 1,948 are not class 510/511 (1,215 other residential such as two family, condo and vacant lots, 645 commercial). They are pulled by id like any signal parcel. They are not marked hot unless they have a year built, but about 120 with a recent company purchase are counted by `cash_buyers()`, which has no land use check.
+- Because city cases match by address only, a case whose address is typed differently from the auditor's is dropped, and a case can land on another parcel with the same street address in a different suburb. Fixing either needs dash-insensitive tag matching in the engine.
+- `ui.law` cites ORC 5301.95 (wholesaler disclosure, read on codes.ohio.gov, effective 2026-03-02).
 - Auditor record deep link: `https://audr-apps.franklincountyohio.gov/redir/Link/Parcel/{tag}`.
 
 Not used:
