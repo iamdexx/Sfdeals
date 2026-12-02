@@ -1,0 +1,101 @@
+{
+ "name": "Memphis, TN",
+ "short": "Memphis",
+ "state": "TN",
+ "min_value": 0,
+ "counties": [
+  {
+   "name": "Shelby County",
+   "parcels": {
+    "url": "https://gis.memphistn.gov/server/rest/services/Parcel/CERT_TAX_PARCELS/FeatureServer/0",
+    "page": 2000,
+    "where": "LUC = '062' AND PAR_ADRNO > 0 AND (OWN_STATE <> 'TN' OR OWN_ZIP <> PAR_ZIP OR OWN_ADRNO <> PAR_ADRNO OR OWN_ADRNO IS NULL)",
+    "map": {
+     "tag": "PARID",
+     "addr": "PAR_ADDR1",
+     "zip": "PAR_ZIP",
+     "muni": "MUNI",
+     "owner": "OWNER",
+     "mail": [
+      "OWN_ADRPREDIR",
+      "OWN_ADRSTR",
+      "OWN_ADRSUF",
+      "OWN_ADRPOSTDIR"
+     ],
+     "mail_city": "OWN_CITY",
+     "mail_state": "OWN_STATE",
+     "mail_zip": "OWN_ZIP",
+     "landuse": "LANDUSE",
+     "units": "LIVUNIT"
+    },
+    "extra": [
+     "OWNER",
+     "OWNER_EXT",
+     "OWN_ADRNO",
+     "OWN_UNITDESC",
+     "OWN_UNITNO",
+     "OWN_ADDR2",
+     "CLASS",
+     "TAXYR"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is the estate of someone who died",
+     "field": "OWNER",
+     "contains": "(ESTATE OF)"
+    },
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is the estate of someone who died",
+     "field": "OWNER_EXT",
+     "contains": "(ESTATE OF)"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "OWNER",
+     "contains": "(LE)"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "OWNER_EXT",
+     "contains": "(LE)"
+    }
+   ],
+   "lookup": "https://www.assessormelvinburgess.com/propertyDetails?IR=true&parcelid={tag}"
+  }
+ ],
+ "ui": {
+  "name": "Memphis",
+  "st": "TN",
+  "q": " Memphis TN",
+  "sigs": [
+   "all",
+   "estate of someone who died",
+   "life estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://www.assessormelvinburgess.com/propertyDetails?IR=true&parcelid={tag}\" target=\"_blank\">Shelby County Assessor record</a>",
+  "title_cos": "Memphis Title Company, Home Surety Title and Escrow, Realty Title and Escrow",
+  "title_call": "Memphis Title Company or Home Surety Title and Escrow",
+  "law": "Tennessee lets title companies close, no attorney required. You can assign a purchase contract; tell the seller in writing that you may assign it, and market your contract, not the house. Foreclosures are non-judicial: the trustee advertises the sale three times, starting at least 20 days ahead, then sells at the courthouse.",
+  "groups": "\"Memphis Investors Group\", \"Memphis Real Estate Investors\", \"Memphis Wholesale Deals\"",
+  "prefc": "<b>Absentee</b> here means the tax bill goes to a different house number or ZIP than the house. The assessor layer has no value, year built or sale date, so check the county record before you offer. The mailing street is shown without its house number (the number is on the county record). No code enforcement, tax sale or condemnation list is matched yet; see docs/sources-memphis_tn.md.",
+  "sos": "<a href=\"https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx\" target=\"_blank\">Tennessee SOS search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "The Shelby parcel layer has no sale date or price, so this list stays empty until a sales source is added. Look up any LLC owner on the Tennessee Secretary of State and call.",
+  "buyers_empty": "No sale data in the Shelby parcel layer yet.",
+  "repairs": "Repairs, Memphis rough numbers per house: cosmetic 12-20k, kitchen+baths 20-35k, roof 8-14k, HVAC 6-10k, foundation 8-20k, full gut 45-80k.",
+  "sources": "Shelby County certified tax parcels on the City of Memphis GIS server (owner, mailing address, land use). Owner name rules for estates and life estates. Distress layers parked, see docs/sources-memphis_tn.md.",
+  "contracts": "mo"
+ }
+}
