@@ -48,7 +48,7 @@ test('pilot record detail preserves unknown ownership and source provenance',asy
  vm.runInContext(`leads=[{tag:'06059-CASE-COD1',apn:'1234567',addr:'12 MAIN ST APT 2',owner:'',mail:'',mail_city:'',mail_state:'',mail_zip:'',county:'Orange County',muni:'Anaheim',units:null,value:null,score:0,why:['research only'],signals:{code:[{label:'Anaheim case: Review',case:'COD-1',link:'https://example.invalid',date:'2026-12-01'}]},source_url:'https://example.invalid',retrieved_at:'2026-12-02T00:00:00Z'}];lead('06059-CASE-COD1')`,a.context);
  const html=a.elements.get('#main').innerHTML;
  assert.match(html,/Owner unavailable/);assert.match(html,/units unknown/);assert.match(html,/Source and verification/);assert.match(html,/COD-1/);
- assert.doesNotMatch(html,/Step 1 of 6/);
+ assert.doesNotMatch(html,/Step 1 of 6/);assert.doesNotMatch(html,/treasurer record/);
  vm.runInContext("crm('06059-CASE-COD1').notes='pilot note';save()",a.context);
  assert.match(a.values.ocpilot_orange,/pilot note/);assert.equal(JSON.parse(a.values.sfdeals_stl).crm.main.notes,'untouched');
 });
