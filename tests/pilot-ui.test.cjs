@@ -23,7 +23,8 @@ test('pilot loads only five pilot markets and defaults to Orange despite main ma
  assert.equal(vm.runInContext('mk',a.context),'orange');
  assert.equal(vm.runInContext('Object.keys(MARKETS).length',a.context),5);
  assert.ok(a.requests.every(x=>x.startsWith('data/pilot/')));
- assert.match(a.elements.get('#main').innerHTML,/Five-county coverage/);
+ assert.match(a.elements.get('#main').innerHTML,/Next 25 to research/);
+ vm.runInContext("go('start')",a.context);assert.match(a.elements.get('#main').innerHTML,/Five-county coverage/);
  assert.ok(a.values.ocpilot_orange);
  assert.equal(JSON.parse(a.values.sfdeals_stl).crm.main.notes,'untouched');
  vm.runInContext("STORAGE.webhook_url='https://example.invalid';",a.context);
@@ -47,7 +48,13 @@ test('pilot record detail preserves unknown ownership and source provenance',asy
  vm.runInContext(`leads=[{tag:'06059-CASE-COD1',apn:'1234567',addr:'12 MAIN ST APT 2',owner:'',mail:'',mail_city:'',mail_state:'',mail_zip:'',county:'Orange County',muni:'Anaheim',units:null,value:null,score:0,why:['research only'],signals:{code:[{label:'Anaheim case: Review',case:'COD-1',link:'https://example.invalid',date:'2026-12-01'}]},source_url:'https://example.invalid',retrieved_at:'2026-12-02T00:00:00Z'}];lead('06059-CASE-COD1')`,a.context);
  const html=a.elements.get('#main').innerHTML;
  assert.match(html,/Owner unavailable/);assert.match(html,/units unknown/);assert.match(html,/Source and verification/);assert.match(html,/COD-1/);
- assert.doesNotMatch(html,/Step 1 of 6/);
+ assert.doesNotMatch(html,/Step 1 of 6/);assert.doesNotMatch(html,/treasurer record/);
  vm.runInContext("crm('06059-CASE-COD1').notes='pilot note';save()",a.context);
  assert.match(a.values.ocpilot_orange,/pilot note/);assert.equal(JSON.parse(a.values.sfdeals_stl).crm.main.notes,'untouched');
+});
+test('enriched card explains priority, mailing and owner provenance',async()=>{
+ const a=app(true);await vm.runInContext('loadMarkets().then(load)',a.context);
+ vm.runInContext(`leads=[{tag:'06059-23308434',apn:'23308434',addr:'239 W SIRIUS AVE',owner:'Case-reported Owner',owner_basis:'owner reported by latest dated code case; verify current title',owner_as_of:'2026-12-01',mail:'PO BOX 1 IRVINE 92618',zip:'92802',county:'Orange County',muni:'Anaheim',score:55,score_kind:'research priority, not confirmed distress',score_breakdown:[{points:25,label:'active-status code case (unconfirmed)'},{points:10,label:'case opened within 12 months'},{points:20,label:'mailing ZIP differs (occupancy unverified)'}],value:300000,valuation_basis:'assessed land + improvements',parcel_source_url:'https://example.invalid',parcel_match:'exact APN',parcel_addr:'239 W SIRIUS AVE',why:['active-status code case (unconfirmed)'],signals:{code:[]},source_url:'https://example.invalid'}];lead('06059-23308434')`,a.context);
+ const html=a.elements.get('#main').innerHTML;
+ for(const value of ['Case-reported Owner','PO BOX 1 IRVINE 92618','Priority score: 55','+25','+10','+20','not market value','verify current title','exact APN'])assert.ok(html.includes(value),value);
 });

@@ -117,31 +117,3 @@ def test_ambiguous_addresses_not_promoted(tmp_path, monkeypatch):
     data=json.loads((tmp_path/"los_angeles"/"leads.json").read_text())
     assert data["hot"] == 0 and len(data["leads"]) == 2
     assert json.loads((tmp_path/"los_angeles"/"coverage.json").read_text())["ambiguous_joins"] == 1
-
-
-def test_anaheim_cases_do_not_invent_residential_distress_or_pad_apns(tmp_path, monkeypatch):
-    monkeypatch.setattr(p,"OUT",tmp_path)
-    monkeypatch.setattr(p,"metadata",lambda _: (meta(),3))
-    monkeypatch.setattr(p,"rows",lambda *a:iter([
-        {"casenumber":"COD-1","casestatus":"Received","parcel":"03504205","address":"524 E Julianna St\nAnaheim, Ca 92801","opendate":1514851200000,"closeddate":-2208988800000},
-        {"casenumber":"COD-2","casestatus":"Review","parcel":"3514301","address":"912 N Topeka St Anaheim, Ca 92805","opendate":1598511600000,"closeddate":-2208960000000},
-        {"casenumber":"COD-3","casestatus":"Closed","parcel":"03504205","address":"524 E Julianna St","closeddate":1767225600000}
-    ]))
-    p.collect_cases()
-    records=json.loads((tmp_path/"orange"/"cases.json").read_text())["records"]
-    assert len(records) == 2 and all(r["score"] == 0 and r["owner"] == "" for r in records)
-    assert {r["tag"] for r in records} == {"06059-03504205", "06059-CASE-COD2"}
-    assert all("ANAHEIM" not in r["addr"] for r in records)
-    assert all(not r["residential_verified"] for r in records)
-
-
-def test_anaheim_failure_preserves_last_good_cases(tmp_path,monkeypatch):
-    monkeypatch.setattr(p,"OUT",tmp_path)
-    (tmp_path/"orange").mkdir()
-    f=tmp_path/"orange"/"cases.json"
-    f.write_text('{"records":[{"tag":"saved"}]}')
-    monkeypatch.setattr(p,"metadata",lambda _: (_ for _ in ()).throw(RuntimeError("offline")))
-    with pytest.raises(RuntimeError):
-        p.collect_cases()
-    assert json.loads(f.read_text())["records"][0]["tag"] == "saved"
-    assert json.loads((tmp_path/"orange"/"cases-coverage.json").read_text())["status"] == "failed"

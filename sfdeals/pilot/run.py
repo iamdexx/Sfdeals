@@ -246,43 +246,8 @@ ANAHEIM = {
 
 
 def collect_cases():
-    """Anaheim only. Unconfirmed complaints/review cases, never scored as residential distress."""
-    folder, collected = OUT / "orange", stamp()
-    old = json.loads((folder / "cases-coverage.json").read_text()) if (folder / "cases-coverage.json").exists() else {}
-    health = {"status": "failed", "url": ANAHEIM["url"], "checked_at": collected,
-              "last_success": old.get("last_success"), "note": "Anaheim only. Received/Review cases are not confirmed violations. Residential use, current status and parcel matches require verification; some source APNs omit leading zeroes, which are NOT guessed."}
-    try:
-        meta, count = metadata(ANAHEIM)
-        grouped = {}
-        for a in rows(ANAHEIM, meta, count):
-            closed = date_value(a.get("closeddate"))
-            # The publisher uses 1899/1900 sentinel close dates for these active statuses.
-            if a.get("casestatus") not in ("Received", "Review") or (closed and closed.year > 1900):
-                continue
-            case, pid = apn(a.get("casenumber")), apn(a.get("parcel"))
-            addr = re.sub(r"\s+ANAHEIM[ ,]+CA(?:LIFORNIA)?[ ,]+\d{5}(?:-\d{4})?\s*$", "", str(a.get("address") or ""), flags=re.I)
-            if not case or not re.match(r"^[1-9]\d*\b", addr):
-                continue
-            tag = "06059-" + pid if len(pid) == 8 and pid.isdigit() else "06059-CASE-" + case
-            p = grouped.setdefault(tag, {**parcel({}, COUNTIES["orange"], collected), "tag": tag, "cid": pid,
-                "apn": pid, "addr": address(addr), "muni": "Anaheim", "source_url": ANAHEIM["url"],
-                "why": ["research only", "Anaheim case review (verify property use)"], "opened": ""})
-            opened = date_value(a.get("opendate"))
-            day = opened.isoformat() if opened else ""
-            p["opened"] = max(p["opened"], day)
-            p["signals"].setdefault("code", []).append({"sig": "code", "label": "Anaheim case: " + a["casestatus"],
-                "case": a["casenumber"], "date": day, "link": ANAHEIM["url"], "weight": 0, "fresh": False,
-                "retrieved_at": collected})
-        records = sorted(grouped.values(), key=lambda p: (p["opened"], p["tag"]), reverse=True)[:LIMIT]
-        write(folder / "cases.json", {"updated": collected, "records": records})
-        health.update(status="collected", last_success=collected, records=count, published=len(records),
-                      publisher_last_edit=(meta.get("editingInfo") or {}).get("lastEditDate"))
-    except Exception as exc:
-        health["error"] = str(exc)[:350]
-        write(folder / "cases-coverage.json", health)
-        raise
-    write(folder / "cases-coverage.json", health)
-    print(json.dumps(health), flush=True)
+    from .orange import collect
+    return collect()
 
 
 def initialize():
@@ -294,7 +259,7 @@ def initialize():
             write(folder / "leads.json", {"count": 0, "hot": 0, "absentee_only": 0, "published": 0, "leads": []})
             write(folder / "buyers.json", [])
     write(OUT / "markets.json", {k: {"name": v["name"], "st": "CA", "key": k, "q": " " + v["name"] + " CA",
-        "sigs": ["all", "research only", "code case", "Tax sale"],
+        "sigs": (["all", "active-status code case", "multiple active", "mailing ZIP differs", "research only"] if k=="orange" else ["all", "research only", "code case", "Tax sale"]),
         "lookup": '<a href="' + v["lookup"] + '" target="_blank">Official property lookup</a>',
         "title_cos": "a California escrow/title office", "title_call": "a California escrow/title office",
         "law": "Use California counsel-approved agreements and comply with foreclosure, solicitation and privacy requirements. No California contract template is supplied.",
