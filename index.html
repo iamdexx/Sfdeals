@@ -41,6 +41,11 @@ a{color:var(--acc)}
 </nav>
 <input type="file" id="imp" class="hidden" accept="application/json" onchange="importState(this)">
 <script>
+const PILOT=new URLSearchParams(location.search).get('pilot')==='oc';
+// Scope every CRM note, saved market, inbox key and webhook to the pilot arm.
+const STORAGE=PILOT?new Proxy({}, {get:(_,k)=>localStorage.getItem('ocpilot_'+String(k)),set:(_,k,v)=>{localStorage.setItem('ocpilot_'+String(k),v);return true}}):localStorage;
+const DATA_ROOT=PILOT?'data/pilot':'data';
+let COVERAGE={};
 const $=s=>document.querySelector(s), M=$('#main');
 let leads=[],buyers=[],meta={},view='today',filter='',sig='all';
 const MARKETS={
@@ -66,38 +71,47 @@ const MARKETS={
   sources:'city assessor parcel layer (owner, mailing address, tax balance, vacant building year), city vacant building registry, city building division inspections (condemnations, notices to secure, violation letters), sheriff land tax sale list when posted, county parcel layer (owner occupancy flag), county 2022 vacancy survey, county tax sale leftovers (post third sale and trustee parcels), trustee foreclosure sale report (SouthLaw), city Recorder of Deeds index (successor trustee appointments, notices of sale)',contracts:'mo'}};
 let mk='sf',MK=MARKETS.sf;
 async function loadMarkets(){
-  try{const d=await (await fetch('data/markets.json?'+Date.now())).json();
+  if(PILOT){for(const k of Object.keys(MARKETS))delete MARKETS[k];$('#mkt').innerHTML='';}
+  try{const response=await fetch(`${DATA_ROOT}/markets.json?`+Date.now());if(!response.ok)throw Error('Market registry unavailable');const d=await response.json();
     for(const [k,u] of Object.entries(d)){const lk=u.lookup;u.lookup=l=>lk.replace(/\{tag\}/g,encodeURIComponent(l.tag)).replace(/\{addr\}/g,encodeURIComponent(l.addr));MARKETS[k]=u;
-      const o=document.createElement('option');o.value=k;o.textContent=u.name+', '+u.st;$('#mkt').appendChild(o)}}catch(e){}
-  const qm=new URLSearchParams(location.search).get('m');if(MARKETS[qm])localStorage.sfdeals_market=qm;
-  mk=MARKETS[localStorage.sfdeals_market]?localStorage.sfdeals_market:'sf';MK=MARKETS[mk];
+      const o=document.createElement('option');o.value=k;o.textContent=u.name+', '+u.st;$('#mkt').appendChild(o)}}catch(e){if(PILOT)throw e;}
+  if(PILOT){
+    if(!MARKETS.orange)throw Error('Pilot registry is incomplete');
+    await Promise.all(Object.keys(MARKETS).map(async k=>{try{const r=await fetch(`${DATA_ROOT}/${k}/coverage.json?`+Date.now());if(!r.ok)throw 0;COVERAGE[k]=await r.json()}catch(e){COVERAGE[k]={status:'unavailable',note:'Coverage report could not be loaded. Do not assume this county is current.'}}}));
+    document.querySelector('[data-v="start"]').textContent='Coverage';
+    const banner=document.createElement('div');banner.className='card';banner.innerHTML='<b>OC Regional Pilot</b><div class="mut">Orange · Los Angeles · Riverside · San Bernardino · San Diego<br>Research candidates, not verified motivation or market values. Notes are separate from the main app.</div>';document.querySelector('header').prepend(banner);
+  }
+  const qm=new URLSearchParams(location.search).get('m');if(MARKETS[qm])STORAGE.sfdeals_market=qm;
+  mk=MARKETS[STORAGE.sfdeals_market]?STORAGE.sfdeals_market:(PILOT?'orange':'sf');MK=MARKETS[mk];
   document.title=MK.name+' Deals';$('#mkt').value=mk;
-  S=JSON.parse(localStorage[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');}
-function setMarket(m){localStorage.sfdeals_market=m;location.hash='';location.reload()}
+  S=JSON.parse(STORAGE[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');}
+function setMarket(m){STORAGE.sfdeals_market=m;location.hash='';location.reload()}
 const T=s=>s.replace(/Sioux Falls/g,MK.name);
-let S=JSON.parse(localStorage[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');
-const save=()=>localStorage[MK.key]=JSON.stringify(S);
+let S=JSON.parse(STORAGE[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');
+const save=()=>STORAGE[MK.key]=JSON.stringify(S);
 const crm=t=>S.crm[t]||(S.crm[t]={status:'new',log:[],next:'',notes:'',phone:''});
-let lastList=[];const WEAK=['absentee','out of state','investor owned'];const stack=l=>l.why.filter(w=>!WEAK.includes(w)).length;
+let lastList=[];const WEAK=['absentee','out of state','investor owned',...(PILOT?['research only','source status/date or residential use needs verification']:[])];const stack=l=>l.why.filter(w=>!WEAK.includes(w)).length;
 const touched=c=>c.status!=='new'||c.notes||c.phone||c.next||(c.log&&c.log.length);
 const fmt=n=>'$'+Math.round(n||0).toLocaleString();
 const today=()=>new Date().toISOString().slice(0,10);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function load(){
-  try{const d=await (await fetch(`data/${mk}/leads.json?`+Date.now())).json();leads=d.leads;meta=d;}catch(e){meta={error:String(e)}}
+  try{const d=await (await fetch(`${DATA_ROOT}/${mk}/leads.json?`+Date.now())).json();leads=d.leads;meta=d;}catch(e){meta={error:String(e)}}
   for(const [t,c] of Object.entries(S.crm)){if(c.lead&&touched(c)&&!leads.some(l=>l.tag===t))leads.push({...c.lead,stale:true})}
   holdSync();
-  try{buyers=await (await fetch(`data/${mk}/buyers.json?`+Date.now())).json()}catch(e){buyers=[]}
+  try{buyers=await (await fetch(`${DATA_ROOT}/${mk}/buyers.json?`+Date.now())).json()}catch(e){buyers=[]}
+  if(PILOT){$('#sub').innerHTML=`${esc(MK.name)} · ${esc(COVERAGE[mk]?.status||'not_run')} · ${meta.updated?fresh(meta):'no successful pull yet'}`;go(location.hash.slice(1)||'start');return;}
   $('#sub').innerHTML=meta.as_of?`${meta.hot.toLocaleString()} hot leads · ${fresh(meta)}`:'no data yet (first pull has not run)';
   go(location.hash.slice(1)||(S.seen?'today':'start'));S.seen=1;save();
 }
 function go(v){view=v;location.hash=v;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));({start,today:todayView,leads:leadsView,calc,buyers:buyersView,more,lead})[v.split(':')[0]](v.split(':')[1]);window.scrollTo(0,0)}
-function fresh(m){if(!m.updated)return `data ${m.as_of}`;const h=(Date.now()-Date.parse(m.updated))/36e5;const t=h<1?`${Math.max(1,Math.round(h*60))} min ago`:h<48?`${Math.round(h)} h ago`:`${Math.round(h/24)} days ago`;return h>8?`<span style="color:#f66">updated ${t}, pull may be stuck</span>`:`updated ${t}`}
+function fresh(m){if(!m.updated)return `data ${m.as_of}`;const h=(Date.now()-Date.parse(m.updated))/36e5;const t=h<1?`${Math.max(1,Math.round(h*60))} min ago`:h<48?`${Math.round(h)} h ago`:`${Math.round(h/24)} days ago`;return h>(PILOT?30:8)?`<span style="color:#f66">updated ${t}, pull may be stuck</span>`:`updated ${t}`}
 function fmtPhone(n){n=String(n).replace(/\D/g,'');return n.length===10?`(${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`:n}
 function tags(l){return l.why.map(w=>`<span class="tag ${/sheriff|bank|condemned|land tax|trustee|tax sale|pre-foreclosure/.test(w)?'fc':/tax|citation|violation|vacant|secure/.test(w)?'hot':''}">${esc(w)}</span>`).join('')}
 function card(l){const c=crm(l.tag);return `<div class="card" onclick="go('lead:${l.tag}')"><div class="row"><div class="addr">${esc(l.addr)}</div><div class="score">${l.score}</div></div>
-<div class="mut">${esc(l.owner)} ${l.mail&&l.mail!==l.addr?'· mails to '+esc(l.mail_city||l.mail):''}</div><div>${tags(l)} <span class="status st-${c.status}">${c.status}</span>${c.next?` <span class="mut">next ${c.next}</span>`:''}</div></div>`}
+<div class="mut">${esc(l.owner||(PILOT?'Owner unavailable':''))} ${l.mail&&l.mail!==l.addr?'· mails to '+esc(l.mail_city||l.mail):''}</div><div>${tags(l)} <span class="status st-${c.status}">${c.status}</span>${c.next?` <span class="mut">next ${c.next}</span>`:''}</div></div>`}
 function todayView(){
+  if(PILOT){const due=leads.filter(l=>S.crm[l.tag]?.next&&S.crm[l.tag].next<=today()&&S.crm[l.tag].status!=='dead');M.innerHTML=`<h3>Follow-ups due (${due.length})</h3>${due.map(card).join('')||'<p class="mut">No follow-ups due.</p>'}<h3>Next 25 to research</h3><p class="mut">Verify property use, ownership and current source status before outreach. Unknown owners are not replaced with parcel numbers.</p>${leads.filter(l=>!l.stale).slice(0,25).map(card).join('')||'<p>No records collected yet. See Coverage.</p>'}`;return;}
   const d=today(),due=leads.filter(l=>{const c=S.crm[l.tag];return c&&c.next&&c.next<=d&&c.status!=='dead'});
   const held=heldTags(),fresh=leads.filter(l=>held.has(l.tag)&&!touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>b.score-a.score).slice(0,25);
   M.innerHTML=`<h3>Follow-ups due (${due.length})</h3>${due.map(card).join('')||'<div class="mut">Nothing due.</div>'}
@@ -113,10 +127,10 @@ const heldTags=()=>new Set((S.held||[]).map(h=>h.tag));
 const newSince=()=>{const t=heldTags();return leads.slice(0,HOLD).filter(l=>!t.has(l.tag)).length};
 function refreshList(){S.held=null;holdSync();leadsView()}
 function leadsView(){
-  const q=filter.toLowerCase(),held=heldTags(),base=leads.filter(l=>held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>b.score-a.score||a.addr.localeCompare(b.addr)),list=lastList=base.filter(l=>(sig==='all'||(sig==='2+ signals'&&stack(l)>=2)||(sig==='3+ signals'&&stack(l)>=3)||l.why.some(w=>w.includes(sig)))&&(!q||l.addr.toLowerCase().includes(q)||l.owner.toLowerCase().includes(q)||(S.crm[l.tag]?.notes||'').toLowerCase().includes(q)));
+  const q=filter.toLowerCase(),held=heldTags(),base=leads.filter(l=>PILOT||held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>b.score-a.score||a.addr.localeCompare(b.addr)),list=lastList=base.filter(l=>(sig==='all'||(sig==='2+ signals'&&stack(l)>=2)||(sig==='3+ signals'&&stack(l)>=3)||l.why.some(w=>w.includes(sig)))&&(!q||l.addr.toLowerCase().includes(q)||l.owner.toLowerCase().includes(q)||(S.crm[l.tag]?.notes||'').toLowerCase().includes(q)));
   M.innerHTML=`<input placeholder="Search address, owner, notes" value="${esc(filter)}" oninput="filter=this.value;leadsView()">
   <select onchange="sig=this.value;leadsView()">${MK.sigs.concat(['2+ signals','3+ signals']).map(s=>`<option ${s===sig?'selected':''}>${s}</option>`).join('')}</select>
-  <div class="row"><div class="mut">${list.length} leads, list held since ${S.heldAt||today()}</div><button class="b alt" onclick="exportCsv()">Export CSV</button><button class="b alt" onclick="refreshList()">Refresh list${newSince()?' ('+newSince()+' new)':''}</button></div>
+  <div class="row"><div class="mut">${list.length} ${PILOT?'pilot records (bounded sample)':'leads, list held since '+(S.heldAt||today())}</div><button class="b alt" onclick="exportCsv()">Export CSV</button><button class="b alt" onclick="refreshList()">Refresh list${newSince()?' ('+newSince()+' new)':''}</button></div>
   ${list.slice(0,300).map(card).join('')}${list.length>300?'<div class="mut">Showing 300. Narrow the search.</div>':''}`}
 function lead(tag){
   const l=leads.find(x=>x.tag===tag);if(!l)return go('leads');const c=crm(tag);if(!l.stale){const {stale,...snap}=l;c.lead=snap;save()}
@@ -124,9 +138,9 @@ function lead(tag){
   M.innerHTML=`<button class="b alt" onclick="history.back()">Back</button>
   <div class="card"><div class="row"><div class="addr">${esc(l.addr)}</div><div class="score">${l.score}</div></div>
   ${l.stale?`<div class="mut" style="color:#fc6">Dropped from the latest pull (signals may have cleared). Kept because you worked it. Data from ${l.as_of}.</div>`:''}
-  <div class="mut">Parcel ${l.tag} · ${esc(l.county)}${l.muni?' · '+esc(l.muni):''} · ${l.units||1} unit${l.sqft?' · '+Math.round(l.sqft/43560*100)/100+' ac lot':''}${l.year?' · built '+l.year:''}${l.value?' · assessed '+fmt(l.value):''}</div><div>${tags(l)}</div>
+  <div class="mut">Parcel ${l.tag} · ${esc(l.county)}${l.muni?' · '+esc(l.muni):''}${PILOT&&!l.units?' · units unknown':' · '+(l.units||1)+' unit'}${l.sqft?' · '+Math.round(l.sqft/43560*100)/100+' ac lot':''}${l.year?' · built '+l.year:''}${l.value?' · assessed '+fmt(l.value):''}</div><div>${tags(l)}</div>
   ${(l.phones||[]).length?`<p><b>Phone${l.phones.length>1?'s':''}</b>${l.contact?' ('+esc(l.contact)+')':''}<br>${l.phones.map(x=>`<a href="tel:${esc(x.number)}" style="font-size:19px">${fmtPhone(x.number)}</a> <span class="mut">${esc(x.type||'')}${x.dnc?' · on Do Not Call list':''}</span>`).join('<br>')}${(l.emails||[]).length?`<br><a href="mailto:${esc(l.emails[0])}">${esc(l.emails[0])}</a>`:''}</p>`:''}
-  <p><b>Owner</b> ${esc(l.owner)}<br><b>Mails to</b> ${esc(l.mail)}, ${esc(l.mail_city)} ${esc(l.mail_state)} ${esc(l.mail_zip)}</p>
+  <p><b>Owner</b> ${esc(l.owner||(PILOT?'Owner unavailable':''))}<br><b>Mails to</b> ${esc(l.mail)}, ${esc(l.mail_city)} ${esc(l.mail_state)} ${esc(l.mail_zip)}</p>
   ${fc?`<p><b>Sheriff sale</b> ${fc.sale_date||''} · ${esc(fc.plaintiff)} vs ${esc(fc.defendant)} · judgment ${fmt(fc.judgment)} · case ${fc.case}</p>`:''}
   ${(l.signals.tax||[]).filter(x=>!x.label).map(t=>`<p><b>Tax</b> ${t.year} ${fmt(t.amount)} owed · ${esc(t.legal)}</p>`).join('')}
   ${(l.signals.vacant||[]).map(v=>`<p><b>Vacant building</b> on the city list since ${v.year}${v.mo?', '+v.mo+' months':''}${v.vmaj?', '+v.vmaj+' major violation'+(v.vmaj>1?'s':''):''}${v.unpd?', '+fmt(v.unpd)+' unpaid fees':''}</p>`).join('')}
@@ -137,8 +151,8 @@ function lead(tag){
   ${(l.signals.trustee||[]).map(x=>`<p><b>Trustee foreclosure sale</b> ${esc(x.date)} ${esc(x.time)} at ${esc(x.sale_at)}${x.continued?' (continued to '+esc(x.continued)+')':''}${x.bid?', opening bid '+esc(x.bid):''}. ${esc(x.firm)}${x.file?' file '+esc(x.file):''}</p>`).join('')}
   ${Object.values(l.signals).flat().filter(x=>x.label).map(x=>`<p><b>${esc(x.label)}</b>${x.link?' · <a href="'+esc(x.link)+'" target="_blank">treasurer record</a>':''}</p>`).join('')}
   ${(l.signals.citations||[]).map(x=>`<div class="log">${x.date} ${esc(x.type)} · ${esc(x.action)}</div>`).join('')}
-  <p>${MK.lookup(l)} · <a href="https://www.google.com/maps?q=${encodeURIComponent(l.addr+MK.q)}" target="_blank">Map</a> · <a href="https://www.zillow.com/homes/${encodeURIComponent(l.addr+MK.q)}_rb/" target="_blank">Zillow</a> · <a href="https://www.google.com/search?q=${encodeURIComponent('"'+l.owner.split(' & ')[0]+'" '+MK.name+' phone')}" target="_blank">Find phone</a></p></div>
-  ${coach(l,c)}
+  <p>${MK.lookup(PILOT?{...l,tag:l.apn||l.cid}:l)} · <a href="https://www.google.com/maps?q=${encodeURIComponent(l.addr+MK.q)}" target="_blank">Map</a> · <a href="https://www.zillow.com/homes/${encodeURIComponent(l.addr+MK.q)}_rb/" target="_blank">Zillow</a> · <a href="https://www.google.com/search?q=${encodeURIComponent('"'+l.owner.split(' & ')[0]+'" '+MK.name+' phone')}" target="_blank">Find phone</a></p></div>
+  ${PILOT?`<div class="card"><b>Source and verification</b><p><a href="${esc(l.source_url)}" target="_blank">Published parcel source</a> · APN ${esc(l.apn||l.cid)}</p><div class="mut">Retrieved ${esc(l.retrieved_at||l.as_of)}. Retrieval date is not the publisher's data date. ${esc(l.why.join('; '))}. Missing owners, occupancy and market values require independent verification.</div>${Object.values(l.signals).flat().map(x=>`<p>${esc(x.label)} · ${esc(x.date||'source date unknown')} · ${esc(x.case||'')} <a href="${esc(x.link)}" target="_blank">Source</a></p>`).join('')}</div>`:coach(l,c)}
   <div class="card"><b>CRM</b>
   <input placeholder="Phone" value="${esc(c.phone)}" onchange="crm('${tag}').phone=this.value;save()">
   ${c.phone?`<a class="b" style="display:inline-block;text-decoration:none" href="tel:${esc(c.phone)}">Call ${esc(c.phone)}</a>`:''}
@@ -177,6 +191,7 @@ function coach(l,c){const st=STEPS[c.status]||STEPS.new;const price=S.calc.arv?M
  const blast=c.status==='contract'?`<details><summary>Buyer blast text (tap, then copy)</summary><pre>Off market in ${MK.name}: ${esc(l.addr)}. ${l.units>1?l.units+' units':'Single family'}, ${l.sqft?Math.round(l.sqft/43560*100)/100+' acre lot':''}. Needs work. Under contract, assignable. Price $${(price||0).toLocaleString()} cash, close in 2-3 weeks through the title company. ARV about $${(S.calc.arv||0).toLocaleString()}. First to put down a deposit gets it. Call or text Deaven.</pre></details>`:'';
  return T(`<div class="coach"><h4>${st.t}</h4><div class="mut">${st.why}</div><ol>${st.do.map(d=>`<li>${d}</li>`).join('')}</ol>${st.tip?`<div class="mut" style="margin-top:6px">Tip: ${st.tip}</div>`:''}</div>`)+blast}
 function start(){
+ if(PILOT)return pilotStart();
  M.innerHTML=T(`<div class="card"><b>What this is, in plain words</b><p>You find a house owner who wants out, agree on a cheap price in writing, then hand that signed agreement to an investor who pays you a fee for finding it. You never buy the house, never fix it, never borrow money. The fee in Sioux Falls is usually $5,000 to $15,000 a deal.</p>
  <p><b>How you get paid, one example.</b> House is worth $180,000 fixed up. Owner is behind on taxes and tired. You agree on $80,000 and both sign. An investor wants it at $90,000. At closing the title company pays off the owner's mortgage and taxes, pays the owner the rest, and writes you a $10,000 check for the difference. Your only money in was a $200 deposit, and you get that back too.</p></div>
  <div class="card"><b>The six steps</b><ol>
@@ -212,21 +227,22 @@ function buyersView(){
   ${buyers.map(b=>`<div class="card"><b>${esc(b.name)}</b><div class="mut">${b.buys} purchase${b.buys>1?'s':''}${b.total?' · '+fmt(b.total):''}${b.typical?' · typical buy '+fmt(b.typical):''}${b.last?' · last '+b.last:''}${b.mail?'<br>mails to '+esc(b.mail):''}</div>${MK.sos}</div>`).join('')||(MK.buyers_empty?`<div class="mut">${MK.buyers_empty}</div>`:'')}`}
 function addBuyer(){const n=$('#bn').value.trim();if(!n)return;S.buyers.push({n,p:$('#bp').value,w:$('#bw').value});save();buyersView()}
 function more(){
+ if(PILOT)return pilotMore();
   const st={};Object.values(S.crm).forEach(c=>st[c.status]=(st[c.status]||0)+1);
   const wk=new Date(Date.now()-7*864e5).toISOString().slice(0,10),cs=Object.values(S.crm),n=f=>cs.filter(f).length,
     callsWk=cs.reduce((a,c)=>a+(c.log||[]).filter(x=>x.d>=wk).length,0),callsAll=cs.reduce((a,c)=>a+(c.log||[]).length,0),
     kpi=[['Calls this week',callsWk],['Calls total',callsAll],['Talking',n(c=>c.status==='talking')],['Offers out',n(c=>c.status==='offer')],['Contracts',n(c=>c.status==='contract')],['Closed',n(c=>c.status==='closed')]];
   M.innerHTML=`<div class="card"><b>Your numbers</b><div class="mut">Wholesaling is a numbers game: about 100 calls to 10 real conversations to 3 offers to 1 contract.</div><table class="calc" style="width:100%;margin-top:6px">${kpi.map(([k,v])=>`<tr><td class="mut">${k}</td><td style="text-align:right;font-weight:700">${v}</td></tr>`).join('')}</table></div>
   <div class="card"><b>Sellers who filled out your website</b><div class="mut">Your seller pages at deals-site.pages.dev/sell/ drop leads here. Paste your inbox key once (it is on your Cloudflare project; ask Devin for it).</div>
-  <input id="ibk" placeholder="inbox key" value="${esc(localStorage.inbound_key||'')}" onchange="localStorage.inbound_key=this.value.trim()"><button class="b alt" onclick="pullInbound()">Check for new sellers</button><div id="ibx" class="mut"></div></div>
+  <input id="ibk" placeholder="inbox key" value="${esc(STORAGE.inbound_key||'')}" onchange="STORAGE.inbound_key=this.value.trim()"><button class="b alt" onclick="pullInbound()">Check for new sellers</button><div id="ibx" class="mut"></div></div>
   <div class="card"><b>Send leads to another CRM</b><div class="mut">Export CSV on the Leads tab gives a file REsimpli, Podio, BatchLeads and Google Sheets import directly. For live sync paste a webhook URL (Zapier, Make, REsimpli inbound webhook): every status change or logged call posts the lead as JSON.</div>
-  <input placeholder="https://hooks.zapier.com/..." value="${esc(localStorage.webhook_url||'')}" onchange="localStorage.webhook_url=this.value.trim()"></div>
+  <input placeholder="https://hooks.zapier.com/..." value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div>
   <div class="card"><b>Pipeline</b><div>${Object.entries(st).map(([k,v])=>`<span class="tag">${k}: ${v}</span>`).join('')||'<span class="mut">nothing logged yet</span>'}</div></div>
   <div class="card"><b>Data</b><div class="mut">${meta.as_of?`${fresh(meta)}. Pulled every 2 hours, 6am to 10pm. ${meta.hot.toLocaleString()} hot leads${meta.city!=null?` (${meta.city.toLocaleString()} city, ${meta.county.toLocaleString()} county)`:''}, ${meta.absentee_only.toLocaleString()} more absentee only, ${meta.count.toLocaleString()} parcels with any signal.`:esc(meta.error||'no data')}</div>
   <details><summary class="mut">Sources</summary><div class="mut">${MK.sources}. Refreshed every 2 hours, 6am to 10pm Central, by GitHub Actions.</div></details></div>
   <div class="card"><b>Your notes live on this phone</b><div class="mut">Notes are kept per market (${MK.name} now). Tap Backup to save a JSON file to iCloud now and then. Restore here.</div><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore backup</button></div>
   <div class="card"><a href="docs/call-script.md">Call script</a> · <a href="docs/contracts/purchase-agreement-${MK.contracts}.md">Purchase agreement draft</a> · <a href="docs/contracts/assignment-${MK.contracts}.md">Assignment draft</a> · <a href="docs/sources${mk==='stl'?'-stl':''}.md">Data sources and law notes</a></div>`}
-async function pullInbound(){const k=localStorage.inbound_key,x=$('#ibx');if(!k){x.textContent='Paste the inbox key first.';return}x.textContent='Checking...';
+async function pullInbound(){const k=STORAGE.inbound_key,x=$('#ibx');if(!k){x.textContent='Paste the inbox key first.';return}x.textContent='Checking...';
  try{const r=await fetch('https://deals-site.pages.dev/api/inbound?token='+encodeURIComponent(k)+'&ack=1');if(!r.ok)throw 0;const d=await r.json();let n=0;
   for(const q of d.leads){const tag='inbound:'+q.id;if(S.crm[tag])continue;const l={tag,addr:(q.address||'').toUpperCase(),owner:q.name||'seller (website)',mail:'',mail_city:'',mail_state:'',mail_zip:'',zip:'',county:'',muni:'',units:1,value:null,score:200,why:['seller asked for an offer'],signals:{},phones:q.phone?[{number:q.phone,type:'seller gave it'}]:[],emails:q.email?[q.email]:[],stale:true};
    const c=crm(tag);c.lead=l;c.status='talking';c.notes=(q.situation?'Seller wrote: '+q.situation+'\n':'')+'Came in from the website '+q.at.slice(0,10)+(q.consent?', agreed to calls and texts.':'.');c.next=today();if(!leads.some(z=>z.tag===tag))leads.unshift(l);n++}
@@ -235,11 +251,19 @@ const CSVCOLS=['Address','City','State','Zip','Owner First','Owner Last','Owner 
 function csvRow(l){const c=S.crm[l.tag]||{},o=(l.owner||'').trim(),sp=o.includes(',')?o.split(',').map(x=>x.trim()):[o.split(' ')[0],o.split(' ').slice(1).join(' ')],ph=(l.phones||[]).map(x=>x.number);
  return [l.addr,l.muni||MK.name,l.st||MK.st,l.zip||'',sp[1]||'',sp[0]||'',o,l.mail||'',l.mail_city||'',l.mail_state||'',l.mail_zip||'',ph[0]||c.phone||'',ph[1]||'',(l.emails||[])[0]||'',l.score,(l.why||[]).join('; '),c.status||'new',(c.notes||'').replace(/\n/g,' '),c.next||'',MK.name+' public records'].map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')}
 function exportCsv(){const rows=lastList.length?lastList:leads;const csv=[CSVCOLS.join(',')].concat(rows.map(csvRow)).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=`${MK.key}-leads-${today()}.csv`;a.click()}
-async function pushWebhook(tag){const u=localStorage.webhook_url;if(!u)return;const l=leads.find(x=>x.tag===tag)||S.crm[tag]?.lead;if(!l)return;const c=S.crm[tag]||{};
+async function pushWebhook(tag){const u=STORAGE.webhook_url;if(!u)return;const l=leads.find(x=>x.tag===tag)||S.crm[tag]?.lead;if(!l)return;const c=S.crm[tag]||{};
  try{await fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({event:'lead.updated',market:MK.name,state:MK.st,lead:{...l,status:c.status,notes:c.notes,next:c.next,phone:c.phone,log:c.log}})})}catch(e){}}
-function exportState(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([localStorage[MK.key]||'{}'],{type:'application/json'}));a.download=`${MK.key}-${today()}.json`;a.click()}
-function importState(i){const r=new FileReader();r.onload=()=>{localStorage[MK.key]=r.result;location.reload()};r.readAsText(i.files[0])}
+function exportState(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([STORAGE[MK.key]||'{}'],{type:'application/json'}));a.download=`${MK.key}-${today()}.json`;a.click()}
+function importState(i){const r=new FileReader();r.onload=()=>{STORAGE[MK.key]=r.result;location.reload()};r.readAsText(i.files[0])}
 window.onhashchange=()=>{const v=location.hash.slice(1);if(v&&v!==view)go(v)};
-loadMarkets().then(load);
+function pilotStart(){
+ const county=COVERAGE[mk]||{};
+ M.innerHTML=`<h2>Orange County regional pilot</h2><p>The existing CRM concepts, isolated data and notes. County inclusion does not mean complete city or distress coverage.</p>
+ <div class="card"><b>Five-county coverage</b>${Object.entries(MARKETS).map(([k,m])=>{const c=COVERAGE[k]||{};return `<p><a href="#" onclick="setMarket('${k}');return false">${esc(m.name)}</a> · ${esc(c.status||'not_run')}<br><span class="mut">${c.inspected??0} rows scanned · ${c.published??0} published · ${c.source_backed??0} source-backed candidates<br>Last successful collection: ${esc(c.last_success||'never')}</span></p>`}).join('')}</div>
+ <div class="card"><b>${esc(MK.name)}: source coverage</b><p class="mut">${esc(county.note)}</p>${county.error?`<p style="color:var(--warn)">Last pull failed: ${esc(county.error)}. Older records, if present, remain dated as originally retrieved.</p>`:''}<p><a href="${esc(county.url||'#')}" target="_blank">Parcel source</a> · ${esc(county.status||'not_run')}</p><div class="mut">Publisher last-edit metadata: ${county.publisher_last_edit?esc(new Date(county.publisher_last_edit).toISOString()):'not supplied'}. This is not necessarily the assessment-roll date.<br>${esc(county.sample_note||'No successful collection yet.')}</div>${(county.resources||[]).map(r=>`<p><a href="${esc(r.url)}" target="_blank">${esc(r.name)}</a> · ${esc(r.status)}<br><span class="mut">${esc(r.note)}</span></p>`).join('')}</div>
+ <div class="card"><b>What the scores mean</b><p>Research-only parcels score zero. A score requires a uniquely matched, source-reported distress record and residential-use confirmation. A score is not proof that the owner wants to sell. No-exemption, old deeds and LLC ownership alone do not establish distress.</p><p>Maximum 2,500 published records per county, prioritizing source-backed candidates. This is a research sample, not an exhaustive parcel search. Scheduled daily after merge; check each county's actual last success.</p><p>No automated cash-buyer claims, market-value estimates or California contract templates are supplied. Obtain legal review and check outreach restrictions before using records.</p></div><button class="b" onclick="go('leads')">Open pilot records</button>`;
+}
+function pilotMore(){M.innerHTML=`<div class="card"><b>Separate pilot workspace</b><p>Notes, buyers, follow-ups, backups and webhook settings are kept separately for each pilot county in this browser. They are not shared with other people or the main app. Back up regularly.</p><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore pilot backup</button></div><div class="card"><b>Send records to another CRM</b><p>Export CSV from Leads. Optional webhook posts records when you change status or log contact.</p><input placeholder="Webhook URL" value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div><div class="card"><b>California pilot safeguards</b><p>${MK.law} Assessed values are not market valuations. The offer calculator is a scenario tool, not a valuation.</p><a href="docs/oc-pilot.md">Pilot operations and source notes</a> · <a href="#start">Coverage</a></div>`}
+loadMarkets().then(load).catch(e=>{M.textContent='Could not load pilot configuration: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 </script></body></html>

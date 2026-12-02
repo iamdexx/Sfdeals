@@ -1,0 +1,89 @@
+# Orange County regional pilot
+
+Open `/pilot/` (redirects to `/?pilot=oc`). The original homepage, markets, data and CRM keys are unchanged.
+Pilot notes, buyers, follow-ups, inbox/webhook settings and backups use an `ocpilot_` browser-storage namespace.
+They are browser-local, not a shared multi-user CRM. There is no authentication or paid service in this pilot.
+
+## Scope and current coverage
+
+Five separate county workspaces: Orange (06059), Los Angeles (06037), Riverside (06065),
+San Bernardino (06071), San Diego (06073). The registry in `sfdeals/pilot/counties.json` is the source of truth.
+This is **not complete coverage of every city, distress source or property**. Coverage screens explicitly
+list disconnected sources and last successful retrievals. No sample/fake property records are shipped.
+
+- **Orange:** OC Public Works LegalLotsAttributeOpenData public parcel attributes. APNs may repeat across legal lots;
+  deduplicate within county, keep leading zeroes and preserve apartment numbers. No owner-name field; `Name` is
+  a legal-lot label and is NEVER mapped to an owner. General-plan descriptions do not prove residential property use.
+  The open-data portal lists no license and an older update date: review reuse/redistribution with the publisher,
+  and do not treat a fresh download or service edit date as a fresh assessment roll.
+  No confirmed-distress feed is connected yet. Tax-auction page retrieved during discovery described 2025 events;
+  do not import it as current distress. Recorder default/sale/rescission indexing and Anaheim code cases are pending
+  validated automation and matching. All other city-level code feeds remain unaudited. County enforcement covers
+  unincorporated areas, not every incorporated city.
+- **Los Angeles:** official public parcel cache, 1-4 units in building 1 with living space. Published use descriptions
+  must also indicate residential use before a distress record receives a score. Additional buildings/property-use
+  details require manual verification. LADBS open-case CSV covers **City of Los Angeles only**. Join exact
+  normalized street AND ZIP only when unique among scanned parcels; never treat LADBS PIN as assessor AIN.
+  Preserve unit identifiers, reject ambiguous matches and report unmatched counts. The dataset's open status is
+  source-reported, not independent proof of a violation or seller motivation. Other cities, tax and recorder feeds
+  are not connected.
+- **Riverside:** existing county assessor parcel source and Treasurer tax-sale inventory, joined on `GEO_CD` to APN,
+  NOT the collector's `PIN`. Explicit dwelling/condo classes only; HOMESITE lots are excluded. Missing/older-than-90-day
+  `AS_OF_DATE` records are research-only. Redemption/sale status needs direct confirmation. Do not infer distress
+  from assessed structure values, or claim they are market prices. City code and recorder feeds are pending.
+- **San Bernardino:** verified county parcel geometry/APN layer only. Run metadata and count, not a wasteful bulk
+  geometry download. No usable situs/owner fields in that layer, so publish no fabricated CRM records. County
+  downloadable assessment-roll/characteristics files need a separate importer and layout/use validation. Owner
+  information may be protected. Tax and code feeds are not connected.
+- **San Diego:** reuses the repository's City-hosted SanGIS county parcel endpoint, but validates the schema each run.
+  Single-family, duplex, 2-4-unit and condo use codes with living space. Does NOT inherit the old market's owner=APN,
+  no-exemption=absentee, or old-deed=hot shortcuts. Current code, recorder and residential tax signals remain pending.
+
+Official source links and limitations are also shipped in each county's coverage JSON. Source discovery date:
+2026-12-02. No CAPTCHA bypass, private data, authenticated scraping, paid data subscriptions or site-block workarounds.
+Stop and review a source if it changes its access terms or stops permitting automation. Public API capability is not
+an unrestricted redistribution license.
+
+## Collection and deployment
+
+```
+pip install -r requirements.txt
+python -m sfdeals.pilot.run init
+python -m sfdeals.pilot.run orange
+# other keys: los_angeles, riverside, san_bernardino, san_diego
+python -m pytest -q tests
+node --test tests/pilot-ui.test.cjs
+```
+
+Install `docs/workflows/oc-pilot.yml` as `.github/workflows/oc-pilot.yml` to enable automation.
+The publishing integration cannot write GitHub workflow files; this one-time installation is required.
+Once installed, the separate `OC regional pilot` workflow runs per-county jobs in parallel on relevant pushes and daily at 13:25 UTC.
+Before merge it also runs on `pilot/oc-regional` for validation. Its write job commits **only** `data/pilot/` to the
+triggering branch. It does not alter other markets or deploy to Cloudflare. Standard Vercel Git integration serves
+these static files. A PR is not production rollout; merge is required for the main site's `/pilot/` route.
+
+Collectors use only Python's standard library plus existing utility/number parsing. No additional dependencies or
+credentials are required. Sandbox egress cannot reach county servers, so live bulk runs must be verified in Actions
+or another ordinary-network environment, not misrepresented by mocked tests.
+
+Runtime checks validate mapped fields, source counts, server page limits, stable order, empty/repeated pages and
+end-of-scan counts. A shortened page is not end-of-data. If data changes mid-scan, fail rather than publish a partial
+snapshot; rerun. If a source fails, preserve last-good county candidates with their ORIGINAL timestamps and publish
+failed coverage. Successful empty snapshots clear prior candidates. Current-source reconciliation removes disappeared
+signals; browser snapshots of worked records remain marked stale. Check Coverage before using any records.
+
+Full source counts are **not** counts of distressed houses. Scans stream and deduplicate parcel IDs; at most 2,500
+records per county are published, prioritizing uniquely matched, recent source-backed residential candidates.
+Research-only parcels score zero. Non-source-backed records are an initial bounded sample in source order (shown in
+address order), not a searchable countywide property database. Unmatched signals and ambiguous joins are reported.
+Phone/email data is not scraped. No automatic buyer feed, market valuations or California contract forms are supplied.
+Use local counsel for foreclosure/assignment requirements and verify outreach compliance.
+
+## Before wider launch
+
+- Validate each county's first live run, source timestamps and a sample of APN matches.
+- Obtain/confirm reuse terms before externally redistributing source data, especially OC's unlicensed portal item.
+- Add current Orange County code/tax/default lifecycle feeds before claiming actionable OC distress coverage.
+- Audit city jurisdictions in all five counties, with one registry entry per validated feed.
+- Implement San Bernardino's downloadable-roll importer using the published file layouts.
+- If users need shared notes or private datasets, add authenticated shared storage as a separate approved change.
