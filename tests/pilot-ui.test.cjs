@@ -69,7 +69,7 @@ test('tax-first default contains only tax-notice candidates and no old held code
  const tag=vm.runInContext('leads[0].tag',a.context);
  vm.runInContext(`lead('${tag}')`,a.context);
  const html=a.elements.get('#main').innerHTML;
- for(const phrase of ['Current tax status','unverified','historical, not current balance','2026-06-30','Published 2026-06-01','Notice APN'])assert.ok(html.includes(phrase),phrase);
+ for(const phrase of ['Current tax status','unverified','historical, not current balance','2026-06-30','Published 2026-06-01','Notice APN','$7,536.46','source date 2026-06-30'])assert.ok(html.includes(phrase),phrase);
 });
 test('code research stays an explicit separate opt-in',async()=>{
  const a=app(true,false,true);await vm.runInContext('loadMarkets().then(load)',a.context);
