@@ -1,0 +1,193 @@
+{
+ "name": "Louisville, KY",
+ "short": "Louisville",
+ "state": "KY",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Jefferson County",
+   "parcels": {
+    "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Form_Districts_WFL1/FeatureServer/1",
+    "page": 2000,
+    "order": "OBJECTID_1",
+    "where": "PROP_CLASS = 510 AND CUR_IMPROVEMENT > 0 AND ((CUR_ADDRESS1 <> PROP_ADDRESS AND CUR_HOMESTEAD NOT IN ('H','D')) OR CUR_STATE <> 'KY')",
+    "map": {
+     "tag": "PARCELID",
+     "addr": "PROP_ADDRESS",
+     "owner": "CUR_FULLNAME",
+     "mail": "CUR_ADDRESS1",
+     "mail_city": "CUR_CITY",
+     "mail_state": "CUR_STATE",
+     "mail_zip": "CUR_ZIP",
+     "landuse": "PROP_CLASS",
+     "value": "CUR_TOTAL",
+     "sale_price": "CONSIDERATION1",
+     "sale_date": "TRANSFER_DATE1"
+    }
+   },
+   "signals": [
+    {
+     "name": "condemned",
+     "weight": 40,
+     "label": "condemned or ordered vacated (city inspector)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "OccupancyStatus = 'Condemned' OR G6A_G6_STATUS = 'Order to Vacate'",
+     "map": {
+      "tag": "PARCEL_ID",
+      "addr": "PartialAddress",
+      "case": "B1_ALT_ID",
+      "status": "G6A_G6_STATUS",
+      "occupancy": "OccupancyStatus",
+      "kind": "VIOLATION_CODE"
+     }
+    },
+    {
+     "name": "city_foreclosure",
+     "weight": 45,
+     "label": "city is foreclosing for unpaid liens",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/2021_Present_Metro_Foreclosure/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "Request_Status = 'VAP Foreclosure' AND Sale_Date IS NULL",
+     "map": {
+      "tag": "Parcel_ID",
+      "addr": "Full_Address",
+      "case": "Case_",
+      "status": "Request_Status"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "vacant house with open code violations (city)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "OccupancyStatus IN ('Vacant Structure','Abandoned Structure','Abandoned') AND G6A_G6_STATUS <> 'Closed'",
+     "map": {
+      "tag": "PARCEL_ID",
+      "addr": "PartialAddress",
+      "case": "B1_ALT_ID",
+      "status": "G6A_G6_STATUS",
+      "occupancy": "OccupancyStatus",
+      "kind": "VIOLATION_CODE"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "vacant house with open code violations (city)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/pm_occupancy/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "Occupancy IN ('Vacant Structure','Abandoned Structure','Abandoned','Condemned') AND Status NOT LIKE 'Closed%'",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "Case_Inspection_ID",
+      "addr": "Address",
+      "case": "Case_Inspection_ID",
+      "status": "Status",
+      "occupancy": "Occupancy"
+     }
+    },
+    {
+     "name": "boarded",
+     "weight": 30,
+     "label": "boarded up or damaged house on the city's vacant list",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/AnnualCutlist2026/FeatureServer/0",
+     "page": 2000,
+     "order": "FID",
+     "where": "Property = '2' AND (Propert1 LIKE '%boarded%' OR Propert1 LIKE '%damaged%' OR Propert1 LIKE '%Burnt%')",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "Parcel_ID",
+      "addr": "Address",
+      "condition": "Propert1",
+      "list": "Annual_Cu"
+     }
+    },
+    {
+     "name": "cut_list",
+     "weight": 20,
+     "label": "vacant, city mows the yard (cut list)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/AnnualCutlist2026/FeatureServer/0",
+     "page": 2000,
+     "order": "FID",
+     "where": "Property = '2' AND NOT (Propert1 LIKE '%boarded%' OR Propert1 LIKE '%damaged%' OR Propert1 LIKE '%Burnt%')",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "Parcel_ID",
+      "addr": "Address",
+      "list": "Annual_Cu"
+     }
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open housing code violation (city)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "G6A_G6_STATUS <> 'Closed' AND (OccupancyStatus = 'Occupied Structure' OR OccupancyStatus IS NULL) AND NOT (VIOLATION_CODE LIKE '02A%' OR VIOLATION_CODE LIKE '05A%' OR VIOLATION_CODE LIKE '01A%')",
+     "map": {
+      "tag": "PARCEL_ID",
+      "addr": "PartialAddress",
+      "case": "B1_ALT_ID",
+      "status": "G6A_G6_STATUS",
+      "occupancy": "OccupancyStatus",
+      "kind": "VIOLATION_CODE"
+     }
+    },
+    {
+     "name": "nuisance_case",
+     "weight": 15,
+     "label": "open weeds, trash or junk car violation (city)",
+     "url": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/PM_SiteVisit_Violations/FeatureServer/0",
+     "page": 1000,
+     "order": "ObjectId",
+     "where": "G6A_G6_STATUS <> 'Closed' AND (OccupancyStatus = 'Occupied Structure' OR OccupancyStatus IS NULL) AND (VIOLATION_CODE LIKE '02A%' OR VIOLATION_CODE LIKE '05A%' OR VIOLATION_CODE LIKE '01A%')",
+     "map": {
+      "tag": "PARCEL_ID",
+      "addr": "PartialAddress",
+      "case": "B1_ALT_ID",
+      "status": "G6A_G6_STATUS",
+      "occupancy": "OccupancyStatus",
+      "kind": "VIOLATION_CODE"
+     }
+    }
+   ],
+   "lookup": "https://jeffersonpva.ky.gov/property-search/property-listings/?psfldParcelId={tag}&searchType=ParcelSearch"
+  }
+ ],
+ "ui": {
+  "name": "Louisville",
+  "st": "KY",
+  "q": " Louisville KY",
+  "sigs": [
+   "all",
+   "condemned",
+   "foreclosing",
+   "vacant",
+   "boarded",
+   "housing code",
+   "weeds",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://jeffersonpva.ky.gov/property-search/property-listings/?psfldParcelId={tag}&searchType=ParcelSearch\" target=\"_blank\">Jefferson County PVA property record</a>",
+  "title_cos": "Limestone Title & Escrow, Kemp Title Agency, Mattingly Ford Title, all in Louisville",
+  "title_call": "Limestone Title or Kemp Title",
+  "law": "Since 2023 Kentucky treats advertising a house you only have under contract as real estate brokerage, which needs a license (KRS 324.020). Assign quietly to buyers you already know or close on the house yourself and resell, and have a Kentucky attorney check your contract. Foreclosures go through court and are sold by the Master Commissioner.",
+  "groups": "\"Kentuckiana Real Estate Investors Association (KREIA)\", \"Louisville Real Estate Investors\", \"Kentucky Wholesale Deals\"",
+  "prefc": "<b>Code cases</b>: Louisville Metro posts every property maintenance inspection with the violations found and whether the house is occupied, vacant, abandoned or condemned. A vacant house with open violations means fines are stacking up on an owner who is not there. The city also lists the vacant houses it mows and boards, and the ones it is foreclosing on for unpaid liens.",
+  "sos": "<a href=\"https://web.sos.ky.gov/bussearchnprofile/search\" target=\"_blank\">KY SOS search</a>",
+  "buyers_h": "Active cash buyers (PVA sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the Kentucky Secretary of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Louisville rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 9-15k, HVAC 7-12k, foundation and basement water 5-20k, full gut 50-90k.",
+  "sources": "Jefferson County PVA parcel records (owner, mailing address, value, sale) as published by Louisville Metro, Louisville Metro Codes and Regulations property maintenance violations and occupancy, vacant property cut list, city lien foreclosures",
+  "contracts": "mo"
+ }
+}
