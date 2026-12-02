@@ -1,0 +1,78 @@
+name: OC regional pilot
+on:
+  schedule:
+    - cron: "25 13 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, pilot/oc-regional]
+    paths: [sfdeals/pilot/**, .github/workflows/oc-pilot.yml]
+permissions:
+  contents: read
+concurrency:
+  group: oc-pilot-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - uses: actions/setup-node@v4
+        with: {node-version: "24"}
+      - run: node --test tests/pilot-ui.test.cjs
+  collect:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        county: [orange, los_angeles, riverside, san_bernardino, san_diego]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      # Pilot ingestion uses only the standard library. No paid APIs or secrets.
+      - run: python -m sfdeals.pilot.run ${{ matrix.county }}
+      - name: Save county output, including failure coverage
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oc-pilot-${{ matrix.county }}
+          path: data/pilot/${{ matrix.county }}/
+          retention-days: 7
+  publish:
+    needs: [test, collect]
+    if: always() && needs.test.result == 'success'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}", fetch-depth: 0}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "oc-pilot-*", path: collected}
+      - name: Publish pilot data only, preserving other markets
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          for county in orange los_angeles riverside san_bernardino san_diego; do
+            src="collected/oc-pilot-$county"
+            if [ -f "$src/coverage.json" ]; then
+              mkdir -p "data/pilot/$county"
+              cp "$src/"*.json "data/pilot/$county/"
+            fi
+          done
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add data/pilot
+          git diff --cached --quiet && exit 0
+          git commit -m "data: OC pilot county coverage and candidates"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin "$TARGET_BRANCH" && git push origin "HEAD:$TARGET_BRANCH" && exit 0
+            sleep 10
+          done
+          exit 1
