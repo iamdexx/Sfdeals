@@ -18,11 +18,17 @@ list disconnected sources and last successful retrievals. No sample/fake propert
   and do not treat a fresh download or service edit date as a fresh assessment roll.
   No confirmed-distress feed is connected yet. Tax-auction page retrieved during discovery described 2025 events;
   do not import it as current distress. Recorder default/sale/rescission indexing remains pending. Anaheim cases now have a separate
-  `cases.json` research feed and `cases-coverage.json` health report. Its Received/Review statuses are complaints
-  under review, not confirmed violations or confirmed residential use. The source uses 1899/1900 close-date
-  sentinels for active cases; real close dates are excluded. Eight-digit APNs are preserved; shorter source APNs
-  are not padded or guessed, and get case-specific CRM IDs. No owner names are imported from the case feed. All other city-level code feeds remain unaudited. County enforcement covers
-  unincorporated areas, not every incorporated city.
+  `cases.json` enriched feed and `cases-coverage.json` health report. Its Received/Review statuses are complaints
+  under review, not confirmed violations. `ownername` is now imported with the latest case date and an explicit
+  case-reported-owner provenance warning; it is not independently verified current title. Blank, protected and
+  redacted names stay blank. Conflicting owner names on the same latest date are not guessed.
+  Parcel queries retrieve mailing address, situs, ZIP and assessed land/improvement/total values for case APNs.
+  The official parcel-outline layer adds year built and positive bedroom counts where unique and published.
+  Legal-lot duplicates with identical attributes collapse; conflicting attributes are rejected. Eight-digit APNs
+  join exactly; shortened numeric IDs generate query candidates but attach only on an exact normalized situs
+  match. Apartment/unit identifiers are preserved. No fabricated owner identities or guessed parcel joins.
+  Assessed values are labeled as such, never used as market value or as a distress signal. Missing use/units remain
+  unknown. Other city-level code feeds remain unaudited; county enforcement covers only unincorporated areas.
 - **Los Angeles:** official public parcel cache, 1-4 units in building 1 with living space. Published use descriptions
   must also indicate residential use before a distress record receives a score. Additional buildings/property-use
   details require manual verification. LADBS open-case CSV covers **City of Los Angeles only**. Join exact
@@ -77,9 +83,15 @@ signals; browser snapshots of worked records remain marked stale. Check Coverage
 
 Full source counts are **not** counts of distressed houses. Scans stream and deduplicate parcel IDs; at most 2,500
 parcel records per county plus up to 2,500 independently refreshed Anaheim case groups are published, prioritizing uniquely matched, recent source-backed residential candidates.
-Research-only parcels and unverified-property-type Anaheim cases score zero. Anaheim groups are ordered by
-most recent case opening date. Matching eight-digit APNs merge into parcel cards when available; otherwise the
-case remains a standalone research card. A failed parcel pull does not prevent the independent case refresh. Non-source-backed records are an initial bounded sample in source order (shown in
+Research-only parcels score zero. Anaheim research priority uses active-status code case +25, a case opened
+within the last 365 days +10, two or more distinct active case numbers +10, and differing verified source mailing
+and situs ZIPs +20. Mailing ZIP difference does not prove absentee ownership. Each component is shown on the
+card; ranking is not a probability of distress or seller motivation. Case dates remain visible and old active
+cases are not called recent. Highest priorities are published first, up to 2,500 groups.
+The collector enriches all case groups before applying the cap, rather than just enriching the first sample.
+It refreshes independently of the countywide parcel sample. If enrichment fails, retain the entire last-good
+case output and expose the failure instead of publishing a partially enriched result. Standalone unscored
+parcel samples remain in source order (shown in
 address order), not a searchable countywide property database. Unmatched signals and ambiguous joins are reported.
 Phone/email data is not scraped. No automatic buyer feed, market valuations or California contract forms are supplied.
 Use local counsel for foreclosure/assignment requirements and verify outreach compliance.
