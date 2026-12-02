@@ -1,80 +1,9 @@
 {
  "as_of": "2026-12-02",
- "updated": "2026-12-02T20:18:41Z",
- "count": 128296,
- "hot": 2304,
+ "updated": "2026-12-02T20:42:27Z",
+ "count": 128295,
+ "hot": 2303,
  "leads": [
-  {
-   "tag": "42889110000",
-   "cid": "42889110000",
-   "handle": "14288000110",
-   "addr": "8954 EDNA ST",
-   "zip": "63147",
-   "county": "St. Louis City",
-   "nbhd": 74,
-   "owner": "BLANCHARD, DAJONN",
-   "mail": "8954 EDNA ST",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63147",
-   "occ": "Y",
-   "landuse": 1110,
-   "units": 1,
-   "sqft": 6688,
-   "year": 1953,
-   "value": 6240.0,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "lender": "",
-   "sale_price": 167500.0,
-   "sale_date": "2025-11-18",
-   "mkt": 32842,
-   "score": 110,
-   "why": [
-    "trustee sale 2026-12-03",
-    "pre-foreclosure filed 2026-08-21"
-   ],
-   "signals": {
-    "trustee": [
-     {
-      "addr": "8954 EDNA ST",
-      "addr_raw": "8954 Edna St",
-      "city": "Saint Louis",
-      "zip": "63147",
-      "county": "St. Louis City",
-      "date": "2026-12-03",
-      "time": "1:00PM",
-      "continued": "",
-      "bid": "$127,750.00",
-      "sale_at": "St. Louis",
-      "case": "",
-      "file": "261472",
-      "firm": "SouthLaw"
-     }
-    ],
-    "recorder": [
-     {
-      "doc": "08212026-0033",
-      "kind": "pre-foreclosure",
-      "type": "APPOINT SUCC TRUSTEE",
-      "date": "2026-08-21",
-      "addrs": [
-       "8954 EDNA ST"
-      ],
-      "pids": [
-       "42889110000"
-      ],
-      "lender": "US BANK NA",
-      "trustee": "SOUTHLAW PC",
-      "parties": [
-       "US BANK NA",
-       "BLANCHARD DAJONN"
-      ]
-     }
-    ]
-   },
-   "as_of": "2026-12-02"
-  },
   {
    "tag": "15289316000",
    "cid": "15289316000",
@@ -782,6 +711,67 @@
       "date": "2026-10-19",
       "type": "Violation Letter",
       "action": "Address; Gutters/Downspout; Porch; Windows"
+     }
+    ]
+   },
+   "as_of": "2026-12-02"
+  },
+  {
+   "tag": "09759310000",
+   "cid": "09759310000",
+   "handle": "10975000310",
+   "addr": "2723 JAMES COOL PAPA BELL AVE",
+   "zip": "63106",
+   "county": "St. Louis City",
+   "nbhd": 59,
+   "owner": "NORTHSIDE REGENERATION LLC",
+   "mail": "1001 BOARDWALK SPRINGS PL",
+   "mail_city": "O'Fallon",
+   "mail_state": "MO",
+   "mail_zip": "63366",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 2230,
+   "year": 1888,
+   "value": 650.0,
+   "tax_bal": 5701.57,
+   "vac_year": 2018,
+   "lender": "722",
+   "sale_price": 14800.0,
+   "sale_date": "1988-07-22",
+   "mkt": 3421,
+   "score": 85,
+   "why": [
+    "absentee",
+    "tax delinquent $5,701",
+    "vacant building since 2018",
+    "1 code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "tax": [
+     {
+      "amount": 5701.57,
+      "year": "",
+      "legal": "city tax balance, more than a year behind"
+     }
+    ],
+    "vacant": [
+     {
+      "mo": 137,
+      "vmin": 5,
+      "vmaj": 6,
+      "csb": 0,
+      "unpd": 4050.0,
+      "year": 2018
+     }
+    ],
+    "citations": [
+     {
+      "date": "2026-12-02",
+      "type": "Violation Letter",
+      "action": "Address; Door; Gutters/Downspout; Open Storage; Parapet; Premise Sidewalk; Walls; Windows"
      }
     ]
    },
@@ -7200,59 +7190,6 @@
       "vmaj": 3,
       "csb": 0,
       "unpd": 3600.0,
-      "year": 2018
-     }
-    ]
-   },
-   "as_of": "2026-12-02"
-  },
-  {
-   "tag": "09759310000",
-   "cid": "09759310000",
-   "handle": "10975000310",
-   "addr": "2723 JAMES COOL PAPA BELL AVE",
-   "zip": "63106",
-   "county": "St. Louis City",
-   "nbhd": 59,
-   "owner": "NORTHSIDE REGENERATION LLC",
-   "mail": "1001 BOARDWALK SPRINGS PL",
-   "mail_city": "O'Fallon",
-   "mail_state": "MO",
-   "mail_zip": "63366",
-   "occ": null,
-   "landuse": 1110,
-   "units": 1,
-   "sqft": 2230,
-   "year": 1888,
-   "value": 650.0,
-   "tax_bal": 5701.57,
-   "vac_year": 2018,
-   "lender": "722",
-   "sale_price": 14800.0,
-   "sale_date": "1988-07-22",
-   "mkt": 3421,
-   "score": 70,
-   "why": [
-    "absentee",
-    "tax delinquent $5,701",
-    "vacant building since 2018",
-    "investor owned"
-   ],
-   "signals": {
-    "tax": [
-     {
-      "amount": 5701.57,
-      "year": "",
-      "legal": "city tax balance, more than a year behind"
-     }
-    ],
-    "vacant": [
-     {
-      "mo": 137,
-      "vmin": 5,
-      "vmaj": 6,
-      "csb": 0,
-      "unpd": 4050.0,
       "year": 2018
      }
     ]
@@ -17074,54 +17011,6 @@
       "sale_at": "Clayton",
       "case": "",
       "file": "225036",
-      "firm": "SouthLaw"
-     }
-    ]
-   },
-   "as_of": "2026-12-02"
-  },
-  {
-   "tag": "16K310676",
-   "cid": "16K310676",
-   "addr": "1507 ANNANDALE DR",
-   "zip": "63130",
-   "county": "St. Louis County",
-   "muni": "University City",
-   "owner": "SPENCER WILLIE L",
-   "careof": "",
-   "mail": "1507 ANNANDALE DR",
-   "mail_city": "Saint Louis",
-   "mail_state": "MO",
-   "mail_zip": "63130",
-   "occ": "Y",
-   "landuse": "Single Family",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 864.0,
-   "year": 1952,
-   "value": 134900.0,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "mkt": 134900.0,
-   "score": 60,
-   "why": [
-    "trustee sale 2026-12-03"
-   ],
-   "signals": {
-    "trustee": [
-     {
-      "addr": "1507 ANNANDALE DR",
-      "addr_raw": "1507 Annandale Dr",
-      "city": "Saint Louis",
-      "zip": "63130",
-      "county": "St. Louis County",
-      "date": "2026-12-03",
-      "time": "2:00PM",
-      "continued": "",
-      "bid": "$60,800.72",
-      "sale_at": "Clayton",
-      "case": "",
-      "file": "262543",
       "firm": "SouthLaw"
      }
     ]
@@ -30362,6 +30251,59 @@
       "parties": [
        "MESSENGER VERA",
        "FREEDOM MORTGAGE CORPORATION"
+      ]
+     }
+    ]
+   },
+   "as_of": "2026-12-02"
+  },
+  {
+   "tag": "42889110000",
+   "cid": "42889110000",
+   "handle": "14288000110",
+   "addr": "8954 EDNA ST",
+   "zip": "63147",
+   "county": "St. Louis City",
+   "nbhd": 74,
+   "owner": "BLANCHARD, DAJONN",
+   "mail": "8954 EDNA ST",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63147",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 6688,
+   "year": 1953,
+   "value": 6240.0,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 167500.0,
+   "sale_date": "2025-11-18",
+   "mkt": 32842,
+   "score": 50,
+   "why": [
+    "pre-foreclosure filed 2026-08-21"
+   ],
+   "signals": {
+    "recorder": [
+     {
+      "doc": "08212026-0033",
+      "kind": "pre-foreclosure",
+      "type": "APPOINT SUCC TRUSTEE",
+      "date": "2026-08-21",
+      "addrs": [
+       "8954 EDNA ST"
+      ],
+      "pids": [
+       "42889110000"
+      ],
+      "lender": "US BANK NA",
+      "trustee": "SOUTHLAW PC",
+      "parties": [
+       "US BANK NA",
+       "BLANCHARD DAJONN"
       ]
      }
     ]
@@ -101131,5 +101073,5 @@
  ],
  "absentee_only": 125992,
  "city": 1553,
- "county": 751
+ "county": 750
 }
