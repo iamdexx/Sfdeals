@@ -1,0 +1,229 @@
+{
+ "name": "Cincinnati, OH",
+ "short": "Cincinnati",
+ "state": "OH",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Hamilton County",
+   "parcels": {
+    "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/COUNTYWIDE/HCE_Parcels_With_Auditor_Data/MapServer/3",
+    "page": 1000,
+    "order": "PARCELID",
+    "where": "CLASS = 510 AND RED_25_FLAG = 'N' AND ADDRNO IS NOT NULL AND OWNAD1 NOT LIKE CONCAT(ADDRNO, ' %')",
+    "map": {
+     "tag": "PARCELID",
+     "addr": [
+      "ADDRNO",
+      "ADDRST",
+      "ADDRSF"
+     ],
+     "owner": "OWNNM1",
+     "mail": "OWNAD1",
+     "mail_city": "OWNADCITY",
+     "mail_state": "OWNADSTATE",
+     "mail_zip": "OWNADZIP",
+     "landuse": "CLASS",
+     "value": "MKT_TOTAL_VAL",
+     "sale_price": "SALAMT",
+     "sale_date": "SALDAT"
+    },
+    "extra": [
+     "INSTTY",
+     "SALDAT",
+     "RED_25_FLAG",
+     "DELQ_TAXES",
+     "DELQ_TAXES_PD"
+    ]
+   },
+   "signals": [
+    {
+     "name": "tax_delinquent",
+     "weight": 35,
+     "label": "behind on property taxes (county auditor)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/COUNTYWIDE/HCE_Parcels_With_Auditor_Data/MapServer/3",
+     "page": 1000,
+     "order": "PARCELID",
+     "where": "CLASS = 510 AND DELQ_TAXES - DELQ_TAXES_PD >= 500",
+     "map": {
+      "tag": "PARCELID",
+      "owed": "DELQ_TAXES",
+      "paid": "DELQ_TAXES_PD",
+      "yearly_tax": "ANNUAL_TAXES"
+     }
+    },
+    {
+     "name": "foreclosure_filed",
+     "weight": 40,
+     "label": "foreclosure filed, still occupied (city registry)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/VacantBuildingLicenses/MapServer/1",
+     "order": "ESRI_OID",
+     "where": "DATA_STATUS = 'FORCLOSD'",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "PARCEL_NO",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS_DESC",
+      "filed": "DATE_FORECLOSED"
+     }
+    },
+    {
+     "name": "vacant_foreclosed",
+     "weight": 30,
+     "label": "vacant foreclosed house (city registry)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/VacantBuildingLicenses/MapServer/1",
+     "order": "ESRI_OID",
+     "where": "DATA_STATUS <> 'FORCLOSD'",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "PARCEL_NO",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS_DESC",
+      "filed": "DATE_FORECLOSED"
+     }
+    },
+    {
+     "name": "condemned",
+     "weight": 40,
+     "label": "condemned building (city code enforcement)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/CodeEnforcement/MapServer/0",
+     "order": "ESRI_OID",
+     "where": "NOTATION = 'CONDEMNATION' AND DATA_STATUS <> 'DUPLICAT'",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "PARCEL",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS",
+      "area": "COMMUNITY"
+     }
+    },
+    {
+     "name": "vacant_order",
+     "weight": 25,
+     "label": "ordered kept vacant (city code enforcement)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/CodeEnforcement/MapServer/0",
+     "order": "ESRI_OID",
+     "where": "NOTATION <> 'CONDEMNATION' AND DATA_STATUS <> 'DUPLICAT'",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "PARCEL",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS",
+      "area": "COMMUNITY"
+     }
+    },
+    {
+     "name": "vacant_license",
+     "weight": 20,
+     "label": "vacant building license (city)",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/VacantBuildingLicenses/MapServer/0",
+     "order": "ESRI_OID",
+     "where": "SUB_TYPE LIKE 'R%'",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "PARCEL",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS",
+      "area": "COMMUNITY"
+     }
+    },
+    {
+     "name": "demolish",
+     "weight": 45,
+     "label": "on the city demolition list",
+     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/CodeEnforcement/MapServer/1",
+     "order": "ESRI_OID",
+     "where": "DATA_STATUS IN ('Processing the property for demolition','Legal steps underway to have building declared a hazard','Bidding for demolition underway')",
+     "map": {
+      "oid": "ESRI_OID",
+      "tag": "ADDRESS",
+      "addr": "ADDRESS",
+      "case": "NUMBER_KEY",
+      "status": "DATA_STATUS",
+      "city_lien": "BALANCE"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "estate or probate deed in the last 2 years",
+     "field": "INSTTY",
+     "in": [
+      "EX - Executor's Deed",
+      "EE - Executors Deed (EX)",
+      "AD - Administrator's Deed",
+      "FD - Fiduciary Deed",
+      "FE - Fiduciary Deed (EX)",
+      "PC - Probate Court (EX)",
+      "CT - Certificate of Transfer"
+     ],
+     "since_field": "SALDAT",
+     "since_days": 730
+    },
+    {
+     "name": "foreclosure_deed",
+     "weight": 20,
+     "label": "foreclosure sale deed in the last 2 years",
+     "field": "INSTTY",
+     "in": [
+      "SD - Sheriff's Deed",
+      "SF - Sheriff Deed (EX)",
+      "PS - Private Selling Officer's Deed"
+     ],
+     "since_field": "SALDAT",
+     "since_days": 730
+    },
+    {
+     "name": "quitclaim",
+     "weight": 15,
+     "label": "quit claim transfer in the last 2 years",
+     "field": "INSTTY",
+     "in": [
+      "QC - Quit Claim Deed",
+      "QE - Quit Claim Deed (EX)"
+     ],
+     "since_field": "SALDAT",
+     "since_days": 730
+    }
+   ],
+   "lookup": "https://wedge.hcauditor.org/"
+  }
+ ],
+ "ui": {
+  "name": "Cincinnati",
+  "st": "OH",
+  "q": " Cincinnati OH",
+  "sigs": [
+   "all",
+   "taxes",
+   "foreclosure",
+   "condemned",
+   "demolition",
+   "vacant",
+   "estate",
+   "quit claim",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://wedge.hcauditor.org/\" target=\"_blank\">Hamilton County Auditor</a> (search parcel {tag})",
+  "title_cos": "Prominent Title Agency, Northwest Title, Prodigy Title Agency, all in the Cincinnati area",
+  "title_call": "Prominent Title or Northwest Title",
+  "law": "Ohio foreclosures go through the courts and end at a sheriff sale, so a filed case gives the owner months to sell. You can assign a purchase contract: tell the seller in writing that you may assign it, sell your contract and never market the house itself, and ask your title company about the current Ohio wholesaler disclosure rules.",
+  "groups": "\"Real Estate Investors Association of Greater Cincinnati (REIAGC)\", \"Cincinnati Real Estate Investors\", \"Cincinnati Wholesale Real Estate Deals\"",
+  "prefc": "<b>Taxes and city lists</b>: the county auditor shows who is behind on property taxes, and Cincinnati posts condemned houses, vacant building orders, its demolition list and a registry of houses with a foreclosure filed. A foreclosure in Ohio ends at a sheriff sale, so the owner still has time to sell.",
+  "sos": "<a href=\"https://businesssearch.ohiosos.gov/\" target=\"_blank\">Ohio SOS business search</a>",
+  "buyers_h": "Active cash buyers (auditor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the Ohio Secretary of State search and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Cincinnati rough numbers per house: cosmetic 15-25k, kitchen+baths 25-45k, roof 10-18k, furnace and AC 7-12k, basement water or foundation 5-20k, knob and tube rewire 10-20k, full gut 60-100k.",
+  "sources": "Hamilton County Auditor parcel records (owner, mailing address, value, sale, taxes owed), City of Cincinnati code enforcement vacant and condemned building cases, demolition list, vacant building licenses and vacant foreclosed property registry (CAGIS)",
+  "contracts": "mo"
+ }
+}
