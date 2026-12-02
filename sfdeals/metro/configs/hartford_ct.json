@@ -1,0 +1,226 @@
+{
+ "name": "Hartford, CT",
+ "short": "Hartford",
+ "state": "CT",
+ "min_value": 60000,
+ "counties": [
+  {
+   "name": "Capitol Planning Region (towns)",
+   "parcels": {
+    "url": "https://services3.arcgis.com/3FL1kr7L4LvwA2Kb/arcgis/rest/services/Connecticut_CAMA_and_Parcel_Layer/FeatureServer/0",
+    "page": 2000,
+    "where": "COG = 'Capitol Region' AND Town_Name <> 'Hartford' AND (UPPER(State_Use_Description) LIKE '%FAM%' OR State_Use_Description IN ('Res Dwelling','Residential') OR State_Use_Description LIKE 'Residentia %') AND (Mailing_State <> 'CT' OR Owner LIKE '%ESTATE OF%' OR NOT (UPPER(Mailing_Address) LIKE CONCAT('%',CONCAT(SUBSTRING(UPPER(Location_1), POSITION(' ' IN Location_1)+2, 4),'%')) AND (UPPER(Mailing_City)=UPPER(Property_City) OR Mailing_Address LIKE CONCAT('%',CONCAT(SUBSTRING(Location_1, 1, POSITION(' ' IN Location_1)-1),' %')))))",
+    "map": {
+     "tag": "CAMA_Link",
+     "addr": "Location_1",
+     "zip": "ZIP_CODE",
+     "muni": "Town_Name",
+     "owner": "Owner",
+     "mail": "Mailing_Address",
+     "mail_city": "Mailing_City",
+     "mail_state": "Mailing_State",
+     "mail_zip": "Mailing_Zip",
+     "landuse": "State_Use_Description",
+     "units": "Occupancy",
+     "year": "AYB",
+     "res_sqft": "Living_Area",
+     "value": "Assessed_Total",
+     "sale_date": "Sale_Date",
+     "sale_price": "Sale_Price"
+    },
+    "extra": [
+     "Owner",
+     "Condition"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate",
+     "field": "Owner",
+     "contains": "ESTATE OF"
+    },
+    {
+     "name": "poor",
+     "weight": 20,
+     "label": "assessor rates the building in poor condition",
+     "field": "Condition",
+     "in": [
+      "P",
+      "VP",
+      "PR",
+      "DL"
+     ]
+    }
+   ],
+   "lookup": "https://www.google.com/search?q={addr}%20CT%20assessor%20property%20card"
+  },
+  {
+   "name": "Capitol Planning Region (Hartford)",
+   "parcels": {
+    "url": "https://utility.arcgis.com/usrsvcs/servers/d6c914471d5948f0be196e6ac95e69a5/rest/services/HartfordOpenDataTables/FeatureServer/6",
+    "page": 2000,
+    "where": "LUC IN ('101','102','103') AND (State <> 'CT' OR OwnerFullName LIKE '%ESTATE%' OR City <> 'HARTFORD' OR NOT (UPPER(MailingAddress1) LIKE CONCAT('%',CONCAT(SUBSTRING(StreetName,1,5),'%'))))",
+    "map": {
+     "tag": "ParcelNumber",
+     "addr": [
+      "LUC",
+      "StreetNumberFrom",
+      "StreetName"
+     ],
+     "owner": "OwnerFullName",
+     "mail": "MailingAddress1",
+     "mail_city": "City",
+     "mail_state": "State",
+     "mail_zip": "Zip10",
+     "landuse": "LUCDescription",
+     "units": "LivingUnits",
+     "year": "YearBuilt",
+     "res_sqft": "TotFinishdArea",
+     "value": "TotApprsdValue",
+     "sale_date": "LastSaleDate",
+     "sale_price": "LastSalePrice"
+    },
+    "extra": [
+     "OwnerFullName"
+    ],
+    "addr_strip": "^10[123] |^(?!10[123] ).*$"
+   },
+   "signals": [
+    {
+     "name": "vacate",
+     "weight": 40,
+     "label": "city ordered the building or a unit vacated",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Record_Type = 'Vacate' AND Record_Status = 'Issued' AND Date_Opened >= '2024'",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    },
+    {
+     "name": "placard",
+     "weight": 40,
+     "label": "city posted the building unfit to live in",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Date_Closed IS NULL AND Record_Type = 'Placard' AND Record_Status IN ('Issued','Placard Compliance Required','Pending Legal Action','In Progress','Placard Recording In Progress')",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 30,
+     "label": "city blight survey found the building vacant",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Date_Closed IS NULL AND Record_Type = 'BRT Survey Inspection' AND Record_Status LIKE 'Vacant%'",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    },
+    {
+     "name": "blight",
+     "weight": 30,
+     "label": "open blight case",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Date_Closed IS NULL AND (Record_Type = 'Blight Remediation Team' OR (Record_Type = 'BRT Survey Inspection' AND Record_Status LIKE 'In Violation%')) AND (Record_Status IN ('In Violation','NOV Issued','Citation Issued','Recommend Citation','Fines Assessed','Fine / Lien Recorded','Lien','Need Lien-paid','Sent to State Attorney','Temporary Vacate Issued','Still in Violation','Pending Legal Action','Stay Pending','Appeal Expired','Vacant - In Violation') OR Record_Status LIKE 'In Violation%' OR Record_Status LIKE 'NOV Issued%')",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    },
+    {
+     "name": "code",
+     "weight": 25,
+     "label": "open housing code violation",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Date_Closed IS NULL AND Record_Type IN ('Building Code Case','Non-Urgent Case','Urgent Case','Urgent After-Hours') AND Record_Status IN ('In Violation','NOV Issued','Citation Issued','Recommend Citation','Fines Assessed','Fine / Lien Recorded','Lien','Need Lien-paid','Sent to State Attorney','Temporary Vacate Issued','Still in Violation','Pending Legal Action','Stay Pending','Appeal Expired','Vacant - In Violation') AND Date_Opened >= '2024'",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    },
+    {
+     "name": "nuisance",
+     "weight": 15,
+     "label": "open trash or overgrowth case",
+     "url": "https://utility.arcgis.com/usrsvcs/servers/7cf59bd708a94395be61954d6f430e3f/rest/services/HartfordOpenDataTables/FeatureServer/1",
+     "where": "ParcelID IS NOT NULL AND Date_Closed IS NULL AND Record_Type IN ('Exterior Garbage or Debris','Overgrown Vegetation/Grass/Weeds','PW Illegal Dumping','Abandoned/Nuisance Vehicle','Rodent Complaint') AND Record_Status IN ('In Violation','Inspector Follow UP')",
+     "map": {
+      "tag": "ParcelID",
+      "addr": "Address",
+      "case": "Case_Number",
+      "kind": "Record_Type",
+      "status": "Record_Status",
+      "opened": "Date_Opened"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate",
+     "field": "OwnerFullName",
+     "contains": "ESTATE"
+    }
+   ],
+   "lookup": "https://www.google.com/search?q={addr}%20Hartford%20CT%20assessor%20property%20card"
+  }
+ ],
+ "ui": {
+  "name": "Hartford",
+  "st": "CT",
+  "q": " CT",
+  "sigs": [
+   "all",
+   "vacated",
+   "unfit",
+   "vacant",
+   "blight",
+   "code violation",
+   "trash",
+   "poor condition",
+   "estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://www.google.com/search?q={addr}%20CT%20assessor%20property%20card\" target=\"_blank\">Town assessor card</a> \u00b7 <a href=\"https://www.google.com/search?q={addr}%20CT%20town%20clerk%20land%20records\" target=\"_blank\">Town land records</a>",
+  "title_cos": "Connecticut closings are run by real estate attorneys, not title companies. Ask a Hartford area investor friendly closing attorney, or use the Connecticut Bar Association lawyer referral",
+  "title_call": "a Connecticut real estate closing attorney",
+  "law": "Connecticut is an attorney state: a licensed attorney must run the closing. You can assign a purchase contract if the contract allows it; tell the seller in writing and sell only your contract, never the house. Foreclosures go through the court (strict foreclosure or foreclosure by sale), so they take months and show up in court records.",
+  "groups": "\"Connecticut Real Estate Investors Association (CT REIA)\", \"Hartford Real Estate Investors\", \"Connecticut Property Owners Alliance\"",
+  "prefc": "<b>Code cases</b> come from the City of Hartford's inspection records and cover Hartford only. An order to vacate or an unfit placard means an inspector found the building unsafe to live in. A blight case means fines of up to $100 a day until it is fixed. <b>Estate</b>: the town still lists a late owner's estate as owner. Hartford leads include 1 to 3 family houses.",
+  "sos": "<a href=\"https://service.ct.gov/business/s/onlinebusinesssearch\" target=\"_blank\">CT business records search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the town sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the CT business records search and call.",
+  "buyers_empty": "No buyers listed yet.",
+  "repairs": "Repairs, Hartford area rough numbers per house: cosmetic 20-35k, kitchen+baths 40-65k, roof 12-25k, heating system 8-18k, lead paint work 10-25k, full gut 100-170k.",
+  "sources": "City of Hartford assessor property table (owner, mailing address, value, year built, last sale), City of Hartford code enforcement records (orders to vacate, unfit placards, blight and housing code cases), Connecticut statewide CAMA and parcel layer for the other 37 Capitol Region towns",
+  "contracts": "mo"
+ }
+}
