@@ -1,0 +1,145 @@
+{
+ "name": "Rochester, NY",
+ "short": "Rochester",
+ "state": "NY",
+ "min_value": 50000,
+ "counties": [
+  {
+   "name": "Monroe County (City of Rochester)",
+   "parcels": {
+    "url": "https://maps.cityofrochester.gov/arcgis/rest/services/INFOR/INFOR_Property_Services/MapServer/1",
+    "page": 2000,
+    "where": "CLASSCD IN ('210','215','220','230','280','281') AND Owner_Occupied <> 'Yes' AND PSTLADDRESS <> SITEADDRESS",
+    "map": {
+     "tag": "PARCELID",
+     "addr": "SITEADDRESS",
+     "zip": "ZIP5",
+     "muni": "CITY",
+     "owner": "OWNERNME1",
+     "mail": "PSTLADDRESS",
+     "mail_city": "OWNER_MAIL_ADDR_CITYSTATE",
+     "mail_zip": "OWNER_MAIL_ADDR_ZIPCODE",
+     "landuse": "CLASSDSCRP",
+     "units": "NORESUNITS",
+     "year": "YEAR_BUILT",
+     "value": "CURRENT_TOTAL_VALUE",
+     "sale_date": "SALE_DATE",
+     "sale_price": "SALE_PRICE"
+    },
+    "extra": [
+     "NBD_VacantStructure",
+     "NBD_VacancyDate",
+     "NBD_Dangerous",
+     "NBD_FireDamage",
+     "RFD_Vacant_CurrentStatus",
+     "Owner_Occupied",
+     "PRINTKEY",
+     "CLASSCD"
+    ]
+   },
+   "signals": [
+    {
+     "name": "demolish",
+     "weight": 45,
+     "label": "open demolition case (city code enforcement)",
+     "url": "https://maps.cityofrochester.gov/arcgis/rest/services/NBD/Building_Blocks_Code_Enforcement/MapServer/0",
+     "where": "Status LIKE 'Open%' AND CaseGroup = 'Demolition' AND UseCode IN ('210','215','220','230','280','281')",
+     "map": {
+      "tag": "SBLNumber",
+      "case": "CaseNumber",
+      "kind": "CaseGroup",
+      "status": "Status",
+      "open_violations": "TotalOpenViolations",
+      "opened": "CaseOpenDate"
+     }
+    },
+    {
+     "name": "code_case",
+     "weight": 25,
+     "label": "open code case with unfixed violations (city)",
+     "url": "https://maps.cityofrochester.gov/arcgis/rest/services/NBD/Building_Blocks_Code_Enforcement/MapServer/0",
+     "where": "Status LIKE 'Open%' AND CaseType = 'CodeEnf' AND CaseGroup <> 'Demolition' AND TotalOpenViolations NOT IN ('0','') AND UseCode IN ('210','215','220','230','280','281')",
+     "map": {
+      "tag": "SBLNumber",
+      "case": "CaseNumber",
+      "kind": "CaseGroup",
+      "status": "Status",
+      "open_violations": "TotalOpenViolations",
+      "opened": "CaseOpenDate"
+     }
+    },
+    {
+     "name": "tax_late",
+     "weight": 30,
+     "label": "city taxes past due",
+     "url": "https://maps.cityofrochester.gov/arcgis/rest/services/NBD/Building_Blocks_Code_Enforcement/MapServer/8",
+     "where": "InterestDue > 100 AND PrincipalDue > 0",
+     "map": {
+      "tag": "SBL20",
+      "owed": "TotalDue",
+      "interest": "InterestDue"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "dangerous",
+     "weight": 40,
+     "label": "marked dangerous (city inspector)",
+     "field": "NBD_Dangerous",
+     "in": [
+      "Yes"
+     ]
+    },
+    {
+     "name": "fire",
+     "weight": 30,
+     "label": "fire damage (city inspector)",
+     "field": "NBD_FireDamage",
+     "in": [
+      "Yes"
+     ]
+    },
+    {
+     "name": "vacant",
+     "weight": 25,
+     "label": "vacant house (city vacant list)",
+     "field": "NBD_VacantStructure",
+     "in": [
+      "Y"
+     ]
+    }
+   ],
+   "lookup": "https://maps.cityofrochester.gov/arcgis/rest/services/INFOR/INFOR_Property_Services/MapServer/1/query?where=PARCELID%3D%27{tag}%27&outFields=*&f=html"
+  }
+ ],
+ "ui": {
+  "name": "Rochester",
+  "st": "NY",
+  "q": " Rochester NY",
+  "sigs": [
+   "all",
+   "demolition",
+   "code case",
+   "taxes past due",
+   "vacant",
+   "dangerous",
+   "fire",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://maps.cityofrochester.gov/arcgis/rest/services/INFOR/INFOR_Property_Services/MapServer/1/query?where=PARCELID%3D%27{tag}%27&outFields=*&f=html\" target=\"_blank\">City parcel record</a> · <a href=\"https://www.cityofrochester.gov/property-information\" target=\"_blank\">City property lookup</a>",
+  "title_cos": "Crossroads Abstract and Metro Real Estate Services, both in downtown Rochester",
+  "title_call": "Crossroads Abstract or Metro Real Estate Services",
+  "law": "New York is an attorney state: both sides use a lawyer and the attorney holds the deposit, so your closing runs through a real estate attorney with an abstract company doing the title search. You can assign a purchase contract; put the assignment right in the contract and never market the house itself. Foreclosure is judicial and slow (often 2 to 3 years), so owners behind on taxes or a mortgage have time to sell to you.",
+  "groups": "\"Freedom First REIA\" (FFREIA), \"Rochester Real Estate Investors\", \"Rochester NY Wholesale Deals\"",
+  "prefc": "<b>Code cases</b>: the city posts every open code enforcement case. An open case with unfixed violations means the owner is being ticketed, and a <b>demolition case</b> means the city is moving to take the house down. <b>Taxes past due</b> means this year's city tax bill has unpaid installments with interest; the city sells or forecloses on old tax liens. <b>Vacant</b>, <b>dangerous</b> and <b>fire damage</b> come from city inspectors' vacant house checks. Leads cover the City of Rochester only for now.",
+  "sos": "<a href=\"https://apps.dos.ny.gov/publicInquiry/\" target=\"_blank\">NY Department of State search</a>",
+  "buyers_h": "Active cash buyers (city assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the City of Rochester sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the NY Department of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Rochester rough numbers per house: cosmetic 12-20k, kitchen+baths 25-45k, roof 10-18k, furnace or boiler 6-12k, lead paint and old wiring 8-20k, full gut 60-100k.",
+  "sources": "City of Rochester parcel layer (owner, mailing address, assessed value, last sale, vacant house inspections), City of Rochester code enforcement cases and current tax bills",
+  "contracts": "mo"
+ }
+}
