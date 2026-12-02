@@ -1,0 +1,98 @@
+{
+ "name": "Fresno, CA",
+ "short": "Fresno",
+ "state": "CA",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Fresno County",
+   "parcels": {
+    "url": "https://gisprod10.co.fresno.ca.us/server/rest/services/FC_PARCEL_SELECT/MapServer/0",
+    "page": 2000,
+    "where": "USE_PRIMARY = 'S01' AND SOURCE_LAYER = 'PARCELS' AND HOMEOWNER_EXEMP = 0 AND WORD_DESCRIPTION LIKE '[1-9]%' AND SUBSTRING(WORD_DESCRIPTION,1,5) <> SUBSTRING(ADDRESS1,1,5)",
+    "map": {
+     "tag": "APN",
+     "addr": "WORD_DESCRIPTION",
+     "muni": "SITEADDRESS2",
+     "owner": "NAME1",
+     "mail": "ADDRESS1",
+     "mail_city": "ADDRESS2",
+     "landuse": "USE_PRIMARY",
+     "value": "TOTAL_ASSESSED_VALUE",
+     "sale_date": "RECORDING_DATE"
+    },
+    "addr_strip": "\\s+[A-Z]{2}$",
+    "extra": [
+     "NAME1",
+     "HOMEOWNER_EXEMP",
+     "RECORDING_DATE"
+    ]
+   },
+   "signals": [
+    {
+     "name": "lien",
+     "weight": 30,
+     "label": "city code enforcement lien",
+     "url": "https://services2.arcgis.com/WkBUojyNPhsWOk1W/arcgis/rest/services/CodeEnforcementLiens24/FeatureServer/0",
+     "order": "OBJECTID_1",
+     "map": {
+      "tag": "APN"
+     }
+    },
+    {
+     "name": "code",
+     "weight": 25,
+     "label": "open county code violation case",
+     "url": "https://gisprod10.co.fresno.ca.us/server/rest/services/Hosted/Public_Records_Violations/FeatureServer/3",
+     "order": "folderrsn",
+     "page": 1000,
+     "where": "statuscode <> 5 AND indate >= DATE '2022-01-01' AND propertylocation IS NOT NULL",
+     "addr_strip": "(\\s+(AVE|AVENUE|ST|STREET|RD|ROAD|DR|DRIVE|WAY|LN|LANE|CT|COURT|BLVD|PL|CIR))?((?<![0-9])(?<!\\s[NSEW])\\s+(FRESNO|CLOVIS|SANGER|SELMA|REEDLEY|KERMAN|CARUTHERS|RIVERDALE|AUBERRY))?\\s*$",
+     "map": {
+      "tag": "folderrsn",
+      "addr": "propertylocation",
+      "case": "folderrsn",
+      "opened": "indate",
+      "what": "violationdescription"
+     }
+    }
+   ],
+   "derived": [
+    {
+     "name": "lifeestate",
+     "weight": 15,
+     "label": "life estate on title",
+     "field": "NAME1",
+     "contains": "LIFE ESTATE"
+    }
+   ],
+   "lookup": "https://gisportal.co.fresno.ca.us/portal/home/"
+  }
+ ],
+ "ui": {
+  "name": "Fresno",
+  "st": "CA",
+  "q": " Fresno County CA",
+  "sigs": [
+   "all",
+   "lien",
+   "code violation",
+   "life estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "Parcel number (APN) {tag}: look it up with the Fresno County Assessor or Tax Collector",
+  "title_cos": "Chicago Title, Fidelity National Title, First American Title, all in Fresno",
+  "title_call": "Chicago Title or Fidelity National Title",
+  "law": "California lets you assign a purchase contract; say in the contract that you may assign it, and market only your contract, never the house. Foreclosure here is non-judicial (trustee sale), and escrow and title companies close, not attorneys. Once a notice of default is recorded on a house the owner lives in, the Home Equity Sales Contract Act applies: a specific contract form and a 5 business day right to cancel.",
+  "groups": "\"Central Valley Real Estate Investors\", \"Fresno Real Estate Investors\", \"Fresno Wholesale Deals\"",
+  "prefc": "<b>Lien</b>: the City of Fresno recorded a code enforcement lien against the parcel for unpaid fines or cleanup costs. <b>Code violation</b>: Fresno County has an open code case at the address, in the unincorporated area. Every lead is a single family house with no homeowner exemption and a tax bill mailed somewhere else. The value shown is the Prop 13 assessed value, usually well below market.",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Fresno County publishes deed dates but not sale prices, so there is no buyer list from the assessor yet. Ask your title company for recent cash closings in the zip.",
+  "buyers_empty": "No buyer list for Fresno yet: the county does not publish sale prices.",
+  "repairs": "Repairs, Fresno rough numbers per house: cosmetic 15-30k, kitchen+baths 30-55k, roof 12-20k, HVAC 8-15k, foundation and dry rot 10-25k, full gut 80-130k.",
+  "sources": "Fresno County parcel layer (owner, mailing address, situs, land use, assessed value, homeowner exemption, last recording date), City of Fresno code enforcement liens, Fresno County code violation cases",
+  "contracts": "mo"
+ }
+}
