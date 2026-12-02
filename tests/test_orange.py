@@ -11,7 +11,7 @@ def record(pid='23308434'):
 
 def test_real_owner_names_not_placeholders():
     assert oc.owner_name('  ABC  LLC ')=='ABC LLC'
-    for v in ['',None,'Protected per CA code','UNKNOWN','N/A','REDACTED']:
+    for v in ['',None,'Protected per CA code','UNKNOWN','N/A','REDACTED','Refused','Hold Parcel','Hold']:
         assert oc.owner_name(v)==''
 
 

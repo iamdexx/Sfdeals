@@ -15,7 +15,7 @@ PARCELS = {
 
 def owner_name(value):
     name = re.sub(r"\s+", " ", str(value or "")).strip()
-    if not name or re.search(r"protected|redacted|not available|unknown|^n/?a$|^none$|^null$", name, re.I):
+    if not name or re.search(r"protected|redacted|not available|unknown|^n/?a$|^none$|^null$|^refused$|^hold(?: parcel)?$", name, re.I):
         return ""
     return name
 
