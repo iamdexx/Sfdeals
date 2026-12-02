@@ -1,0 +1,168 @@
+{
+ "name": "Providence, RI",
+ "short": "Providence",
+ "state": "RI",
+ "min_value": 80000,
+ "counties": [
+  {
+   "name": "Providence County",
+   "parcels": {
+    "url": "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Parcels_with_CAMA/FeatureServer/0",
+    "page": 2000,
+    "where": "MuniUseCode IN ('01','02') AND NOT (UPPER(SUBSTRING(OwnerAddress,1,2)) = UPPER(SUBSTRING(ParcAddress,1,2)) AND UPPER(OwnerAddress) LIKE '%' || UPPER(SUBSTRING(ParcAddress,5,3)) || '%')",
+    "map": {
+     "tag": "PROPID",
+     "addr": "ParcAddress",
+     "zip": "ZIP_POSTAL",
+     "muni": "MuniName",
+     "owner": "Owner1",
+     "mail": "OwnerAddress",
+     "mail_city": "OwnerCity",
+     "mail_state": "OwnerState",
+     "mail_zip": "Owner_Zip",
+     "landuse": "MuniUseCodeDesc",
+     "units": "NumUnits",
+     "year": "YearBuilt",
+     "res_sqft": "LivingArea",
+     "value": "AssessedValueTotal",
+     "sale_date": "SaleDate",
+     "sale_price": "SalePrice"
+    }
+   },
+   "signals": [
+    {
+     "name": "condemned",
+     "weight": 40,
+     "label": "condemned by city inspectors (2023-24 case)",
+     "url": "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Violations_Code_Enforcement_/FeatureServer/0",
+     "order": "FID",
+     "where": "Condemnation = 'True'",
+     "addr_strip": ",?\\s*(unit [^,]*,\\s*)*providence,?\\s*ri.*$",
+     "map": {
+      "tag": "Mbl",
+      "addr": "Address",
+      "case": "Record__",
+      "kind": "Complaint_Type",
+      "status": "Record_Status",
+      "opened": "Date_of_First_Inspection"
+     }
+    },
+    {
+     "name": "code_violation",
+     "weight": 25,
+     "label": "open housing code violation (2023-24 city case)",
+     "url": "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Violations_Code_Enforcement_/FeatureServer/0",
+     "order": "FID",
+     "where": "Record_Status = 'Active'",
+     "addr_strip": ",?\\s*(unit [^,]*,\\s*)*providence,?\\s*ri.*$",
+     "map": {
+      "tag": "Mbl",
+      "addr": "Address",
+      "case": "Record__",
+      "kind": "Complaint_Type",
+      "status": "Record_Status",
+      "opened": "Date_of_First_Inspection"
+     }
+    },
+    {
+     "name": "abandoned",
+     "weight": 20,
+     "label": "reported to the city as abandoned (2023-24 case)",
+     "url": "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Violations_Code_Enforcement_/FeatureServer/0",
+     "order": "FID",
+     "where": "Complaint_Type = 'Abandoned Property'",
+     "addr_strip": ",?\\s*(unit [^,]*,\\s*)*providence,?\\s*ri.*$",
+     "map": {
+      "tag": "Mbl",
+      "addr": "Address",
+      "case": "Record__",
+      "kind": "Complaint_Type",
+      "status": "Record_Status",
+      "opened": "Date_of_First_Inspection"
+     }
+    },
+    {
+     "name": "vacant",
+     "weight": 20,
+     "label": "on the city vacant property list (2023)",
+     "url": "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Vacant_Properties_Layer/FeatureServer/0",
+     "order": "OID",
+     "where": "MuniUseCode IN ('01','02')",
+     "map": {
+      "tag": "PROPID",
+      "addr": "ShortLabel",
+      "zoning": "Code"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://www.providenceri.gov/tax-assessor/"
+  },
+  {
+   "name": "Providence County (Cranston)",
+   "parcels": {
+    "url": "https://arcgisserver.cranstonri.org/arcgis/rest/services/Parcels/FeatureServer/54",
+    "page": 2000,
+    "where": "CAMAExtract_StateUse IN ('01','02') AND (NOT (SUBSTRING(CAMAExtract_OwnerAddress,1,2) = SUBSTRING(CAMAExtract_ParcAddress,1,2) AND UPPER(CAMAExtract_OwnerAddress) LIKE '%' || UPPER(SUBSTRING(CAMAExtract_ParcAddress,5,3)) || '%') OR (CAMAExtract_Owner1 LIKE '% ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%LIFE ESTATE%' AND CAMAExtract_Owner1 NOT LIKE '%REAL ESTATE%') OR (CAMAExtract_LastSaleDate > CURRENT_TIMESTAMP - INTERVAL '550' DAY AND CAMAExtract_LastSalePrice >= 10000))",
+    "map": {
+     "tag": "CAMAExtract_PropID",
+     "addr": "CAMAExtract_ParcAddress",
+     "muni": "Parcels_MuniName",
+     "owner": "CAMAExtract_Owner1",
+     "mail": "CAMAExtract_OwnerAddress",
+     "mail_city": "CAMAExtract_OwnerCity",
+     "mail_state": "CAMAExtract_OwnerState",
+     "mail_zip": "CAMAExtract_OwnerZip",
+     "landuse": "CAMAExtract_MuniUseCodeDesc",
+     "year": "CAMAExtract_YearBuilt",
+     "res_sqft": "CAMAExtract_LivingArea",
+     "value": "CAMAExtract_AssessedValueTotal",
+     "sale_date": "CAMAExtract_LastSaleDate",
+     "sale_price": "CAMAExtract_LastSalePrice"
+    },
+    "extra": [
+     "CAMAExtract_Owner1"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner name on the tax roll includes an estate",
+     "field": "CAMAExtract_Owner1",
+     "contains": " ESTATE"
+    }
+   ],
+   "lookup": "https://gis.vgsi.com/cranstonri/"
+  }
+ ],
+ "ui": {
+  "name": "Providence",
+  "st": "RI",
+  "q": " RI",
+  "sigs": [
+   "all",
+   "condemned",
+   "code violation",
+   "abandoned",
+   "vacant",
+   "estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://www.providenceri.gov/tax-assessor/\" target=\"_blank\">Providence assessor</a> \u00b7 <a href=\"https://gis.vgsi.com/cranstonri/\" target=\"_blank\">Cranston assessor</a> \u00b7 <a href=\"https://www.google.com/search?q={addr}%20RI%20assessor%20property%20card\" target=\"_blank\">Search this address</a>",
+  "title_cos": "Rhode Island closings are run by a real estate attorney or a title company working with one. Ask at a Rhode Island Real Estate Investors Group meeting for an investor friendly closing attorney in Providence",
+  "title_call": "a Rhode Island real estate closing attorney",
+  "law": "You can assign a purchase contract in Rhode Island if the contract allows it; tell the seller in writing and sell only your contract, never the house. A Rhode Island attorney has to prepare the deed. Most foreclosures are non-judicial (power of sale) after a required mediation notice, and tax sales are run by each city's tax collector with a one year right to redeem.",
+  "groups": "\"Rhode Island Real Estate Investors Group (RIREIG)\", \"Rhode Island real estate investors\", \"Providence wholesale deals\"",
+  "prefc": "<b>Code cases</b> come from the Providence inspectors' list of housing code cases from 2023 and early 2024 that were still open, including condemned and abandoned houses. <b>Vacant</b> is the city's 2023 vacant property list. Both lists are old, so check that the house is still in that state before you call. <b>Estate</b> (Cranston only) means the tax roll names an estate as owner. Leads are 1 to 5 family houses in Providence and Cranston.",
+  "sos": "<a href=\"https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx\" target=\"_blank\">RI Secretary of State business search</a>",
+  "buyers_h": "Active cash buyers (assessor sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the Cranston sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the RI Secretary of State business search and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Providence area rough numbers per house: cosmetic 20-35k, kitchen+baths 40-65k, roof 12-25k, heating system 8-18k, lead paint work 10-25k, full gut 100-170k.",
+  "sources": "City of Providence parcel and assessor layer (owner, mailing address, value, year built, last sale; 2024 tax roll), Providence code enforcement violation cases (2023 to early 2024), Providence vacant property list (2023), City of Cranston parcel and assessor layer (2026 tax roll)",
+  "contracts": "mo"
+ }
+}
