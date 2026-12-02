@@ -1,5 +1,57 @@
 # Orange County regional pilot
 
+## Distress-first correction (December 2, 2026)
+
+The default OC list now reads `data/pilot/orange/distress.json`, **not the Anaheim case list**.
+It contains 56 tax-notice candidates from 20 OC cities/communities, each with an individual/trust
+assessee in the official notice, a unique exact county parcel match, usable situs and county bedroom/year-built
+evidence. This is residential evidence, **not verified 1–4-unit use, owner occupancy or current ownership**.
+All 56 have published assessee names and county mailing addresses. One also matches the recent Anaheim case feed.
+The source amounts total $1,250,691.79 **as of June 30, 2026**, not a current balance.
+
+### Tax sources and audit
+
+- June 2026 impending-power-to-sell notice: 184 entries, parsed by PDF row band and table column;
+  amounts as of June 30, 2026, first publication June 1. This is a notice of impending authority, NOT a scheduled auction.
+- September 2026 three-year delinquency notice: four tax subaccounts, all with dotted suffixes.
+  These cannot be safely mapped by deleting the suffix and are withheld for review. This list only includes
+  undeliverable reminders, not all three-year delinquent accounts.
+- June 2026 impending-default newspaper page is a general notice, not a parcel roll; not imported as fictitious leads.
+- Exact source URLs, notice/amount dates, PDF pages/items and SHA-256 hashes are retained in coverage and signals.
+- 128 of 184 parcel entries are excluded. Reasons can overlap: missing building evidence (128),
+  missing situs (72), nonstandard/mobile/possessory assessment (48), entity/institution assessee (32),
+  ambiguous/unmatched parcel (2). No vacant lots, businesses or unmapped subaccounts are silently promoted.
+  Audit is `data/pilot/orange/distress-review.json`.
+
+### Current taxes are NOT verified
+
+The live county tax-bill application uses a CAPTCHA/session-validation gate. No bypass, anonymous token
+reuse, or gated endpoint automation is implemented. A June notice does not establish December unpaid status.
+Every card and coverage report explicitly says current taxes are unverified and links to the official tax search.
+There are **zero verified-current-unpaid records**, not 56 verified distressed households.
+Full current OC delinquency coverage requires a permitted current electronic roll/export or manual official-bill
+verification, followed by recurring redemption/payment-plan reconciliation. A ready-to-send public-records request
+is in `docs/oc-current-tax-records-request.txt`; the Agent has not sent it.
+
+### Ranking and separation
+
+Main-list priority: strongest official tax-default notice only (impending-power 50 or three-year 35),
+notice evidence within 120 days +10, APN-matched recent Anaheim feed +15, differing county mailing
+and situs ZIPs +10. Evidence older than 365 days is withheld. No dollar-amount/equity/assessed-value heuristic
+is treated as motivation or probability of conversion. Code-only properties cannot enter this list.
+`/?pilot=oc&research=1` retains the previous code research separately; CRM keys remain unchanged.
+Tax notice owners remain explicitly dated assessees, not verified current title. Stale worked tax leads are labeled
+as dropped snapshots; old worked code-only leads do not leak into the default distress list.
+
+Run `python -m sfdeals.pilot.run orange_tax` for tax-only refresh. Existing `orange` runs case, tax and
+parcel pulls independently and reports failures without replacing last-good output with partial results.
+Install requirements first (`pip install -r requirements.txt`); PDF parsing reuses pinned PyMuPDF.
+The supplied workflow template now installs these dependencies in collection jobs. If already installed, update
+that installed copy too. The integration still cannot publish `.github/workflows` changes.
+
+The remaining sections describe supporting parcel/code research and other counties, not complete distress coverage.
+
+
 Open `/pilot/` (redirects to `/?pilot=oc`). The original homepage, markets, data and CRM keys are unchanged.
 Pilot notes, buyers, follow-ups, inbox/webhook settings and backups use an `ocpilot_` browser-storage namespace.
 They are browser-local, not a shared multi-user CRM. There is no authentication or paid service in this pilot.

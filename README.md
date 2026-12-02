@@ -35,6 +35,7 @@ Seller pages live at `/sell/<metro>/` on the site. The form posts to a Pages Fun
 ## Orange County regional pilot
 
 Open `/pilot/` for a separate Orange, Los Angeles, Riverside, San Bernardino and San Diego workspace.
-Existing markets and notes are preserved. Coverage is partial and disclosed in-app; notes remain browser-local.
+Existing markets and notes are preserved. OC defaults to documented tax-default notice candidates with parcel/building/individual-assessee screening.
+Current unpaid taxes remain unverified; code-only research is separate. Coverage is partial and disclosed in-app; notes remain browser-local.
 See [pilot operation and sources](docs/oc-pilot.md). To enable scheduled refreshes, install
 [the supplied workflow](docs/workflows/oc-pilot.yml) as `.github/workflows/oc-pilot.yml`.
