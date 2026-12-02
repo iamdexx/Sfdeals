@@ -259,7 +259,7 @@ def initialize():
             write(folder / "leads.json", {"count": 0, "hot": 0, "absentee_only": 0, "published": 0, "leads": []})
             write(folder / "buyers.json", [])
     write(OUT / "markets.json", {k: {"name": v["name"], "st": "CA", "key": k, "q": " " + v["name"] + " CA",
-        "sigs": (["all", "active-status code case", "multiple active", "mailing ZIP differs", "research only"] if k=="orange" else ["all", "research only", "code case", "Tax sale"]),
+        "sigs": (["all", "official impending", "three-year", "Anaheim", "mailing ZIP", "research only", "active-status code case", "multiple active"] if k=="orange" else ["all", "research only", "code case", "Tax sale"]),
         "lookup": '<a href="' + v["lookup"] + '" target="_blank">Official property lookup</a>',
         "title_cos": "a California escrow/title office", "title_call": "a California escrow/title office",
         "law": "Use California counsel-approved agreements and comply with foreclosure, solicitation and privacy requirements. No California contract template is supplied.",
@@ -272,16 +272,25 @@ def initialize():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("county", choices=["init", "orange_cases", *COUNTIES])
+    parser.add_argument("county", choices=["init", "orange_cases", "orange_tax", *COUNTIES])
     args = parser.parse_args()
     initialize()
-    if args.county == "orange_cases":
+    if args.county == "orange_tax":
+        from .tax import collect as collect_tax
+        collect_tax()
+    elif args.county == "orange_cases":
         collect_cases()
     elif args.county != "init":
         failures = []
         if args.county == "orange":
             try:
                 collect_cases()
+            except Exception as exc:
+                failures.append(str(exc))
+        if args.county == "orange":
+            try:
+                from .tax import collect as collect_tax
+                collect_tax()
             except Exception as exc:
                 failures.append(str(exc))
         try:

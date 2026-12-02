@@ -35,7 +35,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      # Pilot ingestion uses only the standard library. No paid APIs or secrets.
+      # PDF tax-notice parsing uses the repository-pinned PyMuPDF dependency.
+      - run: pip install -r requirements.txt
+      # No paid APIs or secrets.
       - run: python -m sfdeals.pilot.run ${{ matrix.county }}
       - name: Save county output, including failure coverage
         if: always()
