@@ -1,0 +1,207 @@
+{
+ "name": "Cleveland, OH",
+ "short": "Cleveland",
+ "state": "OH",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Cuyahoga County",
+   "parcels": {
+    "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Parcel_Analytics_(PUBLIC_DRAFT_)/FeatureServer/0",
+    "page": 2000,
+    "where": "tax_luc IN ('5100','5200') AND (mail_state <> 'OH' OR mail_addr_street NOT LIKE CONCAT(parcel_addr, ' %') OR total_net_delq_balance > 0 OR foreclosure_flag = 1 OR cert_sold_flag = 1)",
+    "map": {
+     "tag": "parcelpin",
+     "addr": [
+      "parcel_addr",
+      "parcel_predir",
+      "parcel_street",
+      "parcel_suffix"
+     ],
+     "zip": "parcel_zip",
+     "muni": "parcel_city",
+     "owner": "parcel_owner",
+     "mail": "mail_addr_street",
+     "mail_city": "mail_city",
+     "mail_state": "mail_state",
+     "mail_zip": "mail_zip",
+     "landuse": "tax_luc_description",
+     "year": "max_age",
+     "res_sqft": "total_res_liv_area",
+     "value": "gross_certified_total",
+     "sale_date": "last_transfer_date",
+     "sale_price": "last_sales_amount"
+    },
+    "extra": [
+     "total_net_delq_balance",
+     "foreclosure_flag",
+     "cert_sold_flag"
+    ]
+   },
+   "signals": [
+    {
+     "name": "condemned",
+     "weight": 45,
+     "label": "condemned by the city",
+     "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Current_Condemnations/FeatureServer/0",
+     "page": 1000,
+     "map": {
+      "tag": "DW_Parcel",
+      "addr": "Address",
+      "date": "Condemnation_Date"
+     },
+     "addr_strip": ",?\\s*CLEVELAND,?\\s*OH.*$"
+    },
+    {
+     "name": "fire",
+     "weight": 35,
+     "label": "fire damage violation (city)",
+     "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Complaint_Violation_Notices/FeatureServer/0",
+     "page": 1000,
+     "where": "ACTIVE_VIOLATION = 'Yes' AND TYPE_OF_VIOLATION IN ('Fire Damage')",
+     "map": {
+      "tag": "DW_Parcel",
+      "addr": "ADDRESS",
+      "case": "V_PERMIT_ID",
+      "kind": "TYPE_OF_VIOLATION",
+      "status": "RECORD_STATUS",
+      "date": "ISSUE_DATE"
+     },
+     "addr_strip": ",?\\s*CLEVELAND,?\\s*OH.*$"
+    },
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open housing code violation (city)",
+     "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Complaint_Violation_Notices/FeatureServer/0",
+     "page": 1000,
+     "where": "ACTIVE_VIOLATION = 'Yes' AND TYPE_OF_VIOLATION IN ('Exterior Maintenance','Interior/Exterior Maintenance','Interior Maintenance','Hazardous Conditions','Vacate')",
+     "map": {
+      "tag": "DW_Parcel",
+      "addr": "ADDRESS",
+      "case": "V_PERMIT_ID",
+      "kind": "TYPE_OF_VIOLATION",
+      "status": "RECORD_STATUS",
+      "date": "ISSUE_DATE"
+     },
+     "addr_strip": ",?\\s*CLEVELAND,?\\s*OH.*$"
+    },
+    {
+     "name": "vacant_viol",
+     "weight": 20,
+     "label": "vacant and not registered with the city",
+     "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Complaint_Violation_Notices/FeatureServer/0",
+     "page": 1000,
+     "where": "ACTIVE_VIOLATION = 'Yes' AND TYPE_OF_VIOLATION IN ('Failure to Register') AND VIOLATION_CITATIONS LIKE 'VACANT%'",
+     "map": {
+      "tag": "DW_Parcel",
+      "addr": "ADDRESS",
+      "case": "V_PERMIT_ID",
+      "kind": "TYPE_OF_VIOLATION",
+      "status": "RECORD_STATUS",
+      "date": "ISSUE_DATE"
+     },
+     "addr_strip": ",?\\s*CLEVELAND,?\\s*OH.*$"
+    },
+    {
+     "name": "boardup",
+     "weight": 20,
+     "label": "city board up in the last 2 years",
+     "url": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Boardup_Permits/FeatureServer/0",
+     "page": 1000,
+     "where": "FILE_DATE >= CURRENT_TIMESTAMP - 730",
+     "map": {
+      "tag": "DW_Parcel",
+      "addr": "PRIMARY_ADDRESS",
+      "case": "PERMIT_ID",
+      "date": "FILE_DATE"
+     },
+     "addr_strip": ",?\\s*CLEVELAND,?\\s*OH.*$"
+    }
+   ],
+   "derived": [
+    {
+     "name": "tax_lien",
+     "weight": 45,
+     "label": "tax lien certificate sold (county treasurer)",
+     "field": "cert_sold_flag"
+    },
+    {
+     "name": "tax_foreclosure",
+     "weight": 35,
+     "label": "foreclosure flag on the county tax bill",
+     "field": "foreclosure_flag"
+    },
+    {
+     "name": "tax_delq",
+     "weight": 30,
+     "label": "delinquent taxes owed (county treasurer)",
+     "field": "total_net_delq_balance"
+    }
+   ],
+   "lookup": "https://myplace.cuyahogacounty.gov/"
+  },
+  {
+   "name": "Cuyahoga County",
+   "parcels": {
+    "url": "https://gis.cuyahogacounty.gov/server/rest/services/Open_Data_Parcels/MapServer/1",
+    "page": 2000,
+    "where": "tax_luc = '5100' AND (mail_state <> 'OH' OR mail_addr_street NOT LIKE CONCAT(par_addr, ' %'))",
+    "map": {
+     "tag": "parcelpin",
+     "addr": [
+      "par_addr",
+      "par_predir",
+      "par_street",
+      "par_suffix"
+     ],
+     "zip": "par_zip",
+     "muni": "par_city",
+     "owner": "deeded_owner",
+     "mail": "mail_addr_street",
+     "mail_city": "mail_city",
+     "mail_state": "mail_state",
+     "mail_zip": "mail_zip",
+     "landuse": "tax_luc_description",
+     "res_sqft": "total_res_liv_area",
+     "value": "gross_certified_total",
+     "sale_date": "transfer_date",
+     "sale_price": "sales_amount"
+    }
+   },
+   "signals": [],
+   "lookup": "https://myplace.cuyahogacounty.gov/"
+  }
+ ],
+ "ui": {
+  "name": "Cleveland",
+  "st": "OH",
+  "q": " Cleveland OH",
+  "sigs": [
+   "all",
+   "condemned",
+   "fire",
+   "housing code",
+   "vacant",
+   "board up",
+   "tax lien",
+   "foreclosure",
+   "delinquent taxes",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://myplace.cuyahogacounty.gov/\" target=\"_blank\">County MyPlace</a> (search parcel {tag}) \u00b7 <a href=\"https://cpdocket.cp.cuyahogacounty.gov/\" target=\"_blank\">Court docket</a>",
+  "title_cos": "Revere Title in Independence, Black Tie Title in Strongsville, Cleveland Home Title",
+  "title_call": "Revere Title or Black Tie Title",
+  "law": "Ohio lets you assign a purchase contract, but since March 2, 2026 (Ohio Revised Code 5301.95) a wholesaler must give the owner a separate written disclosure, in bold 12 point type, and both of you must sign and date it before the purchase contract is signed. Skip it and the owner can cancel any time before closing and keep your earnest money. Market your contract, never the house. Ohio is a judicial foreclosure state, so foreclosures are public court cases that end in a sheriff sale.",
+  "groups": "\"Great Lakes REIA\", \"Greater Cleveland Real Estate Investor Association\", \"Lake Erie Real Estate Investors Association\"",
+  "prefc": "<b>City violations</b>: Cleveland posts every open building and housing violation, condemnation and board up. Condemned means an inspector found the house unsafe; the owner must fix it or the city can tear it down and bill them. <b>Delinquent taxes</b> and the tax lien and foreclosure flags come from the county tax bill.",
+  "sos": "<a href=\"https://businesssearch.ohiosos.gov/\" target=\"_blank\">Ohio SOS search</a>",
+  "buyers_h": "Active cash buyers (county sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county transfer data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the Ohio Secretary of State and call.",
+  "buyers_empty": "No buyers found in the sale data yet.",
+  "repairs": "Repairs, Cleveland rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 9-16k, furnace or boiler 5-10k, basement waterproofing 5-15k, lead paint and old windows 8-20k, full gut 50-90k.",
+  "sources": "City of Cleveland Property Insights parcel layer (owner, mailing address, value, year built, sale, tax balance), City of Cleveland open violations, condemnations and board up permits, Cuyahoga County parcels for the suburbs",
+  "contracts": "mo"
+ }
+}
