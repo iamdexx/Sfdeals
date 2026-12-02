@@ -33,7 +33,8 @@ def write(path, obj):
 
 def apn(value):
     # Never cast parcel identifiers to numbers or remove leading zeroes.
-    return re.sub(r"[\s-]", "", str(value or "")).upper()
+    text = re.sub(r"[\s-]", "", str(value or "")).upper()
+    return text if re.fullmatch(r"[A-Z0-9]+", text) else ""
 
 
 def address(value):
@@ -187,12 +188,15 @@ def collect(key):
               "url": cfg["url"], "resources": cfg["resources"], "last_success": previous.get("last_success")}
     try:
         meta, count = metadata(cfg)
+        print(f"{key}: validated schema; scanning {count} source rows", flush=True)
         signal_index, signal_health = signals(cfg, collected)
         health.update(source_records=count, publisher_last_edit=(meta.get("editingInfo") or {}).get("lastEditDate"), signal_source=signal_health)
         research, seen, matches, inspected = [], set(), {}, 0
         if not cfg.get("inventory_only"):
             for raw in rows(cfg, meta, count):
                 inspected += 1
+                if inspected % 100000 == 0:
+                    print(f"{key}: scanned {inspected}/{count}", flush=True)
                 p = parcel(raw, cfg, collected)
                 if not p["apn"] or p["apn"] in seen:
                     continue
@@ -234,6 +238,53 @@ def collect(key):
     print(json.dumps(health))
 
 
+ANAHEIM = {
+    "url": "https://services3.arcgis.com/hPs600I3X0RTaaaq/arcgis/rest/services/CodeEnforcementCasesPublic/FeatureServer/0",
+    "where": "casestatus IN ('Received','Review')",
+    "map": {"apn": "parcel", "addr": "address", "case": "casenumber", "status": "casestatus", "date": "opendate", "closed": "closeddate"},
+}
+
+
+def collect_cases():
+    """Anaheim only. Unconfirmed complaints/review cases, never scored as residential distress."""
+    folder, collected = OUT / "orange", stamp()
+    old = json.loads((folder / "cases-coverage.json").read_text()) if (folder / "cases-coverage.json").exists() else {}
+    health = {"status": "failed", "url": ANAHEIM["url"], "checked_at": collected,
+              "last_success": old.get("last_success"), "note": "Anaheim only. Received/Review cases are not confirmed violations. Residential use, current status and parcel matches require verification; some source APNs omit leading zeroes, which are NOT guessed."}
+    try:
+        meta, count = metadata(ANAHEIM)
+        grouped = {}
+        for a in rows(ANAHEIM, meta, count):
+            closed = date_value(a.get("closeddate"))
+            # The publisher uses 1899/1900 sentinel close dates for these active statuses.
+            if a.get("casestatus") not in ("Received", "Review") or (closed and closed.year > 1900):
+                continue
+            case, pid = apn(a.get("casenumber")), apn(a.get("parcel"))
+            addr = re.sub(r"\s+ANAHEIM[ ,]+CA(?:LIFORNIA)?[ ,]+\d{5}(?:-\d{4})?\s*$", "", str(a.get("address") or ""), flags=re.I)
+            if not case or not re.match(r"^[1-9]\d*\b", addr):
+                continue
+            tag = "06059-" + pid if len(pid) == 8 and pid.isdigit() else "06059-CASE-" + case
+            p = grouped.setdefault(tag, {**parcel({}, COUNTIES["orange"], collected), "tag": tag, "cid": pid,
+                "apn": pid, "addr": address(addr), "muni": "Anaheim", "source_url": ANAHEIM["url"],
+                "why": ["research only", "Anaheim case review (verify property use)"], "opened": ""})
+            opened = date_value(a.get("opendate"))
+            day = opened.isoformat() if opened else ""
+            p["opened"] = max(p["opened"], day)
+            p["signals"].setdefault("code", []).append({"sig": "code", "label": "Anaheim case: " + a["casestatus"],
+                "case": a["casenumber"], "date": day, "link": ANAHEIM["url"], "weight": 0, "fresh": False,
+                "retrieved_at": collected})
+        records = sorted(grouped.values(), key=lambda p: (p["opened"], p["tag"]), reverse=True)[:LIMIT]
+        write(folder / "cases.json", {"updated": collected, "records": records})
+        health.update(status="collected", last_success=collected, records=count, published=len(records),
+                      publisher_last_edit=(meta.get("editingInfo") or {}).get("lastEditDate"))
+    except Exception as exc:
+        health["error"] = str(exc)[:350]
+        write(folder / "cases-coverage.json", health)
+        raise
+    write(folder / "cases-coverage.json", health)
+    print(json.dumps(health), flush=True)
+
+
 def initialize():
     for key, cfg in COUNTIES.items():
         folder = OUT / key
@@ -256,8 +307,21 @@ def initialize():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("county", choices=["init", *COUNTIES])
+    parser.add_argument("county", choices=["init", "orange_cases", *COUNTIES])
     args = parser.parse_args()
     initialize()
-    if args.county != "init":
-        collect(args.county)
+    if args.county == "orange_cases":
+        collect_cases()
+    elif args.county != "init":
+        failures = []
+        if args.county == "orange":
+            try:
+                collect_cases()
+            except Exception as exc:
+                failures.append(str(exc))
+        try:
+            collect(args.county)
+        except Exception as exc:
+            failures.append(str(exc))
+        if failures:
+            raise SystemExit("; ".join(failures))

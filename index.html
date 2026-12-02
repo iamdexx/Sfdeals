@@ -42,10 +42,11 @@ a{color:var(--acc)}
 <input type="file" id="imp" class="hidden" accept="application/json" onchange="importState(this)">
 <script>
 const PILOT=new URLSearchParams(location.search).get('pilot')==='oc';
+if(PILOT)document.querySelector('link[rel="manifest"]').href='/pilot/manifest.json';
 // Scope every CRM note, saved market, inbox key and webhook to the pilot arm.
 const STORAGE=PILOT?new Proxy({}, {get:(_,k)=>localStorage.getItem('ocpilot_'+String(k)),set:(_,k,v)=>{localStorage.setItem('ocpilot_'+String(k),v);return true}}):localStorage;
 const DATA_ROOT=PILOT?'data/pilot':'data';
-let COVERAGE={};
+let COVERAGE={},CASE_COVERAGE={};
 const $=s=>document.querySelector(s), M=$('#main');
 let leads=[],buyers=[],meta={},view='today',filter='',sig='all';
 const MARKETS={
@@ -78,6 +79,7 @@ async function loadMarkets(){
   if(PILOT){
     if(!MARKETS.orange)throw Error('Pilot registry is incomplete');
     await Promise.all(Object.keys(MARKETS).map(async k=>{try{const r=await fetch(`${DATA_ROOT}/${k}/coverage.json?`+Date.now());if(!r.ok)throw 0;COVERAGE[k]=await r.json()}catch(e){COVERAGE[k]={status:'unavailable',note:'Coverage report could not be loaded. Do not assume this county is current.'}}}));
+    try{CASE_COVERAGE=await (await fetch(`${DATA_ROOT}/orange/cases-coverage.json?`+Date.now())).json()}catch(e){CASE_COVERAGE={status:'not_run'}}
     document.querySelector('[data-v="start"]').textContent='Coverage';
     const banner=document.createElement('div');banner.className='card';banner.innerHTML='<b>OC Regional Pilot</b><div class="mut">Orange · Los Angeles · Riverside · San Bernardino · San Diego<br>Research candidates, not verified motivation or market values. Notes are separate from the main app.</div>';document.querySelector('header').prepend(banner);
   }
@@ -97,7 +99,9 @@ const today=()=>new Date().toISOString().slice(0,10);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function load(){
   try{const d=await (await fetch(`${DATA_ROOT}/${mk}/leads.json?`+Date.now())).json();leads=d.leads;meta=d;}catch(e){meta={error:String(e)}}
+  if(PILOT&&mk==='orange'){try{const d=await (await fetch(`${DATA_ROOT}/orange/cases.json?`+Date.now())).json();for(const c of d.records){const existing=leads.find(l=>l.tag===c.tag);if(existing){existing.signals.code=c.signals.code;existing.why=[...existing.why,'Anaheim case review (verify property use)'];existing.case_retrieved_at=c.retrieved_at}else leads.push(c)}}catch(e){}}
   for(const [t,c] of Object.entries(S.crm)){if(c.lead&&touched(c)&&!leads.some(l=>l.tag===t))leads.push({...c.lead,stale:true})}
+  if(PILOT)leads.sort(compareLeads);
   holdSync();
   try{buyers=await (await fetch(`${DATA_ROOT}/${mk}/buyers.json?`+Date.now())).json()}catch(e){buyers=[]}
   if(PILOT){$('#sub').innerHTML=`${esc(MK.name)} · ${esc(COVERAGE[mk]?.status||'not_run')} · ${meta.updated?fresh(meta):'no successful pull yet'}`;go(location.hash.slice(1)||'start');return;}
@@ -126,8 +130,9 @@ function holdSync(){
 const heldTags=()=>new Set((S.held||[]).map(h=>h.tag));
 const newSince=()=>{const t=heldTags();return leads.slice(0,HOLD).filter(l=>!t.has(l.tag)).length};
 function refreshList(){S.held=null;holdSync();leadsView()}
+const compareLeads=(a,b)=>b.score-a.score||(PILOT?Number(Object.values(b.signals||{}).flat().length>0)-Number(Object.values(a.signals||{}).flat().length>0):0)||a.addr.localeCompare(b.addr);
 function leadsView(){
-  const q=filter.toLowerCase(),held=heldTags(),base=leads.filter(l=>PILOT||held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>b.score-a.score||a.addr.localeCompare(b.addr)),list=lastList=base.filter(l=>(sig==='all'||(sig==='2+ signals'&&stack(l)>=2)||(sig==='3+ signals'&&stack(l)>=3)||l.why.some(w=>w.includes(sig)))&&(!q||l.addr.toLowerCase().includes(q)||l.owner.toLowerCase().includes(q)||(S.crm[l.tag]?.notes||'').toLowerCase().includes(q)));
+  const q=filter.toLowerCase(),held=heldTags(),base=leads.filter(l=>PILOT||held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort(compareLeads),list=lastList=base.filter(l=>(sig==='all'||(sig==='2+ signals'&&stack(l)>=2)||(sig==='3+ signals'&&stack(l)>=3)||l.why.some(w=>w.includes(sig)))&&(!q||l.addr.toLowerCase().includes(q)||l.owner.toLowerCase().includes(q)||(S.crm[l.tag]?.notes||'').toLowerCase().includes(q)));
   M.innerHTML=`<input placeholder="Search address, owner, notes" value="${esc(filter)}" oninput="filter=this.value;leadsView()">
   <select onchange="sig=this.value;leadsView()">${MK.sigs.concat(['2+ signals','3+ signals']).map(s=>`<option ${s===sig?'selected':''}>${s}</option>`).join('')}</select>
   <div class="row"><div class="mut">${list.length} ${PILOT?'pilot records (bounded sample)':'leads, list held since '+(S.heldAt||today())}</div><button class="b alt" onclick="exportCsv()">Export CSV</button><button class="b alt" onclick="refreshList()">Refresh list${newSince()?' ('+newSince()+' new)':''}</button></div>
@@ -253,15 +258,16 @@ function csvRow(l){const c=S.crm[l.tag]||{},o=(l.owner||'').trim(),sp=o.includes
 function exportCsv(){const rows=lastList.length?lastList:leads;const csv=[CSVCOLS.join(',')].concat(rows.map(csvRow)).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=`${MK.key}-leads-${today()}.csv`;a.click()}
 async function pushWebhook(tag){const u=STORAGE.webhook_url;if(!u)return;const l=leads.find(x=>x.tag===tag)||S.crm[tag]?.lead;if(!l)return;const c=S.crm[tag]||{};
  try{await fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({event:'lead.updated',market:MK.name,state:MK.st,lead:{...l,status:c.status,notes:c.notes,next:c.next,phone:c.phone,log:c.log}})})}catch(e){}}
-function exportState(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([STORAGE[MK.key]||'{}'],{type:'application/json'}));a.download=`${MK.key}-${today()}.json`;a.click()}
+function exportState(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([STORAGE[MK.key]||'{}'],{type:'application/json'}));a.download=`${PILOT?'ocpilot-':''}${MK.key}-${today()}.json`;a.click()}
 function importState(i){const r=new FileReader();r.onload=()=>{STORAGE[MK.key]=r.result;location.reload()};r.readAsText(i.files[0])}
 window.onhashchange=()=>{const v=location.hash.slice(1);if(v&&v!==view)go(v)};
 function pilotStart(){
  const county=COVERAGE[mk]||{};
  M.innerHTML=`<h2>Orange County regional pilot</h2><p>The existing CRM concepts, isolated data and notes. County inclusion does not mean complete city or distress coverage.</p>
  <div class="card"><b>Five-county coverage</b>${Object.entries(MARKETS).map(([k,m])=>{const c=COVERAGE[k]||{};return `<p><a href="#" onclick="setMarket('${k}');return false">${esc(m.name)}</a> · ${esc(c.status||'not_run')}<br><span class="mut">${c.inspected??0} rows scanned · ${c.published??0} published · ${c.source_backed??0} source-backed candidates<br>Last successful collection: ${esc(c.last_success||'never')}</span></p>`}).join('')}</div>
- <div class="card"><b>${esc(MK.name)}: source coverage</b><p class="mut">${esc(county.note)}</p>${county.error?`<p style="color:var(--warn)">Last pull failed: ${esc(county.error)}. Older records, if present, remain dated as originally retrieved.</p>`:''}<p><a href="${esc(county.url||'#')}" target="_blank">Parcel source</a> · ${esc(county.status||'not_run')}</p><div class="mut">Publisher last-edit metadata: ${county.publisher_last_edit?esc(new Date(county.publisher_last_edit).toISOString()):'not supplied'}. This is not necessarily the assessment-roll date.<br>${esc(county.sample_note||'No successful collection yet.')}</div>${(county.resources||[]).map(r=>`<p><a href="${esc(r.url)}" target="_blank">${esc(r.name)}</a> · ${esc(r.status)}<br><span class="mut">${esc(r.note)}</span></p>`).join('')}</div>
- <div class="card"><b>What the scores mean</b><p>Research-only parcels score zero. A score requires a uniquely matched, source-reported distress record and residential-use confirmation. A score is not proof that the owner wants to sell. No-exemption, old deeds and LLC ownership alone do not establish distress.</p><p>Maximum 2,500 published records per county, prioritizing source-backed candidates. This is a research sample, not an exhaustive parcel search. Scheduled daily after merge; check each county's actual last success.</p><p>No automated cash-buyer claims, market-value estimates or California contract templates are supplied. Obtain legal review and check outreach restrictions before using records.</p></div><button class="b" onclick="go('leads')">Open pilot records</button>`;
+ <div class="card"><b>${esc(MK.name)}: source coverage</b><p class="mut">${esc(county.note)}</p>${county.error?`<p style="color:var(--warn)">Last pull failed: ${esc(county.error)}. Older records, if present, remain dated as originally retrieved.</p>`:''}<p><a href="${esc(county.url||'#')}" target="_blank">Parcel source</a> · ${esc(county.status||'not_run')}</p><div class="mut">Publisher last-edit metadata: ${county.publisher_last_edit?esc(new Date(county.publisher_last_edit).toISOString()):'not supplied'}. This is not necessarily the assessment-roll date.<br>${esc(county.sample_note||'No successful collection yet.')}</div>${county.signal_source?`<p><a href="${esc(county.signal_source.url)}" target="_blank">Connected signal source</a> · ${esc(county.signal_source.status)} · ${county.signal_source.records} records<br><span class="mut">${county.ambiguous_joins||0} ambiguous joins rejected · ${county.unmatched_signal_keys||0} unmatched signal keys</span></p>`:''}${(county.resources||[]).map(r=>`<p><a href="${esc(r.url)}" target="_blank">${esc(r.name)}</a> · ${esc(r.status)}<br><span class="mut">${esc(r.note)}</span></p>`).join('')}</div>
+ ${mk==='orange'?`<div class="card"><b>Anaheim case research feed</b><p>${esc(CASE_COVERAGE.status||'not_run')} · ${CASE_COVERAGE.records||0} source cases · ${CASE_COVERAGE.published||0} published parcel/case groups</p><p class="mut">${esc(CASE_COVERAGE.note||'No successful collection yet.')} Last success: ${esc(CASE_COVERAGE.last_success||'never')}${CASE_COVERAGE.error?' · '+esc(CASE_COVERAGE.error):''}</p></div>`:''}
+ <div class="card"><b>What the scores mean</b><p>Research-only parcels score zero. A score requires a uniquely matched, source-reported distress record and residential-use confirmation. A score is not proof that the owner wants to sell. No-exemption, old deeds and LLC ownership alone do not establish distress.</p><p>Maximum 2,500 published parcel records per county, plus up to 2,500 independently refreshed Anaheim case groups; case groups prioritize recent opening dates. This is a research sample, not an exhaustive parcel search. Daily refresh requires installing the supplied GitHub workflow; check each county's actual last success.</p><p>No automated cash-buyer claims, market-value estimates or California contract templates are supplied. Obtain legal review and check outreach restrictions before using records.</p></div><button class="b" onclick="go('leads')">Open pilot records</button>`;
 }
 function pilotMore(){M.innerHTML=`<div class="card"><b>Separate pilot workspace</b><p>Notes, buyers, follow-ups, backups and webhook settings are kept separately for each pilot county in this browser. They are not shared with other people or the main app. Back up regularly.</p><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore pilot backup</button></div><div class="card"><b>Send records to another CRM</b><p>Export CSV from Leads. Optional webhook posts records when you change status or log contact.</p><input placeholder="Webhook URL" value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div><div class="card"><b>California pilot safeguards</b><p>${MK.law} Assessed values are not market valuations. The offer calculator is a scenario tool, not a valuation.</p><a href="docs/oc-pilot.md">Pilot operations and source notes</a> · <a href="#start">Coverage</a></div>`}
 loadMarkets().then(load).catch(e=>{M.textContent='Could not load pilot configuration: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});

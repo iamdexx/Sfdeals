@@ -17,8 +17,11 @@ list disconnected sources and last successful retrievals. No sample/fake propert
   The open-data portal lists no license and an older update date: review reuse/redistribution with the publisher,
   and do not treat a fresh download or service edit date as a fresh assessment roll.
   No confirmed-distress feed is connected yet. Tax-auction page retrieved during discovery described 2025 events;
-  do not import it as current distress. Recorder default/sale/rescission indexing and Anaheim code cases are pending
-  validated automation and matching. All other city-level code feeds remain unaudited. County enforcement covers
+  do not import it as current distress. Recorder default/sale/rescission indexing remains pending. Anaheim cases now have a separate
+  `cases.json` research feed and `cases-coverage.json` health report. Its Received/Review statuses are complaints
+  under review, not confirmed violations or confirmed residential use. The source uses 1899/1900 close-date
+  sentinels for active cases; real close dates are excluded. Eight-digit APNs are preserved; shorter source APNs
+  are not padded or guessed, and get case-specific CRM IDs. No owner names are imported from the case feed. All other city-level code feeds remain unaudited. County enforcement covers
   unincorporated areas, not every incorporated city.
 - **Los Angeles:** official public parcel cache, 1-4 units in building 1 with living space. Published use descriptions
   must also indicate residential use before a distress record receives a score. Additional buildings/property-use
@@ -67,14 +70,16 @@ credentials are required. Sandbox egress cannot reach county servers, so live bu
 or another ordinary-network environment, not misrepresented by mocked tests.
 
 Runtime checks validate mapped fields, source counts, server page limits, stable order, empty/repeated pages and
-end-of-scan counts. A shortened page is not end-of-data. If data changes mid-scan, fail rather than publish a partial
+end-of-scan counts (not a transactionally frozen source snapshot). A shortened page is not end-of-data. If data changes mid-scan, fail rather than publish a partial
 snapshot; rerun. If a source fails, preserve last-good county candidates with their ORIGINAL timestamps and publish
 failed coverage. Successful empty snapshots clear prior candidates. Current-source reconciliation removes disappeared
 signals; browser snapshots of worked records remain marked stale. Check Coverage before using any records.
 
 Full source counts are **not** counts of distressed houses. Scans stream and deduplicate parcel IDs; at most 2,500
-records per county are published, prioritizing uniquely matched, recent source-backed residential candidates.
-Research-only parcels score zero. Non-source-backed records are an initial bounded sample in source order (shown in
+parcel records per county plus up to 2,500 independently refreshed Anaheim case groups are published, prioritizing uniquely matched, recent source-backed residential candidates.
+Research-only parcels and unverified-property-type Anaheim cases score zero. Anaheim groups are ordered by
+most recent case opening date. Matching eight-digit APNs merge into parcel cards when available; otherwise the
+case remains a standalone research card. A failed parcel pull does not prevent the independent case refresh. Non-source-backed records are an initial bounded sample in source order (shown in
 address order), not a searchable countywide property database. Unmatched signals and ambiguous joins are reported.
 Phone/email data is not scraped. No automatic buyer feed, market valuations or California contract forms are supplied.
 Use local counsel for foreclosure/assignment requirements and verify outreach compliance.
