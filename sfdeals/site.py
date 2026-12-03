@@ -11,7 +11,7 @@ from .markets import MARKETS
 from .util import ROOT
 
 OUT = ROOT / "site"
-APP = "https://sfdeals.vercel.app"
+APP = "https://sfdeals.pages.dev"
 BRAND = "Deals"
 SIGNAL_COPY = {
     "pre-foreclosure": ("Pre-foreclosure", "The lender has recorded a successor trustee or a notice of sale. The newspaper notice and auction usually follow in 3 to 8 weeks. The owner can still sell."),

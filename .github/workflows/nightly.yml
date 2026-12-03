@@ -91,3 +91,9 @@ jobs:
       - name: deploy to Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != ''
         run: cd site && npx -y wrangler@3 pages deploy . --project-name=deals-site --branch=main --commit-dirty=true
+      - name: deploy the app to Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          mkdir app && cp -r index.html manifest.json sw.js icon-192.png icon-512.png data app/
+          printf '/data/*\n  Cache-Control: no-cache\n' > app/_headers
+          cd app && npx -y wrangler@3 pages deploy . --project-name=sfdeals --branch=main --commit-dirty=true
