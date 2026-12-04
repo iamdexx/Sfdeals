@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T00:29:09Z",
- "count": 50792,
- "hot": 1716,
+ "updated": "2026-12-04T08:54:28Z",
+ "count": 50800,
+ "hot": 1724,
  "leads": [
   {
    "tag": "2840526000",
@@ -48,6 +48,30 @@
       "sale_date": 1796601600000,
       "plaintiff": "Bank of America",
       "defendant": "Jeffery Hawtorne et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2840526000",
+      "addr": "3126 N 14TH ST",
+      "case": "26CV000504",
+      "sale_date": 1796601600000,
+      "plaintiff": "Bank of America",
+      "defendant": "Jeffery Hawthrone et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2840526000",
+      "addr": "3126 N 14TH ST",
+      "case": "26CV000504",
+      "sale_date": 1796601600000,
+      "plaintiff": "Bank of America",
+      "defendant": "Jeffery Hawthorne et al.",
       "status": "NULL"
      }
     ],
@@ -181,6 +205,80 @@
       "tag": "1780253000",
       "addr": "9516 W SILVER SPRING DR",
       "opened": 1783468800000,
+      "status": "Inspection Due"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2300275000",
+   "cid": "2300275000",
+   "addr": "4775 N 30TH ST",
+   "zip": "53209",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "PETERKIN INVTS GROUP LLC",
+   "careof": "",
+   "mail": "10175 ELGIN WAY",
+   "mail_city": "Bristow, Va",
+   "mail_state": "",
+   "mail_zip": "20136",
+   "occ": null,
+   "landuse": 8820,
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2414,
+   "year": 1900,
+   "value": 103900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-03-28",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 103900,
+   "score": 80,
+   "why": [
+    "absentee",
+    "sheriff foreclosure sale scheduled (county)",
+    "registered vacant building (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2300275000",
+      "addr": "4775 N 30TH ST",
+      "case": "26CV002054",
+      "sale_date": 1797206400000,
+      "plaintiff": "JP Morgan Chase Bank",
+      "defendant": "Peterkin Investment Group LLC et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2300275000",
+      "addr": "4775 N 30TH ST",
+      "case": "26CV002054",
+      "sale_date": 1797206400000,
+      "plaintiff": "JP Morgan Chase Bank",
+      "defendant": "Peterkin Investment Group et al.",
+      "status": "NULL"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "registered vacant building (city)",
+      "tag": "2300275000",
+      "addr": "4775 N 30TH ST",
+      "opened": 1773792000000,
       "status": "Inspection Due"
      }
     ]
@@ -365,6 +463,66 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "4581409000",
+   "cid": "4581409000",
+   "addr": "1733 S LAYTON BL",
+   "zip": "53215",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "LINDA R WOLFE",
+   "careof": "",
+   "mail": "1733 S LAYTON BL",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53215",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1596,
+   "year": 1918,
+   "value": 189000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-06-25",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 189000,
+   "score": 75,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)",
+    "registered vacant building (city)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "4581409000",
+      "addr": "1733 S LAYTON BLVD",
+      "case": "26CV005296",
+      "sale_date": 1796601600000,
+      "plaintiff": "Summit Credit Union",
+      "defendant": "Estate of Linda Wolfe",
+      "status": "Adjourned on 10-30-26 until 12-07-26 from 11-16-26"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "registered vacant building (city)",
+      "tag": "4581409000",
+      "addr": "1733 S LAYTON BL",
+      "opened": 1745798400000,
+      "status": "Inspection Due"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "3512111000",
    "cid": "3512111000",
    "addr": "2245 N 16TH ST",
@@ -529,6 +687,66 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "5080504000",
+   "cid": "5080504000",
+   "addr": "3021 S 16TH ST",
+   "zip": "53215",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "ROSECELE BORGEN",
+   "careof": "",
+   "mail": "3021 S 16TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53215",
+   "occ": null,
+   "landuse": 8820,
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1998,
+   "year": 1926,
+   "value": 274500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2000-04-26",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 274500,
+   "score": 75,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)",
+    "registered vacant building (city)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "5080504000",
+      "addr": "3021 S 16TH ST",
+      "case": "26CV003852",
+      "sale_date": 1797206400000,
+      "plaintiff": "Wilmington Savings Fund Society",
+      "defendant": "Estate of Rosecele Borgen et al.",
+      "status": "NULL"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "registered vacant building (city)",
+      "tag": "5080504000",
+      "addr": "3021 S 16TH ST",
+      "opened": 1753833600000,
+      "status": "Inspection Due"
      }
     ]
    },
@@ -1286,6 +1504,104 @@
       "sale_date": 1796601600000,
       "plaintiff": "JPMorgan Chase Bank",
       "defendant": "Estate of Betty Sue Hayes et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2920131000",
+   "cid": "2920131000",
+   "addr": "8221 W LISBON AVE",
+   "zip": "53222",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "SHERGILL INVESTMENT GROUP LL",
+   "careof": "",
+   "mail": "5742 S 41ST ST",
+   "mail_city": "Greenfield, Wi",
+   "mail_state": "",
+   "mail_zip": "53221",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1093,
+   "year": 1952,
+   "value": 226200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-03-10",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 226200,
+   "score": 65,
+   "why": [
+    "absentee",
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2920131000",
+      "addr": "8221 W LISBON AVE",
+      "case": "25CV001531",
+      "sale_date": 1797206400000,
+      "plaintiff": "Renovo Capital LLC",
+      "defendant": "Firmbizness LLC et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0340796000",
+   "cid": "0340796000",
+   "addr": "8950 N 95TH ST",
+   "zip": "53224",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "SHARON R BURT",
+   "careof": "",
+   "mail": "8950 B N 95TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53224",
+   "occ": null,
+   "landuse": 8811,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1054,
+   "year": 1970,
+   "value": 52500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2004-04-15",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 52500,
+   "score": 65,
+   "why": [
+    "absentee",
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "0340796000",
+      "addr": "8950 N 95TH ST",
+      "case": "25CV003189",
+      "sale_date": 1797206400000,
+      "plaintiff": "Woodlands Condominium Homeowners Association Inc.",
+      "defendant": "Sharon Burt et al.",
       "status": "NULL"
      }
     ]
@@ -5259,56 +5575,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "3490306000",
-   "cid": "3490306000",
-   "addr": "2123 N 33RD ST",
-   "zip": "53208",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "LOVELY RENTAL PROPERTIES LLC",
-   "careof": "",
-   "mail": "911 N 37TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53208",
-   "occ": null,
-   "landuse": 8820,
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1962,
-   "year": 1902,
-   "value": 80300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-04-24",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 80300,
-   "score": 50,
-   "why": [
-    "absentee",
-    "sheriff foreclosure sale scheduled (county)",
-    "investor owned"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "3490306000",
-      "addr": "2123 N 33RD ST",
-      "case": "25CV005313",
-      "sale_date": 1796601600000,
-      "plaintiff": "Renovo Capital LLC",
-      "defendant": "L & R Restoration LLC et al.",
-      "status": "NULL"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "4702121000",
    "cid": "4702121000",
    "addr": "2123 S 26TH ST",
@@ -8807,56 +9073,6 @@
       "addr": "2709 W LINCOLN AVE",
       "opened": 1739404800000,
       "status": "Inspection Due"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "4010985000",
-   "cid": "4010985000",
-   "addr": "2712 W CLYBOURN ST",
-   "zip": "53208",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "BLUE HEART LLC",
-   "careof": "",
-   "mail": "2712 W CLYBOURN",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53208",
-   "occ": null,
-   "landuse": 8830,
-   "units": 4,
-   "sqft": null,
-   "res_sqft": 5212,
-   "year": 1896,
-   "value": 248200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-11-18",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 248200,
-   "score": 50,
-   "why": [
-    "absentee",
-    "sheriff foreclosure sale scheduled (county)",
-    "investor owned"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "4010985000",
-      "addr": "2712 W CLYBOURN ST",
-      "case": "26CV004003",
-      "sale_date": 1796601600000,
-      "plaintiff": "Educators Credit Union",
-      "defendant": "Blue Heart LLC",
-      "status": "NULL"
      }
     ]
    },
@@ -17465,6 +17681,56 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1910618000",
+   "cid": "1910618000",
+   "addr": "5300 N 46TH ST",
+   "zip": "53218",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "NI WISCONSIN HOLDINGS LLC",
+   "careof": "",
+   "mail": "W327S7589 SQUIRE LN",
+   "mail_city": "Mukwonago, Wi",
+   "mail_state": "",
+   "mail_zip": "53149",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1072,
+   "year": 1952,
+   "value": 152100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-07-19",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 152100,
+   "score": 50,
+   "why": [
+    "absentee",
+    "sheriff foreclosure sale scheduled (county)",
+    "investor owned"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "1910618000",
+      "addr": "5300 N 46TH ST",
+      "case": "25CV005314",
+      "sale_date": 1797206400000,
+      "plaintiff": "Renovo Capital LLC",
+      "defendant": "NI Wisconsin Holdings LLC et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1880728000",
    "cid": "1880728000",
    "addr": "5309 N 68TH ST",
@@ -19939,6 +20205,30 @@
       "plaintiff": "Marine Credit Union",
       "defendant": "Joe Collins et al.",
       "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2160045000",
+      "addr": "10453 W FAIRMOUNT AVE",
+      "case": "25CV010320",
+      "sale_date": 1796601600000,
+      "plaintiff": "Marine Credit Union",
+      "defendant": "Joe Collins et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2160045000",
+      "addr": "10453 W FAIRMOUNT AVE",
+      "case": "25CV010320",
+      "sale_date": 1796601600000,
+      "plaintiff": "Marine Credit Union",
+      "defendant": "Joe Colins et al.",
+      "status": "NULL"
      }
     ]
    },
@@ -20460,6 +20750,54 @@
       "plaintiff": "MidFirst Bank",
       "defendant": "Carol Dobek et al.",
       "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "4381074000",
+   "cid": "4381074000",
+   "addr": "1436 S 54TH ST",
+   "zip": "53214",
+   "county": "Milwaukee County suburbs",
+   "muni": "West Milwaukee",
+   "owner": "RICE JANEI",
+   "careof": "",
+   "mail": "1436 S 54TH ST",
+   "mail_city": "West Milwaukee Wi",
+   "mail_state": "",
+   "mail_zip": "53214",
+   "occ": null,
+   "landuse": "RESIDENTIAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 216400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 216400,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "4381074000",
+      "addr": "1436 S 54TH ST",
+      "case": "26CV000413",
+      "sale_date": 1796601600000,
+      "plaintiff": "Click N Close Inc",
+      "defendant": "Janei Rice et al.",
+      "status": "Adjourned on 10-13-26 until 12-07-26 from 10-26-26"
      }
     ]
    },
@@ -21331,6 +21669,66 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "4971241000",
+   "cid": "4971241000",
+   "addr": "2340 S 11TH ST",
+   "zip": "53215",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "AMALIA ESQUIVEL MEJIA",
+   "careof": "",
+   "mail": "2340 S 11TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53215",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 600,
+   "year": 1899,
+   "value": 125000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2006-07-31",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 125000,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "4971241000",
+      "addr": "2340 S 11TH ST",
+      "case": "25CV003565",
+      "sale_date": 1797206400000,
+      "plaintiff": "Select Portfolio Servicing Inc",
+      "defendant": "Amalia Esquivel Mejia et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "4971241000",
+      "addr": "2340 S 11TH ST",
+      "case": "25CV003565",
+      "sale_date": 1797206400000,
+      "plaintiff": "Select Portfolio Servicing Inc",
+      "defendant": "Amalia Esquivel Mejia et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "4950118000",
    "cid": "4950118000",
    "addr": "2359 S 28TH ST",
@@ -21368,6 +21766,54 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "4980508000",
+   "cid": "4980508000",
+   "addr": "2424 S 6TH ST",
+   "zip": "53215",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "OLEKSIY RALDUKHIN",
+   "careof": "",
+   "mail": "2424 S 6TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53215",
+   "occ": null,
+   "landuse": 8810,
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1908,
+   "year": 1891,
+   "value": 163000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-11-27",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 163000,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "4980508000",
+      "addr": "2424 S 6TH ST",
+      "case": "25CV006523",
+      "sale_date": 1797206400000,
+      "plaintiff": "Sente Mortgage Inc",
+      "defendant": "Olesksiy Ralkdukhin et al.",
+      "status": "NULL"
      }
     ]
    },
@@ -22732,54 +23178,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "2860709100",
-   "cid": "2860709100",
-   "addr": "3354 N 30TH ST",
-   "zip": "53216",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "SHADAI ARNOLD",
-   "careof": "",
-   "mail": "3354 N 30TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53216",
-   "occ": null,
-   "landuse": 8810,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1276,
-   "year": 1925,
-   "value": 131100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-11-28",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 131100,
-   "score": 45,
-   "why": [
-    "sheriff foreclosure sale scheduled (county)"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "2860709100",
-      "addr": "3354 N 30TH ST",
-      "case": "25CV009097",
-      "sale_date": 1796601600000,
-      "plaintiff": "Rocket Mortgage LLC",
-      "defendant": "Martin Williams et al.",
-      "status": "NULL"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "4200266000",
    "cid": "4200266000",
    "addr": "337 S 65TH ST",
@@ -23088,7 +23486,7 @@
       "case": "26CV005788",
       "sale_date": 1797206400000,
       "plaintiff": "HSBC Bank",
-      "defendant": "Estat of Idelia Ray McNeal et al.",
+      "defendant": "Estate of Idelia Ray McNeal et al.",
       "status": "NULL"
      }
     ]
@@ -23698,54 +24096,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "2660783000",
-   "cid": "2660783000",
-   "addr": "3831 N 52ND ST",
-   "zip": "53216",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "YOLANDA Y ROPER",
-   "careof": "",
-   "mail": "3831 N 52ND ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53216",
-   "occ": null,
-   "landuse": 8820,
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2194,
-   "year": 1942,
-   "value": 235300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-10-17",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 235300,
-   "score": 45,
-   "why": [
-    "sheriff foreclosure sale scheduled (county)"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "2660783000",
-      "addr": "3831 N 52ND ST",
-      "case": "26CV000608",
-      "sale_date": 1796601600000,
-      "plaintiff": "Wilmington Savings Fund Society",
-      "defendant": "Yolanda Roper et al.",
-      "status": "NULL"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "5490085000",
    "cid": "5490085000",
    "addr": "3834 S 5TH ST",
@@ -23783,54 +24133,6 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2640570000",
-   "cid": "2640570000",
-   "addr": "3835 N 70TH ST",
-   "zip": "53216",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "CHARLENE BURNETT",
-   "careof": "",
-   "mail": "3835 N 70TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53216",
-   "occ": null,
-   "landuse": 8810,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1377,
-   "year": 1953,
-   "value": 175100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2006-06-14",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 175100,
-   "score": 45,
-   "why": [
-    "sheriff foreclosure sale scheduled (county)"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "2640570000",
-      "addr": "3835 N 70TH ST",
-      "case": "22CV005046",
-      "sale_date": 1796601600000,
-      "plaintiff": "SRP 2012-4, LLC",
-      "defendant": "Charlene Burnett et al.",
-      "status": "NULL"
      }
     ]
    },
@@ -23964,7 +24266,7 @@
       "sale_date": 1796601600000,
       "plaintiff": "Associated Bank",
       "defendant": "Arlandus Morton et al.",
-      "status": "NULL"
+      "status": "ADJOURNED on 12-03-26 until 01-11-27 from 12-07-26"
      }
     ]
    },
@@ -24438,6 +24740,66 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2550128000",
+   "cid": "2550128000",
+   "addr": "4215 N 100TH ST",
+   "zip": "53222",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "JAMES V & CONSTANCE M SHERMA",
+   "careof": "",
+   "mail": "4215 N 100TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53222",
+   "occ": null,
+   "landuse": 8811,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 728,
+   "year": 1975,
+   "value": 113300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-08-31",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 113300,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2550128000",
+      "addr": "4215 N 100TH ST",
+      "case": "26CV000279",
+      "sale_date": 1797206400000,
+      "plaintiff": "Cloister Northwest Condomiinum Corp.",
+      "defendant": "James & Constance Sherman Revocable Trust et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2550128000",
+      "addr": "4215 N 100TH ST",
+      "case": "26CV000279",
+      "sale_date": 1797206400000,
+      "plaintiff": "Cloisters Northwest Condominium Corp",
+      "defendant": "James & Constance Sherman Revocable Trust et al.",
+      "status": "NULL"
      }
     ]
    },
@@ -25228,6 +25590,54 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "2101244000",
+   "cid": "2101244000",
+   "addr": "4852 N 53RD ST",
+   "zip": "53218",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "JOSETTE JOHNSON",
+   "careof": "",
+   "mail": "4852 N 53RD ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53218",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 792,
+   "year": 1939,
+   "value": 113000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2006-01-12",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 113000,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "2101244000",
+      "addr": "4852 N 53RD ST",
+      "case": "24CV003146",
+      "sale_date": 1797206400000,
+      "plaintiff": "US BankTrust National Association",
+      "defendant": "Josette Johnson et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2670228000",
    "cid": "2670228000",
    "addr": "4859 W FOND DU LAC AVE",
@@ -25840,6 +26250,54 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "6690717000",
+   "cid": "6690717000",
+   "addr": "5656 S 27TH ST",
+   "zip": "53221",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "MATTHEW OLLIE",
+   "careof": "",
+   "mail": "5656 S 27TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53221",
+   "occ": null,
+   "landuse": 8811,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1144,
+   "year": 1975,
+   "value": 191900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-03-03",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 191900,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "6690717000",
+      "addr": "5656 S 27TH ST",
+      "case": "26CV000202",
+      "sale_date": 1796601600000,
+      "plaintiff": "Parnell Woods Condominium Association Inc.",
+      "defendant": "Matthew Ollie et al.",
+      "status": "NULL"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1750445000",
    "cid": "1750445000",
    "addr": "5718 N 74TH ST",
@@ -26057,7 +26515,7 @@
       "case": "25CV007569",
       "sale_date": 1797206400000,
       "plaintiff": "Associated Bank",
-      "defendant": "Trvon Lyle",
+      "defendant": "Trevon Lyle et al.",
       "status": "NULL"
      }
     ]
@@ -26283,7 +26741,7 @@
       "sale_date": 1796601600000,
       "plaintiff": "Select Portfolio Servicing Inc",
       "defendant": "Amy Aldridge et al.",
-      "status": "NULL"
+      "status": "ADJOURNED on 11-09-26 until 01-11-27 from 12-07-26"
      }
     ]
    },
@@ -26467,54 +26925,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "1391202000",
-   "cid": "1391202000",
-   "addr": "6683 N 54TH ST",
-   "zip": "53223",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "LETICIA HOLMES",
-   "careof": "",
-   "mail": "6683 N 54TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53223",
-   "occ": null,
-   "landuse": 8810,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1243,
-   "year": 1949,
-   "value": 175800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-11-29",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 175800,
-   "score": 45,
-   "why": [
-    "sheriff foreclosure sale scheduled (county)"
-   ],
-   "signals": {
-    "sheriff_sale": [
-     {
-      "sig": "sheriff_sale",
-      "weight": 45,
-      "label": "sheriff foreclosure sale scheduled (county)",
-      "tag": "1391202000",
-      "addr": "6683 N 54TH ST",
-      "case": "26CV001588",
-      "sale_date": 1796601600000,
-      "plaintiff": "Marine Credit Union`",
-      "defendant": "Leticia Holmes et al.",
-      "status": "NULL"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3050880000",
    "cid": "3050880000",
    "addr": "6734 W CHAMBERS ST",
@@ -26681,6 +27091,66 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1239915120",
+   "cid": "1239915120",
+   "addr": "7117 N 41ST ST",
+   "zip": "53209",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "HEZZIE C JACK",
+   "careof": "",
+   "mail": "7117 N 41ST ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53209",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1209,
+   "year": 1963,
+   "value": 192300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2005-04-22",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 192300,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "1239915120",
+      "addr": "7117 N 41ST ST",
+      "case": "23CV000083",
+      "sale_date": 1797206400000,
+      "plaintiff": "US Bank Trust Company",
+      "defendant": "Hezzie Jack et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "1239915120",
+      "addr": "7117 N 41ST ST",
+      "case": "23CV000083",
+      "sale_date": 1797206400000,
+      "plaintiff": "US Bank Trust Company",
+      "defendant": "Hezzie Jack et al.",
+      "status": "NULL"
      }
     ]
    },
@@ -27137,6 +27607,66 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "5270219000",
+   "cid": "5270219000",
+   "addr": "8137 W BURDICK AVE",
+   "zip": "53219",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "MAXWELL R COTTRILL",
+   "careof": "",
+   "mail": "8137 W BURDICK AVE",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53219",
+   "occ": null,
+   "landuse": 8810,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1043,
+   "year": 1957,
+   "value": 245300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2018-08-24",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 245300,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "5270219000",
+      "addr": "8137 W BURDICK AVE",
+      "case": "25CV001849",
+      "sale_date": 1796601600000,
+      "plaintiff": "Freedon Mortgage Corporation",
+      "defendant": "Maxwell Cottrill et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "5270219000",
+      "addr": "8137 W BURDICK AVE",
+      "case": "25CV001849",
+      "sale_date": 1796601600000,
+      "plaintiff": "Freedom Mortgage Corporation",
+      "defendant": "Maxwell Cottrill et al.",
+      "status": "ADJOURNED on 11-30-26 until 01-25-27 from 12-07-26"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2141188000",
    "cid": "2141188000",
    "addr": "8584 W APPLETON AVE",
@@ -27217,6 +27747,66 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0440073000",
+   "cid": "0440073000",
+   "addr": "8741 N 72ND ST",
+   "zip": "53223",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "KIMBERLY NICHOLE RASH",
+   "careof": "",
+   "mail": "8741 N 72ND ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53223",
+   "occ": null,
+   "landuse": 8811,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 950,
+   "year": 1972,
+   "value": 102700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-06-16",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 102700,
+   "score": 45,
+   "why": [
+    "sheriff foreclosure sale scheduled (county)"
+   ],
+   "signals": {
+    "sheriff_sale": [
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "0440073000",
+      "addr": "8741 N 72ND ST",
+      "case": "25CV006103",
+      "sale_date": 1796601600000,
+      "plaintiff": "Whispering Hills Owners Association Inc",
+      "defendant": "Kimberly Rash et al.",
+      "status": "NULL"
+     },
+     {
+      "sig": "sheriff_sale",
+      "weight": 45,
+      "label": "sheriff foreclosure sale scheduled (county)",
+      "tag": "0440073000",
+      "addr": "8741 N 72ND ST",
+      "case": "25CV006103",
+      "sale_date": 1796601600000,
+      "plaintiff": "Whispering Hills Owners Association Inc",
+      "defendant": "Kimberly Nichole Rash et al.",
+      "status": "NULL"
      }
     ]
    },
@@ -27490,6 +28080,53 @@
       "tag": "0789990100",
       "addr": "10535 W BRADLEY RD",
       "opened": 1767571200000,
+      "status": "Inspection Due"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "4320422000",
+   "cid": "4320422000",
+   "addr": "1106 S 9TH ST",
+   "zip": "53204",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "UNITED COMMUNITY CENTER INC",
+   "careof": "",
+   "mail": "1028 S 9TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53204",
+   "occ": null,
+   "landuse": 8820,
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2436,
+   "year": 1885,
+   "value": 228000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-15",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 228000,
+   "score": 35,
+   "why": [
+    "absentee",
+    "registered vacant building (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "registered vacant building (city)",
+      "tag": "4320422000",
+      "addr": "1106/1108 S 9TH ST",
+      "opened": 1782691200000,
       "status": "Inspection Due"
      }
     ]
@@ -44417,53 +45054,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "2300275000",
-   "cid": "2300275000",
-   "addr": "4775 N 30TH ST",
-   "zip": "53209",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "PETERKIN INVTS GROUP LLC",
-   "careof": "",
-   "mail": "10175 ELGIN WAY",
-   "mail_city": "Bristow, Va",
-   "mail_state": "",
-   "mail_zip": "20136",
-   "occ": null,
-   "landuse": 8820,
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2414,
-   "year": 1900,
-   "value": 103900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-03-28",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 103900,
-   "score": 35,
-   "why": [
-    "absentee",
-    "registered vacant building (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "registered vacant building (city)",
-      "tag": "2300275000",
-      "addr": "4775 N 30TH ST",
-      "opened": 1773792000000,
-      "status": "Inspection Due"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "2300311000",
    "cid": "2300311000",
    "addr": "4780 N 31ST ST",
@@ -44658,12 +45248,12 @@
    "zip": "53218",
    "county": "Milwaukee County",
    "muni": "",
-   "owner": "FAIR DEAL HOME BUYERS LLC",
+   "owner": "CALDWELL ESTATES LLC",
    "careof": "",
-   "mail": "11514 N PORT WASHINGTON RD S",
-   "mail_city": "Mequon, Wi",
+   "mail": "4060 N 127TH ST",
+   "mail_city": "Brookfield, Wi",
    "mail_state": "",
-   "mail_zip": "53092",
+   "mail_zip": "53005",
    "occ": null,
    "landuse": 8810,
    "units": 1,
@@ -44673,7 +45263,7 @@
    "value": 170600,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2026-09-30",
+   "sale_date": "2026-10-23",
    "sale_price": null,
    "home_state": "WI",
    "mkt": 170600,
@@ -48727,51 +49317,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "4320422000",
-   "cid": "4320422000",
-   "addr": "1106 S 9TH ST",
-   "zip": "53204",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "ALEXIA R JASO",
-   "careof": "",
-   "mail": "1106 S 9TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53204",
-   "occ": null,
-   "landuse": 8820,
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2436,
-   "year": 1885,
-   "value": 228000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-08-27",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 228000,
-   "score": 30,
-   "why": [
-    "registered vacant building (city)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "registered vacant building (city)",
-      "tag": "4320422000",
-      "addr": "1106/1108 S 9TH ST",
-      "opened": 1782691200000,
-      "status": "Inspection Due"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "4331759000",
    "cid": "4331759000",
    "addr": "1131 S 17TH ST",
@@ -49660,51 +50205,6 @@
       "tag": "3631306100",
       "addr": "1721 W GALENA ST",
       "opened": 1750636800000,
-      "status": "Inspection Due"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "4581409000",
-   "cid": "4581409000",
-   "addr": "1733 S LAYTON BL",
-   "zip": "53215",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "LINDA R WOLFE",
-   "careof": "",
-   "mail": "1733 S LAYTON BL",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53215",
-   "occ": null,
-   "landuse": 8810,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1596,
-   "year": 1918,
-   "value": 189000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2002-06-25",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 189000,
-   "score": 30,
-   "why": [
-    "registered vacant building (city)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "registered vacant building (city)",
-      "tag": "4581409000",
-      "addr": "1733 S LAYTON BL",
-      "opened": 1745798400000,
       "status": "Inspection Due"
      }
     ]
@@ -53419,51 +53919,6 @@
       "weight": 25,
       "label": "estate deed in the last 2 years",
       "value": "PR"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "5080504000",
-   "cid": "5080504000",
-   "addr": "3021 S 16TH ST",
-   "zip": "53215",
-   "county": "Milwaukee County",
-   "muni": "",
-   "owner": "ROSECELE BORGEN",
-   "careof": "",
-   "mail": "3021 S 16TH ST",
-   "mail_city": "Milwaukee, Wi",
-   "mail_state": "",
-   "mail_zip": "53215",
-   "occ": null,
-   "landuse": 8820,
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1998,
-   "year": 1926,
-   "value": 274500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2000-04-26",
-   "sale_price": null,
-   "home_state": "WI",
-   "mkt": 274500,
-   "score": 30,
-   "why": [
-    "registered vacant building (city)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "registered vacant building (city)",
-      "tag": "5080504000",
-      "addr": "3021 S 16TH ST",
-      "opened": 1753833600000,
-      "status": "Inspection Due"
      }
     ]
    },
@@ -64022,6 +64477,50 @@
       "addr": "915 W SCOTT ST",
       "opened": 1766448000000,
       "status": "Inspection Due"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "4310889000",
+   "cid": "4310889000",
+   "addr": "919 S 4TH ST",
+   "zip": "53204",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "MEYER REI, LLC",
+   "careof": "",
+   "mail": "3453 E ARMOUR AVE",
+   "mail_city": "Cudahy, Wi",
+   "mail_state": "",
+   "mail_zip": "53110",
+   "occ": null,
+   "landuse": 8820,
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 1889,
+   "year": 1870,
+   "value": 249800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-16",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 249800,
+   "score": 30,
+   "why": [
+    "absentee",
+    "estate deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "estate deed in the last 2 years",
+      "value": "PR"
      }
     ]
    },
@@ -75750,6 +76249,52 @@
       "tag": "2830267110",
       "addr": "1033 W KEEFE AVE",
       "opened": 1713398400000,
+      "status": "Inspection Due"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "4331816000",
+   "cid": "4331816000",
+   "addr": "1110 S 17TH ST",
+   "zip": "53204",
+   "county": "Milwaukee County",
+   "muni": "",
+   "owner": "RENTALVEST LLC",
+   "careof": "",
+   "mail": "1110 S 17TH ST",
+   "mail_city": "Milwaukee, Wi",
+   "mail_state": "",
+   "mail_zip": "53204",
+   "occ": null,
+   "landuse": 8820,
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1889,
+   "year": 1893,
+   "value": 107900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-09-18",
+   "sale_price": null,
+   "home_state": "WI",
+   "mkt": 107900,
+   "score": 15,
+   "why": [
+    "registered vacant building (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "registered vacant building (city)",
+      "tag": "4331816000",
+      "addr": "1110 S 17TH ST",
+      "opened": 1796169600000,
       "status": "Inspection Due"
      }
     ]

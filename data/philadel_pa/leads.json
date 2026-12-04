@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T00:26:39Z",
- "count": 149869,
- "hot": 22730,
+ "updated": "2026-12-04T08:55:19Z",
+ "count": 149874,
+ "hot": 22738,
  "leads": [
   {
    "tag": "252456300",
@@ -46187,6 +46187,96 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "243202400",
+   "cid": "243202400",
+   "addr": "3819 POPLAR ST",
+   "zip": "19104",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "BHATTI DOST",
+   "careof": "",
+   "mail": "129 MELROSE AVE",
+   "mail_city": "Lansdowne Pa",
+   "mail_state": "PA",
+   "mail_zip": "19050",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1482,
+   "year": 1930,
+   "value": 72000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-02-22",
+   "sale_price": 47000,
+   "home_state": "PA",
+   "mkt": 72000,
+   "score": 120,
+   "why": [
+    "absentee",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "243202400",
+      "addr": "3819 POPLAR ST",
+      "case": "CF-2026-161091",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": null
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "243202400",
+      "addr": "3819 POPLAR ST",
+      "case": "CF-2026-161091",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": null
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "243202400",
+      "addr": "3819 POPLAR ST",
+      "owed": 5866.78,
+      "years": 6,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "243202400",
+      "addr": "3819 POPLAR ST",
+      "kind": "ROW 2 STY MASONRY"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "243052800",
    "cid": "243052800",
    "addr": "3836 FOLSOM ST",
@@ -48034,6 +48124,85 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "521045100",
       "addr": "5331 W OXFORD ST",
+      "kind": "ROW 2 STY MASONRY"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "041055100",
+   "cid": "041055100",
+   "addr": "5506 WESTMINSTER AVE",
+   "zip": "19131",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "MARCELLA E PEMPLETON",
+   "careof": "",
+   "mail": "5506 WESTMINSTER AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19131",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 746,
+   "year": 1925,
+   "value": 77800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1953-03-24",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 77800,
+   "score": 120,
+   "why": [
+    "city demolition pending (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "041055100",
+      "addr": "5506 WESTMINSTER AVE",
+      "case": "DP-2026-001250",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "41055100",
+      "addr": "5506 WESTMINSTER AVE",
+      "owed": 36244.06,
+      "years": 27,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "041055100",
+      "addr": "5506 WESTMINSTER AVE",
       "kind": "ROW 2 STY MASONRY"
      }
     ],
@@ -86612,6 +86781,98 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "662569400",
+   "cid": "662569400",
+   "addr": "4160 FAIRDALE RD",
+   "zip": "19154",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "LEWIS H GRIMMER",
+   "careof": "",
+   "mail": "4160 FAIRDALE RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19154",
+   "occ": null,
+   "landuse": "ROW POST WAR",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1260,
+   "year": 1973,
+   "value": 315700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1960-10-07",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 315700,
+   "score": 105,
+   "why": [
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "662569400",
+      "addr": "4160 FAIRDALE RD",
+      "case": "CF-2025-110435",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "662569400",
+      "addr": "4160 FAIRDALE RD",
+      "case": "CF-2026-161179",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": null
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "662569400",
+      "addr": "4160 FAIRDALE RD",
+      "case": "CF-2026-161179",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": null
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "662569400",
+      "addr": "4160 FAIRDALE RD",
+      "owed": 10455.82,
+      "years": 8,
+      "sheriff": "Y"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "662569400",
+      "addr": "4160 FAIRDALE RD",
+      "kind": "ROW B/GAR 2STY MAS.+OTHER"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "062193200",
    "cid": "062193200",
    "addr": "4170 LEIDY AVE",
@@ -87584,6 +87845,75 @@
       "tag": "421479300",
       "addr": "5019 D ST",
       "kind": "ROW B/GAR 2STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "463233500",
+   "cid": "463233500",
+   "addr": "503 S 57TH ST",
+   "zip": "19143",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "WILLIAM M FORREST",
+   "careof": "",
+   "mail": "503 S 57TH ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19143",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1410,
+   "year": 1925,
+   "value": 163700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1957-02-26",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 163700,
+   "score": 105,
+   "why": [
+    "city demolition pending (L&I)",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "463233500",
+      "addr": "503 S 57TH ST",
+      "case": "DP-2026-001249",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED"
+     }
+    ],
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "463233500",
+      "addr": "503 S 57TH ST",
+      "case": "CF-2023-014106",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "463233500",
+      "addr": "503 S 57TH ST",
+      "kind": "ROW 2 STY MASONRY"
      }
     ]
    },
@@ -121904,73 +122234,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "243202400",
-   "cid": "243202400",
-   "addr": "3819 POPLAR ST",
-   "zip": "19104",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BHATTI DOST",
-   "careof": "",
-   "mail": "129 MELROSE AVE",
-   "mail_city": "Lansdowne Pa",
-   "mail_state": "PA",
-   "mail_zip": "19050",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1482,
-   "year": 1930,
-   "value": 72000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-02-22",
-   "sale_price": 47000,
-   "home_state": "PA",
-   "mkt": 72000,
-   "score": 95,
-   "why": [
-    "absentee",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "243202400",
-      "addr": "3819 POPLAR ST",
-      "owed": 5866.78,
-      "years": 6,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "243202400",
-      "addr": "3819 POPLAR ST",
-      "kind": "ROW 2 STY MASONRY"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "243208600",
    "cid": "243208600",
    "addr": "3834 CAMBRIDGE ST",
@@ -122866,6 +123129,87 @@
       "weight": 35,
       "label": "sealed or structurally compromised (assessor exterior condition)",
       "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "884349355",
+   "cid": "884349355",
+   "addr": "4301-07 N 7TH ST",
+   "zip": "19140",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "TORRES MATTHEW",
+   "careof": "",
+   "mail": "3322 N REESE ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19140",
+   "occ": null,
+   "landuse": "MINI WAREHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 6164,
+   "year": 1925,
+   "value": 471600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-07-14",
+   "sale_price": 116800,
+   "home_state": "PA",
+   "mkt": 471600,
+   "score": 95,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884349355",
+      "addr": "4301-07 N 7TH ST",
+      "case": "CF-2026-126896",
+      "kind": "ALTER INTERIOR PORTION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1019949851&hash=E8D9BDD2B879EE774C550464A4E30F1E01DF4027D21F88804B83802CEE8FC691"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884349355",
+      "addr": "4301-07 N 7TH ST",
+      "case": "CF-2026-126896",
+      "kind": "ARCHITECT/ENGINEER SERVICES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1019949851&hash=E8D9BDD2B879EE774C550464A4E30F1E01DF4027D21F88804B83802CEE8FC691"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884349355",
+      "addr": "4301-07 N 7TH ST",
+      "case": "CF-2020-027668",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855311871&hash=83530F5C9B81AB5A36D57505195D5466D4781E43FAA53EA6430D534D8706938D"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884349355",
+      "addr": "4301-07 N 7TH ST",
+      "kind": "IND.WHSE MASONRY"
      }
     ]
    },
@@ -123933,6 +124277,15 @@
       "tag": "123185400",
       "addr": "4904 KNOX ST",
       "case": "CF-2025-065985",
+      "kind": "UNSAFE STRUCTURE"
+     },
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "123185400",
+      "addr": "4904 KNOX ST",
+      "case": "CF-2026-161185",
       "kind": "UNSAFE STRUCTURE"
      }
     ],
@@ -128128,6 +128481,107 @@
       "weight": 35,
       "label": "sealed or structurally compromised (assessor exterior condition)",
       "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "412241400",
+   "cid": "412241400",
+   "addr": "7201 CHARLES ST",
+   "zip": "19135",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "BAAB GIOVANNA A",
+   "careof": "",
+   "mail": "7201 CHARLES ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19135",
+   "occ": null,
+   "landuse": "ROW POST WAR",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1456,
+   "year": 1950,
+   "value": 258400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2008-06-26",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 258400,
+   "score": 95,
+   "why": [
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-046850",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-046850",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=987274710&hash=7A96159FAC84936584E0F71935D2F75CE160DA6D6B0D8CA945F39CDB38A826E8"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-046850",
+      "kind": "EXTERIOR WALLS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=987274710&hash=7A96159FAC84936584E0F71935D2F75CE160DA6D6B0D8CA945F39CDB38A826E8"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-046850",
+      "kind": "MASONRY COMPONENTS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=987274710&hash=7A96159FAC84936584E0F71935D2F75CE160DA6D6B0D8CA945F39CDB38A826E8"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-055194",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=991418178&hash=F2B67E2A234466E921259F44688BF13C45FCFCE389828A9C2BC2894F6142C3C3"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "412241400",
+      "addr": "7201 CHARLES ST",
+      "case": "CF-2026-055194",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=991418178&hash=F2B67E2A234466E921259F44688BF13C45FCFCE389828A9C2BC2894F6142C3C3"
      }
     ]
    },
@@ -144770,6 +145224,95 @@
       "weight": 25,
       "label": "vacant (assessor exterior condition)",
       "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "622198700",
+   "cid": "622198700",
+   "addr": "4028 HIGBEE ST",
+   "zip": "19135",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "EUGENE J SCHMIDT",
+   "careof": "",
+   "mail": "4028 HIGBEE ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19135",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1080,
+   "year": 1940,
+   "value": 170600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1971-06-30",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 170600,
+   "score": 90,
+   "why": [
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "622198700",
+      "addr": "4028 HIGBEE ST",
+      "case": "CF-2021-120450",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "622198700",
+      "addr": "4028 HIGBEE ST",
+      "case": "CF-2021-120450",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855344495&hash=E3B9AF705A6909119322B8464106FC1E2C1E0664503FA8E12C362DB3EA548530"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "622198700",
+      "addr": "4028 HIGBEE ST",
+      "case": "CF-2021-120450",
+      "kind": "EXTERIOR WALLS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855344495&hash=E3B9AF705A6909119322B8464106FC1E2C1E0664503FA8E12C362DB3EA548530"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "622198700",
+      "addr": "4028 HIGBEE ST",
+      "case": "CF-2021-120450",
+      "kind": "DECKS, BALCONIES, & EXTERIOR STAIRS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855344495&hash=E3B9AF705A6909119322B8464106FC1E2C1E0664503FA8E12C362DB3EA548530"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "622198700",
+      "addr": "4028 HIGBEE ST",
+      "kind": "ROW B/GAR 2STY MASONRY"
      }
     ]
    },
@@ -162022,6 +162565,63 @@
       "tag": "131363800",
       "addr": "2031 ROWAN ST",
       "kind": "ROW 2 STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "322079800",
+   "cid": "322079800",
+   "addr": "2038 N VAN PELT ST",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "VAN PELT INVESTMENTS LLC",
+   "careof": "",
+   "mail": "2665 WILLITS RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19114",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1224,
+   "year": 1915,
+   "value": 61700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-10-30",
+   "sale_price": 275000,
+   "home_state": "PA",
+   "mkt": 61700,
+   "score": 85,
+   "why": [
+    "absentee",
+    "city demolition pending (L&I)",
+    "sealed or structurally compromised (assessor exterior condition)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "322079800",
+      "addr": "2038 N VAN PELT ST",
+      "case": "DP-2026-001251",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
      }
     ]
    },
@@ -180852,75 +181452,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "342084100",
-   "cid": "342084100",
-   "addr": "6033 NASSAU RD",
-   "zip": "19151",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "WASHINGTON SHIRLEY E",
-   "careof": "",
-   "mail": "6033 NASSAU RD",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19151",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1302,
-   "year": 1925,
-   "value": 166100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1998-09-11",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 166100,
-   "score": 85,
-   "why": [
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "342084100",
-      "addr": "6033 NASSAU RD",
-      "case": "CF-2026-141023",
-      "kind": "VACANT & OPEN"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "342084100",
-      "addr": "6033 NASSAU RD",
-      "case": "CF-2026-141023",
-      "kind": "VACANT & OPEN",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1026508174&hash=1EAD4D6F0E046B89F424446D18AD364546E97831856FEAC0F95AEB0A98D8D582"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "342084100",
-      "addr": "6033 NASSAU RD",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "493149500",
    "cid": "493149500",
    "addr": "6048 N 12TH ST",
@@ -191342,63 +191873,6 @@
       "tag": "401199400",
       "addr": "1821 S 65TH ST",
       "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "871184750",
-   "cid": "871184750",
-   "addr": "1822 S 58TH ST",
-   "zip": "19143",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "RANDOLPH SADIA",
-   "careof": "",
-   "mail": "308 LAFAYETTE AVE",
-   "mail_city": "Collingdale Pa",
-   "mail_state": "PA",
-   "mail_zip": "19023",
-   "occ": null,
-   "landuse": "ROW MIXED-COM/RES-BLT AS COM",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2340,
-   "year": 1920,
-   "value": 135700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-06-28",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 135700,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "871184750",
-      "addr": "1822 S 58TH ST",
-      "case": "CF-2024-100331",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871184750",
-      "addr": "1822 S 58TH ST",
-      "kind": "STR/OFF+APTS 2STY MASONRY"
      }
     ]
    },
@@ -206194,75 +206668,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "662569400",
-   "cid": "662569400",
-   "addr": "4160 FAIRDALE RD",
-   "zip": "19154",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "LEWIS H GRIMMER",
-   "careof": "",
-   "mail": "4160 FAIRDALE RD",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19154",
-   "occ": null,
-   "landuse": "ROW POST WAR",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1260,
-   "year": 1973,
-   "value": 315700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1960-10-07",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 315700,
-   "score": 80,
-   "why": [
-    "unsafe structure, open L&I case",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "662569400",
-      "addr": "4160 FAIRDALE RD",
-      "case": "CF-2025-110435",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "662569400",
-      "addr": "4160 FAIRDALE RD",
-      "owed": 10455.82,
-      "years": 8,
-      "sheriff": "Y"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "662569400",
-      "addr": "4160 FAIRDALE RD",
-      "kind": "ROW B/GAR 2STY MAS.+OTHER"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "062170800",
    "cid": "062170800",
    "addr": "4200 W GIRARD AVE",
@@ -210815,7 +211220,7 @@
       "addr": "5323 RACE ST",
       "case": "CF-2026-160929",
       "kind": "VACANT STRUCTURE & LAND",
-      "link": null
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1035004666&hash=8892E55BDF54FB8B9CE29D11139DF369F337DDA8D61858A5F1336354E5FC1C57"
      }
     ],
     "sealed": [
@@ -214198,63 +214603,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "871552340",
-   "cid": "871552340",
-   "addr": "600 W LEHIGH AVE",
-   "zip": "19133",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "ESPINOZA ALMA ESPERANZA D",
-   "careof": "",
-   "mail": "635 ANCHOR ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19120",
-   "occ": null,
-   "landuse": "ROW MIXED-COM/RES-BLT AS RES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4392,
-   "year": 1915,
-   "value": 206400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-02-22",
-   "sale_price": 33500,
-   "home_state": "PA",
-   "mkt": 206400,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "871552340",
-      "addr": "600 W LEHIGH AVE",
-      "case": "CF-2026-033862",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871552340",
-      "addr": "600 W LEHIGH AVE",
-      "kind": "STR/OFF+APTS 3STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "331027500",
    "cid": "331027500",
    "addr": "601 E WISHART ST",
@@ -216680,385 +217028,7 @@
     ]
    },
    "as_of": "2026-12-04"
-  },
-  {
-   "tag": "881137900",
-   "cid": "881137900",
-   "addr": "6406-20 DICKENS AVE",
-   "zip": "19142",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "6406 20 DICKEN VENTURES LLC",
-   "careof": "",
-   "mail": "6406-20 DICKENS AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19142",
-   "occ": null,
-   "landuse": "APARTMENTS - LOW RISE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 15939,
-   "year": 1969,
-   "value": 2075900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-01-14",
-   "sale_price": 2115000,
-   "home_state": "PA",
-   "mkt": 2075900,
-   "score": 80,
-   "why": [
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "open vacant property violation (L&I)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2026-075865",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "EXIT DOORS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "EXIT SIGN ILLUMINATION\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "STAIRWAYS IN THE MEANS OF EGRESS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "FIRE RESISTANCE RATED CONSTRUCTION\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "PERIODIC TESTING\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "ABATEMENT OF ELECTRICAL HAZARDS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "ALTER ELECTRICAL WIRING",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "INSPECTION, TESTING & MAINTENANCE\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "FIRE EXTINGUISHERS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "EXTERIOR STRUCTURE WINDOWS, SKYLIGHTS DOOR FRAMES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2023-100479",
-      "kind": "WASTE ACCUMULATION PROHIBITED\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855401532&hash=448D2CEC4ED14D27C872A6A7EB99E4F95C9FB4C6609C11EE7DA2B0BF2DB6E420"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "ELECTRICAL- RECEPTACLES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "EXTENSION CORDS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "MULTIPLUG ADAPTORS\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "UNFIT STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "ELECTRICAL- REQUIRED",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2024-040466",
-      "kind": "EXTERIOR STRUCTURE DOORS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855434161&hash=03B7FAFD940BF0392E97D413EC5DA8E453FD8A030AE632FBC16F4EDFD6273DDB"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2026-010316",
-      "kind": "FAILURE TO PROVIDE REPORTS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=958282354&hash=98FEAC32C4D706C5D40E4E56FD9C3862192194AF56C7F2F5B789EA37304E4918"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2026-010316",
-      "kind": "OCCUPIED W/O FINAL APPROVAL",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=958282354&hash=98FEAC32C4D706C5D40E4E56FD9C3862192194AF56C7F2F5B789EA37304E4918"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "881137900",
-      "addr": "6406-20 DICKENS AVE",
-      "case": "CF-2026-085123",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1006275339&hash=CC6407C012D64365EE1192E29C674AFEB69CA6B94BB5F3344D7E6CCC6B82D9BB"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "172310600",
-   "cid": "172310600",
-   "addr": "6435 LIMEKILN PIKE",
-   "zip": "19138",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "ROBERT H COLEMAN",
-   "careof": "",
-   "mail": "6435 LIMEKILN PIKE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19138",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1164,
-   "year": 1915,
-   "value": 153600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1967-05-26",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 153600,
-   "score": 80,
-   "why": [
-    "unsafe structure, open L&I case",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "172310600",
-      "addr": "6435 LIMEKILN PIKE",
-      "case": "CF-2022-111721",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "172310600",
-      "addr": "6435 LIMEKILN PIKE",
-      "owed": 3111.37,
-      "years": 3,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "172310600",
-      "addr": "6435 LIMEKILN PIKE",
-      "kind": "ROW 2 STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "213133300",
-   "cid": "213133300",
-   "addr": "646 JAMESTOWN AVE",
-   "zip": "19128",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "SKARBEK JASON",
-   "careof": "",
-   "mail": "7033 RIDGE AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19128",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1269,
-   "year": 1950,
-   "value": 304600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2006-12-11",
-   "sale_price": 200000,
-   "home_state": "PA",
-   "mkt": 304600,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "213133300",
-      "addr": "646 JAMESTOWN AVE",
-      "case": "627215",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "213133300",
-      "addr": "646 JAMESTOWN AVE",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
   }
  ],
- "absentee_only": 127139
+ "absentee_only": 127136
 }

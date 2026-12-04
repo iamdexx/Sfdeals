@@ -1,9 +1,107 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T00:26:36Z",
- "count": 78591,
+ "updated": "2026-12-04T08:51:22Z",
+ "count": 78605,
  "hot": 7256,
  "leads": [
+  {
+   "tag": "010-039876",
+   "cid": "010-039876",
+   "addr": "687 SIEBERT ST",
+   "zip": "43206",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "GEBREMEDHIN ABRHAM",
+   "careof": "",
+   "mail": "1322 1 COLLEGE AVE",
+   "mail_city": "Bronx, Ny 10456",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1456,
+   "year": 1909,
+   "value": 201300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-03",
+   "sale_price": 45000,
+   "home_state": "OH",
+   "mkt": 201300,
+   "score": 145,
+   "why": [
+    "absentee",
+    "behind on property taxes (county)",
+    "unsafe building order (city)",
+    "open housing code case (city)",
+    "on the city vacant house list"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-039876",
+      "addr": "687 SIEBERT ST",
+      "since": 2023,
+      "owed": 7148.91
+     }
+    ],
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe building order (city)",
+      "tag": "010039876",
+      "addr": "687 SIEBERT ST",
+      "case": "UNSF2600064",
+      "kind": "Unsafe Building",
+      "status": "Active",
+      "opened": 1773374400000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010039876",
+      "addr": "687 SIEBERT ST",
+      "case": "25440-03689",
+      "kind": "Structure",
+      "status": "Court",
+      "opened": 1750478400000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010039876",
+      "addr": "687 SIEBERT ST",
+      "status": "Vacant - No Placard",
+      "condition": "Poor",
+      "inspected": 1777992060000
+     },
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010039876",
+      "addr": "687 SIEBERT ST",
+      "case": "26450-00379",
+      "kind": "Residential",
+      "status": "Court",
+      "opened": 1773806400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
   {
    "tag": "010-056172",
    "cid": "010-056172",
@@ -198,103 +296,6 @@
       "kind": "Occupied",
       "status": "Active",
       "opened": 1793595600000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "010-039876",
-   "cid": "010-039876",
-   "addr": "687 SIEBERT ST",
-   "zip": "43206",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "CAUDY ERNEST G S CAUDY PATRICK IRISH",
-   "careof": "",
-   "mail": "687 SIEBERT ST",
-   "mail_city": "Columbus, Oh 43206",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1456,
-   "year": 1909,
-   "value": 201300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-02-05",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 201300,
-   "score": 125,
-   "why": [
-    "behind on property taxes (county)",
-    "unsafe building order (city)",
-    "open housing code case (city)",
-    "on the city vacant house list"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-039876",
-      "addr": "687 SIEBERT ST",
-      "since": 2023,
-      "owed": 7148.91
-     }
-    ],
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe building order (city)",
-      "tag": "010039876",
-      "addr": "687 SIEBERT ST",
-      "case": "UNSF2600064",
-      "kind": "Unsafe Building",
-      "status": "Active",
-      "opened": 1773374400000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010039876",
-      "addr": "687 SIEBERT ST",
-      "case": "25440-03689",
-      "kind": "Structure",
-      "status": "Court",
-      "opened": 1750478400000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010039876",
-      "addr": "687 SIEBERT ST",
-      "status": "Vacant - No Placard",
-      "condition": "Poor",
-      "inspected": 1777992060000
-     },
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "open vacant structure case (city)",
-      "tag": "010039876",
-      "addr": "687 SIEBERT ST",
-      "case": "26450-00379",
-      "kind": "Residential",
-      "status": "Court",
-      "opened": 1773806400000
      }
     ]
    },
@@ -1144,8 +1145,8 @@
    "muni": "City Of Columbus",
    "owner": "THE REAL RESOLUTIONS GROUP LTD",
    "careof": "",
-   "mail": "437 NAOMI CT",
-   "mail_city": "Groveport, Oh 43125",
+   "mail": "1795 ZOLLINGER RD",
+   "mail_city": "Upper Arlington, Oh 43221",
    "mail_state": "",
    "mail_zip": "",
    "occ": null,
@@ -1157,8 +1158,8 @@
    "value": 142600,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2024-05-28",
-   "sale_price": 290000,
+   "sale_date": "2026-12-03",
+   "sale_price": 70000,
    "home_state": "OH",
    "mkt": 142600,
    "score": 120,
@@ -11738,17 +11739,6 @@
       "status": "Vacant - No Placard",
       "condition": "Fair",
       "inspected": 1763166120000
-     },
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "open vacant structure case (city)",
-      "tag": "010121963",
-      "addr": "851 CLARENDON AVE",
-      "case": "23450-02137",
-      "kind": "Residential",
-      "status": "Court",
-      "opened": 1701752400000
      }
     ]
    },
@@ -64145,7 +64135,7 @@
    "zip": "43211",
    "county": "Franklin County",
    "muni": "City Of Columbus",
-   "owner": "LY MAMADOU ALPHA",
+   "owner": "LY MAMADOU ALPHA DIALLO FATOUMATA",
    "careof": "",
    "mail": "8347 CHESAPEAKE WAY NW",
    "mail_city": "Etna, Oh 43147",
@@ -64160,8 +64150,8 @@
    "value": 96300,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2026-05-21",
-   "sale_price": 90600,
+   "sale_date": "2026-12-03",
+   "sale_price": null,
    "home_state": "OH",
    "mkt": 96300,
    "score": 55,
@@ -128248,5 +128238,5 @@
    "as_of": "2026-12-04"
   }
  ],
- "absentee_only": 71335
+ "absentee_only": 71349
 }

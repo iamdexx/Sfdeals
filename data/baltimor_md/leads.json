@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T00:37:56Z",
- "count": 69862,
- "hot": 7510,
+ "updated": "2026-12-04T08:52:28Z",
+ "count": 118922,
+ "hot": 7768,
  "leads": [
   {
    "tag": "2322 047",
@@ -515,6 +515,84 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "2539 025",
+   "cid": "2539 025",
+   "addr": "264 S LOUDON AVE",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "LEMON, SANDRA E WILLIAMS, KHAMIN H",
+   "careof": "",
+   "mail": "1704 FAIRBROOK CT",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1364,
+   "year": 1920,
+   "value": 105400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 9500,
+   "home_state": "MD",
+   "mkt": 105400,
+   "score": 145,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Receivership case open",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2539 025",
+      "addr": "264 S LOUDON AVE",
+      "lien": 10580.05
+     }
+    ],
+    "receivership": [
+     {
+      "sig": "receivership",
+      "weight": 35,
+      "label": "Receivership case open",
+      "tag": "2539 025",
+      "addr": "264 S LOUDON AVE",
+      "filed": 1473825600000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2539 025",
+      "addr": "264 S LOUDON AVE",
+      "noticed": 1394819460000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2539 025",
+      "addr": "264 S LOUDON AVE",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2444 015",
    "cid": "2444 015",
    "addr": "2900 WINCHESTER ST",
@@ -999,85 +1077,6 @@
       "tag": "3244 001",
       "addr": "2301 REISTERSTOWN RD",
       "noticed": 1407440880000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3023 043",
-   "cid": "3023 043",
-   "addr": "2918 CLIFTON AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ABBARIN, AZITA",
-   "careof": "",
-   "mail": "1603 TURKS CAP LILY LN ANNAPOLIS MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1524,
-   "year": 1909,
-   "value": 137567,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 137567,
-   "score": 135,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "Open housing code case",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "3023 043",
-      "addr": "2918 CLIFTON AVE",
-      "lien": 7748.55
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3023 043",
-      "addr": "2918 CLIFTON AVE",
-      "noticed": 1653269640000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3023 043",
-      "addr": "2918 CLIFTON AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3023 043",
-      "addr": "2918 CLIFTON AVE",
-      "type": "Cleaning"
      }
     ]
    },
@@ -1638,73 +1637,6 @@
       "tag": "3960 029",
       "addr": "1725 E 32ND ST",
       "noticed": 1528989600000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2539 025",
-   "cid": "2539 025",
-   "addr": "264 S LOUDON AVE",
-   "zip": "21229",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LEMON, SANDRA E WILLIAMS, KHAMIN H",
-   "careof": "",
-   "mail": "1704 FAIRBROOK CT",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1364,
-   "year": 1920,
-   "value": 105400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 9500,
-   "home_state": "MD",
-   "mkt": 105400,
-   "score": 130,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Receivership case open",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2539 025",
-      "addr": "264 S LOUDON AVE",
-      "lien": 10580.05
-     }
-    ],
-    "receivership": [
-     {
-      "sig": "receivership",
-      "weight": 35,
-      "label": "Receivership case open",
-      "tag": "2539 025",
-      "addr": "264 S LOUDON AVE",
-      "filed": 1473825600000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2539 025",
-      "addr": "264 S LOUDON AVE",
-      "noticed": 1394819460000
      }
     ]
    },
@@ -3677,6 +3609,74 @@
       "addr": "2833 WINCHESTER ST",
       "type": "HCD Sanitation Property",
       "date": 1738195200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "3023 043",
+   "cid": "3023 043",
+   "addr": "2918 CLIFTON AVE",
+   "zip": "21216",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "ABBARIN, AZITA",
+   "careof": "",
+   "mail": "1603 TURKS CAP LILY LN ANNAPOLIS MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1524,
+   "year": 1909,
+   "value": 137567,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 137567,
+   "score": 120,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "Open housing code case"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "3023 043",
+      "addr": "2918 CLIFTON AVE",
+      "lien": 7748.55
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3023 043",
+      "addr": "2918 CLIFTON AVE",
+      "noticed": 1653269640000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "3023 043",
+      "addr": "2918 CLIFTON AVE",
+      "type": "HCD Sanitation Property",
+      "date": null
      }
     ]
    },
@@ -7148,73 +7148,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "1690 096",
-   "cid": "1690 096",
-   "addr": "233 N PORT ST",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "EVANS SR, DENNIS K EVANS, MARIAN J",
-   "careof": "",
-   "mail": "0233 N PORT ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1040,
-   "year": 1880,
-   "value": 145300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 7500,
-   "home_state": "MD",
-   "mkt": 145300,
-   "score": 110,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1690 096",
-      "addr": "233 N PORT ST",
-      "lien": 4504.43
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1690 096",
-      "addr": "233 N PORT ST",
-      "noticed": 1748975760000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1690 096",
-      "addr": "233 N PORT ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3250 032",
    "cid": "3250 032",
    "addr": "2412 LIBERTY HEIGHTS AVE",
@@ -7493,73 +7426,6 @@
       "label": "City cleaning or boarding order",
       "tag": "3856 015",
       "addr": "419 E 31ST ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1350 005",
-   "cid": "1350 005",
-   "addr": "421 E BALTIMORE ST",
-   "zip": "21202",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "NASSER, MOHAMED NAGI ALSAIDI, SALAH",
-   "careof": "",
-   "mail": "8633 THERMAL ST OAKLAND CA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4443,
-   "year": 1905,
-   "value": 403500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 403500,
-   "score": 110,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1350 005",
-      "addr": "421 E BALTIMORE ST",
-      "lien": 11429.05
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1350 005",
-      "addr": "421 E BALTIMORE ST",
-      "noticed": 1763063760000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1350 005",
-      "addr": "421 E BALTIMORE ST",
       "type": "Cleaning"
      }
     ]
@@ -9314,140 +9180,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "3244 029",
-   "cid": "3244 029",
-   "addr": "2233 OREM AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CANN, JAMES E",
-   "careof": "",
-   "mail": "P O BOX 11914",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1140,
-   "year": 1920,
-   "value": 70667,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 4000,
-   "home_state": "MD",
-   "mkt": 70667,
-   "score": 105,
-   "why": [
-    "absentee",
-    "City in rem tax foreclosure",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "inrem": [
-     {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "3244 029",
-      "addr": "2233 OREM AVE",
-      "status": "VBN - In Rem"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3244 029",
-      "addr": "2233 OREM AVE",
-      "noticed": 1131048720000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3244 029",
-      "addr": "2233 OREM AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3244 030",
-   "cid": "3244 030",
-   "addr": "2235 OREM AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ELLISON, JANICE NIXON, DERRICK",
-   "careof": "",
-   "mail": "5206 BELAIR RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1210,
-   "year": 1920,
-   "value": 74133,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 3150,
-   "home_state": "MD",
-   "mkt": 74133,
-   "score": 105,
-   "why": [
-    "absentee",
-    "City in rem tax foreclosure",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "inrem": [
-     {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "3244 030",
-      "addr": "2235 OREM AVE",
-      "status": "VBN - In Rem"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3244 030",
-      "addr": "2235 OREM AVE",
-      "noticed": 1131047760000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3244 030",
-      "addr": "2235 OREM AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "7441A004",
    "cid": "7441A004",
    "addr": "2237 SIDNEY AVE",
@@ -10846,75 +10578,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "3022 004",
-   "cid": "3022 004",
-   "addr": "3027 WINDSOR AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "922 NORTH CALVERT, LLC",
-   "careof": "",
-   "mail": "PIER 28 STE 3 SAN FRANCISCO CA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 5,
-   "sqft": null,
-   "res_sqft": 2761,
-   "year": 1907,
-   "value": 220300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 220300,
-   "score": 105,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "3022 004",
-      "addr": "3027 WINDSOR AVE",
-      "lien": 2482.76
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3022 004",
-      "addr": "3027 WINDSOR AVE",
-      "noticed": 1634843460000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3022 004",
-      "addr": "3027 WINDSOR AVE",
-      "type": "Maintenance Structure",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "2123B008",
    "cid": "2123B008",
    "addr": "3031 FREDERICK AVE",
@@ -11916,84 +11579,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "5197 015B",
-   "cid": "5197 015B",
-   "addr": "4417 OLD YORK RD",
-   "zip": "21212",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "4 SPRINGS PROPERTIES LLC",
-   "careof": "",
-   "mail": "43315 COTTON COMMONS DR LEESBURG VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1356,
-   "year": 1930,
-   "value": 107500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 50000,
-   "home_state": "MD",
-   "mkt": 107500,
-   "score": 105,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "lien": 25666.33
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "noticed": 1529681220000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "type": "Systems",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "type": "Systems",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "4588 010",
    "cid": "4588 010",
    "addr": "5119 QUEENSBERRY AVE",
@@ -12282,75 +11867,6 @@
       "addr": "601 N WOODINGTON RD",
       "type": "HCD Sanitation Property",
       "date": 1790553600000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2377A098",
-   "cid": "2377A098",
-   "addr": "701 POPLAR GROVE ST",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SSSJ INVESTMENTS LLC",
-   "careof": "",
-   "mail": "11620 REISTERSTOWN RD #445 REISTERSTOWN MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 5250,
-   "year": 1920,
-   "value": 232400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 231000,
-   "home_state": "MD",
-   "mkt": 232400,
-   "score": 105,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2377A098",
-      "addr": "701 POPLAR GROVE ST",
-      "lien": 5465.92
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2377A098",
-      "addr": "701 POPLAR GROVE ST",
-      "noticed": 1709667420000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2377A 098",
-      "addr": "701 POPLAR GROVE ST",
-      "type": "Maintenance Structure",
-      "date": 1795996800000
      }
     ]
    },
@@ -19807,6 +19323,74 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "3609 013",
+   "cid": "3609 013",
+   "addr": "2126 MARYLAND AVE",
+   "zip": "21218",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "2126 MARYLAND AND 101 W 22ND ST LLC",
+   "careof": "",
+   "mail": "3503 GLEN AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 15744,
+   "year": 1920,
+   "value": 1452800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 892500,
+   "home_state": "MD",
+   "mkt": 1452800,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "3609 013",
+      "addr": "2126 MARYLAND AVE",
+      "lien": 198514.93
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3609 013",
+      "addr": "2126 MARYLAND AVE",
+      "noticed": 1641582960000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "3609 013",
+      "addr": "2126 MARYLAND AVE",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1482 016",
    "cid": "1482 016",
    "addr": "2131 E FEDERAL ST",
@@ -20323,6 +19907,74 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0204 020",
+   "cid": "0204 020",
+   "addr": "2235 W BALTIMORE ST",
+   "zip": "21223",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "AON GLOBAL, LLC",
+   "careof": "",
+   "mail": "306 W REDWOOD ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 55200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 56000,
+   "home_state": "MD",
+   "mkt": 55200,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "0204 020",
+      "addr": "2235 W BALTIMORE ST",
+      "lien": 1027.67
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "0204 020",
+      "addr": "2235 W BALTIMORE ST",
+      "noticed": 1697212320000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "0204 020",
+      "addr": "2235 W BALTIMORE ST",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1690 100",
    "cid": "1690 100",
    "addr": "225 N PORT ST",
@@ -20776,6 +20428,62 @@
       "tag": "1519 031",
       "addr": "2329 E HOFFMAN ST",
       "noticed": 1669928580000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1690 096",
+   "cid": "1690 096",
+   "addr": "233 N PORT ST",
+   "zip": "21224",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "EVANS SR, DENNIS K EVANS, MARIAN J",
+   "careof": "",
+   "mail": "0233 N PORT ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1040,
+   "year": 1880,
+   "value": 145300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 7500,
+   "home_state": "MD",
+   "mkt": 145300,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1690 096",
+      "addr": "233 N PORT ST",
+      "lien": 4504.43
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1690 096",
+      "addr": "233 N PORT ST",
+      "noticed": 1748975760000
      }
     ]
    },
@@ -25398,74 +25106,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "6275 042",
-   "cid": "6275 042",
-   "addr": "3301 NOBLE ST",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DEERA LLC",
-   "careof": "",
-   "mail": "26 JEFFERSON AVE #301 SPRING VALLEY NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 960,
-   "year": 1900,
-   "value": 96500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 1523875,
-   "home_state": "MD",
-   "mkt": 96500,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "6275 042",
-      "addr": "3301 NOBLE ST",
-      "lien": 2014.35
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "6275 042",
-      "addr": "3301 NOBLE ST",
-      "noticed": 1750536420000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "6275 042",
-      "addr": "3301 NOBLE ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3067 006",
    "cid": "3067 006",
    "addr": "3310 CARLISLE AVE",
@@ -27643,6 +27283,62 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1350 005",
+   "cid": "1350 005",
+   "addr": "421 E BALTIMORE ST",
+   "zip": "21202",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "NASSER, MOHAMED NAGI ALSAIDI, SALAH",
+   "careof": "",
+   "mail": "8633 THERMAL ST OAKLAND CA",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 4443,
+   "year": 1905,
+   "value": 403500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 403500,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1350 005",
+      "addr": "421 E BALTIMORE ST",
+      "lien": 11429.05
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1350 005",
+      "addr": "421 E BALTIMORE ST",
+      "noticed": 1763063760000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0341 011",
    "cid": "0341 011",
    "addr": "421 LAURENS ST",
@@ -28987,74 +28683,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "1662 033",
-   "cid": "1662 033",
-   "addr": "501 N ROBINSON ST",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "THEMELIOS PROPERTIES LLC",
-   "careof": "",
-   "mail": "2930 CORNWALL RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1176,
-   "year": 1915,
-   "value": 104400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 65500,
-   "home_state": "MD",
-   "mkt": 104400,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1662 033",
-      "addr": "501 N ROBINSON ST",
-      "lien": 2657.37
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1662 033",
-      "addr": "501 N ROBINSON ST",
-      "noticed": 1767740400000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1662 033",
-      "addr": "501 N ROBINSON ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "2283 045",
    "cid": "2283 045",
    "addr": "502 DENISON ST",
@@ -29161,74 +28789,6 @@
       "tag": "2280 020",
       "addr": "503 DENISON ST",
       "noticed": 1724012760000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2294 028",
-   "cid": "2294 028",
-   "addr": "509 N LOUDON AVE",
-   "zip": "21229",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "FOREST GREEN LLC",
-   "careof": "",
-   "mail": "5906 PARK HEIGHTS AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1432,
-   "year": 1921,
-   "value": 82500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 40000,
-   "home_state": "MD",
-   "mkt": 82500,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2294 028",
-      "addr": "509 N LOUDON AVE",
-      "lien": 26688.18
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2294 028",
-      "addr": "509 N LOUDON AVE",
-      "noticed": 1788870600000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2294 028",
-      "addr": "509 N LOUDON AVE",
-      "type": "Cleaning"
      }
     ]
    },
@@ -30976,6 +30536,74 @@
       "tag": "2507 001",
       "addr": "700 MOUNT HOLLY ST",
       "noticed": 1568057520000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2377A098",
+   "cid": "2377A098",
+   "addr": "701 POPLAR GROVE ST",
+   "zip": "21216",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "SSSJ INVESTMENTS LLC",
+   "careof": "",
+   "mail": "11620 REISTERSTOWN RD #445 REISTERSTOWN MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 5250,
+   "year": 1920,
+   "value": 232400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 231000,
+   "home_state": "MD",
+   "mkt": 232400,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2377A098",
+      "addr": "701 POPLAR GROVE ST",
+      "lien": 5465.92
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2377A098",
+      "addr": "701 POPLAR GROVE ST",
+      "noticed": 1709667420000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2377A098",
+      "addr": "701 POPLAR GROVE ST",
+      "type": "Cleaning"
      }
     ]
    },
@@ -33312,6 +32940,118 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "3244 029",
+   "cid": "3244 029",
+   "addr": "2233 OREM AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "CANN, JAMES E",
+   "careof": "",
+   "mail": "P O BOX 11914",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1140,
+   "year": 1920,
+   "value": 70667,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 4000,
+   "home_state": "MD",
+   "mkt": 70667,
+   "score": 90,
+   "why": [
+    "absentee",
+    "City in rem tax foreclosure",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "3244 029",
+      "addr": "2233 OREM AVE",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3244 029",
+      "addr": "2233 OREM AVE",
+      "noticed": 1131048720000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "3244 030",
+   "cid": "3244 030",
+   "addr": "2235 OREM AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "ELLISON, JANICE NIXON, DERRICK",
+   "careof": "",
+   "mail": "5206 BELAIR RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1210,
+   "year": 1920,
+   "value": 74133,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 3150,
+   "home_state": "MD",
+   "mkt": 74133,
+   "score": 90,
+   "why": [
+    "absentee",
+    "City in rem tax foreclosure",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "3244 030",
+      "addr": "2235 OREM AVE",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3244 030",
+      "addr": "2235 OREM AVE",
+      "noticed": 1131047760000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "3228C003",
    "cid": "3228C003",
    "addr": "2267 REISTERSTOWN RD",
@@ -34005,15 +33745,15 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "2299A015",
-   "cid": "2299A015",
-   "addr": "324 LYNDHURST ST",
-   "zip": "21229",
+   "tag": "5773 007",
+   "cid": "5773 007",
+   "addr": "3107 EVERGREEN AVE",
+   "zip": "21214",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "NJOKU, ROCHELLE",
+   "owner": "MALONDE, EKUA",
    "careof": "",
-   "mail": "0324 LYNDHURST ST",
+   "mail": "3107 EVERGREEN AVE",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -34021,42 +33761,40 @@
    "landuse": "R ",
    "units": 1,
    "sqft": null,
-   "res_sqft": 1482,
+   "res_sqft": 2980,
    "year": 1924,
-   "value": 96500,
+   "value": 255567,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
-   "sale_price": 21500,
+   "sale_price": null,
    "home_state": "MD",
-   "mkt": 96500,
+   "mkt": 255567,
    "score": 90,
    "why": [
-    "absentee",
+    "On 2026 tax sale list",
     "Vacant building notice",
-    "Open housing code case",
     "City cleaning or boarding order"
    ],
    "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5773 007",
+      "addr": "3107 EVERGREEN AVE",
+      "lien": 1210.0
+     }
+    ],
     "vacant": [
      {
       "sig": "vacant",
       "weight": 30,
       "label": "Vacant building notice",
-      "tag": "2299A015",
-      "addr": "324 LYNDHURST ST",
-      "noticed": 1763495160000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2299A 015",
-      "addr": "324 LYNDHURST ST",
-      "type": "HCD Sanitation Property",
-      "date": null
+      "tag": "5773 007",
+      "addr": "3107 EVERGREEN AVE",
+      "noticed": 1792604400000
      }
     ],
     "workorder": [
@@ -34064,9 +33802,9 @@
       "sig": "workorder",
       "weight": 15,
       "label": "City cleaning or boarding order",
-      "tag": "2299A015",
-      "addr": "324 LYNDHURST ST",
-      "type": "Cleaning"
+      "tag": "5773 007",
+      "addr": "3107 EVERGREEN AVE",
+      "type": "Boarding"
      }
     ]
    },
@@ -34683,72 +34421,6 @@
       "tag": "7086 008",
       "addr": "719 E PATAPSCO AVE",
       "noticed": 1461355380000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3463E012",
-   "cid": "3463E012",
-   "addr": "811 1/2 DRUID PARK LAKE DR",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "JOHNSON, MARGARET E",
-   "careof": "",
-   "mail": "811 1/2 DRUID PARK LAKE DR",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1668,
-   "year": 1936,
-   "value": 181100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 39900,
-   "home_state": "MD",
-   "mkt": 181100,
-   "score": 90,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "3463E012",
-      "addr": "811 1/2 DRUID PARK LAKE DR",
-      "lien": 1210.0
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3463E012",
-      "addr": "811 1/2 DRUID PARK LAKE DR",
-      "noticed": 1770745740000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3463E012",
-      "addr": "811 1/2 DRUID PARK LAKE DR",
-      "type": "Boarding"
      }
     ]
    },
@@ -42672,63 +42344,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "3609 013",
-   "cid": "3609 013",
-   "addr": "2126 MARYLAND AVE",
-   "zip": "21218",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "2126 MARYLAND AND 101 W 22ND ST LLC",
-   "careof": "",
-   "mail": "3503 GLEN AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 15744,
-   "year": 1920,
-   "value": 1452800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 892500,
-   "home_state": "MD",
-   "mkt": 1452800,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "3609 013",
-      "addr": "2126 MARYLAND AVE",
-      "lien": 198514.93
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3609 013",
-      "addr": "2126 MARYLAND AVE",
-      "noticed": 1641582960000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "0117 035",
    "cid": "0117 035",
    "addr": "2127 EDMONDSON AVE",
@@ -43749,63 +43364,6 @@
       "tag": "1622 016",
       "addr": "2233 E MADISON ST",
       "noticed": 1685972460000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0204 020",
-   "cid": "0204 020",
-   "addr": "2235 W BALTIMORE ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "AON GLOBAL, LLC",
-   "careof": "",
-   "mail": "306 W REDWOOD ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 55200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 56000,
-   "home_state": "MD",
-   "mkt": 55200,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "0204 020",
-      "addr": "2235 W BALTIMORE ST",
-      "lien": 1027.67
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "0204 020",
-      "addr": "2235 W BALTIMORE ST",
-      "noticed": 1697212320000
      }
     ]
    },
@@ -49206,6 +48764,63 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "6275 042",
+   "cid": "6275 042",
+   "addr": "3301 NOBLE ST",
+   "zip": "21224",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "DEERA LLC",
+   "careof": "",
+   "mail": "26 JEFFERSON AVE #301 SPRING VALLEY NY",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 960,
+   "year": 1900,
+   "value": 96500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 1523875,
+   "home_state": "MD",
+   "mkt": 96500,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "6275 042",
+      "addr": "3301 NOBLE ST",
+      "lien": 2014.35
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "6275 042",
+      "addr": "3301 NOBLE ST",
+      "noticed": 1750536420000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "3511 074",
    "cid": "3511 074",
    "addr": "3304 ELM AVE",
@@ -52911,6 +52526,63 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1662 033",
+   "cid": "1662 033",
+   "addr": "501 N ROBINSON ST",
+   "zip": "21205",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "THEMELIOS PROPERTIES LLC",
+   "careof": "",
+   "mail": "2930 CORNWALL RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1176,
+   "year": 1915,
+   "value": 104400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 65500,
+   "home_state": "MD",
+   "mkt": 104400,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1662 033",
+      "addr": "501 N ROBINSON ST",
+      "lien": 2657.37
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1662 033",
+      "addr": "501 N ROBINSON ST",
+      "noticed": 1767740400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "4593 010",
    "cid": "4593 010",
    "addr": "5019 CHALGROVE AVE",
@@ -53076,6 +52748,63 @@
       "tag": "0696 058",
       "addr": "507 S BENTALOU ST",
       "noticed": 1762664880000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2294 028",
+   "cid": "2294 028",
+   "addr": "509 N LOUDON AVE",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "FOREST GREEN LLC",
+   "careof": "",
+   "mail": "5906 PARK HEIGHTS AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1432,
+   "year": 1921,
+   "value": 82500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 40000,
+   "home_state": "MD",
+   "mkt": 82500,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2294 028",
+      "addr": "509 N LOUDON AVE",
+      "lien": 26688.18
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2294 028",
+      "addr": "509 N LOUDON AVE",
+      "noticed": 1788870600000
      }
     ]
    },
@@ -61889,72 +61618,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "3265C018",
-   "cid": "3265C018",
-   "addr": "2336 REISTERSTOWN RD",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "KING, LARRY",
-   "careof": "",
-   "mail": "136 CREE DR OXON HILL MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1390,
-   "year": 1927,
-   "value": 122000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 71000,
-   "home_state": "MD",
-   "mkt": 122000,
-   "score": 75,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "Open housing code case"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3265C018",
-      "addr": "2336 REISTERSTOWN RD",
-      "noticed": 1676651700000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3265C 018",
-      "addr": "2336 REISTERSTOWN RD",
-      "type": "Vacant Building",
-      "date": 1753660800000
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3265C 018",
-      "addr": "2336 REISTERSTOWN RD",
-      "type": "Vacant Building",
-      "date": 1753660800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3416 017",
    "cid": "3416 017",
    "addr": "2342 MCCULLOH ST",
@@ -65346,6 +65009,64 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "3022 004",
+   "cid": "3022 004",
+   "addr": "3027 WINDSOR AVE",
+   "zip": "21216",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "922 NORTH CALVERT, LLC",
+   "careof": "",
+   "mail": "PIER 28 STE 3 SAN FRANCISCO CA",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 5,
+   "sqft": null,
+   "res_sqft": 2761,
+   "year": 1907,
+   "value": 220300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 220300,
+   "score": 75,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Open housing code case",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "3022 004",
+      "addr": "3027 WINDSOR AVE",
+      "lien": 2482.76
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "3022 004",
+      "addr": "3027 WINDSOR AVE",
+      "type": "Maintenance Structure",
+      "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2475 016",
    "cid": "2475 016",
    "addr": "3030 EDMONDSON AVE",
@@ -65450,61 +65171,6 @@
       "tag": "2451 054",
       "addr": "3105 BAKER ST",
       "noticed": 1769521800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "5773 007",
-   "cid": "5773 007",
-   "addr": "3107 EVERGREEN AVE",
-   "zip": "21214",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MALONDE, EKUA",
-   "careof": "",
-   "mail": "3107 EVERGREEN AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2980,
-   "year": 1924,
-   "value": 255567,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 255567,
-   "score": 75,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5773 007",
-      "addr": "3107 EVERGREEN AVE",
-      "lien": 1210.0
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5773 007",
-      "addr": "3107 EVERGREEN AVE",
-      "noticed": 1792604400000
      }
     ]
    },
@@ -65903,6 +65569,63 @@
       "tag": "6477 015",
       "addr": "3229 O'DONNELL ST",
       "noticed": 1784569380000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2299A015",
+   "cid": "2299A015",
+   "addr": "324 LYNDHURST ST",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "NJOKU, ROCHELLE",
+   "careof": "",
+   "mail": "0324 LYNDHURST ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1482,
+   "year": 1924,
+   "value": 96500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 21500,
+   "home_state": "MD",
+   "mkt": 96500,
+   "score": 75,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "Open housing code case"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2299A015",
+      "addr": "324 LYNDHURST ST",
+      "noticed": 1763495160000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2299A 015",
+      "addr": "324 LYNDHURST ST",
+      "type": "HCD Sanitation Property",
+      "date": null
      }
     ]
    },
@@ -69158,6 +68881,73 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "5197 015B",
+   "cid": "5197 015B",
+   "addr": "4417 OLD YORK RD",
+   "zip": "21212",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "4 SPRINGS PROPERTIES LLC",
+   "careof": "",
+   "mail": "43315 COTTON COMMONS DR LEESBURG VA",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1356,
+   "year": 1930,
+   "value": 107500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 50000,
+   "home_state": "MD",
+   "mkt": 107500,
+   "score": 75,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Open housing code case",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "lien": 25666.33
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "type": "Systems",
+      "date": null
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "type": "Systems",
+      "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "5197 016",
    "cid": "5197 016",
    "addr": "4423 OLD YORK RD",
@@ -69427,75 +69217,6 @@
       "tag": "7900 032",
       "addr": "4609 ROKEBY RD",
       "noticed": 1707094620000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "5053A033",
-   "cid": "5053A033",
-   "addr": "4728 YORK RD",
-   "zip": "21212",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "TD REO FUND LLC",
-   "careof": "",
-   "mail": "18306 BUBBLING SPRING TERRACE BOYDS MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2309,
-   "year": 1910,
-   "value": 74333,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 15000,
-   "home_state": "MD",
-   "mkt": 74333,
-   "score": 75,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "Open housing code case",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5053A033",
-      "addr": "4728 YORK RD",
-      "noticed": 1704997800000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "5053A 033",
-      "addr": "4728 YORK RD",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5053A033",
-      "addr": "4728 YORK RD",
-      "type": "Cleaning"
      }
     ]
    },
@@ -71026,6 +70747,61 @@
       "addr": "808 WASHINGTON BLVD",
       "type": "Vacant Building",
       "date": 1772755200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "3463E012",
+   "cid": "3463E012",
+   "addr": "811 1/2 DRUID PARK LAKE DR",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "JOHNSON, MARGARET E",
+   "careof": "",
+   "mail": "811 1/2 DRUID PARK LAKE DR",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1668,
+   "year": 1936,
+   "value": 181100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 39900,
+   "home_state": "MD",
+   "mkt": 181100,
+   "score": 75,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "3463E012",
+      "addr": "811 1/2 DRUID PARK LAKE DR",
+      "lien": 1210.0
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3463E012",
+      "addr": "811 1/2 DRUID PARK LAKE DR",
+      "noticed": 1770745740000
      }
     ]
    },
@@ -74048,62 +73824,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "6254D010",
-   "cid": "6254D010",
-   "addr": "118 N JANNEY ST",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "THATTIL, SHAJU JOSE",
-   "careof": "",
-   "mail": "1035 N KENWOOD AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 858,
-   "year": 1900,
-   "value": 88767,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 25000,
-   "home_state": "MD",
-   "mkt": 88767,
-   "score": 65,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "6254D010",
-      "addr": "118 N JANNEY ST",
-      "noticed": 1698947520000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "6254D010",
-      "addr": "118 N JANNEY ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3240 003",
    "cid": "3240 003",
    "addr": "1704 GWYNNS FALLS PKWY",
@@ -74475,6 +74195,62 @@
       "addr": "2305 WHITTIER AVE",
       "type": "Rodents",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "3265C018",
+   "cid": "3265C018",
+   "addr": "2336 REISTERSTOWN RD",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "KING, LARRY",
+   "careof": "",
+   "mail": "136 CREE DR OXON HILL MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1390,
+   "year": 1927,
+   "value": 122000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 71000,
+   "home_state": "MD",
+   "mkt": 122000,
+   "score": 65,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3265C018",
+      "addr": "2336 REISTERSTOWN RD",
+      "noticed": 1676651700000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "3265C018",
+      "addr": "2336 REISTERSTOWN RD",
+      "type": "Cleaning"
      }
     ]
    },
@@ -74906,62 +74682,6 @@
       "tag": "3063 008",
       "addr": "3405 ALTO RD",
       "type": "Boarding"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2283 021",
-   "cid": "2283 021",
-   "addr": "3443 EDMONDSON AVE",
-   "zip": "21229",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "NAGI, IBRAHIM KASSIM, HEMYAR",
-   "careof": "",
-   "mail": "1443 FULTON ST UNIT 2 BROOKLYN NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2530,
-   "year": 1920,
-   "value": 222600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 222600,
-   "score": 65,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2283 021",
-      "addr": "3443 EDMONDSON AVE",
-      "noticed": 1683910680000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2283 021",
-      "addr": "3443 EDMONDSON AVE",
-      "type": "Cleaning"
      }
     ]
    },
@@ -76213,64 +75933,6 @@
       "addr": "922 HOMESTEAD ST",
       "type": "CCE Violation Notice",
       "date": 1582070400000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1576 067",
-   "cid": "1576 067",
-   "addr": "1041 N KENWOOD AVE",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ALLIANCE GLOBAL INITIATIVES INC",
-   "careof": "",
-   "mail": "101 N HAVEN ST 3RD FL",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1176,
-   "year": 1936,
-   "value": 125900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 120000,
-   "home_state": "MD",
-   "mkt": 125900,
-   "score": 60,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1576 067",
-      "addr": "1041 N KENWOOD AVE",
-      "noticed": 1682112420000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "1576 067",
-      "addr": "1041 N KENWOOD AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1782172800000
      }
     ]
    },
@@ -79263,6 +78925,64 @@
       "addr": "2029 WILKENS AVE",
       "type": "Vacant Building",
       "date": 1598572800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1687 002",
+   "cid": "1687 002",
+   "addr": "203 N CHESTER ST",
+   "zip": "21231",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "WP RENTALS LLC",
+   "careof": "",
+   "mail": "3101 SHELBURNE RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1184,
+   "year": 1910,
+   "value": 149533,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 83000,
+   "home_state": "MD",
+   "mkt": 149533,
+   "score": 60,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "Open housing code case",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1687 002",
+      "addr": "203 N CHESTER ST",
+      "noticed": 1782933540000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "1687 002",
+      "addr": "203 N CHESTER ST",
+      "type": "CCE Violation Notice",
+      "date": 1796256000000
      }
     ]
    },
@@ -83777,6 +83497,64 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "5053A033",
+   "cid": "5053A033",
+   "addr": "4728 YORK RD",
+   "zip": "21212",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "TD REO FUND LLC",
+   "careof": "",
+   "mail": "18306 BUBBLING SPRING TERRACE BOYDS MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2309,
+   "year": 1910,
+   "value": 74333,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 15000,
+   "home_state": "MD",
+   "mkt": 74333,
+   "score": 60,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "Open housing code case",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "5053A033",
+      "addr": "4728 YORK RD",
+      "noticed": 1704997800000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5053A 033",
+      "addr": "4728 YORK RD",
+      "type": "HCD Sanitation Property",
+      "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "5212B044",
    "cid": "5212B044",
    "addr": "4738 OLD YORK RD",
@@ -84959,6 +84737,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1523156240",
+   "cid": "1523156240",
+   "addr": "1008 MIDDLEBOROUGH RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "THOMAS CHAVANNES",
+   "careof": "",
+   "mail": "3443 S WAKEFIELD ST",
+   "mail_city": "Arlington",
+   "mail_state": "VA",
+   "mail_zip": "22206",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1965,
+   "value": 118500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 118500,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1523156240",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1693526400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "6287 077",
    "cid": "6287 077",
    "addr": "105 S DEAN ST",
@@ -85043,6 +84868,53 @@
       "tag": "1708 088",
       "addr": "114 N PORT ST",
       "filed": 1135746000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0408004280",
+   "cid": "0408004280",
+   "addr": "11609 TERRY TOWN DR",
+   "zip": "21136",
+   "county": "Baltimore County",
+   "muni": "Reisterstown",
+   "owner": "APPEL SOL F",
+   "careof": "",
+   "mail": "P O BOX 1268",
+   "mail_city": "Falls Church",
+   "mail_state": "VA",
+   "mail_zip": "22041",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1969,
+   "value": 218700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 218700,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0408004280",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1724716800000
      }
     ]
    },
@@ -85431,6 +85303,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1800004362",
+   "cid": "1800004362",
+   "addr": "13 BROOKSTONE CT",
+   "zip": "21093",
+   "county": "Baltimore County",
+   "muni": "Lutherville-Timonium",
+   "owner": "CURRAN EUGENE C JR",
+   "careof": "",
+   "mail": "18 LOGGERHEAD LN",
+   "mail_city": "Ponte Vedra",
+   "mail_state": "FL",
+   "mail_zip": "32082",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1983,
+   "value": 695500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 695500,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1800004362",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1791331200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0979 030",
    "cid": "0979 030",
    "addr": "1306 LIGHT ST",
@@ -85627,6 +85546,53 @@
       "addr": "1541 N PULASKI ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0116900040",
+   "cid": "0116900040",
+   "addr": "1543 LANGFORD RD",
+   "zip": "21207",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "WANG CHENYANG",
+   "careof": "",
+   "mail": "2741 MUIRFIELD CIR",
+   "mail_city": "San Bruno",
+   "mail_state": "CA",
+   "mail_zip": "94066",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1956,
+   "value": 158500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 158500,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0116900040",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1791331200000
      }
     ]
    },
@@ -86285,6 +86251,100 @@
       "tag": "0410 047",
       "addr": "206 E LANVALE ST",
       "filed": 1214625600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1700007643",
+   "cid": "1700007643",
+   "addr": "21 C MOORING CT",
+   "zip": "00000",
+   "county": "Baltimore County",
+   "muni": "",
+   "owner": "RICH WANDA M",
+   "careof": "",
+   "mail": "2244 15TH ST NE",
+   "mail_city": "Washington",
+   "mail_state": "DC",
+   "mail_zip": "20018",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1978,
+   "value": 79250,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 79250,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1700007643",
+      "addr": "",
+      "tier": "Tier 3 - Dilapidated State, Structural Issues",
+      "filed": 1759276800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0718047052",
+   "cid": "0718047052",
+   "addr": "21106 YORK RD",
+   "zip": "21120",
+   "county": "Baltimore County",
+   "muni": "Parkton",
+   "owner": "JONES DARRELL LAVAUGHN SR",
+   "careof": "",
+   "mail": "PO BOX 188",
+   "mail_city": "Prosper",
+   "mail_state": "TX",
+   "mail_zip": "75078",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1977,
+   "value": 521100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 521100,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0718047052",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1748995200000
      }
     ]
    },
@@ -89057,6 +89117,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1212059350",
+   "cid": "1212059350",
+   "addr": "3475 MCSHANE WAY",
+   "zip": "21222",
+   "county": "Baltimore County",
+   "muni": "Dundalk",
+   "owner": "ROBERTS PHILLIP",
+   "careof": "",
+   "mail": "7233 HUNTER HOLLOW CT",
+   "mail_city": "Haymarket",
+   "mail_state": "VA",
+   "mail_zip": "20169",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1951,
+   "value": 103900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 103900,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1212059350",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1784764800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "6286 049",
    "cid": "6286 049",
    "addr": "3621 E LOMBARD ST",
@@ -89578,6 +89685,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1206022230",
+   "cid": "1206022230",
+   "addr": "412 OVERVIEW AVE",
+   "zip": "21224",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "CONSTANDELIS THEODORE",
+   "careof": "",
+   "mail": "48 ABBOTT RD",
+   "mail_city": "Towaco",
+   "mail_state": "NJ",
+   "mail_zip": "07082",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 153500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 153500,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1206022230",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "7083 007",
    "cid": "7083 007",
    "addr": "413 E PATAPSCO AVE",
@@ -89977,6 +90131,53 @@
       "tag": "1111 078",
       "addr": "430 PITMAN PL",
       "filed": 1632110400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1106010860",
+   "cid": "1106010860",
+   "addr": "4302 MANORWOOD DR",
+   "zip": "21057",
+   "county": "Baltimore County",
+   "muni": "Glen Arm",
+   "owner": "LLACG COMMUNITY INVESTMENT FUND",
+   "careof": "",
+   "mail": "121 W VIEW DR",
+   "mail_city": "Kalispell",
+   "mail_state": "MT",
+   "mail_zip": "59901",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1973,
+   "value": 537500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 537500,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1106010860",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1747008000000
      }
     ]
    },
@@ -90894,6 +91095,62 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0823057710",
+   "cid": "0823057710",
+   "addr": "52 GREENMEADOW DR",
+   "zip": "21093",
+   "county": "Baltimore County",
+   "muni": "Lutherville Timonium",
+   "owner": "WILMINGTON SAVINGS FUND SOCIETY FS",
+   "careof": "",
+   "mail": "STE 180",
+   "mail_city": "Seal Beach",
+   "mail_state": "CA",
+   "mail_zip": "90740",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1954,
+   "value": 291400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 291400,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0823057710",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1727740800000
+     },
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0823057710",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1713830400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1661 046",
    "cid": "1661 046",
    "addr": "523 N DECKER AVE",
@@ -91598,6 +91855,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0423075650",
+   "cid": "0423075650",
+   "addr": "6227 DEER PARK RD",
+   "zip": "21136",
+   "county": "Baltimore County",
+   "muni": "Reisterstown",
+   "owner": "JOY WAYNE V",
+   "careof": "",
+   "mail": "4523 BRIDGEVIEW RD",
+   "mail_city": "Stewartstown",
+   "mail_state": "PA",
+   "mail_zip": "17363",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 257980,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 257980,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0423075650",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1754438400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0856A069",
    "cid": "0856A069",
    "addr": "627 ARCHER ST",
@@ -92183,6 +92487,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1502650120",
+   "cid": "1502650120",
+   "addr": "7411 CHESAPEAKE AVE",
+   "zip": "21219",
+   "county": "Baltimore County",
+   "muni": "Sparrows Point",
+   "owner": "MILES JACKIE LYNN",
+   "careof": "",
+   "mail": "2745 SW 37TH TERR",
+   "mail_city": "Cape Coral",
+   "mail_state": "FL",
+   "mail_zip": "33914",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1958,
+   "value": 321200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 321200,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1502650120",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1725840000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0858 042",
    "cid": "0858 042",
    "addr": "768 W HAMBURG ST",
@@ -92453,6 +92804,53 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1504650152",
+   "cid": "1504650152",
+   "addr": "8110 ELEANOR TER",
+   "zip": "21222",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "WARDEN RAYMOND C",
+   "careof": "",
+   "mail": "1326 SKYVIEW BLVD",
+   "mail_city": "Lakeland",
+   "mail_state": "FL",
+   "mail_zip": "33801",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1986,
+   "value": 120430,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 120430,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1504650152",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1750118400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "5173B009",
    "cid": "5173B009",
    "addr": "816 WINSTON AVE",
@@ -92717,6 +93115,53 @@
       "tag": "0283 019",
       "addr": "855 MCHENRY ST",
       "filed": 1568779200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1800002264",
+   "cid": "1800002264",
+   "addr": "9 CLEARWATER CT",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Middle River",
+   "owner": "DULAJ PETER",
+   "careof": "",
+   "mail": "925D EMJAY WAY",
+   "mail_city": "Carthage",
+   "mail_state": "NY",
+   "mail_zip": "13619",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1985,
+   "value": 156900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 156900,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1800002264",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1788825600000
      }
     ]
    },
@@ -93578,6 +94023,51 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "6254D010",
+   "cid": "6254D010",
+   "addr": "118 N JANNEY ST",
+   "zip": "21224",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "THATTIL, SHAJU JOSE",
+   "careof": "",
+   "mail": "1035 N KENWOOD AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 858,
+   "year": 1900,
+   "value": 88767,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 25000,
+   "home_state": "MD",
+   "mkt": 88767,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "6254D010",
+      "addr": "118 N JANNEY ST",
+      "noticed": 1698947520000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "7027F018",
    "cid": "7027F018",
    "addr": "12 W TALBOTT ST",
@@ -93752,6 +94242,63 @@
       "tag": "0045 027",
       "addr": "1205 N WOODYEAR ST",
       "noticed": 1680551520000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1160 026",
+   "cid": "1160 026",
+   "addr": "1207 E PRESTON ST",
+   "zip": "21202",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "NAVI PROPERTY SOLUTIONS, LLC",
+   "careof": "",
+   "mail": "6720 RITCHIE HWY STE 324 GLEN BURNIE MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1932,
+   "year": 1900,
+   "value": 106000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 14333,
+   "home_state": "MD",
+   "mkt": 106000,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1160 026",
+      "addr": "1207 E PRESTON ST",
+      "noticed": 1747153740000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "1160 026",
+      "addr": "1207 E PRESTON ST",
+      "type": "Cleaning"
      }
     ]
    },
@@ -97878,63 +98425,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "0522 028",
-   "cid": "0522 028",
-   "addr": "205 W MADISON ST",
-   "zip": "21201",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "WCP 205 W MADISON STREET LLC",
-   "careof": "",
-   "mail": "8401 GREENSBORO DR MCLEAN VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 11440,
-   "year": 1880,
-   "value": 909000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 1530945,
-   "home_state": "MD",
-   "mkt": 909000,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "0522 028",
-      "addr": "205 W MADISON ST",
-      "noticed": 1791290760000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "0522 028",
-      "addr": "205 W MADISON ST",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "3394 009E",
    "cid": "3394 009E",
    "addr": "2067 ROCKROSE AVE",
@@ -98885,6 +99375,51 @@
       "tag": "0159A031",
       "addr": "2215 W SARATOGA ST",
       "noticed": 1582150380000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "3242 007I",
+   "cid": "3242 007I",
+   "addr": "2219 BRYANT AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "JAMES, EDWIN LEONARD (LIFE) JAMES, ENID          (LIFE)",
+   "careof": "",
+   "mail": "7423 RICKS WAY RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1428,
+   "year": 1920,
+   "value": 80567,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 80567,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3242 007I",
+      "addr": "2219 BRYANT AVE",
+      "noticed": 1796343600000
      }
     ]
    },
@@ -105746,6 +106281,51 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "2283 021",
+   "cid": "2283 021",
+   "addr": "3443 EDMONDSON AVE",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "NAGI, IBRAHIM KASSIM, HEMYAR",
+   "careof": "",
+   "mail": "1443 FULTON ST UNIT 2 BROOKLYN NY",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2530,
+   "year": 1920,
+   "value": 222600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 222600,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2283 021",
+      "addr": "3443 EDMONDSON AVE",
+      "noticed": 1683910680000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1770 069",
    "cid": "1770 069",
    "addr": "347 S ROBINSON ST",
@@ -106202,63 +106782,6 @@
       "tag": "7245A005",
       "addr": "3609 ST MARGARET ST",
       "noticed": 1680612180000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "5603F024",
-   "cid": "5603F024",
-   "addr": "3615 E NORTHERN PKWY",
-   "zip": "21206",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LANDMORE HOLDINGS LLC",
-   "careof": "",
-   "mail": "150 GREAT NECK RD SUITE 304 GREAT NECK NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 8146,
-   "year": 1995,
-   "value": 1244967,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 1244967,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5603F024",
-      "addr": "3615 E NORTHERN PKWY",
-      "noticed": 1720203300000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5603F024",
-      "addr": "3615 E NORTHERN PKWY",
-      "type": "Cleaning"
      }
     ]
    },
@@ -108059,63 +108582,6 @@
       "tag": "2717A006",
       "addr": "4020 W COLD SPRING LN",
       "noticed": 1730777640000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1678 017",
-   "cid": "1678 017",
-   "addr": "403 N ROBINSON ST",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DEERA LLC",
-   "careof": "",
-   "mail": "110 CLINTON LANE SPRING VALLEY NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 960,
-   "year": 1920,
-   "value": 121967,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 140000,
-   "home_state": "MD",
-   "mkt": 121967,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1678 017",
-      "addr": "403 N ROBINSON ST",
-      "noticed": 1672238580000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1678 017",
-      "addr": "403 N ROBINSON ST",
-      "type": "Cleaning"
      }
     ]
    },
@@ -115461,6 +115927,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0301002177",
+   "cid": "0301002177",
+   "addr": "1 VAUCLUSE LN",
+   "zip": "21208",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "OPENDEN YONA",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21282",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1873,
+   "value": 497900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 497900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0301002177",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1699401600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0896 015",
    "cid": "0896 015",
    "addr": "10 E MONTGOMERY ST",
@@ -115786,6 +116298,52 @@
       "addr": "1001 W CROSS ST",
       "type": "HCD Sanitation Property",
       "date": 1781740800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0908305140",
+   "cid": "0908305140",
+   "addr": "1003 WINSFORD RD",
+   "zip": "00000",
+   "county": "Baltimore County",
+   "muni": "",
+   "owner": "MITCHERLING JOHN J",
+   "careof": "",
+   "mail": "12524 JARRETTSVILLE PIKE",
+   "mail_city": "Phoenix",
+   "mail_state": "MD",
+   "mail_zip": "21131",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1959,
+   "value": 234090,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 234090,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0908305140",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
      }
     ]
    },
@@ -116236,6 +116794,52 @@
       "addr": "102 W MONTGOMERY ST",
       "type": "Rodents",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1518101760",
+   "cid": "1518101760",
+   "addr": "1023 N MARLYN AVE",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "DEROSSETT EMILY",
+   "careof": "",
+   "mail": "PO BOX 475",
+   "mail_city": "Churchville",
+   "mail_state": "MD",
+   "mail_zip": "21028",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 116400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 116400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1518101760",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1712188800000
      }
     ]
    },
@@ -116931,6 +117535,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1504751490",
+   "cid": "1504751490",
+   "addr": "105 RIVERTON RD",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "BOSWORTH CHRISTOPHER M",
+   "careof": "",
+   "mail": "222 GREENLAND BEACH RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21226",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1939,
+   "value": 125430,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 125430,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1504751490",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1749168000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0894 071",
    "cid": "0894 071",
    "addr": "105 W HUGHES ST",
@@ -117124,6 +117774,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1502653120",
+   "cid": "1502653120",
+   "addr": "107 MARGARET AVE",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "BRAVO VICTOR",
+   "careof": "",
+   "mail": "506 RIVERSIDE DR",
+   "mail_city": "Essex",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1934,
+   "value": 224000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 224000,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1502653120",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1787097600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2548 016",
    "cid": "2548 016",
    "addr": "108 S AUGUSTA AVE",
@@ -117256,6 +117952,52 @@
       "addr": "108 S TREMONT RD",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1107048620",
+   "cid": "1107048620",
+   "addr": "10800 PROCTOR AVE",
+   "zip": "21162",
+   "county": "Baltimore County",
+   "muni": "White Marsh",
+   "owner": "KAUDERS PAULA MARIE",
+   "careof": "",
+   "mail": "10814 PROCTOR AVE",
+   "mail_city": "White Marsh",
+   "mail_state": "MD",
+   "mail_zip": "21162",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1902,
+   "value": 265400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 265400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1107048620",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1711497600000
      }
     ]
    },
@@ -119266,6 +120008,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0311004150",
+   "cid": "0311004150",
+   "addr": "11758 GREENSPRING AVE",
+   "zip": "00000",
+   "county": "Baltimore County",
+   "muni": "",
+   "owner": "GRAHE CHARLOTTE ELAINE",
+   "careof": "",
+   "mail": "3102 ELKRIDGE CT",
+   "mail_city": "Beltsville",
+   "mail_state": "MD",
+   "mail_zip": "20705",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1917,
+   "value": 155670,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 155670,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0311004150",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1791849600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0245 021",
    "cid": "0245 021",
    "addr": "118 S GILMOR ST",
@@ -119514,6 +120302,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1515050020",
+   "cid": "1515050020",
+   "addr": "12 WAGNERS LN",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "HOWELL RASHAD",
+   "careof": "",
+   "mail": "12 WAGNER LN",
+   "mail_city": "Essex",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1919,
+   "value": 135200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 135200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1515050020",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1703635200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0906 050",
    "cid": "0906 050",
    "addr": "120 WARREN AVE",
@@ -119655,6 +120489,52 @@
       "addr": "1201 SARGEANT ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0902200080",
+   "cid": "0902200080",
+   "addr": "1201 W LAKE AVE",
+   "zip": "21210",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "BENTON LAWRENCE W",
+   "careof": "",
+   "mail": "139 OTHORIDGE RD",
+   "mail_city": "Timonium",
+   "mail_state": "MD",
+   "mail_zip": "21093",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1913,
+   "value": 78870,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 78870,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0902200080",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1725840000000
      }
     ]
    },
@@ -120084,6 +120964,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0723075102",
+   "cid": "0723075102",
+   "addr": "1214 WISEBURG RD",
+   "zip": "21161",
+   "county": "Baltimore County",
+   "muni": "White Hall",
+   "owner": "AUFFARTH DAWN M",
+   "careof": "",
+   "mail": "1725 LYNNCREST RD",
+   "mail_city": "Timonium",
+   "mail_state": "MD",
+   "mail_zip": "21093",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1922,
+   "value": 223300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 223300,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0723075102",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1728432000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0966 060",
    "cid": "0966 060",
    "addr": "1218 WILLIAM ST",
@@ -120369,6 +121295,98 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1118072790",
+   "cid": "1118072790",
+   "addr": "12306 HARFORD RD",
+   "zip": "21082",
+   "county": "Baltimore County",
+   "muni": "Hydes",
+   "owner": "MITCHERLING RONALD W SR",
+   "careof": "",
+   "mail": "7 DUNNETT CT",
+   "mail_city": "Nottingham",
+   "mail_state": "MD",
+   "mail_zip": "21236",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1840,
+   "value": 146500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 146500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1118072790",
+      "addr": "",
+      "tier": "Tier 3 - Dilapidated State, Structural Issues",
+      "filed": 1747612800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1800008757",
+   "cid": "1800008757",
+   "addr": "12308 BONFIRE DR",
+   "zip": "21136",
+   "county": "Baltimore County",
+   "muni": "Reisterstown",
+   "owner": "GENNADIY LVOV",
+   "careof": "",
+   "mail": "7610 CARTERET RD",
+   "mail_city": "Bethesda",
+   "mail_state": "MD",
+   "mail_zip": "20817",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1981,
+   "value": 176100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 176100,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1800008757",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1750809600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0047 013",
    "cid": "0047 013",
    "addr": "1235 N BENTALOU ST",
@@ -120418,6 +121436,52 @@
       "addr": "1235 N BENTALOU ST",
       "type": "Rodents",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1900006498",
+   "cid": "1900006498",
+   "addr": "12366 GREENSPRING AVE",
+   "zip": "21117",
+   "county": "Baltimore County",
+   "muni": "Owings Mills",
+   "owner": "MURPHY PAMELA G",
+   "careof": "",
+   "mail": "5131 SPRING WILLOW CT",
+   "mail_city": "Owings Mills",
+   "mail_state": "MD",
+   "mail_zip": "21117",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1983,
+   "value": 215300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 215300,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1900006498",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1781049600000
      }
     ]
    },
@@ -120672,6 +121736,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1506350080",
+   "cid": "1506350080",
+   "addr": "128 WILTSHIRE RD",
+   "zip": "00000",
+   "county": "Baltimore County",
+   "muni": "",
+   "owner": "FLANAGAN TIMOTHY PATRICK",
+   "careof": "",
+   "mail": "1327 DICKEY DR",
+   "mail_city": "Davidsonville",
+   "mail_state": "MD",
+   "mail_zip": "21035",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1952,
+   "value": 73650,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 73650,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1506350080",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1744243200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2281 241",
    "cid": "2281 241",
    "addr": "129 DENISON ST",
@@ -120712,6 +121822,52 @@
       "addr": "129 DENISON ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1504501220",
+   "cid": "1504501220",
+   "addr": "129 HAMPSHIRE RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "PASKO CHRISTOPHER WALTER",
+   "careof": "",
+   "mail": "11531 CEDAR LN",
+   "mail_city": "Kingsville",
+   "mail_state": "MD",
+   "mail_zip": "21087",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1951,
+   "value": 134400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 134400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1504501220",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1726185600000
      }
     ]
    },
@@ -120911,6 +122067,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0913754720",
+   "cid": "0913754720",
+   "addr": "1304 BURLEIGH RD",
+   "zip": "21093",
+   "county": "Baltimore County",
+   "muni": "Lutherville Timonium",
+   "owner": "MORRISON GREGORY W",
+   "careof": "",
+   "mail": "C/O FRIEDMAN & FRIEDMAN",
+   "mail_city": "Towson",
+   "mail_state": "MD",
+   "mail_zip": "21204",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1956,
+   "value": 239800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 239800,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0913754720",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1754611200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0758 085",
    "cid": "0758 085",
    "addr": "1304 GLYNDON AVE",
@@ -121089,6 +122291,52 @@
       "addr": "131 BIRCKHEAD ST",
       "type": "HCD Sanitation Property",
       "date": 1785283200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0902656870",
+   "cid": "0902656870",
+   "addr": "1312 LIMIT AVE",
+   "zip": "21239",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "SINGH RINO",
+   "careof": "",
+   "mail": "17640 BRAEMAR PL",
+   "mail_city": "Leesburg",
+   "mail_state": "MD",
+   "mail_zip": "20175",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1953,
+   "value": 145500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 145500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "Open housing code case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5210C 164",
+      "addr": "1312 LIMIT AVE",
+      "type": "HCD Sanitation Property",
+      "date": null
      }
     ]
    },
@@ -121371,6 +122619,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0104002270",
+   "cid": "0104002270",
+   "addr": "1325 DENBRIGHT RD",
+   "zip": "21228",
+   "county": "Baltimore County",
+   "muni": "Catonsville",
+   "owner": "RANA ABDUL",
+   "careof": "",
+   "mail": "1208 REDCLIFFE RD",
+   "mail_city": "Catonsville",
+   "mail_state": "MD",
+   "mail_zip": "21228",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1963,
+   "value": 78800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 78800,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0104002270",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1692835200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1524A014",
    "cid": "1524A014",
    "addr": "1327 KENHILL AVE",
@@ -121457,6 +122751,52 @@
       "addr": "133 W OSTEND ST",
       "type": "CCE Violation Notice",
       "date": 1742860800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0918475700",
+   "cid": "0918475700",
+   "addr": "1334 DALTON RD",
+   "zip": "21234",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "VALLEJO LUIS MIGUEL OSPINA",
+   "careof": "",
+   "mail": "16920 HEREFORD RD",
+   "mail_city": "Monkton",
+   "mail_state": "MD",
+   "mail_zip": "21111",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 140500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 140500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0918475700",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
      }
     ]
    },
@@ -122198,6 +123538,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0907291170",
+   "cid": "0907291170",
+   "addr": "1402 DARTMOUTH AVE",
+   "zip": "21234",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "GREEN CHARLES R",
+   "careof": "",
+   "mail": "1302 DARTMOUTH AVE",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21234",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1950,
+   "value": 129700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 129700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0907291170",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1724025600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0035 081",
    "cid": "0035 081",
    "addr": "1406 LAURENS ST",
@@ -122330,6 +123716,52 @@
       "addr": "141 S MORLEY ST",
       "type": "Systems",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1519320580",
+   "cid": "1519320580",
+   "addr": "1411 THIRD RD",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "SHAW JAMES MILTON",
+   "careof": "",
+   "mail": "207 MIDDLE RIVER RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21220",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1942,
+   "value": 142300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 142300,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1519320580",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1778112000000
      }
     ]
    },
@@ -122989,6 +124421,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1507151030",
+   "cid": "1507151030",
+   "addr": "143 HAMPSHIRE RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "RIECHERT JOE",
+   "careof": "",
+   "mail": "2015 TURKEY POINT RD",
+   "mail_city": "Essex",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1952,
+   "value": 90200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 90200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1507151030",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1708387200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "1135 024",
    "cid": "1135 024",
    "addr": "1431 N CENTRAL AVE",
@@ -123360,6 +124838,52 @@
       "addr": "1501 N LAKEWOOD AVE",
       "type": "Maintenance Structure",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0101100010",
+   "cid": "0101100010",
+   "addr": "1506 N FOREST PARK AVE",
+   "zip": "21207",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "TIAN JING",
+   "careof": "",
+   "mail": "13116 BUCKS RIDGE CT",
+   "mail_city": "Ellicott City",
+   "mail_state": "MD",
+   "mail_zip": "21042",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 168700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 168700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0101100010",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1785974400000
      }
     ]
    },
@@ -124862,6 +126386,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0125450310",
+   "cid": "0125450310",
+   "addr": "1623 LANGFORD RD",
+   "zip": "21207",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "BOSTON SYREETA",
+   "careof": "",
+   "mail": "8105 EVENING STAR DR",
+   "mail_city": "Pasadena",
+   "mail_state": "MD",
+   "mail_zip": "21122",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1955,
+   "value": 168500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 168500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0125450310",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1778112000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0013A019",
    "cid": "0013A019",
    "addr": "1624 MCKEAN AVE",
@@ -125434,6 +127004,144 @@
       "addr": "1655 N BENTALOU ST",
       "type": "HCD Sanitation Property",
       "date": 1727136000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1503000541",
+   "cid": "1503000541",
+   "addr": "1666 CAPE MAY RD",
+   "zip": "00000",
+   "county": "Baltimore County",
+   "muni": "",
+   "owner": "CARBONE DOMINICK CARBONE CONNIE",
+   "careof": "",
+   "mail": "850 SUE GROVE RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1940,
+   "value": 180830,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 180830,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1503000541",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1793232000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1520301620",
+   "cid": "1520301620",
+   "addr": "1690 POLES RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "YUKSEL MIKE",
+   "careof": "",
+   "mail": "900 KENDSHA CT",
+   "mail_city": "Gambrills",
+   "mail_state": "MD",
+   "mail_zip": "21054",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1959,
+   "value": 117400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 117400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1520301620",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1703635200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1501850190",
+   "cid": "1501850190",
+   "addr": "1699 POLES RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "EDOHO INYANG AMINA",
+   "careof": "",
+   "mail": "3133 WOODHOME AVE",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21234",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1959,
+   "value": 120200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 120200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1501850190",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1784764800000
      }
     ]
    },
@@ -126469,6 +128177,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1800011652",
+   "cid": "1800011652",
+   "addr": "17531 FALLS RD",
+   "zip": "21155",
+   "county": "Baltimore County",
+   "muni": "Upperco",
+   "owner": "CLINTON BARBARA L",
+   "careof": "",
+   "mail": "3624 BELLEVALE AVE",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21206",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1953,
+   "value": 230200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 230200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1800011652",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0833 013",
    "cid": "0833 013",
    "addr": "1801 BAYARD ST",
@@ -126555,6 +128309,52 @@
       "addr": "1811 BRADDISH AVE",
       "type": "HCD Sanitation Property",
       "date": 1787011200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1205015100",
+   "cid": "1205015100",
+   "addr": "1813 DUNMERE RD",
+   "zip": "21222",
+   "county": "Baltimore County",
+   "muni": "Dundalk",
+   "owner": "RZEPKA ARTUR",
+   "careof": "",
+   "mail": "7127 CRESTSHIRE RD",
+   "mail_city": "Dundalk",
+   "mail_state": "MD",
+   "mail_zip": "21222",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1932,
+   "value": 168700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 168700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1205015100",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1791849600000
      }
     ]
    },
@@ -127249,6 +129049,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0119271920",
+   "cid": "0119271920",
+   "addr": "1933 GWYNN OAK AVE",
+   "zip": "21207",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "JACOBSON OLUSHOLA ROSELINE",
+   "careof": "",
+   "mail": "2 CHESTNUT CT",
+   "mail_city": "Owings Mills",
+   "mail_state": "MD",
+   "mail_zip": "21117",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1958,
+   "value": 160500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 160500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0119271920",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0259 024C",
    "cid": "0259 024C",
    "addr": "1949 W PRATT ST",
@@ -127289,6 +129135,52 @@
       "addr": "1949 W PRATT ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1700013429",
+   "cid": "1700013429",
+   "addr": "2 GLYNN GARTH",
+   "zip": "21136",
+   "county": "Baltimore County",
+   "muni": "Reisterstown",
+   "owner": "HANNA RICHARD M",
+   "careof": "",
+   "mail": "2326 BLACKBERRY RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21209",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1978,
+   "value": 182100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 182100,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1700013429",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1747612800000
      }
     ]
    },
@@ -127525,6 +129417,98 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1502003320",
+   "cid": "1502003320",
+   "addr": "2012 MIDDLEBOROUGH RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "ZHENG HAN",
+   "careof": "",
+   "mail": "12444 BACALL LN",
+   "mail_city": "Potomac",
+   "mail_state": "MD",
+   "mail_zip": "20854",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1941,
+   "value": 253600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 253600,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1502003320",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1713312000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1303471090",
+   "cid": "1303471090",
+   "addr": "2013 HAMMONDS FERRY RD",
+   "zip": "21227",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "FARACE BEVERLY",
+   "careof": "",
+   "mail": "109 HOMEWOOD RD",
+   "mail_city": "Linthicum Heights",
+   "mail_state": "MD",
+   "mail_zip": "21090",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1941,
+   "value": 203400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 203400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1303471090",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1724716800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "3010 012",
    "cid": "3010 012",
    "addr": "2014 BRADDISH AVE",
@@ -127730,6 +129714,52 @@
       "addr": "2024 EDMONDSON AVE",
       "type": "Vacant Building",
       "date": 1759968000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "2100013271",
+   "cid": "2100013271",
+   "addr": "2025 RIVER RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "ADAMS ETHAN WAYNE",
+   "careof": "",
+   "mail": "2010 GOLUPSKI RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1947,
+   "value": 123800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 123800,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "2100013271",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1793232000000
      }
     ]
    },
@@ -128911,6 +130941,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1307000951",
+   "cid": "1307000951",
+   "addr": "209 FIRST AVE",
+   "zip": "21227",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "SCHMUCK MELVIN L JR",
+   "careof": "",
+   "mail": "2804 ILLINOIS AVE",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21227",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1925,
+   "value": 105360,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 105360,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1307000951",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1725926400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "2281 309",
    "cid": "2281 309",
    "addr": "209 N EDGEWOOD ST",
@@ -128997,6 +131073,52 @@
       "addr": "209 W 29TH ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1519511300",
+   "cid": "1519511300",
+   "addr": "21 WALKERN RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Essex",
+   "owner": "PERALTA MAURO",
+   "careof": "",
+   "mail": "617 EASTERN BLVD",
+   "mail_city": "Essex",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1910,
+   "value": 284100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 284100,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1519511300",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1706227200000
      }
     ]
    },
@@ -129584,6 +131706,52 @@
       "addr": "2113 N CHARLES ST",
       "type": "CCE Violation Notice",
       "date": 1793750400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1508005990",
+   "cid": "1508005990",
+   "addr": "2117 HAWTHORNE RD",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Middle River",
+   "owner": "OYEDIRAN OYETUNDE CHARLES",
+   "careof": "",
+   "mail": "4215 HARBOUR TOWN DR",
+   "mail_city": "Beltsville",
+   "mail_state": "MD",
+   "mail_zip": "20707",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1954,
+   "value": 114600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 114600,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1508005990",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1747008000000
      }
     ]
    },
@@ -130297,6 +132465,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0416000725",
+   "cid": "0416000725",
+   "addr": "216 GWYNNBROOK AVE",
+   "zip": "21117",
+   "county": "Baltimore County",
+   "muni": "Owings Mills",
+   "owner": "LOPEZ MARIO BASTIDA",
+   "careof": "",
+   "mail": "47 RITTERS LN",
+   "mail_city": "Owings Mills",
+   "mail_state": "MD",
+   "mail_zip": "21117",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1940,
+   "value": 144900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 144900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "0416000725",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1715212800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0263 055",
    "cid": "0263 055",
    "addr": "216 S STRICKER ST",
@@ -130951,6 +133165,98 @@
       "addr": "2208 HENNEMAN AVE",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1504751040",
+   "cid": "1504751040",
+   "addr": "2208 POPLAR RD",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "SALLIEY DENISHA",
+   "careof": "",
+   "mail": "APT 2411",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21202",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1953,
+   "value": 488100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 488100,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1504751040",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1753660800000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1504351040",
+   "cid": "1504351040",
+   "addr": "2208 SILVER LN",
+   "zip": "21221",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "SCHULTZ DAVID ALAN",
+   "careof": "",
+   "mail": "2208 SILVER LANE RD",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "RURAL RESIDENTIAL SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1929,
+   "value": 129260,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 129260,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1504351040",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1753660800000
      }
     ]
    },
@@ -131664,6 +133970,98 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1508006860",
+   "cid": "1508006860",
+   "addr": "2241 VAILTHORN RD",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Baltimore",
+   "owner": "PHOENIX PROPERTY AND INVESTMENT 2",
+   "careof": "",
+   "mail": "15601 NORMAN DR",
+   "mail_city": "North Potomac",
+   "mail_state": "MD",
+   "mail_zip": "20878",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1957,
+   "value": 137500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 137500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1508006860",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1780790400000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1513205790",
+   "cid": "1513205790",
+   "addr": "2243 GRAYTHORN RD",
+   "zip": "21220",
+   "county": "Baltimore County",
+   "muni": "Middle River",
+   "owner": "KAUR MANINDER",
+   "careof": "",
+   "mail": "5318 ILCHESTER MANOR LN",
+   "mail_city": "Ellicott City",
+   "mail_state": "MD",
+   "mail_zip": "21043",
+   "occ": null,
+   "landuse": "SFA",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1953,
+   "value": 117200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 117200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1513205790",
+      "addr": "",
+      "tier": "Tier 1 - No Violations",
+      "filed": 1747008000000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "7439A010",
    "cid": "7439A010",
    "addr": "2249 CEDLEY ST",
@@ -131961,6 +134359,52 @@
       "addr": "23 PIERSIDE DR",
       "type": "General Inspection",
       "date": 1771545600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "1600003064",
+   "cid": "1600003064",
+   "addr": "23 WENDSLOW RD",
+   "zip": "21093",
+   "county": "Baltimore County",
+   "muni": "Lutherville",
+   "owner": "WYNN RANDOLPH E JR",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Essex",
+   "mail_state": "MD",
+   "mail_zip": "21221",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1957,
+   "value": 136440,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 136440,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1600003064",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1710892800000
      }
     ]
    },
@@ -132603,6 +135047,61 @@
       "addr": "2312 RUSKIN AVE",
       "type": "Systems",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "7446 041",
+   "cid": "7446 041",
+   "addr": "2316 SIDNEY AVE",
+   "zip": "21230",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "PRATHER, JOSIE M",
+   "careof": "",
+   "mail": "2316 SIDNEY AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1120,
+   "year": 1920,
+   "value": 70200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 19500,
+   "home_state": "MD",
+   "mkt": 70200,
+   "score": 45,
+   "why": [
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "7446 041",
+      "addr": "2316 SIDNEY AVE",
+      "noticed": 1782067860000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "7446 041",
+      "addr": "2316 SIDNEY AVE",
+      "type": "Cleaning"
      }
     ]
    },
@@ -133280,6 +135779,52 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "1513856350",
+   "cid": "1513856350",
+   "addr": "2401 S SNYDER AVE",
+   "zip": "21219",
+   "county": "Baltimore County",
+   "muni": "Sparrows Point",
+   "owner": "WOZNIAK RITA J",
+   "careof": "",
+   "mail": "2402 CAROLYNE AVE",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21219",
+   "occ": null,
+   "landuse": "SFD",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1905,
+   "value": 130400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 130400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "On county vacant property list"
+   ],
+   "signals": {
+    "vacant_reg": [
+     {
+      "sig": "vacant_reg",
+      "weight": 25,
+      "label": "On county vacant property list",
+      "tag": "1513856350",
+      "addr": "",
+      "tier": "Tier 2 - Has Violations",
+      "filed": 1715731200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "7526 028",
    "cid": "7526 028",
    "addr": "2401 W PATAPSCO AVE",
@@ -133764,2882 +136309,7 @@
     ]
    },
    "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2306A047",
-   "cid": "2306A047",
-   "addr": "2420 PRESBURY ST",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "KHAN, SAMIA SULTAN CHAUDHRY, FARHAN",
-   "careof": "",
-   "mail": "22894 COURTLAND PARK DR BRAMBLETON VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 125000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 83500,
-   "home_state": "MD",
-   "mkt": 125000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2306A 047",
-      "addr": "2420 PRESBURY ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3327I012",
-   "cid": "3327I012",
-   "addr": "2421 KEYWORTH AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "JONES, CHERE L.",
-   "careof": "",
-   "mail": "4703 GEORGIA AVE NW WASHINGTON DC",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1945,
-   "value": 63000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 104000,
-   "home_state": "MD",
-   "mkt": 63000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3327I 012",
-      "addr": "2421 KEYWORTH AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2307A012",
-   "cid": "2307A012",
-   "addr": "2423 W NORTH AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SCOTT, MANINA",
-   "careof": "",
-   "mail": "3303 RAMONA AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 55100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 95000,
-   "home_state": "MD",
-   "mkt": 55100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2307A 012",
-      "addr": "2423 W NORTH AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3421 012",
-   "cid": "3421 012",
-   "addr": "2424 EUTAW PL",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DICKEY, DAWN C. GREEN, JOEY P.",
-   "careof": "",
-   "mail": "250 S PRESIDENT ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 4776,
-   "year": 1907,
-   "value": 395400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 200000,
-   "home_state": "MD",
-   "mkt": 395400,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3421 012",
-      "addr": "2424 EUTAW PL",
-      "type": "Vacant Building",
-      "date": 1777334400000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2307A013",
-   "cid": "2307A013",
-   "addr": "2425 W NORTH AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ALEXIS, MARK S ALEXIS, JENNIFER",
-   "careof": "",
-   "mail": "1324 CHURCH HILL DR",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 55100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 77000,
-   "home_state": "MD",
-   "mkt": 55100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2307A 013",
-      "addr": "2425 W NORTH AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0162 073",
-   "cid": "0162 073",
-   "addr": "243 N PAYSON ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MOSE, BERNARD",
-   "careof": "",
-   "mail": "3827 WILDLIFE LANE BURTONSVILLE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 55200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 40000,
-   "home_state": "MD",
-   "mkt": 55200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "0162 073",
-      "addr": "243 N PAYSON ST",
-      "type": "Systems",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "0162 073",
-      "addr": "243 N PAYSON ST",
-      "type": "Maintenance Structure",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C445",
-   "cid": "7492C445",
-   "addr": "2433 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "NADEEM, FARHAN",
-   "careof": "",
-   "mail": "1231 MAIDEN CHOICE LN",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 74100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 15500,
-   "home_state": "MD",
-   "mkt": 74100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 445",
-      "addr": "2433 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 445",
-      "addr": "2433 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 445",
-      "addr": "2433 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C446",
-   "cid": "7492C446",
-   "addr": "2435 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ZHANG, ZHEN",
-   "careof": "",
-   "mail": "216A WILLIAMS RD GLEN BURNIE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 125200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 126300,
-   "home_state": "MD",
-   "mkt": 125200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 446",
-      "addr": "2435 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 446",
-      "addr": "2435 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C447",
-   "cid": "7492C447",
-   "addr": "2437 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "NADEEM, MUHAMMAD SAAD",
-   "careof": "",
-   "mail": "8333 GOVERNORS RUN ELLICOTT CITY MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1152,
-   "year": 1958,
-   "value": 86000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 86000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 447",
-      "addr": "2437 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C448",
-   "cid": "7492C448",
-   "addr": "2439 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "KHAN, EMMAN",
-   "careof": "",
-   "mail": "2915 DELAWARE AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 75000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 30000,
-   "home_state": "MD",
-   "mkt": 75000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 448",
-      "addr": "2439 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 448",
-      "addr": "2439 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 448",
-      "addr": "2439 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 448",
-      "addr": "2439 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 448",
-      "addr": "2439 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1755 039",
-   "cid": "1755 039",
-   "addr": "244 S WASHINGTON ST",
-   "zip": "21231",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MURRAY JR, PETER JAMES",
-   "careof": "",
-   "mail": "0244 S WASHINGTON ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1560,
-   "year": 1900,
-   "value": 298900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 349000,
-   "home_state": "MD",
-   "mkt": 298900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "1755 039",
-      "addr": "244 S WASHINGTON ST",
-      "type": "HCD Sanitation Property",
-      "date": 1790899200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3418 040",
-   "cid": "3418 040",
-   "addr": "2441 MCCULLOH ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CARNEGIE, DESIREE CARNEGIE, KENNETH",
-   "careof": "",
-   "mail": "5193 ROYAL BIRKDALE AVENUE WALDOLF MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1102,
-   "year": 1914,
-   "value": 133667,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 199900,
-   "home_state": "MD",
-   "mkt": 133667,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3418 040",
-      "addr": "2441 MCCULLOH ST",
-      "type": "Rodents",
-      "date": 1780531200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3417 016",
-   "cid": "3417 016",
-   "addr": "2442 MCCULLOH ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HAWKES, DEWAYNE S",
-   "careof": "",
-   "mail": "542 CARROLLWOOD AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1361,
-   "year": 1910,
-   "value": 87100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 87100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3417 016",
-      "addr": "2442 MCCULLOH ST",
-      "type": "Rodents",
-      "date": 1697673600000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C450",
-   "cid": "7492C450",
-   "addr": "2443 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HUITZ, CAROLINE",
-   "careof": "",
-   "mail": "7502 CITADEL DR COLLEGE PARK MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 100800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 81000,
-   "home_state": "MD",
-   "mkt": 100800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 450",
-      "addr": "2443 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C451",
-   "cid": "7492C451",
-   "addr": "2445 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LARSEN, ERIK",
-   "careof": "",
-   "mail": "6415 BOB WHITE CT DUNKIRK MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1152,
-   "year": 1958,
-   "value": 109200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 185000,
-   "home_state": "MD",
-   "mkt": 109200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 451",
-      "addr": "2445 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C425",
-   "cid": "7492C425",
-   "addr": "2446 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HARGREAVES, MELISSA",
-   "careof": "",
-   "mail": "6021 FLOREY RD HANOVER MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 100600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 100600,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 425",
-      "addr": "2446 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 425",
-      "addr": "2446 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3406 032",
-   "cid": "3406 032",
-   "addr": "2446 WOODBROOK AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LEFLORE, IVENS",
-   "careof": "",
-   "mail": "14959 OLD FREDERICK RD WOODBINE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1460,
-   "year": 1900,
-   "value": 77467,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 24000,
-   "home_state": "MD",
-   "mkt": 77467,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3406 032",
-      "addr": "2446 WOODBROOK AVE",
-      "type": "Maintenance Structure",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7463 039",
-   "cid": "7463 039",
-   "addr": "2449 WESTPORT ST",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "BEADS, VALENCIA C",
-   "careof": "",
-   "mail": "4402 MANORVIEW RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1000,
-   "year": 1926,
-   "value": 83900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 16900,
-   "home_state": "MD",
-   "mkt": 83900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7463 039",
-      "addr": "2449 WESTPORT ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C427",
-   "cid": "7492C427",
-   "addr": "2450 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LOVOS-DURAN, JOSE NOLBERTO",
-   "careof": "",
-   "mail": "PO BOX 15107",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 88200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 73000,
-   "home_state": "MD",
-   "mkt": 88200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 427",
-      "addr": "2450 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 427",
-      "addr": "2450 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 427",
-      "addr": "2450 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3407 034",
-   "cid": "3407 034",
-   "addr": "2451 WOODBROOK AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CHERRY, TAMARA NICHOLSON, CRYSTAL",
-   "careof": "",
-   "mail": "11 WESTCLIFF LN LAKE GROVE NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1432,
-   "year": 1920,
-   "value": 163233,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 15700,
-   "home_state": "MD",
-   "mkt": 163233,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3407 034",
-      "addr": "2451 WOODBROOK AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3407 034",
-      "addr": "2451 WOODBROOK AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3413 029",
-   "cid": "3413 029",
-   "addr": "2456 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "GREEN, RONALD",
-   "careof": "",
-   "mail": "905 E WATERSVILLE RD MT AIRY MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 894,
-   "year": 1900,
-   "value": 83967,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 16800,
-   "home_state": "MD",
-   "mkt": 83967,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3413 029",
-      "addr": "2456 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3413 029",
-      "addr": "2456 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3413 029",
-      "addr": "2456 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3413 029",
-      "addr": "2456 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3413 029",
-      "addr": "2456 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3407 135",
-   "cid": "3407 135",
-   "addr": "2456 ETTING ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "RUIZ, HECTOR RUIZ, LEA",
-   "careof": "",
-   "mail": "1864 MIDDLEBRIDGE DR SILVERSPRING MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1098,
-   "year": 1991,
-   "value": 113433,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 106000,
-   "home_state": "MD",
-   "mkt": 113433,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3407 135",
-      "addr": "2456 ETTING ST",
-      "type": "HCD Sanitation Property",
-      "date": 1646352000000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3417 098",
-   "cid": "3417 098",
-   "addr": "2459 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SIMMONS, ELLEDA JEWELL",
-   "careof": "",
-   "mail": "5928 CHARNWOOD RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1092,
-   "year": 1920,
-   "value": 92800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 92800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3417 098",
-      "addr": "2459 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0163 063",
-   "cid": "0163 063",
-   "addr": "246 N FULTON AVE",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MARKS, FELIX L",
-   "careof": "",
-   "mail": "1490 W PATAPSCO AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 55200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 36000,
-   "home_state": "MD",
-   "mkt": 55200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "0163 063",
-      "addr": "246 N FULTON AVE",
-      "type": "General Inspection",
-      "date": 1762992000000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C460",
-   "cid": "7492C460",
-   "addr": "2463 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PRABHUDIAL, HARESH PRABHUDIAL, NEERMALA",
-   "careof": "",
-   "mail": "2457 HARRIET AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 87200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 41000,
-   "home_state": "MD",
-   "mkt": 87200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 460",
-      "addr": "2463 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 460",
-      "addr": "2463 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C462",
-   "cid": "7492C462",
-   "addr": "2467 HARRIET AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ZHANG, ZHEN",
-   "careof": "",
-   "mail": "216A WILLIAMS RD GLEN BURNIE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 105900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 83500,
-   "home_state": "MD",
-   "mkt": 105900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 462",
-      "addr": "2467 HARRIET AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "6293 024",
-   "cid": "6293 024",
-   "addr": "247 S EAST AVE",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PARRISH III., WALTER P.",
-   "careof": "",
-   "mail": "0247 S EAST AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1324,
-   "year": 1900,
-   "value": 266067,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 365000,
-   "home_state": "MD",
-   "mkt": 266067,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "6293 024",
-      "addr": "247 S EAST AVE",
-      "type": "Rodents",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3417 086",
-   "cid": "3417 086",
-   "addr": "2483 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CUMMINGS, STEVEN M",
-   "careof": "",
-   "mail": "13 R STREET NW WASHINGTON DC",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1092,
-   "year": 1920,
-   "value": 72300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 22000,
-   "home_state": "MD",
-   "mkt": 72300,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3417 086",
-      "addr": "2483 DRUID HILL AVE",
-      "type": "Maintenance Structure",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7489 001",
-   "cid": "7489 001",
-   "addr": "2500 BANGER ST",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ASCENCIO, RAUL",
-   "careof": "",
-   "mail": "6522 19TH PL HYATTSVILLE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1568,
-   "year": 1920,
-   "value": 164400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 150000,
-   "home_state": "MD",
-   "mkt": 164400,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7489 001",
-      "addr": "2500 BANGER ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2366 011",
-   "cid": "2366 011",
-   "addr": "2500 MOSHER ST",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SALEH, IBRAHIM MAHMOUD",
-   "careof": "",
-   "mail": "6003 BURNT OAK RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1254,
-   "year": 1881,
-   "value": 200000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 96750,
-   "home_state": "MD",
-   "mkt": 200000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2366 011",
-      "addr": "2500 MOSHER ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2366 011",
-      "addr": "2500 MOSHER ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2171 003",
-   "cid": "2171 003",
-   "addr": "2505 W BALTIMORE ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "STEWART, ROCHELLE",
-   "careof": "",
-   "mail": "2390 DEAN STREET 3B BROOKLYN NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 70200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 71500,
-   "home_state": "MD",
-   "mkt": 70200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2171 003",
-      "addr": "2505 W BALTIMORE ST",
-      "type": "HCD Sanitation Property",
-      "date": 1702252800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3411 003",
-   "cid": "3411 003",
-   "addr": "2506 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "BUTLER, KEVIN",
-   "careof": "",
-   "mail": "4551 STRUTFIELD LANE 4407 ALEXANDRIA VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 2370,
-   "year": 1880,
-   "value": 465067,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 549000,
-   "home_state": "MD",
-   "mkt": 465067,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3411 003",
-      "addr": "2506 DRUID HILL AVE",
-      "type": "Rodents",
-      "date": 1772064000000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C123",
-   "cid": "7492C123",
-   "addr": "2507 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HUO, DAITING WU, WENSI",
-   "careof": "",
-   "mail": "755 KENTLAND DR GREAT FALLS VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 129300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 129300,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 123",
-      "addr": "2507 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2364 004",
-   "cid": "2364 004",
-   "addr": "2507 W LAFAYETTE AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SEWARD JR, GEORGE W SEWARD, ELOISE A",
-   "careof": "",
-   "mail": "1532 PERRYMAN RD ABERDEEN MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1260,
-   "year": 1927,
-   "value": 120300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 14000,
-   "home_state": "MD",
-   "mkt": 120300,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2364 004",
-      "addr": "2507 W LAFAYETTE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3410 009",
-   "cid": "3410 009",
-   "addr": "2509 FRANCIS ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "COLEMAN, MICHELE",
-   "careof": "",
-   "mail": "4310 WYNFIELD DR OWINGS MILLS MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2038,
-   "year": 1900,
-   "value": 111067,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 82800,
-   "home_state": "MD",
-   "mkt": 111067,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3410 009",
-      "addr": "2509 FRANCIS ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2364 007",
-   "cid": "2364 007",
-   "addr": "2513 W LAFAYETTE AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "WILSON, AHMAAD",
-   "careof": "",
-   "mail": "6429 WASHINGTON AVE GLEN BURNIE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1260,
-   "year": 1927,
-   "value": 127100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 127100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2364 007",
-      "addr": "2513 W LAFAYETTE AVE",
-      "type": "Vacant Building",
-      "date": 1761264000000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3342 027",
-   "cid": "3342 027",
-   "addr": "2516 KEYWORTH AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "INGRAM, GENITA B",
-   "careof": "",
-   "mail": "4305 BROADWAY #41 NEW YORK NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 141667,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 70000,
-   "home_state": "MD",
-   "mkt": 141667,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3342 027",
-      "addr": "2516 KEYWORTH AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3411 005",
-   "cid": "3411 005",
-   "addr": "2518 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "KING, SHARLEEN",
-   "careof": "",
-   "mail": "3103 RAMSGATE RD FT WASHINGTON MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 6,
-   "sqft": null,
-   "res_sqft": 5040,
-   "year": 1880,
-   "value": 224000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 45000,
-   "home_state": "MD",
-   "mkt": 224000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3411 005",
-      "addr": "2518 DRUID HILL AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "4747F044",
-   "cid": "4747F044",
-   "addr": "2520 CYLBURN AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "RAHMAN, MOHAMMAD T. NASIR, JAVED M.",
-   "careof": "",
-   "mail": "3 GREENWOOD PL",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1216,
-   "year": 1947,
-   "value": 95067,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 87000,
-   "home_state": "MD",
-   "mkt": 95067,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "4747F 044",
-      "addr": "2520 CYLBURN AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1625 062",
-   "cid": "1625 062",
-   "addr": "2520 E MONUMENT ST",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LEE, NAM UN LEE, CHANG JAE",
-   "careof": "",
-   "mail": "14 ROUND RIDGE RD TIMONIUM MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1890,
-   "value": 79400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 20000,
-   "home_state": "MD",
-   "mkt": 79400,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "1625 062",
-      "addr": "2520 E MONUMENT ST",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "1855 046",
-   "cid": "1855 046",
-   "addr": "2521 FOSTER AVE",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HENLEY, GLENN D HENLEY, CAROL A",
-   "careof": "",
-   "mail": "13402B MANOR RD BALDWIN MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1178,
-   "year": 1900,
-   "value": 262700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 262700,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "1855 046",
-      "addr": "2521 FOSTER AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1788307200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C116",
-   "cid": "7492C116",
-   "addr": "2521 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "XU, YAN",
-   "careof": "",
-   "mail": "912 S WIEKER RD SEVERN MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 75000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 75000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 116",
-      "addr": "2521 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3418A012",
-   "cid": "3418A012",
-   "addr": "2522 MADISON AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "VILLARD, FALAND",
-   "careof": "",
-   "mail": "12915 HOLDRIDGE RD SILVER SPRING MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4260,
-   "year": 1907,
-   "value": 352133,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 365000,
-   "home_state": "MD",
-   "mkt": 352133,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3418A 012",
-      "addr": "2522 MADISON AVE",
-      "type": "Systems",
-      "date": 1789084800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3240 016",
-   "cid": "3240 016",
-   "addr": "2523 REISTERSTOWN RD",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DOBBINS JR., JOHN (LIFE)",
-   "careof": "",
-   "mail": "3315 KELOX RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1758,
-   "year": 1920,
-   "value": 102367,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 102367,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3240 016",
-      "addr": "2523 REISTERSTOWN RD",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C068",
-   "cid": "7492C068",
-   "addr": "2524 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PAREDO, KRISTIN",
-   "careof": "",
-   "mail": "1029 N CALVERT ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1152,
-   "year": 1958,
-   "value": 106800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 48500,
-   "home_state": "MD",
-   "mkt": 106800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 068",
-      "addr": "2524 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7471 014",
-   "cid": "7471 014",
-   "addr": "2526 HOLLINS FERRY RD",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HUGEL, WILLIAM M",
-   "careof": "",
-   "mail": "PO BOX 3422",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1104,
-   "year": 1976,
-   "value": 115800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 27000,
-   "home_state": "MD",
-   "mkt": 115800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7471 014",
-      "addr": "2526 HOLLINS FERRY RD",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2364A014",
-   "cid": "2364A014",
-   "addr": "2527 CALVERTON HEIGHTS AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MARQUEZ, JOHANNA RIVAS",
-   "careof": "",
-   "mail": "17529 APPLEWOOD LN DERWOOD MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1324,
-   "year": 1927,
-   "value": 95000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 90000,
-   "home_state": "MD",
-   "mkt": 95000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2364A 014",
-      "addr": "2527 CALVERTON HEIGHTS AVE",
-      "type": "Rodents",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C143",
-   "cid": "7492C143",
-   "addr": "2530 SOUTHDENE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PARANILAM, JOSE",
-   "careof": "",
-   "mail": "6 GRAINFIELD CT",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 105200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 92000,
-   "home_state": "MD",
-   "mkt": 105200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 143",
-      "addr": "2530 SOUTHDENE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "3408 035",
-   "cid": "3408 035",
-   "addr": "2534 FRANCIS ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PITT, EDWIN PITT, JOYCE L",
-   "careof": "",
-   "mail": "2835 WALDORF AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1100,
-   "year": 1900,
-   "value": 70733,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 70733,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "3408 035",
-      "addr": "2534 FRANCIS ST",
-      "type": "Maintenance Structure",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2206B068",
-   "cid": "2206B068",
-   "addr": "2535 LAURETTA AVE",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PELAP, LIONEL JOEL TCHECHUENT",
-   "careof": "",
-   "mail": "10374 BARCAN CIRCLE COLUMBIA MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1170,
-   "year": 1924,
-   "value": 62100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 70000,
-   "home_state": "MD",
-   "mkt": 62100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2206B 068",
-      "addr": "2535 LAURETTA AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1782172800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C061",
-   "cid": "7492C061",
-   "addr": "2538 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CHINN III, EDGAR L. CHINN, YOLANDA J.",
-   "careof": "",
-   "mail": "PO BOX 2883 UPPER MARLBORO MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1152,
-   "year": 1958,
-   "value": 106800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 63400,
-   "home_state": "MD",
-   "mkt": 106800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 061",
-      "addr": "2538 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 061",
-      "addr": "2538 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 061",
-      "addr": "2538 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C060",
-   "cid": "7492C060",
-   "addr": "2540 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MONTERO, CARLOS",
-   "careof": "",
-   "mail": "3922 VRMONT AVE ALEXANDRIA VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 99900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 99900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 060",
-      "addr": "2540 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2364A021",
-   "cid": "2364A021",
-   "addr": "2541 CALVERTON HEIGHTS AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CARTER, DERRICK CARTER, GWENDOLYN",
-   "careof": "",
-   "mail": "15915 KINGFIELD DR APT 1254 HOUSTON TX",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1324,
-   "year": 1927,
-   "value": 138700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 138700,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2364A 021",
-      "addr": "2541 CALVERTON HEIGHTS AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2364A 021",
-      "addr": "2541 CALVERTON HEIGHTS AVE",
-      "type": "Rodents",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C051",
-   "cid": "7492C051",
-   "addr": "2558 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "GARCIA, MANUEL D",
-   "careof": "",
-   "mail": "202 W 233RD ST CARSON CA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 100600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 100600,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 051",
-      "addr": "2558 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 051",
-      "addr": "2558 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2377E041",
-   "cid": "2377E041",
-   "addr": "2567 ARUNAH AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MCBRIDE, TANGELA",
-   "careof": "",
-   "mail": "119 MAINERS POINT DR",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1102,
-   "year": 1940,
-   "value": 106400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 87000,
-   "home_state": "MD",
-   "mkt": 106400,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2377E 041",
-      "addr": "2567 ARUNAH AVE",
-      "type": "Rodents",
-      "date": 1670371200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "4114I110",
-   "cid": "4114I110",
-   "addr": "2567 CECIL AVE",
-   "zip": "21218",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CLARK, DIONNE M (LIFE)",
-   "careof": "",
-   "mail": "1316 WALTERS AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1952,
-   "value": 68400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 68400,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "4114I 110",
-      "addr": "2567 CECIL AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1795392000000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "2171 031",
-   "cid": "2171 031",
-   "addr": "2567 W BALTIMORE ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SMITH, DANIELLE",
-   "careof": "",
-   "mail": "4015 CHESMONT AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 130000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 42000,
-   "home_state": "MD",
-   "mkt": 130000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2171 031",
-      "addr": "2567 W BALTIMORE ST",
-      "type": "Rodents",
-      "date": 1795996800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "7492C042",
-   "cid": "7492C042",
-   "addr": "2576 MARBOURNE AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CONTRERAS, WILIAN H GUERRERO MIRANDA-CONTRERAS, RUBIA C",
-   "careof": "",
-   "mail": "7408 KALTON CT",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1958,
-   "value": 99900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 25000,
-   "home_state": "MD",
-   "mkt": 99900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 042",
-      "addr": "2576 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "7492C 042",
-      "addr": "2576 MARBOURNE AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
   }
  ],
- "absentee_only": 62352
+ "absentee_only": 111154
 }
