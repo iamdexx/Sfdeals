@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T13:43:51Z",
+ "updated": "2026-12-04T20:10:53Z",
  "count": 30121,
  "hot": 3567,
  "leads": [
@@ -6018,7 +6018,7 @@
       "label": "on the city demolition list",
       "tag": "673 HAWTHORNE AV",
       "addr": "673 HAWTHORNE AVE",
-      "oid": 311,
+      "oid": 310,
       "case": "B202600468",
       "status": "Legal steps underway to have building declared a hazard",
       "city_lien": "        $.00"
@@ -6844,65 +6844,6 @@
       "weight": 20,
       "label": "foreclosure sale deed in the last 2 years",
       "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "015900680017",
-   "cid": "015900680017",
-   "addr": "3888 RIVER RD",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "STRATEGIC ASSETS LLC",
-   "careof": "",
-   "mail": "P O BOX 1508",
-   "mail_city": "Florence",
-   "mail_state": "KY",
-   "mail_zip": "41042",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 102800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-04-13",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 102800,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "on the city demolition list",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "on the city demolition list",
-      "tag": "3888 RIVER RD",
-      "addr": "3888 RIVER RD",
-      "oid": 537,
-      "case": "B202400468",
-      "status": "Bidding for demolition underway",
-      "city_lien": "  $30,725.00"
-     }
-    ],
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QE - Quit Claim Deed (EX)"
      }
     ]
    },
@@ -40753,7 +40694,7 @@
       "label": "on the city demolition list",
       "tag": "3004 GILBERT AV",
       "addr": "3004 GILBERT AVE",
-      "oid": 260,
+      "oid": 259,
       "case": "B202303378",
       "status": "Legal steps underway to have building declared a hazard",
       "city_lien": "        $.00"
@@ -120449,6 +120390,52 @@
       "owed": 1316.15,
       "paid": 0.0,
       "yearly_tax": 1315.03
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "023600020206",
+   "cid": "023600020206",
+   "addr": "5710 ARGUS RD",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "GUYTON TONDRA",
+   "careof": "",
+   "mail": "5710 ARGUS RD",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45224",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 140320,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2015-10-23",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 140320,
+   "score": 35,
+   "why": [
+    "behind on property taxes (county auditor)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county auditor)",
+      "tag": "023600020206",
+      "addr": "",
+      "owed": 14856.42,
+      "paid": 3028.03,
+      "yearly_tax": 3232.0
      }
     ]
    },
