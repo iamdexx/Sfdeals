@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T08:53:15Z",
- "count": 41334,
- "hot": 4335,
+ "updated": "2026-12-04T13:44:01Z",
+ "count": 41335,
+ "hot": 4336,
  "leads": [
   {
    "tag": "11651",
@@ -892,6 +892,81 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "45002",
+   "cid": "45002",
+   "addr": "5106 THOMPSON AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Wells Kyle A & Wells Clairesse N",
+   "careof": "",
+   "mail": "5106 THOMPSON AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64124",
+   "occ": null,
+   "landuse": 1124,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 24546,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 24546,
+   "score": 95,
+   "why": [
+    "dangerous building case (city)",
+    "fire damage case (city)",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 45,
+      "label": "dangerous building case (city)",
+      "tag": "45002",
+      "addr": "5106 THOMPSON AVE",
+      "case": "NPDDB-2026-00215",
+      "kind": "NPD - Dangerous Buildings",
+      "status": "In-Violation",
+      "opened": 1784033457000
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "45002",
+      "addr": "5106 THOMPSON AVE",
+      "case": "CPIN-FD-2026-00255",
+      "kind": "CPIN - Fire Damage",
+      "status": "In-Violation",
+      "opened": 1783634368000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "45002",
+      "addr": "5106 THOMPSON AVE",
+      "case": "NPD-2026-18946",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796391033000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "10625",
    "cid": "10625",
    "addr": "611 PROSPECT AVE",
@@ -1635,67 +1710,6 @@
       "kind": "CPIN - Fire Damage",
       "status": "In-Violation",
       "opened": 1792182561000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "45002",
-   "cid": "45002",
-   "addr": "5106 THOMPSON AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Wells Kyle A & Wells Clairesse N",
-   "careof": "",
-   "mail": "5106 THOMPSON AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64124",
-   "occ": null,
-   "landuse": 1124,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 24546,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 24546,
-   "score": 80,
-   "why": [
-    "dangerous building case (city)",
-    "fire damage case (city)"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 45,
-      "label": "dangerous building case (city)",
-      "tag": "45002",
-      "addr": "5106 THOMPSON AVE",
-      "case": "NPDDB-2026-00215",
-      "kind": "NPD - Dangerous Buildings",
-      "status": "In-Violation",
-      "opened": 1784033457000
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage case (city)",
-      "tag": "45002",
-      "addr": "5106 THOMPSON AVE",
-      "case": "CPIN-FD-2026-00255",
-      "kind": "CPIN - Fire Damage",
-      "status": "In-Violation",
-      "opened": 1783634368000
      }
     ]
    },
@@ -17952,6 +17966,65 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1730291907000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "43158",
+   "cid": "43158",
+   "addr": "122 N OAKLEY AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "McNeal Joyce",
+   "careof": "",
+   "mail": "122 N OAKELY",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64123",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 17400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 17400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "43158",
+      "addr": "122 N OAKLEY AVE",
+      "case": "NPD-2026-18944",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796382997000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "43158",
+      "addr": "122 N OAKLEY AVE",
+      "case": "NPD-2026-18945",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796383087000
      }
     ]
    },
@@ -123173,53 +123246,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1781645952000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "26873",
-   "cid": "26873",
-   "addr": "3019 BROOKLYN AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Brown Jovan O",
-   "careof": "",
-   "mail": "3019 BROOKLYN AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64109",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 12418,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 12418,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "26873",
-      "addr": "3019 BROOKLYN AVE",
-      "case": "NPD-2026-17380",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1791882673000
      }
     ]
    },

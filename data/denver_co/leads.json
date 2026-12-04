@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T08:52:15Z",
- "count": 37338,
- "hot": 6703,
+ "updated": "2026-12-04T13:49:44Z",
+ "count": 37348,
+ "hot": 6714,
  "leads": [
   {
    "tag": "0023409044000",
@@ -822,6 +822,73 @@
       "weight": 25,
       "label": "estate or conservator deed in the last 2 years",
       "value": "PR: PERSONAL REP"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0506204022000",
+   "cid": "0506204022000",
+   "addr": "1444 N WOLFF ST",
+   "zip": "80204",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "LASDA,KATHLEEN A",
+   "careof": "",
+   "mail": "126 GREELEY ST",
+   "mail_city": "Buffalo",
+   "mail_state": "NY",
+   "mail_zip": "14207",
+   "occ": null,
+   "landuse": "RESIDENTIAL-ROWHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 842,
+   "year": 1948,
+   "value": 483900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-30",
+   "sale_price": 10,
+   "home_state": "CO",
+   "mkt": 483900,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "overgrown weeds complaint (city inspectors, last 12 months)",
+    "quit claim transfer in the last 2 years"
+   ],
+   "signals": {
+    "weeds": [
+     {
+      "sig": "weeds",
+      "weight": 10,
+      "label": "overgrown weeds complaint (city inspectors, last 12 months)",
+      "tag": "1444 N Wolff St",
+      "addr": "1444 N WOLFF ST",
+      "kind": "Weeds/Vegetation Violation",
+      "status": "Routed to Agency",
+      "opened": "5/20/2026 8:05:13 PM"
+     },
+     {
+      "sig": "weeds",
+      "weight": 10,
+      "label": "overgrown weeds complaint (city inspectors, last 12 months)",
+      "tag": "1444 N Wolff St",
+      "addr": "1444 N WOLFF ST",
+      "kind": "Weeds/Vegetation Violation",
+      "status": "Routed to Agency",
+      "opened": "4/18/2026 11:30:13 PM"
+     }
+    ],
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM"
      }
     ]
    },
@@ -10631,6 +10698,49 @@
    "sale_price": null,
    "home_state": "CO",
    "mkt": 496700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "estate or conservator deed in the last 2 years"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "estate or conservator deed in the last 2 years",
+      "value": "PR: PERSONAL REP"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0132303001000",
+   "cid": "0132303001000",
+   "addr": "6200 E MONTVIEW BLVD",
+   "zip": "80207",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "ROBERTS,THOMAS AUSTIN",
+   "careof": "",
+   "mail": "511 16TH ST",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80202",
+   "occ": null,
+   "landuse": "SFR Grade B",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2297,
+   "year": 1942,
+   "value": 1583000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-11-11",
+   "sale_price": 1316250,
+   "home_state": "CO",
+   "mkt": 1583000,
    "score": 45,
    "why": [
     "absentee",
@@ -23250,51 +23360,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "0023103021000",
-   "cid": "0023103021000",
-   "addr": "21183 E 45TH AVE",
-   "zip": "80249",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "NEW AMERICAN FUNDING LLC",
-   "careof": "",
-   "mail": "8201 N FM 620 RD",
-   "mail_city": "Austin",
-   "mail_state": "TX",
-   "mail_zip": "78726",
-   "occ": null,
-   "landuse": "SFR Grade C, D, or E, w/RK",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1088,
-   "year": 1986,
-   "value": 434100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-10-22",
-   "sale_price": null,
-   "home_state": "CO",
-   "mkt": 434100,
-   "score": 35,
-   "why": [
-    "absentee",
-    "out of state",
-    "sold at foreclosure or sheriff sale in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosed": [
-     {
-      "sig": "foreclosed",
-      "weight": 20,
-      "label": "sold at foreclosure or sheriff sale in the last 2 years",
-      "value": "PT: PUBLIC TRUSTEE"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "0232129005000",
    "cid": "0232129005000",
    "addr": "2138 N FEDERAL BLVD",
@@ -24107,6 +24172,49 @@
       "kind": "Inoperable Vehicle",
       "status": "Routed to Agency",
       "opened": "2/15/2026 4:35:08 PM"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0529214003000",
+   "cid": "0529214003000",
+   "addr": "2260 S LINLEY CT",
+   "zip": "80219",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "POULSON,EVA M",
+   "careof": "",
+   "mail": "5908 TORRISDALE VW",
+   "mail_city": "Colorado Springs",
+   "mail_state": "CO",
+   "mail_zip": "80927",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 710,
+   "year": 1951,
+   "value": 348100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-20",
+   "sale_price": 10,
+   "home_state": "CO",
+   "mkt": 348100,
+   "score": 35,
+   "why": [
+    "absentee",
+    "quit claim transfer in the last 2 years"
+   ],
+   "signals": {
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM"
      }
     ]
    },
@@ -27338,51 +27446,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "0229301026000",
-   "cid": "0229301026000",
-   "addr": "3112 N SPEER BLVD",
-   "zip": "80211",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "SG ALTERNATIVE TITLE TRUST 2025-NPL1",
-   "careof": "",
-   "mail": "500 DELAWARE AVE FL 11",
-   "mail_city": "Wilmington",
-   "mail_state": "DE",
-   "mail_zip": "19801",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1743,
-   "year": 1910,
-   "value": 1091800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-10-15",
-   "sale_price": null,
-   "home_state": "CO",
-   "mkt": 1091800,
-   "score": 35,
-   "why": [
-    "absentee",
-    "out of state",
-    "sold at foreclosure or sheriff sale in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosed": [
-     {
-      "sig": "foreclosed",
-      "weight": 20,
-      "label": "sold at foreclosure or sheriff sale in the last 2 years",
-      "value": "PT: PUBLIC TRUSTEE"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "0226327017000",
    "cid": "0226327017000",
    "addr": "3137 LAWRENCE ST",
@@ -28703,6 +28766,49 @@
       "kind": "Trash in Yard Violation",
       "status": "Routed to Agency",
       "opened": "11/5/2026 7:42:05 AM"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0631325006000",
+   "cid": "0631325006000",
+   "addr": "3435 S ASH ST",
+   "zip": "80222",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "SHIRVAN,AHMAD",
+   "careof": "",
+   "mail": "6489 S OURAY WAY",
+   "mail_city": "Aurora",
+   "mail_state": "CO",
+   "mail_zip": "80016",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1538,
+   "year": 1960,
+   "value": 792000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-30",
+   "sale_price": 10,
+   "home_state": "CO",
+   "mkt": 792000,
+   "score": 35,
+   "why": [
+    "absentee",
+    "quit claim transfer in the last 2 years"
+   ],
+   "signals": {
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM"
      }
     ]
    },
@@ -32792,6 +32898,51 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0218418022000",
+   "cid": "0218418022000",
+   "addr": "4995 N MEADE ST",
+   "zip": "80221",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "VERUS SECURITIZATION TRUST 2025-12",
+   "careof": "",
+   "mail": "55 BEATTIE PL",
+   "mail_city": "Greenville",
+   "mail_state": "SC",
+   "mail_zip": "29601",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1011,
+   "year": 1910,
+   "value": 563500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-06",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 563500,
+   "score": 35,
+   "why": [
+    "absentee",
+    "out of state",
+    "sold at foreclosure or sheriff sale in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosed": [
+     {
+      "sig": "foreclosed",
+      "weight": 20,
+      "label": "sold at foreclosure or sheriff sale in the last 2 years",
+      "value": "PT: PUBLIC TRUSTEE"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0518130001000",
    "cid": "0518130001000",
    "addr": "500 S RALEIGH ST",
@@ -34092,6 +34243,49 @@
    "sale_price": 100,
    "home_state": "CO",
    "mkt": 340500,
+   "score": 35,
+   "why": [
+    "absentee",
+    "quit claim transfer in the last 2 years"
+   ],
+   "signals": {
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0436601018000",
+   "cid": "0436601018000",
+   "addr": "6235 W FLOYD AVE",
+   "zip": "80227",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "CAPRA,SARA",
+   "careof": "",
+   "mail": "3211 W 111TH DR",
+   "mail_city": "Westminster",
+   "mail_state": "CO",
+   "mail_zip": "80031",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2175,
+   "year": 1986,
+   "value": 760000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-05",
+   "sale_price": 10,
+   "home_state": "CO",
+   "mkt": 760000,
    "score": 35,
    "why": [
     "absentee",
@@ -56862,61 +57056,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "0224202010000",
-   "cid": "0224202010000",
-   "addr": "4700 N SAINT PAUL ST",
-   "zip": "80216",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "ESCARCEGA,OSCAR ELISEO ORTIZ",
-   "careof": "",
-   "mail": "4700 N SAINT PAUL ST",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80216",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 669,
-   "year": 1947,
-   "value": 334100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-30",
-   "sale_price": 10,
-   "home_state": "CO",
-   "mkt": 334100,
-   "score": 30,
-   "why": [
-    "trash or junk in yard complaint (city inspectors, last 12 months)",
-    "quit claim transfer in the last 2 years"
-   ],
-   "signals": {
-    "trash": [
-     {
-      "sig": "trash",
-      "weight": 15,
-      "label": "trash or junk in yard complaint (city inspectors, last 12 months)",
-      "tag": "4700 N Saint Paul St",
-      "addr": "4700 N SAINT PAUL ST",
-      "kind": "Trash in Yard Violation",
-      "status": "Routed to Agency",
-      "opened": "4/26/2026 3:25:14 PM"
-     }
-    ],
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "0219320035000",
    "cid": "0219320035000",
    "addr": "4700 W 41ST AVE",
@@ -69151,6 +69290,50 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0023104027000",
+   "cid": "0023104027000",
+   "addr": "21327 E 44TH AVE",
+   "zip": "80249",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "TRUE NORTH INVESTMENTS INC",
+   "careof": "",
+   "mail": "429 LAUREL ST",
+   "mail_city": "Steamboat Springs",
+   "mail_state": "CO",
+   "mail_zip": "80487",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1755,
+   "year": 1992,
+   "value": 448200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-04",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 448200,
+   "score": 25,
+   "why": [
+    "absentee",
+    "sold at foreclosure or sheriff sale in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosed": [
+     {
+      "sig": "foreclosed",
+      "weight": 20,
+      "label": "sold at foreclosure or sheriff sale in the last 2 years",
+      "value": "PT: PUBLIC TRUSTEE"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0425106015000",
    "cid": "0425106015000",
    "addr": "2150 S FENTON ST",
@@ -73033,6 +73216,48 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0510434029000",
+   "cid": "0510434029000",
+   "addr": "285 S WASHINGTON ST",
+   "zip": "80209",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "STILLWAGON,CHARLES",
+   "careof": "",
+   "mail": "285 S WASHINGTON ST",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80209",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 983,
+   "year": 1928,
+   "value": 605300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-05",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 605300,
+   "score": 25,
+   "why": [
+    "estate or conservator deed in the last 2 years"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "estate or conservator deed in the last 2 years",
+      "value": "PR: PERSONAL REP"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0130418003000",
    "cid": "0130418003000",
    "addr": "2850 N GRAPE ST",
@@ -74905,48 +75130,6 @@
       "kind": "Weeds/Vegetation Violation",
       "status": "Routed to Agency",
       "opened": "7/16/2026 3:17:18 PM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0512110052000",
-   "cid": "0512110052000",
-   "addr": "322 N ADAMS ST",
-   "zip": "80206",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "ANGELL,JAMES S",
-   "careof": "",
-   "mail": "322 N ADAMS ST",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80206",
-   "occ": null,
-   "landuse": "RESIDENTIAL-ROWHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3544,
-   "year": 2007,
-   "value": 3150400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-06-09",
-   "sale_price": 1619500,
-   "home_state": "CO",
-   "mkt": 3150400,
-   "score": 25,
-   "why": [
-    "estate or conservator deed in the last 2 years"
-   ],
-   "signals": {
-    "estate": [
-     {
-      "sig": "estate",
-      "weight": 25,
-      "label": "estate or conservator deed in the last 2 years",
-      "value": "PR: PERSONAL REP"
      }
     ]
    },
@@ -78717,6 +78900,50 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0022318022000",
+   "cid": "0022318022000",
+   "addr": "4108 N ANDES WAY",
+   "zip": "80249",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "KENNEDY HOMES LTD",
+   "careof": "",
+   "mail": "3875 PIERSON CT",
+   "mail_city": "Wheat Ridge",
+   "mail_state": "CO",
+   "mail_zip": "80033",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1626,
+   "year": 2003,
+   "value": 448700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-06",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 448700,
+   "score": 25,
+   "why": [
+    "absentee",
+    "sold at foreclosure or sheriff sale in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosed": [
+     {
+      "sig": "foreclosed",
+      "weight": 20,
+      "label": "sold at foreclosure or sheriff sale in the last 2 years",
+      "value": "PT: PUBLIC TRUSTEE"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0224314010000",
    "cid": "0224314010000",
    "addr": "4115 N STEELE ST",
@@ -82280,48 +82507,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "0213403013000",
-   "cid": "0213403013000",
-   "addr": "4940 N ADAMS ST",
-   "zip": "80216",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "MUNOZ-RODRIGUEZ,J",
-   "careof": "",
-   "mail": "4940 N ADAMS ST",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80216",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 731,
-   "year": 1952,
-   "value": 406900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-16",
-   "sale_price": 420000,
-   "home_state": "CO",
-   "mkt": 406900,
-   "score": 25,
-   "why": [
-    "estate or conservator deed in the last 2 years"
-   ],
-   "signals": {
-    "estate": [
-     {
-      "sig": "estate",
-      "weight": 25,
-      "label": "estate or conservator deed in the last 2 years",
-      "value": "PR: PERSONAL REP"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "0313408002000",
    "cid": "0313408002000",
    "addr": "4940 N GRAY ST",
@@ -82921,6 +83106,48 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "0113709001000",
+   "cid": "0113709001000",
+   "addr": "5092 N XANADU ST",
+   "zip": "80239",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "TULE RIVER HOMEBUYER EARNED EQUITY AGENCY",
+   "careof": "",
+   "mail": "5092 N XANADU ST",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80239",
+   "occ": null,
+   "landuse": "SFR Grade C",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1674,
+   "year": 1972,
+   "value": 441300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-24",
+   "sale_price": 249950,
+   "home_state": "CO",
+   "mkt": 441300,
+   "score": 25,
+   "why": [
+    "estate or conservator deed in the last 2 years"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "estate or conservator deed in the last 2 years",
+      "value": "CS: CONSERVATORS"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "0017303003000",
    "cid": "0017303003000",
    "addr": "5160 N HANNIBAL ST",
@@ -82957,6 +83184,50 @@
       "weight": 25,
       "label": "estate or conservator deed in the last 2 years",
       "value": "PR: PERSONAL REP"
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "0018419008000",
+   "cid": "0018419008000",
+   "addr": "5170 N GRANBY ST",
+   "zip": "80239",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "GOLDEN HILLS LLC",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Golden",
+   "mail_state": "CO",
+   "mail_zip": "80402",
+   "occ": null,
+   "landuse": "SFR Grade C, D, or E, w/RK",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2061,
+   "year": 2000,
+   "value": 547200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-06",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 547200,
+   "score": 25,
+   "why": [
+    "absentee",
+    "sold at foreclosure or sheriff sale in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosed": [
+     {
+      "sig": "foreclosed",
+      "weight": 20,
+      "label": "sold at foreclosure or sheriff sale in the last 2 years",
+      "value": "PT: PUBLIC TRUSTEE"
      }
     ]
    },
@@ -84045,48 +84316,6 @@
    "sale_price": null,
    "home_state": "CO",
    "mkt": 1396000,
-   "score": 25,
-   "why": [
-    "estate or conservator deed in the last 2 years"
-   ],
-   "signals": {
-    "estate": [
-     {
-      "sig": "estate",
-      "weight": 25,
-      "label": "estate or conservator deed in the last 2 years",
-      "value": "PR: PERSONAL REP"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0132303001000",
-   "cid": "0132303001000",
-   "addr": "6200 E MONTVIEW BLVD",
-   "zip": "80207",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "ROBERTS,THOMAS AUSTIN",
-   "careof": "",
-   "mail": "6200 E MONTVIEW BLVD",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80207",
-   "occ": null,
-   "landuse": "SFR Grade B",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2297,
-   "year": 1942,
-   "value": 1583000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-11-11",
-   "sale_price": 1316250,
-   "home_state": "CO",
-   "mkt": 1583000,
    "score": 25,
    "why": [
     "estate or conservator deed in the last 2 years"
@@ -102553,10 +102782,10 @@
    "muni": "Denver",
    "owner": "2924 W FOURTH AVE LLC",
    "careof": "",
-   "mail": "970 YUMA ST",
-   "mail_city": "Denver",
+   "mail": "9546 S DALLMAN DR",
+   "mail_city": "Conifer",
    "mail_state": "CO",
-   "mail_zip": "80204",
+   "mail_zip": "80433",
    "occ": null,
    "landuse": "SFR Grade D or E",
    "units": 1,
@@ -114611,227 +114840,7 @@
     ]
    },
    "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0501633028000",
-   "cid": "0501633028000",
-   "addr": "564 N JOSEPHINE ST",
-   "zip": "80206",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "CANTAFIO REAL ESTATE HOLDINGS",
-   "careof": "",
-   "mail": "1927 MARKET ST",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80202",
-   "occ": null,
-   "landuse": "RESIDENTIAL-ROWHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2484,
-   "year": 2000,
-   "value": 1145800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-09-22",
-   "sale_price": 10,
-   "home_state": "CO",
-   "mkt": 1145800,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0110408030000",
-   "cid": "0110408030000",
-   "addr": "5686 N GALENA ST",
-   "zip": "80238",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "PROPERTIES IN NORTHFIELD LLC",
-   "careof": "",
-   "mail": "8532 E 55TH AVE",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80238",
-   "occ": null,
-   "landuse": "RESIDENTIAL-ROWHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1372,
-   "year": 2019,
-   "value": 536900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-06-25",
-   "sale_price": 10,
-   "home_state": "CO",
-   "mkt": 536900,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0517121008000",
-   "cid": "0517121008000",
-   "addr": "570 S DALE CT",
-   "zip": "80219",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "570 S DALE LLC",
-   "careof": "",
-   "mail": "4018 SUNSTONE DR",
-   "mail_city": "Fort Collins",
-   "mail_state": "CO",
-   "mail_zip": "80525",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 743,
-   "year": 1946,
-   "value": 366900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-12-19",
-   "sale_price": 100,
-   "home_state": "CO",
-   "mkt": 366900,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0517122008000",
-   "cid": "0517122008000",
-   "addr": "570 S DECATUR ST",
-   "zip": "80219",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "BERE NICE LLC",
-   "careof": "",
-   "mail": "2460 S CLAY ST",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80219",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 804,
-   "year": 1946,
-   "value": 491200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-08-11",
-   "sale_price": 1,
-   "home_state": "CO",
-   "mkt": 491200,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "0511307063000",
-   "cid": "0511307063000",
-   "addr": "571 N PENNSYLVANIA ST",
-   "zip": "80203",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "LADEWIG FAMILY TRUST",
-   "careof": "",
-   "mail": "17057 E 111TH AVE",
-   "mail_city": "Commerce City",
-   "mail_state": "CO",
-   "mail_zip": "80022",
-   "occ": null,
-   "landuse": "RESIDENTIAL-ROWHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 939,
-   "year": 1906,
-   "value": 465900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-02-20",
-   "sale_price": 500,
-   "home_state": "CO",
-   "mkt": 465900,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM"
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
   }
  ],
- "absentee_only": 30635
+ "absentee_only": 30634
 }

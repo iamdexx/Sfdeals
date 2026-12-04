@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-04",
- "updated": "2026-12-04T08:51:22Z",
- "count": 78605,
- "hot": 7256,
+ "updated": "2026-12-04T13:44:28Z",
+ "count": 78598,
+ "hot": 7242,
  "leads": [
   {
    "tag": "010-039876",
@@ -1836,6 +1836,93 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "010-016752",
+   "cid": "010-016752",
+   "addr": "235 S HAGUE AVE",
+   "zip": "43204",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "WILLIAMS ROOSEVELT WILLIAMS HENRY L",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1620,
+   "year": 1930,
+   "value": 125600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1985-04-18",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 125600,
+   "score": 105,
+   "why": [
+    "behind on property taxes (county)",
+    "emergency code order (city)",
+    "open housing code case (city)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-016752",
+      "addr": "235 S HAGUE AVE",
+      "since": 2024,
+      "owed": 3506.62
+     }
+    ],
+    "emergency": [
+     {
+      "sig": "emergency",
+      "weight": 30,
+      "label": "emergency code order (city)",
+      "tag": "010016752",
+      "addr": "235 S HAGUE AVE",
+      "case": "26441-01441",
+      "kind": "Interior",
+      "status": "Active",
+      "opened": 1796274000000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010016752",
+      "addr": "235 S HAGUE AVE",
+      "case": "26440-08584",
+      "kind": "Exterior",
+      "status": "Active",
+      "opened": 1791172800000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010016752",
+      "addr": "235 S HAGUE AVE",
+      "case": "26475-17452",
+      "kind": "Occupied",
+      "status": "Active",
+      "opened": 1791259200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "010-078425",
    "cid": "010-078425",
    "addr": "282 N VIRGINIALEE RD",
@@ -2875,6 +2962,80 @@
    "as_of": "2026-12-04"
   },
   {
+   "tag": "010-004312",
+   "cid": "010-004312",
+   "addr": "101 MIDLAND AVE",
+   "zip": "43223",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "NAVA CRISTOBAL GODINA",
+   "careof": "",
+   "mail": "585 AMERICAN BLVD",
+   "mail_city": "Columbus, Oh 43223",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2117,
+   "year": 1906,
+   "value": 201500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2015-07-30",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 201500,
+   "score": 95,
+   "why": [
+    "absentee",
+    "behind on property taxes (county)",
+    "open housing code case (city)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-004312",
+      "addr": "101 MIDLAND AVE",
+      "since": 2024,
+      "owed": 3213.15
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010004312",
+      "addr": "101 MIDLAND AVE",
+      "case": "26440-10096",
+      "kind": "Exterior",
+      "status": "Active",
+      "opened": 1796187600000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010004312",
+      "addr": "101 MIDLAND AVE",
+      "case": "26475-19376",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1796101200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
    "tag": "010-121783",
    "cid": "010-121783",
    "addr": "1048 WHITETHORNE AVE",
@@ -2924,7 +3085,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121780",
+      "tag": "010121783",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -2935,7 +3096,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121783",
+      "tag": "010121780",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -2948,7 +3109,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010121780",
+      "tag": "010121783",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25475-05319",
       "kind": "Other",
@@ -3170,7 +3331,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010112559",
+      "tag": "010112558",
       "addr": "115 KAIL AVE",
       "case": "26475-16652",
       "kind": "Occupied",
@@ -3181,7 +3342,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010112558",
+      "tag": "010112559",
       "addr": "115 KAIL AVE",
       "case": "26475-16652",
       "kind": "Occupied",
@@ -4624,93 +4785,6 @@
       "kind": "Interior",
       "status": "Active",
       "opened": 1788926400000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "010-055616",
-   "cid": "010-055616",
-   "addr": "402 WOODLAND AVE",
-   "zip": "43203",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "MARCY ANIKO",
-   "careof": "",
-   "mail": "PO BOX",
-   "mail_city": "Scottsdale, Az 85255-0132",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1436,
-   "year": 1919,
-   "value": 235400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2014-04-04",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 235400,
-   "score": 90,
-   "why": [
-    "absentee",
-    "emergency code order (city)",
-    "open housing code case (city)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "emergency": [
-     {
-      "sig": "emergency",
-      "weight": 30,
-      "label": "emergency code order (city)",
-      "tag": "010055616",
-      "addr": "402 WOODLAND AVE",
-      "case": "26441-01042",
-      "kind": "Interior",
-      "status": "Active",
-      "opened": 1789444800000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010055616",
-      "addr": "402 WOODLAND AVE",
-      "case": "26440-06737",
-      "kind": "Structure",
-      "status": "Active",
-      "opened": 1786939200000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010055616",
-      "addr": "402 WOODLAND AVE",
-      "case": "26475-14122",
-      "kind": "Occupied",
-      "status": "Active",
-      "opened": 1786939200000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010055616",
-      "addr": "402 WOODLAND AVE",
-      "case": "26475-16155",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1789444800000
      }
     ]
    },
@@ -13849,90 +13923,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "010-016752",
-   "cid": "010-016752",
-   "addr": "235 S HAGUE AVE",
-   "zip": "43204",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "WILLIAMS ROOSEVELT WILLIAMS HENRY L",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1620,
-   "year": 1930,
-   "value": 125600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1985-04-18",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 125600,
-   "score": 75,
-   "why": [
-    "behind on property taxes (county)",
-    "open housing code case (city)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-016752",
-      "addr": "235 S HAGUE AVE",
-      "since": 2024,
-      "owed": 3506.62
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010016752",
-      "addr": "235 S HAGUE AVE",
-      "case": "26440-08584",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1791172800000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010016752",
-      "addr": "235 S HAGUE AVE",
-      "case": "26475-17452",
-      "kind": "Occupied",
-      "status": "Active",
-      "opened": 1791259200000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010016752",
-      "addr": "235 S HAGUE AVE",
-      "case": "26475-19360",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1796101200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "010-019041",
    "cid": "010-019041",
    "addr": "237 W PARK AVE",
@@ -15448,7 +15438,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010114229",
+      "tag": "010114228",
       "addr": "552 LOCK AVE",
       "case": "25440-00227",
       "kind": "Exterior",
@@ -16240,66 +16230,6 @@
    "as_of": "2026-12-04"
   },
   {
-   "tag": "010-004312",
-   "cid": "010-004312",
-   "addr": "101 MIDLAND AVE",
-   "zip": "43223",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "NAVA CRISTOBAL GODINA",
-   "careof": "",
-   "mail": "585 AMERICAN BLVD",
-   "mail_city": "Columbus, Oh 43223",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2117,
-   "year": 1906,
-   "value": 201500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-07-30",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 201500,
-   "score": 70,
-   "why": [
-    "absentee",
-    "behind on property taxes (county)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-004312",
-      "addr": "101 MIDLAND AVE",
-      "since": 2024,
-      "owed": 3213.15
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010004312",
-      "addr": "101 MIDLAND AVE",
-      "case": "26475-19376",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1796101200000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
    "tag": "010-076625",
    "cid": "010-076625",
    "addr": "1152 DUXBERRY AVE",
@@ -16419,6 +16349,17 @@
       "kind": "Residential",
       "status": "Court",
       "opened": 1775188800000
+     },
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010036896",
+      "addr": "1183 SIDNEY ST",
+      "case": "26450-02088",
+      "kind": "Residential",
+      "status": "Active",
+      "opened": 1796274000000
      }
     ]
    },
@@ -16550,7 +16491,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010080400",
+      "tag": "010080238",
       "addr": "1235 FAIRWOOD AVE",
       "case": "26440-00301",
       "kind": "Exterior",
@@ -16563,7 +16504,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010080400",
+      "tag": "010080238",
       "addr": "1235 FAIRWOOD AVE",
       "case": "26475-00422",
       "kind": "Occupied",
@@ -16964,10 +16905,10 @@
       "label": "open trash or weeds case (city)",
       "tag": "010059374",
       "addr": "1521 MANCHESTER AVE",
-      "case": "26475-06958",
+      "case": "26475-19434",
       "kind": "Other",
       "status": "Active",
-      "opened": 1779854400000
+      "opened": 1796274000000
      }
     ]
    },
@@ -26496,7 +26437,7 @@
    "score": 60,
    "why": [
     "behind on property taxes (county)",
-    "open housing code case (city)"
+    "open vacant structure case (city)"
    ],
    "signals": {
     "tax_delinquent": [
@@ -26510,17 +26451,17 @@
       "owed": 3180.03
      }
     ],
-    "housing_case": [
+    "vacant": [
      {
-      "sig": "housing_case",
+      "sig": "vacant",
       "weight": 25,
-      "label": "open housing code case (city)",
+      "label": "open vacant structure case (city)",
       "tag": "010101103",
       "addr": "1501 CUNARD RD",
-      "case": "26440-08375",
-      "kind": "Exterior",
+      "case": "26450-02085",
+      "kind": "Residential",
       "status": "Active",
-      "opened": 1790568000000
+      "opened": 1796274000000
      }
     ]
    },
@@ -27225,7 +27166,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -27236,7 +27177,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -27249,7 +27190,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15346",
       "kind": "Occupied",
@@ -27271,7 +27212,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15800",
       "kind": "Occupied",
@@ -29263,7 +29204,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010113680",
+      "tag": "010113679",
       "addr": "2495 RHOADS AVE",
       "case": "24450-01193",
       "kind": "Residential",
@@ -29274,7 +29215,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010113679",
+      "tag": "010113680",
       "addr": "2495 RHOADS AVE",
       "case": "24450-01193",
       "kind": "Residential",
@@ -29876,65 +29817,6 @@
       "status": "Vacant - No Placard",
       "condition": "Fair",
       "inspected": 1761840060000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "010-074770",
-   "cid": "010-074770",
-   "addr": "2839 OSCEOLA AVE",
-   "zip": "43211",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "EVANS DIEDRA J",
-   "careof": "",
-   "mail": "2839 OSCEOLA AVE",
-   "mail_city": "Columbus, Oh 43211",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 672,
-   "year": 1950,
-   "value": 54600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-05-20",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 54600,
-   "score": 60,
-   "why": [
-    "behind on property taxes (county)",
-    "open housing code case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-074770",
-      "addr": "2839 OSCEOLA AVE",
-      "since": 2024,
-      "owed": 3131.9
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010074770",
-      "addr": "2839 OSCEOLA AVE",
-      "case": "26440-03845",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1779854400000
      }
     ]
    },
@@ -33031,6 +32913,17 @@
       "kind": "Exterior",
       "status": "Active",
       "opened": 1784174400000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010004293",
+      "addr": "645 CARPENTER ST",
+      "case": "26440-10084",
+      "kind": "Exterior",
+      "status": "Active",
+      "opened": 1796274000000
      }
     ],
     "nuisance_case": [
@@ -110694,7 +110587,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010121834",
+      "tag": "010121835",
       "addr": "991 WHITETHORNE AVE",
       "case": "26475-04041",
       "kind": "Other",
@@ -111146,65 +111039,6 @@
       "kind": "Other",
       "status": "Active",
       "opened": 1778644800000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "010-195152",
-   "cid": "010-195152",
-   "addr": "1620 E BROAD ST",
-   "zip": "43203",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "ANDERSON CRISTY E",
-   "careof": "",
-   "mail": "1620 E BROAD ST",
-   "mail_city": "Columbus, Oh 43203",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "CONDOMINIUM",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1182,
-   "year": 1961,
-   "value": 145000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2018-01-29",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 145000,
-   "score": 50,
-   "why": [
-    "behind on property taxes (county)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-195152",
-      "addr": "1620 E BROAD ST",
-      "since": 2024,
-      "owed": 1349.17
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010195146",
-      "addr": "1620 E BROAD ST",
-      "case": "26475-19235",
-      "kind": "Occupied",
-      "status": "Active",
-      "opened": 1795755600000
      }
     ]
    },
@@ -112621,6 +112455,54 @@
       "status": "Vacant - No Placard",
       "condition": "Good",
       "inspected": 1763507820000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "010-023431",
+   "cid": "010-023431",
+   "addr": "1032 BRYDEN RD",
+   "zip": "43205",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "MCCLUSKEY AMANDA K MCCLUSKEY MARY SUE",
+   "careof": "",
+   "mail": "1141 FRANKLIN AVE",
+   "mail_city": "Columbus, Oh 43205",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2900,
+   "year": 1900,
+   "value": 324900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-10-24",
+   "sale_price": 371000,
+   "home_state": "OH",
+   "mkt": 324900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open housing code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010023431",
+      "addr": "1032 BRYDEN RD",
+      "case": "26440-09984",
+      "kind": "Structure",
+      "status": "Active",
+      "opened": 1796101200000
      }
     ]
    },
@@ -115300,7 +115182,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010017298",
+      "tag": "010063908",
       "addr": "1449 STUDER AVE",
       "case": "26440-06316",
       "kind": "Structure",
@@ -115313,7 +115195,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010063908",
+      "tag": "010017298",
       "addr": "1449 STUDER AVE",
       "case": "26475-16460",
       "kind": "Occupied",
@@ -118994,7 +118876,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010112998",
+      "tag": "010112999",
       "addr": "213 BENFIELD AVE",
       "case": "26450-00307",
       "kind": "Residential",
@@ -124050,6 +123932,17 @@
       "kind": "Other",
       "status": "Active",
       "opened": 1796187600000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "560164512",
+      "addr": "3523 WATERGRASS HILL DR",
+      "case": "26475-19448",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1796274000000
      }
     ]
    },
@@ -124516,7 +124409,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010041486",
+      "tag": "010043306",
       "addr": "376 E MARKISON AVE",
       "case": "24440-02224",
       "kind": "Structure",
@@ -124529,7 +124422,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010041486",
+      "tag": "010043306",
       "addr": "376 E MARKISON AVE",
       "case": "24475-03052",
       "kind": "Occupied",
@@ -125610,7 +125503,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "600155199",
+      "tag": "600155198",
       "addr": "4460 WYANDOTTE DR",
       "case": "26440-01164",
       "kind": "Exterior",
@@ -126801,54 +126694,6 @@
       "status": "Vacant - No Placard",
       "condition": "Good",
       "inspected": 1795204440000
-     }
-    ]
-   },
-   "as_of": "2026-12-04"
-  },
-  {
-   "tag": "010-162501",
-   "cid": "010-162501",
-   "addr": "5078 TREERIDGE ST",
-   "zip": "43229",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "WHITE BERTON L",
-   "careof": "",
-   "mail": "9200 8A MONTGOMERY RD",
-   "mail_city": "Cincinnati, Oh 45242",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1602,
-   "year": 1974,
-   "value": 247900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-06-29",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 247900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open housing code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010162501",
-      "addr": "5078 TREERIDGE ST",
-      "case": "26440-05875",
-      "kind": "Structure",
-      "status": "Active",
-      "opened": 1785124800000
      }
     ]
    },
@@ -128236,7 +128081,161 @@
     ]
    },
    "as_of": "2026-12-04"
+  },
+  {
+   "tag": "010-033370",
+   "cid": "010-033370",
+   "addr": "590 CARPENTER ST",
+   "zip": "43205",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "LEVI YHEZKEL",
+   "careof": "",
+   "mail": "141 STANBERY AVE",
+   "mail_city": "Columbus, Oh 43209",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1560,
+   "year": 1919,
+   "value": 250600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2005-06-20",
+   "sale_price": 38450,
+   "home_state": "OH",
+   "mkt": 250600,
+   "score": 45,
+   "why": [
+    "absentee",
+    "on the city vacant house list"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010033370",
+      "addr": "590 CARPENTER ST",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1761606180000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "010-022653",
+   "cid": "010-022653",
+   "addr": "602 E MARKISON AVE",
+   "zip": "43207",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "COOK RICKIE C",
+   "careof": "",
+   "mail": "1623 MOLER RD",
+   "mail_city": "Columbus, Oh 43207",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 982,
+   "year": 1924,
+   "value": 146900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2016-09-14",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 146900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "on the city vacant house list"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010022653",
+      "addr": "602 E MARKISON AVE",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1763077980000
+     },
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010022653",
+      "addr": "602 E MARKISON AVE",
+      "case": "25450-01517",
+      "kind": "Residential",
+      "status": "Active",
+      "opened": 1755057600000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
+  },
+  {
+   "tag": "010-068285",
+   "cid": "010-068285",
+   "addr": "609 S OGDEN AVE",
+   "zip": "43204",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "R AND R RESTORATIONS LLC",
+   "careof": "",
+   "mail": "9220 AMITY PIKE",
+   "mail_city": "Plain City, Oh 43064",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1248,
+   "year": 1926,
+   "value": 182900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-10-02",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 182900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "unsafe building order (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe building order (city)",
+      "tag": "010068285",
+      "addr": "609 S OGDEN AVE",
+      "case": "UNSF2400130",
+      "kind": "Unsafe Building",
+      "status": "Active",
+      "opened": 1713499200000
+     }
+    ]
+   },
+   "as_of": "2026-12-04"
   }
  ],
- "absentee_only": 71349
+ "absentee_only": 71356
 }
