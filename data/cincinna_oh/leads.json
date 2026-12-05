@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T06:49:13Z",
- "count": 30121,
- "hot": 3562,
+ "updated": "2026-12-05T19:45:13Z",
+ "count": 30122,
+ "hot": 3563,
  "leads": [
   {
    "tag": "019400110113",
@@ -66804,6 +66804,56 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "005500030023",
+   "cid": "005500030023",
+   "addr": "3206 GILBERT AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "PRIMEONE REAL ESTATE LLC",
+   "careof": "",
+   "mail": "511 MORNIGNSIDE DR",
+   "mail_city": "Louisville",
+   "mail_state": "KY",
+   "mail_zip": "40206",
+   "occ": null,
+   "landuse": 520,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 124270,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-08-16",
+   "sale_price": 120500,
+   "home_state": "OH",
+   "mkt": 124270,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "ordered kept vacant (city code enforcement)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "ordered kept vacant (city code enforcement)",
+      "tag": "005500030023",
+      "addr": "3206 GILBERT AVE",
+      "oid": 753,
+      "case": "B202608585",
+      "status": "ORDERS  ",
+      "area": "EVANSTON"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "020800600106",
    "cid": "020800600106",
    "addr": "3217 VITTMER AVE",
@@ -120396,52 +120446,6 @@
       "weight": 15,
       "label": "quit claim transfer in the last 2 years",
       "value": "QE - Quit Claim Deed (EX)"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "003600040338",
-   "cid": "003600040338",
-   "addr": "5724 CAROTHERS ST",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "BOWERS JOHN",
-   "careof": "",
-   "mail": "5724 CAROTHERS ST",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45227",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 80250,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1992-06-05",
-   "sale_price": 22000,
-   "home_state": "OH",
-   "mkt": 80250,
-   "score": 35,
-   "why": [
-    "behind on property taxes (county auditor)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county auditor)",
-      "tag": "003600040338",
-      "addr": "",
-      "owed": 2059.42,
-      "paid": 1029.72,
-      "yearly_tax": 1863.51
      }
     ]
    },

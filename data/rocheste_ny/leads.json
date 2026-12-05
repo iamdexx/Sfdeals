@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T06:50:48Z",
- "count": 23026,
- "hot": 6168,
+ "updated": "2026-12-05T19:48:02Z",
+ "count": 23020,
+ "hot": 6163,
  "leads": [
   {
    "tag": "09179000010050000000",
@@ -30,11 +30,10 @@
    "sale_price": 3500,
    "home_state": "NY",
    "mkt": 78500,
-   "score": 215,
+   "score": 190,
    "why": [
     "absentee",
     "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
     "city taxes past due",
     "marked dangerous (city inspector)",
     "fire damage (city inspector)",
@@ -53,20 +52,6 @@
       "status": "Open - Ticketing",
       "open_violations": "18",
       "opened": 1674518400000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09179000010050000000",
-      "addr": "",
-      "case": "CE-852771",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1793836800000
      }
     ],
     "tax_late": [
@@ -406,11 +391,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10660000020710020000",
       "addr": "",
-      "case": "CE-853202",
+      "case": "CE-852973",
       "kind": "Get Tough",
-      "status": "Open",
+      "status": "Open - Ticketing",
       "open_violations": "1",
-      "opened": 1796083200000
+      "opened": 1794787200000
      },
      {
       "sig": "code_case",
@@ -418,11 +403,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10660000020710020000",
       "addr": "",
-      "case": "CE-852973",
+      "case": "CE-853202",
       "kind": "Get Tough",
-      "status": "Open - Ticketing",
+      "status": "Open",
       "open_violations": "1",
-      "opened": 1794787200000
+      "opened": 1796083200000
      }
     ],
     "tax_late": [
@@ -3592,7 +3577,7 @@
       "case": "676659",
       "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "10",
+      "open_violations": "14",
       "opened": 1562889600000
      }
     ],
@@ -7236,6 +7221,18 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10640000020620010000",
       "addr": "",
+      "case": "746859",
+      "kind": "Survey",
+      "status": "Open - Ticketing",
+      "open_violations": "22",
+      "opened": 1663632000000
+     },
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10640000020620010000",
+      "addr": "",
       "case": "CE-822393",
       "kind": "Referral",
       "status": "Open - Default",
@@ -7253,18 +7250,6 @@
       "status": "Open - Ticketing",
       "open_violations": "1",
       "opened": 1783555200000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10640000020620010000",
-      "addr": "",
-      "case": "746859",
-      "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "22",
-      "opened": 1663632000000
      }
     ],
     "tax_late": [
@@ -8139,7 +8124,7 @@
       "case": "715354",
       "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "5",
+      "open_violations": "8",
       "opened": 1621900800000
      }
     ],
@@ -10804,77 +10789,6 @@
       "addr": "",
       "owed": 2928.85,
       "interest": 218.05
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "10761000030590000000",
-   "cid": "10761000030590000000",
-   "addr": "474-0476 HAYWARD AVE",
-   "zip": "14609",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Sigera Llc",
-   "careof": "",
-   "mail": "6445 CITATION DR",
-   "mail_city": "Clarkston Mi",
-   "mail_state": "",
-   "mail_zip": "48346",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1940,
-   "value": 122700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-12-27",
-   "sale_price": 69900,
-   "home_state": "NY",
-   "mkt": 122700,
-   "score": 85,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10761000030590000000",
-      "addr": "",
-      "case": "750139",
-      "kind": "Complaint",
-      "status": "Open - Ticketing",
-      "open_violations": "3",
-      "opened": 1670198400000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10761000030590000000",
-      "addr": "",
-      "owed": 4011.62,
-      "interest": 128.06
      }
     ],
     "vacant": [
@@ -14731,7 +14645,7 @@
       "addr": "",
       "case": "CE-841093",
       "kind": "Referral",
-      "status": "Open - Default",
+      "status": "Open - Ticketing",
       "open_violations": "1",
       "opened": 1773878400000
      }
@@ -17309,7 +17223,7 @@
       "case": "CE-804133",
       "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "11",
+      "open_violations": "10",
       "opened": 1690502400000
      }
     ],
@@ -20824,11 +20738,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10625000030410000000",
       "addr": "",
-      "case": "CE-850337",
-      "kind": "Complaint",
+      "case": "CE-851874",
+      "kind": "Get Tough",
       "status": "Open - Ticketing",
-      "open_violations": "4",
-      "opened": 1787529600000
+      "open_violations": "1",
+      "opened": 1790899200000
      },
      {
       "sig": "code_case",
@@ -20836,11 +20750,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10625000030410000000",
       "addr": "",
-      "case": "CE-851874",
-      "kind": "Get Tough",
+      "case": "CE-850337",
+      "kind": "Complaint",
       "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1790899200000
+      "open_violations": "4",
+      "opened": 1787529600000
      }
     ],
     "tax_late": [
@@ -21733,8 +21647,8 @@
       "label": "city taxes past due",
       "tag": "10668000030210000000",
       "addr": "",
-      "owed": 5079.67,
-      "interest": 393.03
+      "owed": 3579.67,
+      "interest": 179.55
      }
     ]
    },
@@ -24207,8 +24121,8 @@
       "label": "city taxes past due",
       "tag": "10622000040470000000",
       "addr": "",
-      "owed": 2574.75,
-      "interest": 189.97
+      "owed": 2352.85,
+      "interest": 157.73
      }
     ],
     "vacant": [
@@ -30559,18 +30473,6 @@
       "status": "Open - Ticketing",
       "open_violations": "44",
       "opened": 1656028800000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10580000010650000000",
-      "addr": "",
-      "case": "CE-853060",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1795046400000
      }
     ],
     "vacant": [
@@ -31743,11 +31645,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10627000020220000000",
       "addr": "",
-      "case": "CE-848948",
-      "kind": "Survey",
+      "case": "CE-851654",
+      "kind": "Referral",
       "status": "Open - Default",
-      "open_violations": "9",
-      "opened": 1785801600000
+      "open_violations": "2",
+      "opened": 1790294400000
      },
      {
       "sig": "code_case",
@@ -31755,11 +31657,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10627000020220000000",
       "addr": "",
-      "case": "CE-851654",
-      "kind": "Referral",
+      "case": "CE-848948",
+      "kind": "Survey",
       "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1790294400000
+      "open_violations": "9",
+      "opened": 1785801600000
      }
     ],
     "vacant": [
@@ -31986,11 +31888,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12161000010520000000",
       "addr": "",
-      "case": "CE-848359",
-      "kind": "Get Tough",
+      "case": "655367",
+      "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1784505600000
+      "open_violations": "9",
+      "opened": 1532649600000
      },
      {
       "sig": "code_case",
@@ -31998,11 +31900,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12161000010520000000",
       "addr": "",
-      "case": "655367",
-      "kind": "Survey",
+      "case": "CE-848359",
+      "kind": "Get Tough",
       "status": "Open - Ticketing",
-      "open_violations": "9",
-      "opened": 1532649600000
+      "open_violations": "1",
+      "opened": 1784505600000
      }
     ],
     "vacant": [
@@ -32825,7 +32727,7 @@
       "case": "CE-801486",
       "kind": "Exterior",
       "status": "Open - Ticketing",
-      "open_violations": "9",
+      "open_violations": "12",
       "opened": 1686268800000
      }
     ],
@@ -32941,7 +32843,7 @@
       "case": "312494",
       "kind": "Complaint",
       "status": "Open - Ticketing",
-      "open_violations": "12",
+      "open_violations": "15",
       "opened": 1030665600000
      }
     ],
@@ -33298,18 +33200,6 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "09177000050190000000",
       "addr": "",
-      "case": "CE-845058",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1779753600000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09177000050190000000",
-      "addr": "",
       "case": "CE-821747",
       "kind": "Interior",
       "status": "Open - Ticketing",
@@ -33334,6 +33224,18 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "09177000050190000000",
       "addr": "",
+      "case": "CE-840853",
+      "kind": "Get Tough",
+      "status": "Open - Ticketing",
+      "open_violations": "1",
+      "opened": 1773014400000
+     },
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "09177000050190000000",
+      "addr": "",
       "case": "CE-824628",
       "kind": "Referral",
       "status": "Open - Default",
@@ -33346,11 +33248,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "09177000050190000000",
       "addr": "",
-      "case": "CE-840853",
+      "case": "CE-845058",
       "kind": "Get Tough",
       "status": "Open - Ticketing",
       "open_violations": "1",
-      "opened": 1773014400000
+      "opened": 1779753600000
      }
     ],
     "vacant": [
@@ -47490,11 +47392,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10644000030320010000",
       "addr": "",
-      "case": "CE-849345",
-      "kind": "Survey",
-      "status": "Open - Work Schedule",
-      "open_violations": "8",
-      "opened": 1786060800000
+      "case": "CE-851515",
+      "kind": "Interior",
+      "status": "Open - Default",
+      "open_violations": "15",
+      "opened": 1790121600000
      },
      {
       "sig": "code_case",
@@ -47502,11 +47404,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10644000030320010000",
       "addr": "",
-      "case": "CE-851515",
-      "kind": "Interior",
-      "status": "Open - Default",
-      "open_violations": "15",
-      "opened": 1790121600000
+      "case": "CE-849345",
+      "kind": "Survey",
+      "status": "Open - Work Schedule",
+      "open_violations": "8",
+      "opened": 1786060800000
      }
     ],
     "tax_late": [
@@ -50007,11 +49909,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13523000020790000000",
       "addr": "",
-      "case": "CE-832399",
-      "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "6",
-      "opened": 1749772800000
+      "case": "753260",
+      "kind": "Referral",
+      "status": "Open",
+      "open_violations": "2",
+      "opened": 1678147200000
      },
      {
       "sig": "code_case",
@@ -50019,11 +49921,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13523000020790000000",
       "addr": "",
-      "case": "753260",
-      "kind": "Referral",
-      "status": "Open",
-      "open_violations": "2",
-      "opened": 1678147200000
+      "case": "CE-832399",
+      "kind": "Survey",
+      "status": "Open - Ticketing",
+      "open_violations": "6",
+      "opened": 1749772800000
      }
     ],
     "vacant": [
@@ -51760,7 +51662,7 @@
       "case": "572815",
       "kind": "Survey",
       "status": "Open - Work Schedule",
-      "open_violations": "14",
+      "open_violations": "12",
       "opened": 1421884800000
      }
     ],
@@ -55059,11 +54961,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13532000030380000000",
       "addr": "",
-      "case": "685615",
-      "kind": "CodeEnf",
-      "status": "Open - Ticketing",
-      "open_violations": "6",
-      "opened": 1580169600000
+      "case": "CE-838580",
+      "kind": "Survey",
+      "status": "Open - Default",
+      "open_violations": "3",
+      "opened": 1763683200000
      },
      {
       "sig": "code_case",
@@ -55071,11 +54973,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13532000030380000000",
       "addr": "",
-      "case": "CE-838580",
-      "kind": "Survey",
-      "status": "Open - Default",
-      "open_violations": "3",
-      "opened": 1763683200000
+      "case": "685615",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "6",
+      "opened": 1580169600000
      }
     ],
     "tax_late": [
@@ -55675,6 +55577,65 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "10584000010320000000",
+   "cid": "10584000010320000000",
+   "addr": "308-310 JAY ST",
+   "zip": "14608",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Edstark Holdings LLC",
+   "careof": "",
+   "mail": "7 RIDGEWAY AVE",
+   "mail_city": "Brentwood Ny",
+   "mail_state": "",
+   "mail_zip": "11717",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1890,
+   "value": 50000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "NY",
+   "mkt": 50000,
+   "score": 55,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10584000010320000000",
+      "addr": "",
+      "case": "CE-853246",
+      "kind": "Get Tough",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1796342400000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "12025000020100000000",
    "cid": "12025000020100000000",
    "addr": "309 AMES ST",
@@ -55846,8 +55807,8 @@
       "label": "city taxes past due",
       "tag": "10668000030200000000",
       "addr": "",
-      "owed": 4242.89,
-      "interest": 428.57
+      "owed": 4142.9,
+      "interest": 408.73
      }
     ]
    },
@@ -56024,8 +55985,8 @@
       "label": "city taxes past due",
       "tag": "09179000040640000000",
       "addr": "",
-      "owed": 8576.6,
-      "interest": 1317.51
+      "owed": 8333.6,
+      "interest": 1252.31
      }
     ]
    },
@@ -56774,18 +56735,6 @@
       "status": "Open",
       "open_violations": "1",
       "opened": 1793318400000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10634000010030000000",
-      "addr": "",
-      "case": "CE-852621",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1793318400000
      }
     ],
     "tax_late": [
@@ -56901,11 +56850,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12153000010840000000",
       "addr": "",
-      "case": "CE-811433",
+      "case": "CE-850252",
       "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "3",
-      "opened": 1711324800000
+      "status": "Open - Default",
+      "open_violations": "2",
+      "opened": 1787270400000
      },
      {
       "sig": "code_case",
@@ -56913,11 +56862,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12153000010840000000",
       "addr": "",
-      "case": "CE-850252",
+      "case": "CE-811433",
       "kind": "Survey",
-      "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1787270400000
+      "status": "Open - Ticketing",
+      "open_violations": "3",
+      "opened": 1711324800000
      },
      {
       "sig": "code_case",
@@ -57344,11 +57293,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10649000020350000000",
       "addr": "",
-      "case": "CE-836018",
-      "kind": "Get Tough",
+      "case": "749149",
+      "kind": "CodeEnf",
       "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1756080000000
+      "open_violations": "21",
+      "opened": 1668038400000
      },
      {
       "sig": "code_case",
@@ -57356,11 +57305,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10649000020350000000",
       "addr": "",
-      "case": "749149",
-      "kind": "CodeEnf",
+      "case": "CE-836018",
+      "kind": "Get Tough",
       "status": "Open - Ticketing",
-      "open_violations": "21",
-      "opened": 1668038400000
+      "open_violations": "1",
+      "opened": 1756080000000
      }
     ],
     "vacant": [
@@ -58560,6 +58509,65 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "10761000030590000000",
+   "cid": "10761000030590000000",
+   "addr": "474-0476 HAYWARD AVE",
+   "zip": "14609",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Sigera Llc",
+   "careof": "",
+   "mail": "6445 CITATION DR",
+   "mail_city": "Clarkston Mi",
+   "mail_state": "",
+   "mail_zip": "48346",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1940,
+   "value": 122700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-12-27",
+   "sale_price": 69900,
+   "home_state": "NY",
+   "mkt": 122700,
+   "score": 55,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10761000030590000000",
+      "addr": "",
+      "case": "750139",
+      "kind": "Complaint",
+      "status": "Open - Ticketing",
+      "open_violations": "3",
+      "opened": 1670198400000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "10761000030260000000",
    "cid": "10761000030260000000",
    "addr": "485 GARSON AVE",
@@ -59261,8 +59269,8 @@
       "label": "city taxes past due",
       "tag": "12042000010710000000",
       "addr": "",
-      "owed": 11607.81,
-      "interest": 3197.63
+      "owed": 11367.82,
+      "interest": 3093.23
      }
     ]
    },
@@ -61356,8 +61364,8 @@
       "label": "city taxes past due",
       "tag": "10635000030340000000",
       "addr": "",
-      "owed": 11246.85,
-      "interest": 2483.51
+      "owed": 10906.85,
+      "interest": 2349.39
      }
     ]
    },
@@ -61891,8 +61899,8 @@
       "label": "city taxes past due",
       "tag": "09044000010080000000",
       "addr": "",
-      "owed": 5299.07,
-      "interest": 238.46
+      "owed": 4899.07,
+      "interest": 198.82
      }
     ]
    },
@@ -67879,8 +67887,8 @@
       "label": "city taxes past due",
       "tag": "10528000020400000000",
       "addr": "",
-      "owed": 7729.71,
-      "interest": 606.1
+      "owed": 6229.71,
+      "interest": 388.15
      }
     ]
    },
@@ -69213,8 +69221,8 @@
       "label": "city taxes past due",
       "tag": "09157000010380000000",
       "addr": "",
-      "owed": 7728.92,
-      "interest": 1125.64
+      "owed": 7287.94,
+      "interest": 984.65
      }
     ]
    },
@@ -81578,52 +81586,6 @@
    "as_of": "2026-12-05"
   },
   {
-   "tag": "09174000020500000000",
-   "cid": "09174000020500000000",
-   "addr": "230 MOHAWK ST",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Mercado Ezequiel",
-   "careof": "",
-   "mail": "162 MARNE ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14609",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 83400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-07-02",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 83400,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "09174000020500000000",
-      "addr": "",
-      "owed": 5965.53,
-      "interest": 580.42
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
    "tag": "10534000020350000000",
    "cid": "10534000020350000000",
    "addr": "230 RAVINE AVE",
@@ -81754,8 +81716,8 @@
       "label": "city taxes past due",
       "tag": "10668000020570000000",
       "addr": "",
-      "owed": 4399.88,
-      "interest": 356.14
+      "owed": 2899.88,
+      "interest": 141.92
      }
     ]
    },
@@ -82225,8 +82187,8 @@
       "label": "city taxes past due",
       "tag": "09166000020430000000",
       "addr": "",
-      "owed": 5191.95,
-      "interest": 674.24
+      "owed": 4891.95,
+      "interest": 600.21
      }
     ]
    },
@@ -91209,8 +91171,8 @@
       "label": "city taxes past due",
       "tag": "09172000030200000000",
       "addr": "",
-      "owed": 5085.71,
-      "interest": 416.19
+      "owed": 3585.71,
+      "interest": 198.24
      }
     ]
    },
@@ -97392,8 +97354,8 @@
       "label": "city taxes past due",
       "tag": "12026000010830000000",
       "addr": "",
-      "owed": 5575.85,
-      "interest": 456.43
+      "owed": 4075.85,
+      "interest": 238.48
      }
     ]
    },
@@ -99289,8 +99251,8 @@
       "label": "city taxes past due",
       "tag": "10755000020440000000",
       "addr": "",
-      "owed": 5312.87,
-      "interest": 424.54
+      "owed": 3812.87,
+      "interest": 207.12
      }
     ]
    },
@@ -101026,52 +100988,6 @@
       "addr": "",
       "owed": 9785.69,
       "interest": 925.39
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "12172000030040000000",
-   "cid": "12172000030040000000",
-   "addr": "5 BURKHARD PL",
-   "zip": "14620",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Dabrowny Edward Dabrowny Lillian",
-   "careof": "",
-   "mail": "639 DEWITT RD",
-   "mail_city": "Webster Ny",
-   "mail_state": "",
-   "mail_zip": "14580",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1890,
-   "value": 240800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2013-10-09",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 240800,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12172000030040000000",
-      "addr": "",
-      "owed": 5729.32,
-      "interest": 287.68
      }
     ]
    },
@@ -103644,8 +103560,8 @@
       "label": "city taxes past due",
       "tag": "10633000030600000000",
       "addr": "",
-      "owed": 4302.32,
-      "interest": 313.23
+      "owed": 2802.32,
+      "interest": 113.01
      }
     ]
    },
@@ -105802,8 +105718,8 @@
       "label": "city taxes past due",
       "tag": "09164000030270000000",
       "addr": "",
-      "owed": 4138.26,
-      "interest": 347.43
+      "owed": 2638.27,
+      "interest": 132.3
      }
     ]
    },
@@ -106032,8 +105948,8 @@
       "label": "city taxes past due",
       "tag": "09173000010530000000",
       "addr": "",
-      "owed": 4006.64,
-      "interest": 324.55
+      "owed": 2506.64,
+      "interest": 112.48
      }
     ]
    },
@@ -109274,8 +109190,8 @@
       "label": "city taxes past due",
       "tag": "12137000010520000000",
       "addr": "",
-      "owed": 6119.05,
-      "interest": 795.36
+      "owed": 6001.17,
+      "interest": 766.11
      }
     ]
    },
@@ -112411,65 +112327,8 @@
       "label": "city taxes past due",
       "tag": "09164000020090000000",
       "addr": "",
-      "owed": 6781.38,
-      "interest": 607.78
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "10636000020180000000",
-   "cid": "10636000020180000000",
-   "addr": "80 BELLWOOD PL",
-   "zip": "14609",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Allen Daniel",
-   "careof": "",
-   "mail": "80 BELLWOOD PL",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14609",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1915,
-   "value": 85600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-04-24",
-   "sale_price": 92000,
-   "home_state": "NY",
-   "mkt": 85600,
-   "score": 50,
-   "why": [
-    "open code case with unfixed violations (city)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10636000020180000000",
-      "addr": "",
-      "case": "CE-849311",
-      "kind": "Survey",
-      "status": "Open - Default",
-      "open_violations": "9",
-      "opened": 1786060800000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
+      "owed": 5281.38,
+      "interest": 389.83
      }
     ]
    },
@@ -118650,7 +118509,7 @@
       "case": "CE-841137",
       "kind": "ExpiredCO",
       "status": "Open - Default",
-      "open_violations": "4",
+      "open_violations": "2",
       "opened": 1773964800000
      }
     ]
@@ -132848,7 +132707,105 @@
     ]
    },
    "as_of": "2026-12-05"
+  },
+  {
+   "tag": "10771000010110000000",
+   "cid": "10771000010110000000",
+   "addr": "317-319 CEDARWOOD TER",
+   "zip": "14609",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Ciccone Stephen J",
+   "careof": "",
+   "mail": "263 BAY VILLAGE DR",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14609",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 129100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2003-06-27",
+   "sale_price": 30000,
+   "home_state": "NY",
+   "mkt": 129100,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10771000010110000000",
+      "addr": "",
+      "case": "725717",
+      "kind": "Complaint",
+      "status": "Open",
+      "open_violations": "3",
+      "opened": 1631145600000
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
+   "tag": "10769000020560000000",
+   "cid": "10769000020560000000",
+   "addr": "32 BRECK ST",
+   "zip": "14609",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Schuster S G",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14618",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1910,
+   "value": 65000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-12-12",
+   "sale_price": 10000,
+   "home_state": "NY",
+   "mkt": 65000,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10769000020560000000",
+      "addr": "",
+      "case": "750881",
+      "kind": "CodeEnf",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1671321600000
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
   }
  ],
- "absentee_only": 16858
+ "absentee_only": 16857
 }

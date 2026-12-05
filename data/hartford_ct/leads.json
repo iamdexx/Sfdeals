@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T06:51:52Z",
- "count": 30080,
- "hot": 1227,
+ "updated": "2026-12-05T19:44:33Z",
+ "count": 30081,
+ "hot": 1228,
  "leads": [
   {
    "tag": "251677177",
@@ -13322,6 +13322,67 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "243242095",
+   "cid": "243242095",
+   "addr": "9 FLORENCE ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "VELAZQUEZ ZORAIDA",
+   "careof": "",
+   "mail": "9 FLORENCE ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06120",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2452,
+   "year": 2003,
+   "value": 227000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-05-29",
+   "sale_price": 350000,
+   "home_state": "CT",
+   "mkt": 227000,
+   "score": 65,
+   "why": [
+    "city ordered the building or a unit vacated",
+    "open housing code violation"
+   ],
+   "signals": {
+    "vacate": [
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "HCE-VACATE-2026-000209",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2026-12-04"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "BLDG-CASE-26-000682",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-04"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "229665206",
    "cid": "229665206",
    "addr": "98 WHITMORE ST",
@@ -15026,6 +15087,67 @@
       "kind": "BRT Survey Inspection",
       "status": "In Violation",
       "opened": "2025-07-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
+   "tag": "179319050",
+   "cid": "179319050",
+   "addr": "337 LAUREL ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "WALTON LEONARD",
+   "careof": "",
+   "mail": "337 LAUREL ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06105",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 3300,
+   "year": 1880,
+   "value": 222600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-07-12",
+   "sale_price": 135000,
+   "home_state": "CT",
+   "mkt": 222600,
+   "score": 60,
+   "why": [
+    "city blight survey found the building vacant",
+    "open blight case"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "city blight survey found the building vacant",
+      "tag": "179319050",
+      "addr": "337 LAUREL ST",
+      "case": "BRT-SURVINSP-2026-000430",
+      "kind": "BRT Survey Inspection",
+      "status": "Vacant - In Violation",
+      "opened": "2026-11-25"
+     }
+    ],
+    "blight": [
+     {
+      "sig": "blight",
+      "weight": 30,
+      "label": "open blight case",
+      "tag": "179319050",
+      "addr": "337 LAUREL ST",
+      "case": "BRT-2026-000176",
+      "kind": "Blight Remediation Team",
+      "status": "Vacant - In Violation",
+      "opened": "2026-11-25"
      }
     ]
    },
@@ -30244,6 +30366,17 @@
       "kind": "Non-Urgent Case",
       "status": "NOV Issued",
       "opened": "2026-01-05"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "178261255",
+      "addr": "66 WILLARD ST",
+      "case": "HCE-NUC-2026-002017",
+      "kind": "Non-Urgent Case",
+      "status": "NOV Issued",
+      "opened": "2026-12-01"
      }
     ]
    },
@@ -33774,6 +33907,56 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "204422138",
+   "cid": "204422138",
+   "addr": "179 BABCOCK ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "NFBABCOCK LLC",
+   "careof": "",
+   "mail": "5 MONROE LN",
+   "mail_city": "Spring Valley",
+   "mail_state": "NY",
+   "mail_zip": "10977",
+   "occ": null,
+   "landuse": "RESIDENTIAL THREE FAMILY",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 4102,
+   "year": 1880,
+   "value": 221500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-03-03",
+   "sale_price": 330000,
+   "home_state": "CT",
+   "mkt": 221500,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "open housing code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "204422138",
+      "addr": "181 BABCOCK ST",
+      "case": "HCE-NUC-2026-002006",
+      "kind": "Non-Urgent Case",
+      "status": "NOV Issued",
+      "opened": "2026-12-01"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "44700-8282",
    "cid": "44700-8282",
    "addr": "18 JACKSON ST",
@@ -37154,6 +37337,56 @@
       "weight": 20,
       "label": "assessor rates the building in poor condition",
       "value": "P"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
+   "tag": "247447013",
+   "cid": "247447013",
+   "addr": "63 WADSWORTH ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "WISDOM 33 INC",
+   "careof": "",
+   "mail": "13815 FRANKLIN AVE",
+   "mail_city": "Flushing",
+   "mail_state": "NY",
+   "mail_zip": "11355",
+   "occ": null,
+   "landuse": "RESIDENTIAL THREE FAMILY",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 4627,
+   "year": 1930,
+   "value": 364200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-11-14",
+   "sale_price": null,
+   "home_state": "CT",
+   "mkt": 364200,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "open housing code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "247447013",
+      "addr": "63 WADSWORTH ST",
+      "case": "HCE-NUC-2026-002026",
+      "kind": "Non-Urgent Case",
+      "status": "NOV Issued",
+      "opened": "2026-12-02"
      }
     ]
    },
@@ -40573,55 +40806,6 @@
       "kind": "Blight Remediation Team",
       "status": "Citation Issued",
       "opened": "2026-05-20"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "210756057",
-   "cid": "210756057",
-   "addr": "37 FREEMAN ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "TORBELLO INVESTMENTS LLC",
-   "careof": "",
-   "mail": "21 GIDDINGS ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1922,
-   "value": 201000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-07-14",
-   "sale_price": 300000,
-   "home_state": "CT",
-   "mkt": 201000,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open blight case",
-    "investor owned"
-   ],
-   "signals": {
-    "blight": [
-     {
-      "sig": "blight",
-      "weight": 30,
-      "label": "open blight case",
-      "tag": "210756057",
-      "addr": "37 FREEMAN ST",
-      "case": "BRT-2026-000123",
-      "kind": "Blight Remediation Team",
-      "status": "In Violation",
-      "opened": "2026-08-05"
      }
     ]
    },
@@ -46309,53 +46493,6 @@
       "kind": "BRT Survey Inspection",
       "status": "Vacant - 2025",
       "opened": "2025-03-21"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "179319050",
-   "cid": "179319050",
-   "addr": "337 LAUREL ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "WALTON LEONARD",
-   "careof": "",
-   "mail": "337 LAUREL ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06105",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 3300,
-   "year": 1880,
-   "value": 222600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2002-07-12",
-   "sale_price": 135000,
-   "home_state": "CT",
-   "mkt": 222600,
-   "score": 30,
-   "why": [
-    "open blight case"
-   ],
-   "signals": {
-    "blight": [
-     {
-      "sig": "blight",
-      "weight": 30,
-      "label": "open blight case",
-      "tag": "179319050",
-      "addr": "337 LAUREL ST",
-      "case": "BRT-2026-000176",
-      "kind": "Blight Remediation Team",
-      "status": "Vacant - In Violation",
-      "opened": "2026-11-25"
      }
     ]
    },
@@ -61488,53 +61625,6 @@
       "weight": 25,
       "label": "owner of record is an estate",
       "value": "HUFF CYNTHIA ESTATE"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "243242095",
-   "cid": "243242095",
-   "addr": "9 FLORENCE ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "VELAZQUEZ ZORAIDA",
-   "careof": "",
-   "mail": "9 FLORENCE ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06120",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2452,
-   "year": 2003,
-   "value": 227000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-29",
-   "sale_price": 350000,
-   "home_state": "CT",
-   "mkt": 227000,
-   "score": 25,
-   "why": [
-    "open housing code violation"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "243242095",
-      "addr": "9 FLORENCE ST",
-      "case": "BLDG-CASE-24-000644",
-      "kind": "Building Code Case",
-      "status": "In Violation",
-      "opened": "2024-12-19"
      }
     ]
    },
