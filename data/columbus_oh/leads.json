@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T03:17:20Z",
- "count": 78598,
- "hot": 7241,
+ "updated": "2026-12-05T06:49:47Z",
+ "count": 78596,
+ "hot": 7239,
  "leads": [
   {
    "tag": "010-039876",
@@ -625,9 +625,9 @@
       "label": "on the city vacant house list",
       "tag": "010069886",
       "addr": "2281 DELBERT RD",
-      "status": "Vacant - Placard",
+      "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1764721560000
+      "inspected": 1796416740000
      },
      {
       "sig": "vacant",
@@ -1555,7 +1555,7 @@
       "addr": "4200 GRAYFRIARS LN",
       "status": "Vacant - Placard",
       "condition": "Poor",
-      "inspected": 1785419280000
+      "inspected": 1796417340000
      },
      {
       "sig": "vacant",
@@ -3691,79 +3691,6 @@
    "as_of": "2026-12-05"
   },
   {
-   "tag": "010-021996",
-   "cid": "010-021996",
-   "addr": "1885 WOODLAND AVE",
-   "zip": "43219",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "SAN JUAN JULIO",
-   "careof": "",
-   "mail": "2533 OSCEOLA AVE",
-   "mail_city": "Columbus, Oh 43211",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY, O-9.999 AC",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2304,
-   "year": 1925,
-   "value": 256700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-05-13",
-   "sale_price": 35000,
-   "home_state": "OH",
-   "mkt": 256700,
-   "score": 95,
-   "why": [
-    "absentee",
-    "behind on property taxes (county)",
-    "on the city vacant house list",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-021996",
-      "addr": "1885 WOODLAND AVE",
-      "since": 2024,
-      "owed": 4597.86
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010021996",
-      "addr": "1885 WOODLAND AVE",
-      "status": "Vacant - Placard",
-      "condition": "Good",
-      "inspected": 1761162660000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010021996",
-      "addr": "1885 WOODLAND AVE",
-      "case": "24475-14170",
-      "kind": "Unoccupied Structure",
-      "status": "Active",
-      "opened": 1730869200000
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
    "tag": "010-065293",
    "cid": "010-065293",
    "addr": "1964 MYRTLE AVE",
@@ -3975,7 +3902,7 @@
       "addr": "2262 DARTMOUTH AVE",
       "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1764803700000
+      "inspected": 1796411160000
      },
      {
       "sig": "vacant",
@@ -8546,7 +8473,7 @@
       "addr": "2093 JANE AVE",
       "status": "Vacant - No Placard",
       "condition": "Good",
-      "inspected": 1763587260000
+      "inspected": 1796415000000
      }
     ]
    },
@@ -9022,9 +8949,9 @@
       "label": "on the city vacant house list",
       "tag": "010167263",
       "addr": "2512 VENDOME DR",
-      "status": "Vacant - No Placard",
+      "status": "Vacant - Placard",
       "condition": "Fair",
-      "inspected": 1780410180000
+      "inspected": 1796415120000
      },
      {
       "sig": "vacant",
@@ -17041,6 +16968,66 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "010-021996",
+   "cid": "010-021996",
+   "addr": "1885 WOODLAND AVE",
+   "zip": "43219",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "SAN JUAN JULIO",
+   "careof": "",
+   "mail": "2533 OSCEOLA AVE",
+   "mail_city": "Columbus, Oh 43211",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY, O-9.999 AC",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2304,
+   "year": 1925,
+   "value": 256700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-05-13",
+   "sale_price": 35000,
+   "home_state": "OH",
+   "mkt": 256700,
+   "score": 70,
+   "why": [
+    "absentee",
+    "behind on property taxes (county)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-021996",
+      "addr": "1885 WOODLAND AVE",
+      "since": 2024,
+      "owed": 4597.86
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010021996",
+      "addr": "1885 WOODLAND AVE",
+      "case": "24475-14170",
+      "kind": "Unoccupied Structure",
+      "status": "Active",
+      "opened": 1730869200000
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "010-031603",
    "cid": "010-031603",
    "addr": "2143 DARTMOUTH AVE",
@@ -17070,7 +17057,7 @@
    "why": [
     "absentee",
     "unsafe building order (city)",
-    "open vacant structure case (city)",
+    "on the city vacant house list",
     "investor owned"
    ],
    "signals": {
@@ -17088,6 +17075,16 @@
      }
     ],
     "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010031603",
+      "addr": "2143 DARTMOUTH AVE",
+      "status": "Vacant - No Placard",
+      "condition": "Poor",
+      "inspected": 1796411280000
+     },
      {
       "sig": "vacant",
       "weight": 25,
@@ -19908,8 +19905,8 @@
       "tag": "010138158",
       "addr": "1375 SUNBURY RD",
       "status": "Vacant - No Placard",
-      "condition": "Fair",
-      "inspected": 1765489140000
+      "condition": "Good",
+      "inspected": 1796415120000
      }
     ]
    },
@@ -21591,7 +21588,7 @@
       "addr": "2160 MIDDLEHURST DR",
       "status": "Vacant - Placard",
       "condition": "Poor",
-      "inspected": 1795196460000
+      "inspected": 1796415900000
      },
      {
       "sig": "vacant",
@@ -22120,8 +22117,8 @@
       "tag": "010069489",
       "addr": "2501 PARKWOOD AVE",
       "status": "Vacant - Placard",
-      "condition": "Poor",
-      "inspected": 1764719400000
+      "condition": "Fair",
+      "inspected": 1796414580000
      },
      {
       "sig": "vacant",
@@ -22999,7 +22996,7 @@
    "score": 65,
    "why": [
     "unsafe building order (city)",
-    "open vacant structure case (city)"
+    "on the city vacant house list"
    ],
    "signals": {
     "unsafe": [
@@ -23027,6 +23024,16 @@
      }
     ],
     "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010152412",
+      "addr": "4240 ARBURY LN",
+      "status": "Vacant - Placard",
+      "condition": "Poor",
+      "inspected": 1796417460000
+     },
      {
       "sig": "vacant",
       "weight": 25,
@@ -27698,8 +27705,8 @@
       "tag": "010136705",
       "addr": "1838 DYSART AVE",
       "status": "Vacant - No Placard",
-      "condition": "Fair",
-      "inspected": 1763587740000
+      "condition": "Poor",
+      "inspected": 1796416320000
      }
     ]
    },
@@ -28219,7 +28226,7 @@
       "addr": "2214 MYRTLE AVE",
       "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1795203000000
+      "inspected": 1796416860000
      }
     ]
    },
@@ -32617,7 +32624,7 @@
       "addr": "6010 THATCHER DR",
       "status": "Vacant - No Placard",
       "condition": "Good",
-      "inspected": 1776194100000
+      "inspected": 1796398560000
      },
      {
       "sig": "vacant",
@@ -116673,7 +116680,7 @@
       "addr": "1615 DE PORRES DR",
       "status": "Vacant - No Placard",
       "condition": "Good",
-      "inspected": 1763586840000
+      "inspected": 1796415000000
      }
     ]
    },
@@ -118196,7 +118203,7 @@
       "addr": "1926 JERMAIN DR",
       "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1795196640000
+      "inspected": 1796416020000
      }
     ]
    },
@@ -119021,9 +119028,9 @@
       "label": "on the city vacant house list",
       "tag": "010167451",
       "addr": "2181 MIDDLEHURST DR",
-      "status": "Vacant - No Placard",
+      "status": "Vacant - Placard",
       "condition": "Good",
-      "inspected": 1764966840000
+      "inspected": 1796416080000
      }
     ]
    },
@@ -120246,7 +120253,7 @@
       "addr": "2450 HOLT AVE",
       "status": "Vacant - No Placard",
       "condition": "Good",
-      "inspected": 1764967380000
+      "inspected": 1796415060000
      },
      {
       "sig": "vacant",
@@ -121445,7 +121452,7 @@
       "addr": "2731 CLUBHOUSE DR",
       "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1764890940000
+      "inspected": 1796416920000
      }
     ]
    },
@@ -121665,7 +121672,7 @@
       "addr": "2760 BRAMBLEBUSH CT",
       "status": "Vacant - No Placard",
       "condition": "Fair",
-      "inspected": 1777381260000
+      "inspected": 1796414400000
      },
      {
       "sig": "vacant",

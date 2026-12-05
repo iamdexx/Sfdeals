@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T03:15:54Z",
+ "updated": "2026-12-05T06:47:50Z",
  "count": 24244,
- "hot": 3313,
+ "hot": 3312,
  "leads": [
   {
    "tag": "110.36-4-17",
@@ -12212,63 +12212,6 @@
       "weight": 35,
       "label": "building condition poor (city assessor)",
       "value": "Poor"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
-   "tag": "133.38-3-60",
-   "cid": "133.38-3-60",
-   "addr": "130 CRYSTAL",
-   "zip": "14220",
-   "county": "Erie County",
-   "muni": "",
-   "owner": "WILLIAMS RONALD",
-   "careof": "",
-   "mail": "202 E AMHERST ST",
-   "mail_city": "Buffalo, Ny",
-   "mail_state": "",
-   "mail_zip": "14215",
-   "occ": null,
-   "landuse": "210",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1212,
-   "year": 1954,
-   "value": 226000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 100000,
-   "home_state": "NY",
-   "mkt": 226000,
-   "score": 40,
-   "why": [
-    "absentee",
-    "foreclosure or tax sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure or tax sale deed in the last 2 years",
-      "tag": "133.38-3-60",
-      "addr": "",
-      "deed_date": 1733374800000,
-      "deed_type": "Foreclosure",
-      "price": 100000
-     },
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure or tax sale deed in the last 2 years",
-      "tag": "133.38-3-60",
-      "addr": "",
-      "deed_date": 1733374800000,
-      "deed_type": "Foreclosure",
-      "price": 100000
      }
     ]
    },
@@ -113994,7 +113937,49 @@
     ]
    },
    "as_of": "2026-12-05"
+  },
+  {
+   "tag": "99.44-4-24",
+   "cid": "99.44-4-24",
+   "addr": "21 NINETEENTH",
+   "zip": "14213",
+   "county": "Erie County",
+   "muni": "",
+   "owner": "HORNBECK JOEL A",
+   "careof": "",
+   "mail": "21 NINETEENTH",
+   "mail_city": "Buffalo, Ny",
+   "mail_state": "",
+   "mail_zip": "14213",
+   "occ": null,
+   "landuse": "220",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2146,
+   "year": 1900,
+   "value": 191000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 191000,
+   "score": 15,
+   "why": [
+    "building condition fair, below normal (city assessor)"
+   ],
+   "signals": {
+    "condition_fair": [
+     {
+      "sig": "condition_fair",
+      "weight": 15,
+      "label": "building condition fair, below normal (city assessor)",
+      "value": "Fair"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
   }
  ],
- "absentee_only": 20931
+ "absentee_only": 20932
 }

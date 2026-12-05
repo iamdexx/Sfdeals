@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T03:19:56Z",
- "count": 149879,
- "hot": 22745,
+ "updated": "2026-12-05T06:53:11Z",
+ "count": 149878,
+ "hot": 22744,
  "leads": [
   {
    "tag": "252456300",
@@ -5359,7 +5359,7 @@
       "tag": "341264500",
       "addr": "57 N 63RD ST",
       "case": "CF-2023-005540",
-      "kind": "UNSAFE STRUCTURE"
+      "kind": "VACANT & OPEN"
      },
      {
       "sig": "unsafe",
@@ -5368,7 +5368,7 @@
       "tag": "341264500",
       "addr": "57 N 63RD ST",
       "case": "CF-2023-005540",
-      "kind": "VACANT & OPEN"
+      "kind": "UNSAFE STRUCTURE"
      }
     ],
     "vacant_viol": [
@@ -38689,73 +38689,6 @@
    "as_of": "2026-12-05"
   },
   {
-   "tag": "882000647",
-   "cid": "882000647",
-   "addr": "4682-86 DARRAH ST",
-   "zip": "19124",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BONAPARTE RICHARD",
-   "careof": "",
-   "mail": "64 S 10TH ST",
-   "mail_city": "Brooklyn Ny",
-   "mail_state": "NY",
-   "mail_zip": "11249",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3110,
-   "year": 1926,
-   "value": 155500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-08-05",
-   "sale_price": 149000,
-   "home_state": "PA",
-   "mkt": 155500,
-   "score": 125,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "882000647",
-      "addr": "4682-86 DARRAH ST",
-      "case": "CF-2024-005203",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884344610",
-      "addr": "4682-86 DARRAH ST",
-      "kind": null
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
    "tag": "032219500",
    "cid": "032219500",
    "addr": "521 S 60TH ST",
@@ -60261,6 +60194,77 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "211308000",
+   "cid": "211308000",
+   "addr": "4347 FLEMING ST",
+   "zip": "19128",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "MCDONALD TANYA",
+   "careof": "",
+   "mail": "15 HIDDEN HOLLOW LN",
+   "mail_city": "Sicklerville Nj",
+   "mail_state": "NJ",
+   "mail_zip": "08081",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1076,
+   "year": 1940,
+   "value": 286800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-02-09",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 286800,
+   "score": 115,
+   "why": [
+    "absentee",
+    "out of state",
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "211308000",
+      "addr": "4347 FLEMING ST",
+      "case": "CF-2026-161809",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "211308000",
+      "addr": "4347 FLEMING ST",
+      "case": "CF-2026-016371",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=963334514&hash=27912B33D5A9BFED97AF58AABEF4881882421F0BFC8632768C11E7611F421F7D"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "211308000",
+      "addr": "4347 FLEMING ST",
+      "kind": "ROW 2 STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "453304300",
    "cid": "453304300",
    "addr": "4422 RICHMOND ST",
@@ -72744,7 +72748,7 @@
       "tag": "062122200",
       "addr": "4216 PENNSGROVE ST",
       "case": "CF-2025-031926",
-      "kind": "VACANT & OPEN"
+      "kind": "UNSAFE STRUCTURE"
      },
      {
       "sig": "unsafe",
@@ -72753,7 +72757,7 @@
       "tag": "062122200",
       "addr": "4216 PENNSGROVE ST",
       "case": "CF-2025-031926",
-      "kind": "UNSAFE STRUCTURE"
+      "kind": "VACANT & OPEN"
      }
     ],
     "vacant_viol": [
@@ -152849,7 +152853,7 @@
       "label": "unsafe structure, open L&I case",
       "tag": "492247900",
       "addr": "6521 N 11TH ST",
-      "case": "589028",
+      "case": "CF-2026-143789",
       "kind": "UNSAFE STRUCTURE"
      },
      {
@@ -152858,7 +152862,7 @@
       "label": "unsafe structure, open L&I case",
       "tag": "492247900",
       "addr": "6521 N 11TH ST",
-      "case": "CF-2026-143789",
+      "case": "589028",
       "kind": "UNSAFE STRUCTURE"
      }
     ],
@@ -190890,75 +190894,6 @@
    "as_of": "2026-12-05"
   },
   {
-   "tag": "101251900",
-   "cid": "101251900",
-   "addr": "1732 68TH AVE",
-   "zip": "19126",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "GRIFFIN MARSHALL E SR",
-   "careof": "",
-   "mail": "1732 68TH AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19126",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1872,
-   "year": 1965,
-   "value": 234000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2006-05-31",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 234000,
-   "score": 80,
-   "why": [
-    "unsafe structure, open L&I case",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "101251900",
-      "addr": "1732 68TH AVE",
-      "case": "CF-2026-109587",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "101251900",
-      "addr": "1732 68TH AVE",
-      "owed": 6428.66,
-      "years": 3,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "101251900",
-      "addr": "1732 68TH AVE",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
    "tag": "622143600",
    "cid": "622143600",
    "addr": "1734 BRILL ST",
@@ -205415,63 +205350,6 @@
    "as_of": "2026-12-05"
   },
   {
-   "tag": "642182300",
-   "cid": "642182300",
-   "addr": "3561 SHELMIRE AVE",
-   "zip": "19136",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "LIN LONG CHENG",
-   "careof": "",
-   "mail": "3320 WELLINGTON ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19149",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1416,
-   "year": 1950,
-   "value": 246100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2018-05-24",
-   "sale_price": 145000,
-   "home_state": "PA",
-   "mkt": 246100,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "642182300",
-      "addr": "3561 SHELMIRE AVE",
-      "case": "CF-2026-135908",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "642182300",
-      "addr": "3561 SHELMIRE AVE",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
-  },
-  {
    "tag": "432119800",
    "cid": "432119800",
    "addr": "3602 N PERCY ST",
@@ -217054,6 +216932,120 @@
       "tag": "463184900",
       "addr": "634 S CONESTOGA ST",
       "kind": "ROW 2 STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
+   "tag": "213132900",
+   "cid": "213132900",
+   "addr": "638 JAMESTOWN AVE",
+   "zip": "19128",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "LANTZ NICOLE",
+   "careof": "",
+   "mail": "638 E JAMESTOWN ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19128",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1269,
+   "year": 1950,
+   "value": 304500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-05-01",
+   "sale_price": 260000,
+   "home_state": "PA",
+   "mkt": 304500,
+   "score": 80,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "213132900",
+      "addr": "638 JAMESTOWN AVE",
+      "case": "627209",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "213132900",
+      "addr": "638 JAMESTOWN AVE",
+      "kind": "ROW B/GAR 2STY MASONRY"
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
+   "tag": "213133000",
+   "cid": "213133000",
+   "addr": "640 JAMESTOWN AVE",
+   "zip": "19128",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "POWELL ALEC",
+   "careof": "",
+   "mail": "640 JAMESTOWN ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19128",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1269,
+   "year": 1950,
+   "value": 304600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-11-08",
+   "sale_price": 244500,
+   "home_state": "PA",
+   "mkt": 304600,
+   "score": 80,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "213133000",
+      "addr": "640 JAMESTOWN AVE",
+      "case": "627211",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "213133000",
+      "addr": "640 JAMESTOWN AVE",
+      "kind": "ROW B/GAR 2STY MASONRY"
      }
     ]
    },

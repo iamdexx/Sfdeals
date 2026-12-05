@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-05",
- "updated": "2026-12-05T03:16:59Z",
+ "updated": "2026-12-05T06:48:15Z",
  "count": 41313,
- "hot": 4311,
+ "hot": 4312,
  "leads": [
   {
    "tag": "11651",
@@ -62657,6 +62657,55 @@
    "as_of": "2026-12-05"
   },
   {
+   "tag": "28588",
+   "cid": "28588",
+   "addr": "3600 BENTON BLVD",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "LCKC Ladd Development Partners LLC",
+   "careof": "",
+   "mail": "3640 BENTON BLVD",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64128",
+   "occ": null,
+   "landuse": 4110,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1377856,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 1377856,
+   "score": 35,
+   "why": [
+    "absentee",
+    "vacant: board up, open to entry or unregistered vacant (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant: board up, open to entry or unregistered vacant (city)",
+      "tag": "28588",
+      "addr": "3640 BENTON BLVD",
+      "case": "NPDBU-2026-01102",
+      "kind": "NPD - Board Up",
+      "status": "Case Pending",
+      "opened": 1796444906000
+     }
+    ]
+   },
+   "as_of": "2026-12-05"
+  },
+  {
    "tag": "134635",
    "cid": "134635",
    "addr": "3600 WOODLAND AVE",
@@ -79109,6 +79158,17 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1777931801000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "284747",
+      "addr": "5206 ST JOHN AVE",
+      "case": "NPD-2026-18942",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796345062000
      }
     ]
    },
@@ -123180,54 +123240,7 @@
     ]
    },
    "as_of": "2026-12-05"
-  },
-  {
-   "tag": "43004",
-   "cid": "43004",
-   "addr": "315 N LAWNDALE AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Barrio Elizardo & Soto Idaly",
-   "careof": "",
-   "mail": "315 N LAWNDALE AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64123",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 16515,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 16515,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "43004",
-      "addr": "315 N LAWNDALE AVE",
-      "case": "NPD-2026-01662",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1771603070000
-     }
-    ]
-   },
-   "as_of": "2026-12-05"
   }
  ],
- "absentee_only": 37002
+ "absentee_only": 37001
 }
