@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-06",
- "updated": "2026-12-06T06:37:04Z",
- "count": 84666,
- "hot": 11578,
+ "updated": "2026-12-06T19:46:45Z",
+ "count": 84678,
+ "hot": 11598,
  "leads": [
   {
    "tag": "00527037",
@@ -465,8 +465,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13208144",
       "addr": "3675 E 61ST ST",
-      "case": "B26020168",
-      "date": 1779249600000
+      "case": "B25018181",
+      "date": 1749009600000
      },
      {
       "sig": "boardup",
@@ -474,8 +474,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13208144",
       "addr": "3675 E 61ST ST",
-      "case": "B25018181",
-      "date": 1749009600000
+      "case": "B26020168",
+      "date": 1779249600000
      }
     ],
     "tax_foreclosure": [
@@ -891,6 +891,138 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "00604025",
+   "cid": "00604025",
+   "addr": "7909 GUTHRIE AVE",
+   "zip": "44102",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "JACKSON, ANTOINETTE",
+   "careof": "",
+   "mail": "11902 ST JOHN AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44111",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1449,
+   "year": 1900,
+   "value": 82700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-18",
+   "sale_price": 10000,
+   "home_state": "OH",
+   "mkt": 82700,
+   "score": 195,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "open housing code violation (city)",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE",
+      "date": 1782878400000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE",
+      "case": "V26024709",
+      "kind": "Vacate",
+      "status": "VN Created & Mailed",
+      "date": 1781624185000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE",
+      "case": "V25003594",
+      "kind": "Hazardous Conditions",
+      "status": "VN Created & Mailed",
+      "date": 1738352445000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE",
+      "case": "V26052077",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796393455000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE AVE",
+      "case": "B26036195",
+      "date": 1787630400000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE AVE",
+      "case": "B26028263",
+      "date": 1783569600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "00604025",
+      "addr": "7909 GUTHRIE AVE",
+      "case": "B26023897",
+      "date": 1781150400000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 5884.29
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "00707059",
    "cid": "00707059",
    "addr": "3712 BAILEY AVE",
@@ -1298,124 +1430,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 37893.93
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "00604025",
-   "cid": "00604025",
-   "addr": "7909 GUTHRIE AVE",
-   "zip": "44102",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "JACKSON, ANTOINETTE",
-   "careof": "",
-   "mail": "11902 ST JOHN AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44111",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1449,
-   "year": 1900,
-   "value": 82700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-18",
-   "sale_price": 10000,
-   "home_state": "OH",
-   "mkt": 82700,
-   "score": 175,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "open housing code violation (city)",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE",
-      "date": 1782878400000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE",
-      "case": "V26024709",
-      "kind": "Vacate",
-      "status": "VN Created & Mailed",
-      "date": 1781624185000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE",
-      "case": "V25003594",
-      "kind": "Hazardous Conditions",
-      "status": "VN Created & Mailed",
-      "date": 1738352445000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE AVE",
-      "case": "B26036195",
-      "date": 1787630400000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE AVE",
-      "case": "B26028263",
-      "date": 1783569600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00604025",
-      "addr": "7909 GUTHRIE AVE",
-      "case": "B26023897",
-      "date": 1781150400000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 5884.29
      }
     ]
    },
@@ -2769,6 +2783,97 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "13908002",
+   "cid": "13908002",
+   "addr": "3753 E 144 ST",
+   "zip": "44128",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "PALMIER LLC",
+   "careof": "",
+   "mail": "43260 GARFIELD",
+   "mail_city": "Clinton Township",
+   "mail_state": "MI",
+   "mail_zip": "48038",
+   "occ": null,
+   "landuse": "3-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2430,
+   "year": 1928,
+   "value": 62700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-08-03",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 62700,
+   "score": 165,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "13908002",
+      "addr": "3753 E 144TH ST",
+      "date": 1788321600000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "13908002",
+      "addr": "3753 E 144TH ST",
+      "case": "V26051123",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796048423000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13908002",
+      "addr": "3753 E 144TH ST",
+      "case": "B26029700",
+      "date": 1784260800000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2791.81
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "13913069",
    "cid": "13913069",
    "addr": "3778 E 151 ST",
@@ -3042,6 +3147,15 @@
       "label": "city board up in the last 2 years",
       "tag": "00623039",
       "addr": "3054 W 48TH ST",
+      "case": "B25021487",
+      "date": 1751256000000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "00623039",
+      "addr": "3054 W 48TH ST",
       "case": "B25030175",
       "date": 1757563200000
      },
@@ -3053,15 +3167,6 @@
       "addr": "3054 W 48 ST",
       "case": "B25028657",
       "date": 1756353600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00623039",
-      "addr": "3054 W 48TH ST",
-      "case": "B25021487",
-      "date": 1751256000000
      }
     ],
     "tax_foreclosure": [
@@ -4404,8 +4509,8 @@
       "label": "city board up in the last 2 years",
       "tag": "01204124",
       "addr": "4701 GIFFORD AVE",
-      "case": "B26026146",
-      "date": 1782360000000
+      "case": "B25009235",
+      "date": 1742529600000
      },
      {
       "sig": "boardup",
@@ -4413,8 +4518,8 @@
       "label": "city board up in the last 2 years",
       "tag": "01204124",
       "addr": "4701 GIFFORD AVE",
-      "case": "B25009235",
-      "date": 1742529600000
+      "case": "B26026146",
+      "date": 1782360000000
      }
     ],
     "tax_foreclosure": [
@@ -4749,8 +4854,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00707100",
       "addr": "2182 FULTON RD",
-      "case": "B25030144",
-      "date": 1757563200000
+      "case": "B25024718",
+      "date": 1753416000000
      },
      {
       "sig": "boardup",
@@ -4758,8 +4863,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00707100",
       "addr": "2182 FULTON RD",
-      "case": "B25024718",
-      "date": 1753416000000
+      "case": "B25030144",
+      "date": 1757563200000
      }
     ],
     "tax_foreclosure": [
@@ -5005,8 +5110,8 @@
       "label": "city board up in the last 2 years",
       "tag": "01420110",
       "addr": "2912 ROANOKE AVE",
-      "case": "B26018992",
-      "date": 1778731200000
+      "case": "B25041268",
+      "date": 1766120400000
      },
      {
       "sig": "boardup",
@@ -5014,8 +5119,8 @@
       "label": "city board up in the last 2 years",
       "tag": "01420110",
       "addr": "2912 ROANOKE AVE",
-      "case": "B25041268",
-      "date": 1766120400000
+      "case": "B26018992",
+      "date": 1778731200000
      }
     ],
     "tax_foreclosure": [
@@ -5177,15 +5282,6 @@
       "label": "city board up in the last 2 years",
       "tag": "02123073",
       "addr": "3262 W 123RD ST",
-      "case": "B26019894",
-      "date": 1779163200000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02123073",
-      "addr": "3262 W 123RD ST",
       "case": "B25019795",
       "date": 1750046400000
      },
@@ -5197,6 +5293,15 @@
       "addr": "3262 W 123RD ST",
       "case": "B25007518",
       "date": 1741323600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02123073",
+      "addr": "3262 W 123RD ST",
+      "case": "B26019894",
+      "date": 1779163200000
      }
     ],
     "tax_foreclosure": [
@@ -6005,6 +6110,94 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "10829040",
+   "cid": "10829040",
+   "addr": "701 E 109 ST",
+   "zip": "44108",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "WILLIAMSON, CALVIN   ETAL",
+   "careof": "",
+   "mail": "701 E 109 ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44108",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1514,
+   "year": 1918,
+   "value": 44500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2016-07-01",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 44500,
+   "score": 150,
+   "why": [
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "date": 1788235200000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "case": "V26041333",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796051717000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "case": "B26034165",
+      "date": 1786507200000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 3410.21
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "11012043",
    "cid": "11012043",
    "addr": "922 EDDY RD",
@@ -6401,83 +6594,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 7448.58
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "13908002",
-   "cid": "13908002",
-   "addr": "3753 E 144 ST",
-   "zip": "44128",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "PALMIER LLC",
-   "careof": "",
-   "mail": "43260 GARFIELD",
-   "mail_city": "Clinton Township",
-   "mail_state": "MI",
-   "mail_zip": "48038",
-   "occ": null,
-   "landuse": "3-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2430,
-   "year": 1928,
-   "value": 62700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-08-03",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 62700,
-   "score": 145,
-   "why": [
-    "absentee",
-    "out of state",
-    "condemned by the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "13908002",
-      "addr": "3753 E 144TH ST",
-      "date": 1788321600000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13908002",
-      "addr": "3753 E 144TH ST",
-      "case": "B26029700",
-      "date": 1784260800000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2791.81
      }
     ]
    },
@@ -6966,96 +7082,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 6846.78
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "13317034",
-   "cid": "13317034",
-   "addr": "7727 SPAFFORD RD",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "ALLEGIANT INVESTMENTS",
-   "careof": "",
-   "mail": "207 W CYPRESS AVE",
-   "mail_city": "Redlands",
-   "mail_state": "CA",
-   "mail_zip": "92373",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2057,
-   "year": 1875,
-   "value": 60900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-25",
-   "sale_price": 38750,
-   "home_state": "OH",
-   "mkt": 60900,
-   "score": 145,
-   "why": [
-    "absentee",
-    "out of state",
-    "condemned by the city",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "13317034",
-      "addr": "7727 SPAFFORD RD",
-      "date": 1793768400000
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "13317034",
-      "addr": "7727 SPAFFORD RD",
-      "case": "V26044637",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1792063111000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13317034",
-      "addr": "7727 SPAFFORD RD",
-      "case": "B26039346",
-      "date": 1789358400000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13317034",
-      "addr": "7727 SPAFFORD RD",
-      "case": "B25012168",
-      "date": 1744689600000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1558.13
      }
     ]
    },
@@ -8315,6 +8341,15 @@
       "weight": 20,
       "label": "city board up in the last 2 years",
       "tag": "02726001",
+      "addr": "15103 ALDENE AVE",
+      "case": "B25009236",
+      "date": 1742529600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02726001",
       "addr": "15101 ALDENE AVE",
       "case": "B26017065",
       "date": 1777867200000
@@ -8336,15 +8371,6 @@
       "addr": "15101 ALDENE AVE",
       "case": "B25028544",
       "date": 1756267200000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02726001",
-      "addr": "15103 ALDENE AVE",
-      "case": "B25009236",
-      "date": 1742529600000
      }
     ],
     "tax_delq": [
@@ -9105,8 +9131,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13901020",
       "addr": "3552 E 144TH ST",
-      "case": "B26023229",
-      "date": 1780891200000
+      "case": "B25022352",
+      "date": 1751947200000
      },
      {
       "sig": "boardup",
@@ -9114,8 +9140,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13901020",
       "addr": "3552 E 144TH ST",
-      "case": "B25022352",
-      "date": 1751947200000
+      "case": "B26023229",
+      "date": 1780891200000
      }
     ],
     "tax_delq": [
@@ -9394,15 +9420,6 @@
       "label": "city board up in the last 2 years",
       "tag": "13408013",
       "addr": "9208 MILES PARK AVE",
-      "case": "B25031419",
-      "date": 1758600000000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13408013",
-      "addr": "9208 MILES PARK AVE",
       "case": "B25021977",
       "date": 1751515200000
      },
@@ -9414,6 +9431,15 @@
       "addr": "9208 MILES PARK AVE",
       "case": "B25003265",
       "date": 1738213200000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13408013",
+      "addr": "9208 MILES PARK AVE",
+      "case": "B25031419",
+      "date": 1758600000000
      }
     ],
     "tax_delq": [
@@ -11184,10 +11210,10 @@
       "label": "open housing code violation (city)",
       "tag": "00733077",
       "addr": "3147 W 30 ST",
-      "case": "V19004619",
-      "kind": "Exterior Maintenance",
-      "status": "Court Stat",
-      "date": 1552051662000
+      "case": "V23027717",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Summons Approved",
+      "date": 1698329459000
      },
      {
       "sig": "housing_case",
@@ -11195,10 +11221,10 @@
       "label": "open housing code violation (city)",
       "tag": "00733077",
       "addr": "3147 W 30 ST",
-      "case": "V23027717",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Summons Approved",
-      "date": 1698329459000
+      "case": "V19004619",
+      "kind": "Exterior Maintenance",
+      "status": "Court Stat",
+      "date": 1552051662000
      }
     ],
     "vacant_viol": [
@@ -11320,6 +11346,15 @@
       "label": "city board up in the last 2 years",
       "tag": "01614007",
       "addr": "3157 W 50TH ST",
+      "case": "B26005742",
+      "date": 1771563600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01614007",
+      "addr": "3157 W 50TH ST",
       "case": "B26024979",
       "date": 1781668800000
      },
@@ -11331,15 +11366,6 @@
       "addr": "3157 W 50TH ST",
       "case": "B26022730",
       "date": 1780545600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01614007",
-      "addr": "3157 W 50TH ST",
-      "case": "B26005742",
-      "date": 1771563600000
      }
     ]
    },
@@ -12053,6 +12079,120 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "13320053",
+   "cid": "13320053",
+   "addr": "3858 E 72 ST",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "PODOWSKI RONALD L",
+   "careof": "",
+   "mail": "15502 ROXBORO DR",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44130",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1886,
+   "year": 1875,
+   "value": 43700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1978-01-31",
+   "sale_price": 15000,
+   "home_state": "OH",
+   "mkt": 43700,
+   "score": 130,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "open housing code violation (city)",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "date": 1763010000000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "V26046564",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1796308893000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "V26005479",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1771506586000
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "V26034694",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1795534817000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "B26033877",
+      "date": 1786420800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "B26000768",
+      "date": 1767934800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13320053",
+      "addr": "3858 E 72ND ST",
+      "case": "B25028557",
+      "date": 1756267200000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "13812173",
    "cid": "13812173",
    "addr": "4101 E 139 ST",
@@ -12173,80 +12313,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 116957.02
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "10829040",
-   "cid": "10829040",
-   "addr": "701 E 109 ST",
-   "zip": "44108",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "WILLIAMSON, CALVIN   ETAL",
-   "careof": "",
-   "mail": "701 E 109 ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44108",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1514,
-   "year": 1918,
-   "value": 44500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-07-01",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 44500,
-   "score": 130,
-   "why": [
-    "condemned by the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "10829040",
-      "addr": "701 E 109TH ST",
-      "date": 1788235200000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "10829040",
-      "addr": "701 E 109TH ST",
-      "case": "B26034165",
-      "date": 1786507200000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 3410.21
      }
     ]
    },
@@ -12854,84 +12920,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 13005.22
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "10822119",
-   "cid": "10822119",
-   "addr": "10211 YALE AVE",
-   "zip": "44108",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "MILLION, TYLAR",
-   "careof": "",
-   "mail": "5706 TURNEY RD",
-   "mail_city": "Garfield Heights",
-   "mail_state": "OH",
-   "mail_zip": "44125",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3264,
-   "year": 1910,
-   "value": 86200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-06-04",
-   "sale_price": 26047,
-   "home_state": "OH",
-   "mkt": 86200,
-   "score": 125,
-   "why": [
-    "absentee",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "10822119",
-      "addr": "10211 YALE AVE",
-      "case": "V25041883",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1767015595000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "10822119",
-      "addr": "10211 YALE AVE",
-      "case": "B25038030",
-      "date": 1763442000000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 8150.49
      }
     ]
    },
@@ -14176,10 +14164,10 @@
       "label": "open housing code violation (city)",
       "tag": "12525067",
       "addr": "3253 E 56TH PL",
-      "case": "V25034610",
+      "case": "V25038721",
       "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1761317605000
+      "status": "VN Created & Mailed",
+      "date": 1764166866000
      },
      {
       "sig": "housing_case",
@@ -14187,10 +14175,10 @@
       "label": "open housing code violation (city)",
       "tag": "12525067",
       "addr": "3253 E 56TH PL",
-      "case": "V25038721",
+      "case": "V25034610",
       "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": 1764166866000
+      "status": "Post&Photo (NC)",
+      "date": 1761317605000
      }
     ],
     "vacant_viol": [
@@ -14572,24 +14560,6 @@
       "label": "city board up in the last 2 years",
       "tag": "12532073",
       "addr": "6630 OVINGTON AVE",
-      "case": "B26024945",
-      "date": 1781668800000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12532073",
-      "addr": "6630 OVINGTON AVE",
-      "case": "B26013975",
-      "date": 1776225600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12532073",
-      "addr": "6630 OVINGTON AVE",
       "case": "B25023871",
       "date": 1752811200000
      },
@@ -14601,6 +14571,24 @@
       "addr": "6630 OVINGTON AVE",
       "case": "B25018217",
       "date": 1749009600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "12532073",
+      "addr": "6630 OVINGTON AVE",
+      "case": "B26024945",
+      "date": 1781668800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "12532073",
+      "addr": "6630 OVINGTON AVE",
+      "case": "B26013975",
+      "date": 1776225600000
      }
     ],
     "tax_foreclosure": [
@@ -14878,8 +14866,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00626098",
       "addr": "7404 WENTWORTH AVE",
-      "case": "B26023810",
-      "date": 1781064000000
+      "case": "B25040865",
+      "date": 1765947600000
      },
      {
       "sig": "boardup",
@@ -14887,8 +14875,84 @@
       "label": "city board up in the last 2 years",
       "tag": "00626098",
       "addr": "7404 WENTWORTH AVE",
-      "case": "B25040865",
-      "date": 1765947600000
+      "case": "B26023810",
+      "date": 1781064000000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "13317034",
+   "cid": "13317034",
+   "addr": "7727 SPAFFORD RD",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ALLEGIANT INVESTMENTS",
+   "careof": "",
+   "mail": "207 W CYPRESS AVE",
+   "mail_city": "Redlands",
+   "mail_state": "CA",
+   "mail_zip": "92373",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2057,
+   "year": 1875,
+   "value": 60900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-25",
+   "sale_price": 38750,
+   "home_state": "OH",
+   "mkt": 60900,
+   "score": 125,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "13317034",
+      "addr": "7727 SPAFFORD RD",
+      "date": 1793768400000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13317034",
+      "addr": "7727 SPAFFORD RD",
+      "case": "B26039346",
+      "date": 1789358400000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13317034",
+      "addr": "7727 SPAFFORD RD",
+      "case": "B25012168",
+      "date": 1744689600000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 1558.13
      }
     ]
    },
@@ -14972,6 +15036,88 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 744.95
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "11527036",
+   "cid": "11527036",
+   "addr": "901 ALHAMBRA RD",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ASSET AND PROJECT MANAGEMENT LLC",
+   "careof": "",
+   "mail": "400 E BROADWAY",
+   "mail_city": "San Gabriel",
+   "mail_state": "CA",
+   "mail_zip": "91776",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1536,
+   "year": 1918,
+   "value": 52100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-12-21",
+   "sale_price": 32000,
+   "home_state": "OH",
+   "mkt": 52100,
+   "score": 125,
+   "why": [
+    "absentee",
+    "out of state",
+    "open housing code violation (city)",
+    "vacant and not registered with the city",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11527036",
+      "addr": "901 ALHAMBRA RD",
+      "case": "V26050293",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1796239337000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11527036",
+      "addr": "901 ALHAMBRA RD",
+      "case": "V26046852",
+      "kind": "Failure to Register",
+      "status": "VN Mailed by Clerk",
+      "date": 1793276320000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2056.87
      }
     ]
    },
@@ -15088,7 +15234,7 @@
       "addr": "11401 GLENBORO DR",
       "case": "V25041490",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
+      "status": "Paralegal to Law",
       "date": 1767899603000
      }
     ],
@@ -17425,10 +17571,10 @@
       "label": "vacant and not registered with the city",
       "tag": "12914006",
       "addr": "2805 E 116TH ST",
-      "case": "V26003893",
+      "case": "V26015201",
       "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1770732803000
+      "status": "Post&Photo (NC)",
+      "date": 1776947888000
      },
      {
       "sig": "vacant_viol",
@@ -17436,10 +17582,10 @@
       "label": "vacant and not registered with the city",
       "tag": "12914006",
       "addr": "2805 E 116TH ST",
-      "case": "V26015201",
+      "case": "V26003893",
       "kind": "Failure to Register",
-      "status": "Post&Photo (NC)",
-      "date": 1776947888000
+      "status": "VN Created & Mailed",
+      "date": 1770732803000
      }
     ],
     "boardup": [
@@ -17458,8 +17604,8 @@
       "label": "city board up in the last 2 years",
       "tag": "12914006",
       "addr": "2805 E 116TH ST",
-      "case": "B26014602",
-      "date": 1776657600000
+      "case": "B25039325",
+      "date": 1764738000000
      },
      {
       "sig": "boardup",
@@ -17467,8 +17613,8 @@
       "label": "city board up in the last 2 years",
       "tag": "12914006",
       "addr": "2805 E 116TH ST",
-      "case": "B25039325",
-      "date": 1764738000000
+      "case": "B26014602",
+      "date": 1776657600000
      }
     ],
     "tax_delq": [
@@ -17620,15 +17766,6 @@
       "label": "city board up in the last 2 years",
       "tag": "01610152",
       "addr": "3222 W 50TH ST",
-      "case": "B25039491",
-      "date": 1764910800000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01610152",
-      "addr": "3222 W 50TH ST",
       "case": "B25021600",
       "date": 1751342400000
      },
@@ -17640,6 +17777,15 @@
       "addr": "3222 W 50TH ST",
       "case": "B25012257",
       "date": 1744776000000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01610152",
+      "addr": "3222 W 50TH ST",
+      "case": "B25039491",
+      "date": 1764910800000
      }
     ]
    },
@@ -19149,6 +19295,85 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "11620017",
+   "cid": "11620017",
+   "addr": "809 WAYSIDE RD",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "PALUMBO DANIEL R.",
+   "careof": "",
+   "mail": "809 WAYSIDE RD",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44110",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1575,
+   "year": 1925,
+   "value": 49200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1988-05-27",
+   "sale_price": 20000,
+   "home_state": "OH",
+   "mkt": 49200,
+   "score": 115,
+   "why": [
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "11620017",
+      "addr": "809 WAYSIDE RD",
+      "date": 1784692800000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11620017",
+      "addr": "809 WAYSIDE RD",
+      "case": "V26029183",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1784115718000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "11620017",
+      "addr": "809 WAYSIDE RD",
+      "case": "B26051226",
+      "date": 1796014800000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 1704.04
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "11522070",
    "cid": "11522070",
    "addr": "852 E 155 ST",
@@ -19276,8 +19501,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13415032",
       "addr": "8606 ELLA AVE",
-      "case": "B26023353",
-      "date": 1780891200000
+      "case": "B25009585",
+      "date": 1742875200000
      },
      {
       "sig": "boardup",
@@ -19285,8 +19510,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13415032",
       "addr": "8606 ELLA AVE",
-      "case": "B25009585",
-      "date": 1742875200000
+      "case": "B26023353",
+      "date": 1780891200000
      }
     ],
     "tax_delq": [
@@ -19485,6 +19710,15 @@
       "label": "city board up in the last 2 years",
       "tag": "10905057",
       "addr": "1079 PARKSIDE RD",
+      "case": "B26051260",
+      "date": 1796014800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10905057",
+      "addr": "1079 PARKSIDE RD",
       "case": "B25022165",
       "date": 1751860800000
      }
@@ -19541,10 +19775,10 @@
       "label": "open housing code violation (city)",
       "tag": "01811058",
       "addr": "10806 PARKHURST DR",
-      "case": "V23016250",
+      "case": "V23018103",
       "kind": "Exterior Maintenance",
       "status": "Packet to Paralegal from Chief",
-      "date": 1689257280000
+      "date": 1689257233000
      },
      {
       "sig": "housing_case",
@@ -19552,10 +19786,10 @@
       "label": "open housing code violation (city)",
       "tag": "01811058",
       "addr": "10806 PARKHURST DR",
-      "case": "V23018103",
+      "case": "V23016250",
       "kind": "Exterior Maintenance",
       "status": "Packet to Paralegal from Chief",
-      "date": 1689257233000
+      "date": 1689257280000
      }
     ],
     "tax_foreclosure": [
@@ -20372,7 +20606,7 @@
       "addr": "12517 LOCKE AVE",
       "case": "V26004869",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
+      "status": "Paralegal to Law",
       "date": 1771940830000
      }
     ],
@@ -20856,6 +21090,72 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 19718.72
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "11626047",
+   "cid": "11626047",
+   "addr": "1465 E 175 ST",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ADIGWE, JUSTINA N.",
+   "careof": "",
+   "mail": "3154 AUDUBON BLVD",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44104",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1536,
+   "year": 1918,
+   "value": 76500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-30",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 76500,
+   "score": 110,
+   "why": [
+    "absentee",
+    "open housing code violation (city)",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11626047",
+      "addr": "1465 E 175TH ST",
+      "case": "V26050015",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1796064619000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 49940.07
      }
     ]
    },
@@ -25396,7 +25696,7 @@
       "addr": "4128 E 189TH ST",
       "case": "V26021274",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
+      "status": "Paralegal to Law",
       "date": 1780573763000
      }
     ],
@@ -25850,10 +26150,10 @@
       "label": "open housing code violation (city)",
       "tag": "13136018",
       "addr": "5714 LINTON AVE",
-      "case": "V26032162",
+      "case": "V26014127",
       "kind": "Exterior Maintenance",
-      "status": "Placard Post/Photo",
-      "date": 1785780800000
+      "status": "Packet to Paralegal from Chief",
+      "date": 1781118048000
      },
      {
       "sig": "housing_case",
@@ -25861,10 +26161,10 @@
       "label": "open housing code violation (city)",
       "tag": "13136018",
       "addr": "5714 LINTON AVE",
-      "case": "V26014127",
+      "case": "V26032162",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
-      "date": 1781118048000
+      "status": "Placard Post/Photo",
+      "date": 1785780800000
      }
     ],
     "tax_foreclosure": [
@@ -26875,6 +27175,70 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "10822119",
+   "cid": "10822119",
+   "addr": "10211 YALE AVE",
+   "zip": "44108",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MILLION, TYLAR",
+   "careof": "",
+   "mail": "5706 TURNEY RD",
+   "mail_city": "Garfield Heights",
+   "mail_state": "OH",
+   "mail_zip": "44125",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3264,
+   "year": 1910,
+   "value": 86200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-06-04",
+   "sale_price": 26047,
+   "home_state": "OH",
+   "mkt": 86200,
+   "score": 105,
+   "why": [
+    "absentee",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10822119",
+      "addr": "10211 YALE AVE",
+      "case": "B25038030",
+      "date": 1763442000000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 8150.49
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "12819074",
    "cid": "12819074",
    "addr": "10714 MANOR AVE",
@@ -27428,15 +27792,6 @@
       "label": "city board up in the last 2 years",
       "tag": "10415121",
       "addr": "1259 E 61ST ST",
-      "case": "B26022314",
-      "date": 1780372800000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "10415121",
-      "addr": "1259 E 61ST ST",
       "case": "B26007052",
       "date": 1772427600000
      },
@@ -27446,8 +27801,8 @@
       "label": "city board up in the last 2 years",
       "tag": "10415121",
       "addr": "1259 E 61ST ST",
-      "case": "B25026882",
-      "date": 1755144000000
+      "case": "B25013783",
+      "date": 1745985600000
      },
      {
       "sig": "boardup",
@@ -27455,8 +27810,17 @@
       "label": "city board up in the last 2 years",
       "tag": "10415121",
       "addr": "1259 E 61ST ST",
-      "case": "B25013783",
-      "date": 1745985600000
+      "case": "B26022314",
+      "date": 1780372800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10415121",
+      "addr": "1259 E 61ST ST",
+      "case": "B25026882",
+      "date": 1755144000000
      }
     ],
     "tax_foreclosure": [
@@ -27953,6 +28317,72 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 4508.48
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "11736049",
+   "cid": "11736049",
+   "addr": "18060 WESTON RD",
+   "zip": "44121",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "WHEELER, TERRY",
+   "careof": "",
+   "mail": "637 QUILIAMS RD",
+   "mail_city": "South Euclid",
+   "mail_state": "OH",
+   "mail_zip": "44121",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1128,
+   "year": 1951,
+   "value": 68400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-05-11",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 68400,
+   "score": 105,
+   "why": [
+    "absentee",
+    "vacant and not registered with the city",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11736049",
+      "addr": "18060 WESTON",
+      "case": "V26051816",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796302641000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2662.1
      }
     ]
    },
@@ -29324,15 +29754,6 @@
       "label": "city board up in the last 2 years",
       "tag": "02211016",
       "addr": "3682 W 130TH ST",
-      "case": "B25041812",
-      "date": 1766552400000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
       "case": "B25012264",
       "date": 1744776000000
      },
@@ -29344,6 +29765,15 @@
       "addr": "3682 W 130TH ST",
       "case": "B25009223",
       "date": 1742529600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B25041812",
+      "date": 1766552400000
      }
     ],
     "tax_foreclosure": [
@@ -29429,24 +29859,6 @@
       "label": "city board up in the last 2 years",
       "tag": "01101078",
       "addr": "3825 LEOPOLD AVE",
-      "case": "B25040305",
-      "date": 1765429200000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01101078",
-      "addr": "3825 LEOPOLD AVE",
-      "case": "B25028786",
-      "date": 1756440000000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01101078",
-      "addr": "3825 LEOPOLD AVE",
       "case": "B25022683",
       "date": 1752120000000
      },
@@ -29458,106 +29870,24 @@
       "addr": "3825 LEOPOLD AVE",
       "case": "B25012270",
       "date": 1744776000000
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "13320053",
-   "cid": "13320053",
-   "addr": "3858 E 72 ST",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "PODOWSKI RONALD L",
-   "careof": "",
-   "mail": "15502 ROXBORO DR",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44130",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1886,
-   "year": 1875,
-   "value": 43700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1978-01-31",
-   "sale_price": 15000,
-   "home_state": "OH",
-   "mkt": 43700,
-   "score": 105,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "date": 1763010000000
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "case": "V26034694",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1795534817000
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "case": "V26005479",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1771506586000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "case": "B26033877",
-      "date": 1786420800000
      },
      {
       "sig": "boardup",
       "weight": 20,
       "label": "city board up in the last 2 years",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "case": "B26000768",
-      "date": 1767934800000
+      "tag": "01101078",
+      "addr": "3825 LEOPOLD AVE",
+      "case": "B25040305",
+      "date": 1765429200000
      },
      {
       "sig": "boardup",
       "weight": 20,
       "label": "city board up in the last 2 years",
-      "tag": "13320053",
-      "addr": "3858 E 72ND ST",
-      "case": "B25028557",
-      "date": 1756267200000
+      "tag": "01101078",
+      "addr": "3825 LEOPOLD AVE",
+      "case": "B25028786",
+      "date": 1756440000000
      }
     ]
    },
@@ -30633,8 +30963,8 @@
       "label": "city board up in the last 2 years",
       "tag": "10902062",
       "addr": "9306 COLUMBIA AVE",
-      "case": "B25035143",
-      "date": 1761278400000
+      "case": "B25015383",
+      "date": 1747108800000
      },
      {
       "sig": "boardup",
@@ -30642,8 +30972,8 @@
       "label": "city board up in the last 2 years",
       "tag": "10902062",
       "addr": "9306 COLUMBIA AVE",
-      "case": "B25015383",
-      "date": 1747108800000
+      "case": "B25035143",
+      "date": 1761278400000
      }
     ],
     "tax_foreclosure": [
@@ -30731,6 +31061,87 @@
       "addr": "9809 RAYMOND AVE",
       "case": "B26013999",
       "date": 1776225600000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "10524022",
+   "cid": "10524022",
+   "addr": "1030 E 68 ST",
+   "zip": "44103",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "RIPARVIAN VPC OHIO SFR PORTFOLIO LLC",
+   "careof": "",
+   "mail": "1025 CATHEDRAL ST",
+   "mail_city": "Baltimore",
+   "mail_state": "MD",
+   "mail_zip": "21202",
+   "occ": null,
+   "landuse": "3-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2080,
+   "year": 1895,
+   "value": 55000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-06-04",
+   "sale_price": 877174,
+   "home_state": "OH",
+   "mkt": 55000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "10524022",
+      "addr": "1028 E 68TH ST",
+      "date": 1786593600000
+     },
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "10524022",
+      "addr": "1028 E 68TH ST",
+      "date": 1786593600000
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "10524022",
+      "addr": "1028 E 68TH ST",
+      "case": "V26041498",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796137712000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10524022",
+      "addr": "1028 E 68TH ST",
+      "case": "B26034930",
+      "date": 1787025600000
      }
     ]
    },
@@ -31711,6 +32122,74 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "11716054",
+   "cid": "11716054",
+   "addr": "1863 REYBURN RD",
+   "zip": "44112",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "D&R ESTATE HOLDINGS LLC",
+   "careof": "",
+   "mail": "342 BEACH 44 ST",
+   "mail_city": "Queens",
+   "mail_state": "NY",
+   "mail_zip": "11691",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3013,
+   "year": 1918,
+   "value": 56500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-04-05",
+   "sale_price": 53000,
+   "home_state": "OH",
+   "mkt": 56500,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant and not registered with the city",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11716054",
+      "addr": "1863 REYBURN RD",
+      "case": "V26051501",
+      "kind": "Failure to Register",
+      "status": "VN Mailed by Clerk",
+      "date": 1796214660000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2009.93
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "00522138",
    "cid": "00522138",
    "addr": "2092 W 98 ST",
@@ -32273,6 +32752,85 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 18616.46
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "12501084",
+   "cid": "12501084",
+   "addr": "2903 E 61 ST",
+   "zip": "44127",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "2903 E61 ST LTD",
+   "careof": "",
+   "mail": "32 SHIPS WAY RD",
+   "mail_city": "Provincetown",
+   "mail_state": "MA",
+   "mail_zip": "02657",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1288,
+   "year": 1920,
+   "value": 44000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-04-18",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 44000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "12501084",
+      "addr": "2903 E 61ST",
+      "case": "V26051351",
+      "kind": "Failure to Register",
+      "status": "VN Mailed by Clerk",
+      "date": 1796135259000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "12501084",
+      "addr": "2903 E 61ST ST",
+      "case": "B26050840",
+      "date": 1795496400000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "12501084",
+      "addr": "2903 E 61ST ST",
+      "case": "B26036215",
+      "date": 1787630400000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 583.33
      }
     ]
    },
@@ -33254,6 +33812,15 @@
       "label": "city board up in the last 2 years",
       "tag": "01409027",
       "addr": "3811 MURIEL AVE",
+      "case": "B25020601",
+      "date": 1750651200000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01409027",
+      "addr": "3811 MURIEL AVE",
       "case": "B26022816",
       "date": 1780545600000
      },
@@ -33265,15 +33832,6 @@
       "addr": "3811 MURIEL AVE",
       "case": "B26009322",
       "date": 1773720000000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01409027",
-      "addr": "3811 MURIEL AVE",
-      "case": "B25020601",
-      "date": 1750651200000
      }
     ]
    },
@@ -33582,8 +34140,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00611103",
       "addr": "6901 HAGUE AVE",
-      "case": "B26010836",
-      "date": 1774584000000
+      "case": "B26007482",
+      "date": 1772686800000
      },
      {
       "sig": "boardup",
@@ -33591,8 +34149,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00611103",
       "addr": "6901 HAGUE AVE",
-      "case": "B26007482",
-      "date": 1772686800000
+      "case": "B26010836",
+      "date": 1774584000000
      }
     ]
    },
@@ -33905,74 +34463,6 @@
       "addr": "868 E 95TH ST",
       "case": "B26020515",
       "date": 1779422400000
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "11527036",
-   "cid": "11527036",
-   "addr": "901 ALHAMBRA RD",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "ASSET AND PROJECT MANAGEMENT LLC",
-   "careof": "",
-   "mail": "400 E BROADWAY",
-   "mail_city": "San Gabriel",
-   "mail_state": "CA",
-   "mail_zip": "91776",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1536,
-   "year": 1918,
-   "value": 52100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-12-21",
-   "sale_price": 32000,
-   "home_state": "OH",
-   "mkt": 52100,
-   "score": 100,
-   "why": [
-    "absentee",
-    "out of state",
-    "vacant and not registered with the city",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "11527036",
-      "addr": "901 ALHAMBRA RD",
-      "case": "V26046852",
-      "kind": "Failure to Register",
-      "status": "VN Mailed by Clerk",
-      "date": 1793276320000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2056.87
      }
     ]
    },
@@ -36368,10 +36858,10 @@
       "label": "open housing code violation (city)",
       "tag": "11620096",
       "addr": "16437 BRADDOCK AVE",
-      "case": "V23008764",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Summons Approved",
-      "date": 1680813425000
+      "case": "V23010507",
+      "kind": "Hazardous Conditions",
+      "status": "Paralegal to Law",
+      "date": 1682097222000
      },
      {
       "sig": "housing_case",
@@ -36379,10 +36869,10 @@
       "label": "open housing code violation (city)",
       "tag": "11620096",
       "addr": "16437 BRADDOCK AVE",
-      "case": "V23010507",
-      "kind": "Hazardous Conditions",
-      "status": "Paralegal to Law",
-      "date": 1682097222000
+      "case": "V23008764",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Summons Approved",
+      "date": 1680813425000
      }
     ],
     "boardup": [
@@ -36971,6 +37461,64 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 3193.96
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "00816070",
+   "cid": "00816070",
+   "addr": "2028 CORNING AVE",
+   "zip": "44109",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "BANASZAK, PHILIP & ROY, JEANNE-HELENE",
+   "careof": "",
+   "mail": "413 POTOMAC AVE",
+   "mail_city": "Buffalo",
+   "mail_state": "NY",
+   "mail_zip": "14213",
+   "occ": null,
+   "landuse": "3-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3797,
+   "year": 1900,
+   "value": 163000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-10-30",
+   "sale_price": 171552,
+   "home_state": "OH",
+   "mkt": 163000,
+   "score": 95,
+   "why": [
+    "absentee",
+    "out of state",
+    "fire damage violation (city)",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "00816070",
+      "addr": "2028 CORNING AVE",
+      "case": "V26049181",
+      "kind": "Fire Damage",
+      "status": "VN Mailed by Clerk",
+      "date": 1796046093000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 5411.03
      }
     ]
    },
@@ -38792,22 +39340,22 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13001031",
-      "addr": "3256 E 117TH ST",
-      "case": "V25009341",
-      "kind": "Exterior Maintenance",
-      "status": "Filed w/Clerk of Courts",
-      "date": 1762187937000
+      "addr": "3256 E 117 ST UP",
+      "case": "V18038595",
+      "kind": "Interior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1542743137000
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13001031",
-      "addr": "3256 E 117 ST UP",
-      "case": "V18038595",
-      "kind": "Interior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": 1542743137000
+      "addr": "3256 E 117TH ST",
+      "case": "V25009341",
+      "kind": "Exterior Maintenance",
+      "status": "Filed w/Clerk of Courts",
+      "date": 1762187937000
      }
     ],
     "tax_foreclosure": [
@@ -38926,7 +39474,7 @@
       "addr": "3261 SCRANTON RD",
       "case": "V26050475",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1795437286000
      }
     ],
@@ -39461,22 +40009,22 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13014042",
-      "addr": "3406 E 142ND ST",
-      "case": "V25004578",
-      "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1739195448000
+      "addr": "3406 E 142 ST",
+      "case": "V20006483",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "BBS Appeal",
+      "date": 1583334388000
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13014042",
-      "addr": "3406 E 142 ST",
-      "case": "V20006483",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "BBS Appeal",
-      "date": 1583334388000
+      "addr": "3406 E 142ND ST",
+      "case": "V25004578",
+      "kind": "Exterior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": 1739195448000
      },
      {
       "sig": "housing_case",
@@ -42572,73 +43120,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "11620017",
-   "cid": "11620017",
-   "addr": "809 WAYSIDE RD",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "PALUMBO DANIEL R.",
-   "careof": "",
-   "mail": "809 WAYSIDE RD",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44110",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1575,
-   "year": 1925,
-   "value": 49200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-05-27",
-   "sale_price": 20000,
-   "home_state": "OH",
-   "mkt": 49200,
-   "score": 95,
-   "why": [
-    "condemned by the city",
-    "vacant and not registered with the city",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "11620017",
-      "addr": "809 WAYSIDE RD",
-      "date": 1784692800000
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "11620017",
-      "addr": "809 WAYSIDE RD",
-      "case": "V26029183",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1784115718000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1704.04
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "11522065",
    "cid": "11522065",
    "addr": "836 E 155 ST",
@@ -43278,26 +43759,8 @@
       "label": "city board up in the last 2 years",
       "tag": "01701051",
       "addr": "9908 DENISON AVE",
-      "case": "B26022836",
-      "date": 1780545600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01701051",
-      "addr": "9908 DENISON AVE",
       "case": "B26006207",
       "date": 1771909200000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01701051",
-      "addr": "9908 DENISON AVE",
-      "case": "B25035408",
-      "date": 1761624000000
      },
      {
       "sig": "boardup",
@@ -43325,6 +43788,24 @@
       "addr": "9908 DENISON AVE",
       "case": "B25003193",
       "date": 1738126800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01701051",
+      "addr": "9908 DENISON AVE",
+      "case": "B26022836",
+      "date": 1780545600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01701051",
+      "addr": "9908 DENISON AVE",
+      "case": "B25035408",
+      "date": 1761624000000
      }
     ]
    },
@@ -43549,7 +44030,7 @@
       "addr": "10310 SANDUSKY AVE",
       "case": "V25035487",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
+      "status": "Paralegal to Law",
       "date": 1762368671000
      }
     ],
@@ -43612,10 +44093,10 @@
       "label": "open housing code violation (city)",
       "tag": "10813047",
       "addr": "10538 DUPONT AVE",
-      "case": "V15035480",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1445512257000
+      "case": "V15026830",
+      "kind": "Exterior Maintenance",
+      "status": "Prosecution Packet to Chief",
+      "date": 1439904762000
      },
      {
       "sig": "housing_case",
@@ -43623,10 +44104,10 @@
       "label": "open housing code violation (city)",
       "tag": "10813047",
       "addr": "10538 DUPONT AVE",
-      "case": "V15026830",
-      "kind": "Exterior Maintenance",
-      "status": "Prosecution Packet to Chief",
-      "date": 1439904762000
+      "case": "V15035480",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": 1445512257000
      }
     ],
     "tax_foreclosure": [
@@ -44394,10 +44875,10 @@
       "label": "open housing code violation (city)",
       "tag": "11014174",
       "addr": "12528 BRACKLAND AVE",
-      "case": "V18000667",
+      "case": "V18003474",
       "kind": "Interior/Exterior Maintenance",
       "status": "Packet to Paralegal from Chief",
-      "date": 1517403731000
+      "date": 1517404085000
      },
      {
       "sig": "housing_case",
@@ -44405,10 +44886,10 @@
       "label": "open housing code violation (city)",
       "tag": "11014174",
       "addr": "12528 BRACKLAND AVE",
-      "case": "V18003474",
+      "case": "V18000667",
       "kind": "Interior/Exterior Maintenance",
       "status": "Packet to Paralegal from Chief",
-      "date": 1517404085000
+      "date": 1517403731000
      }
     ],
     "tax_foreclosure": [
@@ -44578,8 +45059,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13803127",
       "addr": "12608 DOVE AVE",
-      "case": "B26008659",
-      "date": 1773288000000
+      "case": "B25034057",
+      "date": 1760500800000
      },
      {
       "sig": "boardup",
@@ -44587,8 +45068,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13803127",
       "addr": "12608 DOVE AVE",
-      "case": "B25034057",
-      "date": 1760500800000
+      "case": "B26008659",
+      "date": 1773288000000
      }
     ]
    },
@@ -44824,8 +45305,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13811121",
       "addr": "13301 MARSTON AVE",
-      "case": "B26023269",
-      "date": 1780891200000
+      "case": "B25022345",
+      "date": 1751947200000
      },
      {
       "sig": "boardup",
@@ -44833,8 +45314,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13811121",
       "addr": "13301 MARSTON AVE",
-      "case": "B25022345",
-      "date": 1751947200000
+      "case": "B26023269",
+      "date": 1780891200000
      }
     ]
    },
@@ -45290,77 +45771,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 16542.59
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "14108139",
-   "cid": "14108139",
-   "addr": "16311 N LOTUS DR",
-   "zip": "44128",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "SUMMERHOUSE PORJECTS LLC.,",
-   "careof": "",
-   "mail": "23232 PERALTS DR",
-   "mail_city": "Laguna Hills",
-   "mail_state": "CA",
-   "mail_zip": "92653",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1490,
-   "year": 1929,
-   "value": 73000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-03-11",
-   "sale_price": 78000,
-   "home_state": "OH",
-   "mkt": 73000,
-   "score": 90,
-   "why": [
-    "absentee",
-    "out of state",
-    "open housing code violation (city)",
-    "city board up in the last 2 years",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "14108139",
-      "addr": "16311 N LOTUS DR",
-      "case": "V24003322",
-      "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1708443249000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "14108139",
-      "addr": "16311 LOTUS DR",
-      "case": "B25028818",
-      "date": 1756440000000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 736.36
      }
     ]
    },
@@ -45939,7 +46349,7 @@
       "addr": "1975 TORBENSON DR",
       "case": "V26042736",
       "kind": "Exterior Maintenance",
-      "status": "Placard Post/Photo",
+      "status": "Packet to Paralegal from Chief",
       "date": 1791465290000
      }
     ],
@@ -46135,22 +46545,22 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "00530070",
-      "addr": "2093 W 89 CLEVELAND",
-      "case": "V21026103",
-      "kind": "Vacate",
-      "status": "VN Created & Mailed",
-      "date": 1631820544000
+      "addr": "2093 W 89 ST",
+      "case": "V15040845",
+      "kind": "Exterior Maintenance",
+      "status": "Packet Sent to Legal",
+      "date": 1449759829000
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "00530070",
-      "addr": "2093 W 89 ST",
-      "case": "V15040845",
-      "kind": "Exterior Maintenance",
-      "status": "Packet Sent to Legal",
-      "date": 1449759829000
+      "addr": "2093 W 89 CLEVELAND",
+      "case": "V21026103",
+      "kind": "Vacate",
+      "status": "VN Created & Mailed",
+      "date": 1631820544000
      }
     ]
    },
@@ -46230,8 +46640,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00602140",
       "addr": "2188 W 80TH ST",
-      "case": "B26022526",
-      "date": 1780459200000
+      "case": "B25019791",
+      "date": 1750046400000
      },
      {
       "sig": "boardup",
@@ -46239,8 +46649,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00602140",
       "addr": "2188 W 80TH ST",
-      "case": "B25019791",
-      "date": 1750046400000
+      "case": "B26022526",
+      "date": 1780459200000
      }
     ]
    },
@@ -46829,6 +47239,65 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "01614048",
+   "cid": "01614048",
+   "addr": "3130 W 44 ST",
+   "zip": "44109",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ACEVEDO, HERBERT",
+   "careof": "",
+   "mail": "14011 BROOKPARK RD",
+   "mail_city": "Brook Park",
+   "mail_state": "OH",
+   "mail_zip": "44142",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1495,
+   "year": 1900,
+   "value": 87000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-06-10",
+   "sale_price": 3900,
+   "home_state": "OH",
+   "mkt": 87000,
+   "score": 90,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "open housing code violation (city)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "01614048",
+      "addr": "3130 W 44 ST",
+      "date": null
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "01614048",
+      "addr": "3130 W 44TH ST",
+      "case": "V26050889",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1796305228000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "01610119",
    "cid": "01610119",
    "addr": "3252 W 52 ST",
@@ -46955,75 +47424,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 15390.31
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "01730132",
-   "cid": "01730132",
-   "addr": "3351 W 90 ST",
-   "zip": "44102",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "CANTRELL, MICHAEL",
-   "careof": "",
-   "mail": "818 E 73RD ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44103",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 850,
-   "year": 1915,
-   "value": 72000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-09-29",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 72000,
-   "score": 90,
-   "why": [
-    "absentee",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "01730132",
-      "addr": "3351 W 90TH ST",
-      "case": "V26046446",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": 1793101345000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01730132",
-      "addr": "3351 W 90TH ST",
-      "case": "B26041242",
-      "date": 1790136000000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1735.53
      }
     ]
    },
@@ -47174,6 +47574,15 @@
      }
     ],
     "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01620076",
+      "addr": "3416 W 49TH ST",
+      "case": "B26051170",
+      "date": 1796014800000
+     },
      {
       "sig": "boardup",
       "weight": 20,
@@ -47434,7 +47843,7 @@
       "addr": "3575 INDEPENDENCE RD",
       "case": "V26040829",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1795016592000
      }
     ],
@@ -47627,10 +48036,10 @@
       "label": "open housing code violation (city)",
       "tag": "11320036",
       "addr": "365 E 161 ST",
-      "case": "V19003683",
+      "case": "V18039393",
       "kind": "Exterior Maintenance",
       "status": "Court Stat",
-      "date": 1548945378000
+      "date": 1548881281000
      },
      {
       "sig": "housing_case",
@@ -47638,10 +48047,10 @@
       "label": "open housing code violation (city)",
       "tag": "11320036",
       "addr": "365 E 161 ST",
-      "case": "V18039393",
+      "case": "V19003683",
       "kind": "Exterior Maintenance",
       "status": "Court Stat",
-      "date": 1548881281000
+      "date": 1548945378000
      }
     ],
     "tax_lien": [
@@ -49015,6 +49424,17 @@
       "label": "vacant and not registered with the city",
       "tag": "11110076",
       "addr": "496 E 124TH ST",
+      "case": "V26041485",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": 1796137281000
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11110076",
+      "addr": "496 E 124TH ST",
       "case": "V26013870",
       "kind": "Failure to Register",
       "status": "VN Created & Mailed",
@@ -49037,8 +49457,8 @@
       "label": "city board up in the last 2 years",
       "tag": "11110076",
       "addr": "496 E 124TH ST",
-      "case": "B26026803",
-      "date": 1782792000000
+      "case": "B26007037",
+      "date": 1772427600000
      },
      {
       "sig": "boardup",
@@ -49046,8 +49466,8 @@
       "label": "city board up in the last 2 years",
       "tag": "11110076",
       "addr": "496 E 124TH ST",
-      "case": "B26007037",
-      "date": 1772427600000
+      "case": "B26026803",
+      "date": 1782792000000
      },
      {
       "sig": "boardup",
@@ -49167,10 +49587,10 @@
       "label": "open housing code violation (city)",
       "tag": "13137033",
       "addr": "5513 FLEET AVE",
-      "case": "V24007671",
+      "case": "V19024449",
       "kind": "Exterior Maintenance",
-      "status": "Filed w/Clerk of Courts",
-      "date": 1711553034000
+      "status": "Court Stat",
+      "date": 1564486462000
      },
      {
       "sig": "housing_case",
@@ -49178,10 +49598,10 @@
       "label": "open housing code violation (city)",
       "tag": "13137033",
       "addr": "5513 FLEET AVE",
-      "case": "V19024449",
+      "case": "V24007671",
       "kind": "Exterior Maintenance",
-      "status": "Court Stat",
-      "date": 1564486462000
+      "status": "Filed w/Clerk of Courts",
+      "date": 1711553034000
      }
     ],
     "tax_foreclosure": [
@@ -49425,8 +49845,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13214035",
       "addr": "6515 FULLERTON AVE",
-      "case": "B26016314",
-      "date": 1777435200000
+      "case": "B25039668",
+      "date": 1765170000000
      },
      {
       "sig": "boardup",
@@ -49434,8 +49854,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13214035",
       "addr": "6515 FULLERTON AVE",
-      "case": "B25039668",
-      "date": 1765170000000
+      "case": "B26016314",
+      "date": 1777435200000
      },
      {
       "sig": "boardup",
@@ -50517,22 +50937,11 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "01705028",
-      "addr": "8900 DENISON",
-      "case": "V21025774",
+      "addr": "8900 DENISON AVE",
+      "case": "V21016890",
       "kind": "Exterior Maintenance",
       "status": "Court Stat",
-      "date": 1631887156000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "01705028",
-      "addr": "8900 DENISON AVE",
-      "case": "V15035618",
-      "kind": "Exterior Maintenance",
-      "status": "Chief Approved",
-      "date": 1445539588000
+      "date": 1627316045000
      },
      {
       "sig": "housing_case",
@@ -50551,10 +50960,21 @@
       "label": "open housing code violation (city)",
       "tag": "01705028",
       "addr": "8900 DENISON AVE",
-      "case": "V21016890",
+      "case": "V15035618",
+      "kind": "Exterior Maintenance",
+      "status": "Chief Approved",
+      "date": 1445539588000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "01705028",
+      "addr": "8900 DENISON",
+      "case": "V21025774",
       "kind": "Exterior Maintenance",
       "status": "Court Stat",
-      "date": 1627316045000
+      "date": 1631887156000
      }
     ]
    },
@@ -52556,10 +52976,10 @@
       "label": "fire damage violation (city)",
       "tag": "10917023",
       "addr": "10927 GRANTWOOD AVE",
-      "case": "V19001231",
+      "case": "V25000857",
       "kind": "Fire Damage",
-      "status": "Post&Photo (NC)",
-      "date": 1549371926000
+      "status": "BBS/BOZA Appeal",
+      "date": 1736433879000
      },
      {
       "sig": "fire",
@@ -52567,10 +52987,10 @@
       "label": "fire damage violation (city)",
       "tag": "10917023",
       "addr": "10927 GRANTWOOD AVE",
-      "case": "V25000857",
+      "case": "V19001231",
       "kind": "Fire Damage",
-      "status": "BBS/BOZA Appeal",
-      "date": 1736433879000
+      "status": "Post&Photo (NC)",
+      "date": 1549371926000
      }
     ],
     "boardup": [
@@ -52913,8 +53333,8 @@
       "label": "city board up in the last 2 years",
       "tag": "10921091",
       "addr": "11126 TUSCORA AVE",
-      "case": "B25039421",
-      "date": 1764824400000
+      "case": "B25005376",
+      "date": 1739854800000
      },
      {
       "sig": "boardup",
@@ -52922,8 +53342,8 @@
       "label": "city board up in the last 2 years",
       "tag": "10921091",
       "addr": "11126 TUSCORA AVE",
-      "case": "B25005376",
-      "date": 1739854800000
+      "case": "B25039421",
+      "date": 1764824400000
      }
     ]
    },
@@ -58511,58 +58931,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "11626047",
-   "cid": "11626047",
-   "addr": "1465 E 175 ST",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "ADIGWE, JUSTINA N.",
-   "careof": "",
-   "mail": "3154 AUDUBON BLVD",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44104",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1536,
-   "year": 1918,
-   "value": 76500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-30",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 76500,
-   "score": 85,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 49940.07
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "12010048",
    "cid": "12010048",
    "addr": "1469 E 116 ST",
@@ -60592,58 +60960,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 2338.72
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "11736049",
-   "cid": "11736049",
-   "addr": "18060 WESTON RD",
-   "zip": "44121",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "WHEELER, TERRY",
-   "careof": "",
-   "mail": "637 QUILIAMS RD",
-   "mail_city": "South Euclid",
-   "mail_state": "OH",
-   "mail_zip": "44121",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1128,
-   "year": 1951,
-   "value": 68400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-05-11",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 68400,
-   "score": 85,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2662.1
      }
     ]
    },
@@ -67165,8 +67481,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13015082",
       "addr": "3311 E 142ND ST",
-      "case": "B25033979",
-      "date": 1760414400000
+      "case": "B25019240",
+      "date": 1749614400000
      },
      {
       "sig": "boardup",
@@ -67174,8 +67490,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13015082",
       "addr": "3311 E 142ND ST",
-      "case": "B25019240",
-      "date": 1749614400000
+      "case": "B25033979",
+      "date": 1760414400000
      }
     ]
    },
@@ -67440,10 +67756,10 @@
       "label": "open housing code violation (city)",
       "tag": "01609100",
       "addr": "3317 W 54TH ST",
-      "case": "V25030414",
+      "case": "V20030020",
       "kind": "Exterior Maintenance",
-      "status": "Paralegal to Law",
-      "date": 1758559107000
+      "status": "VN Created & Mailed",
+      "date": 1614876242000
      },
      {
       "sig": "housing_case",
@@ -67451,10 +67767,10 @@
       "label": "open housing code violation (city)",
       "tag": "01609100",
       "addr": "3317 W 54TH ST",
-      "case": "V20030020",
+      "case": "V25030414",
       "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": 1614876242000
+      "status": "Paralegal to Law",
+      "date": 1758559107000
      }
     ],
     "tax_delq": [
@@ -75189,6 +75505,15 @@
       "label": "city board up in the last 2 years",
       "tag": "01404016",
       "addr": "3881 W 31ST ST",
+      "case": "B25018837",
+      "date": 1749441600000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01404016",
+      "addr": "3881 W 31ST ST",
       "case": "B26022821",
       "date": 1780545600000
      },
@@ -75200,15 +75525,6 @@
       "addr": "3881 W 31ST ST",
       "case": "B25030796",
       "date": 1758081600000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "case": "B25018837",
-      "date": 1749441600000
      }
     ]
    },
@@ -76890,22 +77206,22 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13812098",
-      "addr": "4114 E 138TH ST",
-      "case": "V26004642",
+      "addr": "4114 E 138TH",
+      "case": "V26015086",
       "kind": "Exterior Maintenance",
-      "status": "Filed w/Clerk of Courts",
-      "date": 1771596864000
+      "status": "Post&Photo (NC)",
+      "date": 1777380721000
      },
      {
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13812098",
-      "addr": "4114 E 138TH",
-      "case": "V26015086",
+      "addr": "4114 E 138TH ST",
+      "case": "V26004642",
       "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1777380721000
+      "status": "Filed w/Clerk of Courts",
+      "date": 1771596864000
      }
     ]
    },
@@ -78813,6 +79129,15 @@
       "label": "city board up in the last 2 years",
       "tag": "11106060",
       "addr": "442 DUNDEE DR",
+      "case": "B26051238",
+      "date": 1796014800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "11106060",
+      "addr": "442 DUNDEE DR",
       "case": "B26044524",
       "date": 1791950400000
      }
@@ -80365,17 +80690,6 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "13121004",
-      "addr": "5212 HAMM FRONT",
-      "case": "V26036350",
-      "kind": "Vacate",
-      "status": "BBS/BOZA Appeal",
-      "date": 1787690005000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13121004",
       "addr": "5212 HAMM REAR",
       "case": "V24009304",
       "kind": "Vacate",
@@ -80392,6 +80706,17 @@
       "kind": "Hazardous Conditions",
       "status": "VN Created & Mailed",
       "date": 1711476387000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13121004",
+      "addr": "5212 HAMM FRONT",
+      "case": "V26036350",
+      "kind": "Vacate",
+      "status": "BBS/BOZA Appeal",
+      "date": 1787690005000
      }
     ]
    },
@@ -85770,73 +86095,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "10524022",
-   "cid": "10524022",
-   "addr": "1030 E 68 ST",
-   "zip": "44103",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "RIPARVIAN VPC OHIO SFR PORTFOLIO LLC",
-   "careof": "",
-   "mail": "1025 CATHEDRAL ST",
-   "mail_city": "Baltimore",
-   "mail_state": "MD",
-   "mail_zip": "21202",
-   "occ": null,
-   "landuse": "3-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2080,
-   "year": 1895,
-   "value": 55000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-06-04",
-   "sale_price": 877174,
-   "home_state": "OH",
-   "mkt": 55000,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "condemned by the city",
-    "city board up in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "10524022",
-      "addr": "1028 E 68TH ST",
-      "date": 1786593600000
-     },
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "10524022",
-      "addr": "1028 E 68TH ST",
-      "date": 1786593600000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "10524022",
-      "addr": "1028 E 68TH ST",
-      "case": "B26034930",
-      "date": 1787025600000
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "10904079",
    "cid": "10904079",
    "addr": "10317 PIERPONT AVE",
@@ -87584,6 +87842,65 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "11909027",
+   "cid": "11909027",
+   "addr": "1780 E 90 ST",
+   "zip": "44106",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "HIGHLAND LABS LLC",
+   "careof": "",
+   "mail": "618 W HIGHLAND DR",
+   "mail_city": "Seattle",
+   "mail_state": "WA",
+   "mail_zip": "98119",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2556,
+   "year": 1900,
+   "value": 55000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-01-14",
+   "sale_price": 50000,
+   "home_state": "OH",
+   "mkt": 55000,
+   "score": 80,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city",
+    "city board up in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "11909027",
+      "addr": "1780 E 90TH ST",
+      "date": 1717646400000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "11909027",
+      "addr": "1780 E 90TH ST",
+      "case": "B26051113",
+      "date": 1796014800000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "14021111",
    "cid": "14021111",
    "addr": "18200 KARES AVE",
@@ -87654,60 +87971,6 @@
       "addr": "18200 KARES AVE",
       "case": "B26004001",
       "date": 1770354000000
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "11716054",
-   "cid": "11716054",
-   "addr": "1863 REYBURN RD",
-   "zip": "44112",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "D&R ESTATE HOLDINGS LLC",
-   "careof": "",
-   "mail": "342 BEACH 44 ST",
-   "mail_city": "Queens",
-   "mail_state": "NY",
-   "mail_zip": "11691",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3013,
-   "year": 1918,
-   "value": 56500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-04-05",
-   "sale_price": 53000,
-   "home_state": "OH",
-   "mkt": 56500,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2009.93
      }
     ]
    },
@@ -88336,71 +88599,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "12501084",
-   "cid": "12501084",
-   "addr": "2903 E 61 ST",
-   "zip": "44127",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "2903 E61 ST LTD",
-   "careof": "",
-   "mail": "32 SHIPS WAY RD",
-   "mail_city": "Provincetown",
-   "mail_state": "MA",
-   "mail_zip": "02657",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1288,
-   "year": 1920,
-   "value": 44000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-04-18",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 44000,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "city board up in the last 2 years",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12501084",
-      "addr": "2903 E 61ST ST",
-      "case": "B26050840",
-      "date": 1795496400000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12501084",
-      "addr": "2903 E 61ST ST",
-      "case": "B26036215",
-      "date": 1787630400000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 583.33
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "00327053",
    "cid": "00327053",
    "addr": "2912 CLINTON AVE",
@@ -88903,10 +89101,10 @@
       "label": "open housing code violation (city)",
       "tag": "01611021",
       "addr": "3115 W 58TH ST",
-      "case": "V23005610",
-      "kind": "Exterior Maintenance",
+      "case": "V23002856",
+      "kind": "Interior/Exterior Maintenance",
       "status": "Paralegal to Law",
-      "date": 1677703588000
+      "date": 1676656807000
      },
      {
       "sig": "housing_case",
@@ -88914,10 +89112,10 @@
       "label": "open housing code violation (city)",
       "tag": "01611021",
       "addr": "3115 W 58TH ST",
-      "case": "V23002856",
-      "kind": "Interior/Exterior Maintenance",
+      "case": "V23005610",
+      "kind": "Exterior Maintenance",
       "status": "Paralegal to Law",
-      "date": 1676656807000
+      "date": 1677703588000
      }
     ],
     "vacant_viol": [
@@ -91776,6 +91974,15 @@
       "label": "city board up in the last 2 years",
       "tag": "00623005",
       "addr": "5004 TRAIN AVE",
+      "case": "B25017835",
+      "date": 1748836800000
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "00623005",
+      "addr": "5004 TRAIN AVE",
       "case": "B26024121",
       "date": 1781236800000
      },
@@ -91796,15 +92003,6 @@
       "addr": "5002 TRAIN AVE REAR",
       "case": "B25026080",
       "date": 1754539200000
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00623005",
-      "addr": "5004 TRAIN AVE",
-      "case": "B25017835",
-      "date": 1748836800000
      }
     ]
    },
@@ -93257,10 +93455,10 @@
       "label": "open housing code violation (city)",
       "tag": "11529080",
       "addr": "974 STEVENSON RD",
-      "case": "V26001024",
+      "case": "V21022351",
       "kind": "Exterior Maintenance",
-      "status": "Court Date Set",
-      "date": 1770642325000
+      "status": "Prosecution Packet to Chief",
+      "date": 1629819949000
      },
      {
       "sig": "housing_case",
@@ -93268,10 +93466,10 @@
       "label": "open housing code violation (city)",
       "tag": "11529080",
       "addr": "974 STEVENSON RD",
-      "case": "V21022351",
+      "case": "V26001024",
       "kind": "Exterior Maintenance",
-      "status": "Prosecution Packet to Chief",
-      "date": 1629819949000
+      "status": "Court Date Set",
+      "date": 1770642325000
      }
     ],
     "vacant_viol": [
@@ -95944,8 +96142,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13723062",
       "addr": "12901 LENACRAVE AVE",
-      "case": "B26020206",
-      "date": 1779249600000
+      "case": "B25021715",
+      "date": 1751342400000
      },
      {
       "sig": "boardup",
@@ -95953,8 +96151,8 @@
       "label": "city board up in the last 2 years",
       "tag": "13723062",
       "addr": "12901 LENACRAVE AVE",
-      "case": "B25021715",
-      "date": 1751342400000
+      "case": "B26020206",
+      "date": 1779249600000
      }
     ],
     "tax_delq": [
@@ -96133,17 +96331,6 @@
       "label": "open housing code violation (city)",
       "tag": "13718126",
       "addr": "13206 BARTLETT AVE",
-      "case": "V25037604",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": 1765308271000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13718126",
-      "addr": "13206 BARTLETT AVE",
       "case": "V25039735",
       "kind": "Hazardous Conditions",
       "status": "VN Created & Mailed",
@@ -96159,6 +96346,17 @@
       "kind": "Exterior Maintenance",
       "status": "VN Created & Mailed",
       "date": 1765309279000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13718126",
+      "addr": "13206 BARTLETT AVE",
+      "case": "V25037604",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1765308271000
      }
     ],
     "tax_delq": [
@@ -96878,6 +97076,74 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 24240.98
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "13024050",
+   "cid": "13024050",
+   "addr": "13709 UNION AVE",
+   "zip": "44120",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "BALTACI, SELEN",
+   "careof": "",
+   "mail": "13709 UNION AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44120",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1710,
+   "year": 1920,
+   "value": 51000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-04-16",
+   "sale_price": 51000,
+   "home_state": "OH",
+   "mkt": 51000,
+   "score": 75,
+   "why": [
+    "open housing code violation (city)",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13024050",
+      "addr": "13709 UNION",
+      "case": "V24027919",
+      "kind": "Exterior Maintenance",
+      "status": "Summons Approved",
+      "date": 1727882212000
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "13024050",
+      "addr": "13709 UNION AVE",
+      "case": "B26051930",
+      "date": 1796274000000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2396.62
      }
     ]
    },
@@ -98242,6 +98508,70 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "11713083",
+   "cid": "11713083",
+   "addr": "1853 MANNERING RD",
+   "zip": "44112",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MARKET ENTERPRISES LLC",
+   "careof": "",
+   "mail": "207 W CYPRESS AVE",
+   "mail_city": "Redlands",
+   "mail_state": "CA",
+   "mail_zip": "92373",
+   "occ": null,
+   "landuse": "3-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2970,
+   "year": 1919,
+   "value": 70000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-06-04",
+   "sale_price": 121520,
+   "home_state": "OH",
+   "mkt": 70000,
+   "score": 75,
+   "why": [
+    "absentee",
+    "out of state",
+    "fire damage violation (city)",
+    "open housing code violation (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "11713083",
+      "addr": "1853 MANNERING RD",
+      "case": "V22010386",
+      "kind": "Fire Damage",
+      "status": "Post&Photo (NC)",
+      "date": 1650542724000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11713083",
+      "addr": "1853 MANNERING RD",
+      "case": "V26049723",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": 1796313747000
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "11419058",
    "cid": "11419058",
    "addr": "18601 CHICKASAW AVE",
@@ -98415,6 +98745,17 @@
       "label": "open housing code violation (city)",
       "tag": "00235143",
       "addr": "1874 W 45TH ST",
+      "case": "V26020359",
+      "kind": "Hazardous Conditions",
+      "status": "Awaiting Reinspection",
+      "date": 1779381201000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "00235143",
+      "addr": "1874 W 45TH ST",
       "case": "V26011638",
       "kind": "Interior/Exterior Maintenance",
       "status": "Paralegal to Law",
@@ -98430,17 +98771,6 @@
       "kind": "Interior/Exterior Maintenance",
       "status": "Paralegal to Law",
       "date": 1772629252000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00235143",
-      "addr": "1874 W 45TH ST",
-      "case": "V26020359",
-      "kind": "Hazardous Conditions",
-      "status": "Awaiting Reinspection",
-      "date": 1779381201000
      }
     ],
     "tax_delq": [
@@ -101456,17 +101786,6 @@
       "label": "open housing code violation (city)",
       "tag": "00733059",
       "addr": "3162 W 26TH ST",
-      "case": "V26044437",
-      "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
-      "date": 1792586279000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00733059",
-      "addr": "3162 W 26TH ST",
       "case": "V26034172",
       "kind": "Exterior Maintenance",
       "status": "Placard Post/Photo",
@@ -102441,7 +102760,7 @@
       "addr": "3312 E 118TH ST",
       "case": "V25040424",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
+      "status": "Paralegal to Law",
       "date": 1765977948000
      }
     ],
@@ -105755,10 +106074,10 @@
       "label": "open housing code violation (city)",
       "tag": "11115037",
       "addr": "396 E 124TH ST",
-      "case": "V26034005",
+      "case": "V15037489",
       "kind": "Exterior Maintenance",
-      "status": "Packet to Paralegal from Chief",
-      "date": 1791298650000
+      "status": "Post&Photo (NC)",
+      "date": 1446843064000
      },
      {
       "sig": "housing_case",
@@ -105766,10 +106085,10 @@
       "label": "open housing code violation (city)",
       "tag": "11115037",
       "addr": "396 E 124TH ST",
-      "case": "V15037489",
+      "case": "V26034005",
       "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1446843064000
+      "status": "Packet to Paralegal from Chief",
+      "date": 1791298650000
      },
      {
       "sig": "housing_case",
@@ -105834,10 +106153,10 @@
       "label": "open housing code violation (city)",
       "tag": "13803020",
       "addr": "4023 E 123RD ST",
-      "case": "V25040106",
+      "case": "V25041207",
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1766153935000
+      "date": 1766154279000
      },
      {
       "sig": "housing_case",
@@ -105845,10 +106164,10 @@
       "label": "open housing code violation (city)",
       "tag": "13803020",
       "addr": "4023 E 123RD ST",
-      "case": "V25041207",
+      "case": "V25040106",
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1766154279000
+      "date": 1766153935000
      }
     ],
     "tax_delq": [
@@ -108072,7 +108391,7 @@
       "addr": "668 E 117TH ST",
       "case": "V26049041",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1795180373000
      }
     ],
@@ -108146,10 +108465,10 @@
       "label": "open housing code violation (city)",
       "tag": "13214092",
       "addr": "6710 GERTRUDE AVE",
-      "case": "V21024175",
-      "kind": "Exterior Maintenance",
-      "status": "Packet to Chief for Revision",
-      "date": 1630007341000
+      "case": "V23016655",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Summons Approved",
+      "date": 1687960316000
      },
      {
       "sig": "housing_case",
@@ -108157,10 +108476,10 @@
       "label": "open housing code violation (city)",
       "tag": "13214092",
       "addr": "6710 GERTRUDE AVE",
-      "case": "V23016655",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Summons Approved",
-      "date": 1687960316000
+      "case": "V21024175",
+      "kind": "Exterior Maintenance",
+      "status": "Packet to Chief for Revision",
+      "date": 1630007341000
      },
      {
       "sig": "housing_case",
@@ -108390,7 +108709,7 @@
       "addr": "697 E 157TH",
       "case": "V26039853",
       "kind": "Exterior Maintenance",
-      "status": "Placard Post/Photo",
+      "status": "Packet to Paralegal from Chief",
       "date": 1790772331000
      }
     ],
@@ -108444,17 +108763,6 @@
       "weight": 25,
       "label": "open housing code violation (city)",
       "tag": "00610120",
-      "addr": "7014 COLGATE",
-      "case": "V24020003",
-      "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1721755052000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00610120",
       "addr": "7014 COLGATE AVE",
       "case": "V16025850",
       "kind": "Vacate",
@@ -108471,6 +108779,17 @@
       "kind": "Hazardous Conditions",
       "status": "VN Created & Mailed",
       "date": 1469738083000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "00610120",
+      "addr": "7014 COLGATE",
+      "case": "V24020003",
+      "kind": "Exterior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": 1721755052000
      }
     ],
     "tax_delq": [
@@ -108624,10 +108943,10 @@
       "label": "open housing code violation (city)",
       "tag": "00610081",
       "addr": "7223 COLGATE AVE",
-      "case": "V25031592",
+      "case": "V25039146",
       "kind": "Exterior Maintenance",
-      "status": "Paralegal to Law",
-      "date": 1759241429000
+      "status": "Post&Photo (NC)",
+      "date": 1764699016000
      },
      {
       "sig": "housing_case",
@@ -108635,10 +108954,10 @@
       "label": "open housing code violation (city)",
       "tag": "00610081",
       "addr": "7223 COLGATE AVE",
-      "case": "V25039146",
+      "case": "V25031592",
       "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1764699016000
+      "status": "Paralegal to Law",
+      "date": 1759241429000
      }
     ],
     "tax_delq": [
@@ -108890,74 +109209,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "11928027",
-   "cid": "11928027",
-   "addr": "8022 CEDAR AVE",
-   "zip": "44103",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "DRECAY REAL ESTATE INVESTMENTS LLC",
-   "careof": "",
-   "mail": "3751 WILLOW RUN",
-   "mail_city": "Westlake",
-   "mail_state": "OH",
-   "mail_zip": "44145",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3918,
-   "year": 1910,
-   "value": 68800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-10-01",
-   "sale_price": 75000,
-   "home_state": "OH",
-   "mkt": 68800,
-   "score": 75,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "open housing code violation (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "11928027",
-      "addr": "8022 CEDAR AVE",
-      "date": 1569211200000
-     },
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "11928027",
-      "addr": "8022 CEDAR AVE",
-      "date": 1569211200000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "11928027",
-      "addr": "8022 CEDAR",
-      "case": "V25027586",
-      "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1757001699000
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "10619034",
    "cid": "10619034",
    "addr": "8113 MELROSE AVE",
@@ -109006,6 +109257,15 @@
      }
     ],
     "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10619034",
+      "addr": "8113 MELROSE AVE",
+      "case": "B26051263",
+      "date": 1796014800000
+     },
      {
       "sig": "boardup",
       "weight": 20,
@@ -109250,6 +109510,63 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 1948.87
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "11506081",
+   "cid": "11506081",
+   "addr": "862 E 146 ST",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "SANTIAGO, LIZ YESENIA",
+   "careof": "",
+   "mail": "862 E 145",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44110",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1300,
+   "year": 1890,
+   "value": 42100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-03-13",
+   "sale_price": 4000,
+   "home_state": "OH",
+   "mkt": 42100,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open housing code violation (city)",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11506081",
+      "addr": "862 E 146TH ST",
+      "case": "V26050541",
+      "kind": "Exterior Maintenance",
+      "status": "Placard Post/Photo",
+      "date": 1796053956000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 201.8
      }
     ]
    },
@@ -112612,10 +112929,10 @@
       "label": "open housing code violation (city)",
       "tag": "12926019",
       "addr": "11709 IMPERIAL AVE",
-      "case": "V25023658",
-      "kind": "Interior Maintenance",
+      "case": "V25002426",
+      "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1753892255000
+      "date": 1739289666000
      },
      {
       "sig": "housing_case",
@@ -112623,10 +112940,10 @@
       "label": "open housing code violation (city)",
       "tag": "12926019",
       "addr": "11709 IMPERIAL AVE",
-      "case": "V25002426",
-      "kind": "Exterior Maintenance",
+      "case": "V25023658",
+      "kind": "Interior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1739289666000
+      "date": 1753892255000
      }
     ],
     "tax_delq": [
@@ -116538,7 +116855,7 @@
       "addr": "1903 CORNING AVE",
       "case": "V26050515",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1795443012000
      }
     ],
@@ -118974,6 +119291,61 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "01730132",
+   "cid": "01730132",
+   "addr": "3351 W 90 ST",
+   "zip": "44102",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "CANTRELL, MICHAEL",
+   "careof": "",
+   "mail": "818 E 73RD ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44103",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 850,
+   "year": 1915,
+   "value": 72000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-09-29",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 72000,
+   "score": 70,
+   "why": [
+    "absentee",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01730132",
+      "addr": "3351 W 90TH ST",
+      "case": "B26041242",
+      "date": 1790136000000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 1735.53
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "13004118",
    "cid": "13004118",
    "addr": "3353 E 121 ST",
@@ -119186,6 +119558,65 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "13008067",
+   "cid": "13008067",
+   "addr": "3373 E 132 ST",
+   "zip": "44120",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "DOE VENTURES, LLC",
+   "careof": "",
+   "mail": "7273 FARLIN DR",
+   "mail_city": "Whitestown",
+   "mail_state": "IN",
+   "mail_zip": "46075",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1144,
+   "year": 1924,
+   "value": 47700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2018-02-13",
+   "sale_price": 20000,
+   "home_state": "OH",
+   "mkt": 47700,
+   "score": 70,
+   "why": [
+    "absentee",
+    "out of state",
+    "open housing code violation (city)",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13008067",
+      "addr": "3373 E 132ND ST",
+      "case": "V26049489",
+      "kind": "Exterior Maintenance",
+      "status": "VN Mailed by Clerk",
+      "date": 1796239687000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 24.48
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "12725123",
    "cid": "12725123",
    "addr": "3387 E 106 ST",
@@ -119355,8 +119786,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00326033",
       "addr": "3408 CLINTON AVE",
-      "case": "B26018742",
-      "date": 1778644800000
+      "case": "B25001874",
+      "date": 1737003600000
      },
      {
       "sig": "boardup",
@@ -119364,8 +119795,8 @@
       "label": "city board up in the last 2 years",
       "tag": "00326033",
       "addr": "3408 CLINTON AVE",
-      "case": "B25001874",
-      "date": 1737003600000
+      "case": "B26018742",
+      "date": 1778644800000
      }
     ]
    },
@@ -120125,17 +120556,6 @@
       "label": "open housing code violation (city)",
       "tag": "13513002",
       "addr": "3581 E 112 ST",
-      "case": "V25001215",
-      "kind": "Interior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1738004792000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13513002",
-      "addr": "3581 E 112 ST",
       "case": "V25002794",
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
@@ -120151,6 +120571,17 @@
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
       "date": 1738005264000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13513002",
+      "addr": "3581 E 112 ST",
+      "case": "V25001215",
+      "kind": "Interior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": 1738004792000
      }
     ],
     "tax_delq": [
@@ -121023,10 +121454,10 @@
       "label": "open housing code violation (city)",
       "tag": "13207081",
       "addr": "3672 E 69TH ST",
-      "case": "V26034018",
-      "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
-      "date": 1787318875000
+      "case": "V21023956",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Summons Approved",
+      "date": 1629837468000
      },
      {
       "sig": "housing_case",
@@ -121034,10 +121465,10 @@
       "label": "open housing code violation (city)",
       "tag": "13207081",
       "addr": "3672 E 69TH ST",
-      "case": "V21023956",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Summons Approved",
-      "date": 1629837468000
+      "case": "V26034018",
+      "kind": "Exterior Maintenance",
+      "status": "VN Mailed by Clerk",
+      "date": 1787318875000
      }
     ],
     "tax_delq": [
@@ -123497,7 +123928,7 @@
       "addr": "4369 E 156TH ST",
       "case": "V26048255",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1794312835000
      }
     ],
@@ -123993,10 +124424,10 @@
       "label": "open housing code violation (city)",
       "tag": "11221017",
       "addr": "490 E 147",
-      "case": "V21006089",
+      "case": "V21006909",
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1615489422000
+      "date": 1615488351000
      },
      {
       "sig": "housing_case",
@@ -124004,10 +124435,10 @@
       "label": "open housing code violation (city)",
       "tag": "11221017",
       "addr": "490 E 147",
-      "case": "V21006909",
+      "case": "V21006089",
       "kind": "Exterior Maintenance",
       "status": "Post&Photo (NC)",
-      "date": 1615488351000
+      "date": 1615489422000
      }
     ],
     "vacant_viol": [
@@ -125174,7 +125605,7 @@
       "addr": "691 E 157TH ST",
       "case": "V26050111",
       "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
+      "status": "Placard Post/Photo",
       "date": 1795098164000
      }
     ],
@@ -126416,74 +126847,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "13424069",
-   "cid": "13424069",
-   "addr": "8401 ROSEWOOD AVE",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "WILSON, TIFFANY",
-   "careof": "",
-   "mail": "8401 ROSEWOOD AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44105",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1281,
-   "year": 1924,
-   "value": 68800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2013-07-24",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 68800,
-   "score": 70,
-   "why": [
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "13424069",
-      "addr": "8401 ROSEWOOD AVE",
-      "case": "V26046566",
-      "kind": "Failure to Register",
-      "status": "VN Mailed by Clerk",
-      "date": 1793126372000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "13424069",
-      "addr": "8401 ROSEWOOD AVE",
-      "case": "B26044543",
-      "date": 1791950400000
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1854.01
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "00109091",
    "cid": "00109091",
    "addr": "8505 LAKE AVE",
@@ -127399,10 +127762,10 @@
       "label": "open housing code violation (city)",
       "tag": "13517109",
       "addr": "9820 RENO AVE",
-      "case": "V23009415",
+      "case": "V24029172",
       "kind": "Exterior Maintenance",
-      "status": "Summons Approved",
-      "date": 1681480686000
+      "status": "Post&Photo (NC)",
+      "date": 1729182743000
      },
      {
       "sig": "housing_case",
@@ -127410,10 +127773,10 @@
       "label": "open housing code violation (city)",
       "tag": "13517109",
       "addr": "9820 RENO AVE",
-      "case": "V24029172",
+      "case": "V23009415",
       "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": 1729182743000
+      "status": "Summons Approved",
+      "date": 1681480686000
      }
     ],
     "tax_delq": [
@@ -140050,6 +140413,63 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "14108139",
+   "cid": "14108139",
+   "addr": "16311 N LOTUS DR",
+   "zip": "44128",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "SUMMERHOUSE PORJECTS LLC.,",
+   "careof": "",
+   "mail": "23232 PERALTS DR",
+   "mail_city": "Laguna Hills",
+   "mail_state": "CA",
+   "mail_zip": "92653",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1490,
+   "year": 1929,
+   "value": 73000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-03-11",
+   "sale_price": 78000,
+   "home_state": "OH",
+   "mkt": 73000,
+   "score": 65,
+   "why": [
+    "absentee",
+    "out of state",
+    "city board up in the last 2 years",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "14108139",
+      "addr": "16311 LOTUS DR",
+      "case": "B25028818",
+      "date": 1756440000000
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 736.36
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "14302053",
    "cid": "14302053",
    "addr": "16312 TELFAIR AVE",
@@ -146576,51 +146996,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "01614048",
-   "cid": "01614048",
-   "addr": "3130 W 44 ST",
-   "zip": "44109",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "ACEVEDO, HERBERT",
-   "careof": "",
-   "mail": "14011 BROOKPARK RD",
-   "mail_city": "Brook Park",
-   "mail_state": "OH",
-   "mail_zip": "44142",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1495,
-   "year": 1900,
-   "value": 87000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2011-06-10",
-   "sale_price": 3900,
-   "home_state": "OH",
-   "mkt": 87000,
-   "score": 65,
-   "why": [
-    "absentee",
-    "condemned by the city"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "01614048",
-      "addr": "3130 W 44 ST",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "01611133",
    "cid": "01611133",
    "addr": "3136 W 54 ST",
@@ -147918,187 +148293,7 @@
     ]
    },
    "as_of": "2026-12-06"
-  },
-  {
-   "tag": "02513034",
-   "cid": "02513034",
-   "addr": "3396 W 159 ST",
-   "zip": "44111",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "COOPER, NANCY.",
-   "careof": "",
-   "mail": "3396 W 159TH ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44111",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1353,
-   "year": 1938,
-   "value": 229900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1997-01-10",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 229900,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax lien certificate sold (county treasurer)"
-   ],
-   "signals": {
-    "tax_lien": [
-     {
-      "sig": "tax_lien",
-      "weight": 45,
-      "label": "tax lien certificate sold (county treasurer)",
-      "value": 1
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "01116053",
-   "cid": "01116053",
-   "addr": "3400 ARCHMERE AVE",
-   "zip": "44109",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "KILCOYNE, CHRISTOPHER",
-   "careof": "",
-   "mail": "P O BOX",
-   "mail_city": "Brooklyn",
-   "mail_state": "OH",
-   "mail_zip": "44144",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1547,
-   "year": 1924,
-   "value": 157300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2018-12-14",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 157300,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax lien certificate sold (county treasurer)"
-   ],
-   "signals": {
-    "tax_lien": [
-     {
-      "sig": "tax_lien",
-      "weight": 45,
-      "label": "tax lien certificate sold (county treasurer)",
-      "value": 1
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "01616131",
-   "cid": "01616131",
-   "addr": "3404 W 62 ST",
-   "zip": "44102",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "MARTINEZ, JUAN J",
-   "careof": "",
-   "mail": "3404 W 62ND ST",
-   "mail_city": "Lakewood",
-   "mail_state": "OH",
-   "mail_zip": "44107",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 828,
-   "year": 1920,
-   "value": 117000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-12-19",
-   "sale_price": 117000,
-   "home_state": "OH",
-   "mkt": 117000,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax lien certificate sold (county treasurer)"
-   ],
-   "signals": {
-    "tax_lien": [
-     {
-      "sig": "tax_lien",
-      "weight": 45,
-      "label": "tax lien certificate sold (county treasurer)",
-      "value": 1
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "01509145",
-   "cid": "01509145",
-   "addr": "3408 MARVIN AVE",
-   "zip": "44109",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "DIAZ, NOEL",
-   "careof": "",
-   "mail": "3408 MARVIN AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44109",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1820,
-   "year": 1910,
-   "value": 97200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-12-13",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 97200,
-   "score": 65,
-   "why": [
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1819.47
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
   }
  ],
- "absentee_only": 73088
+ "absentee_only": 73080
 }
