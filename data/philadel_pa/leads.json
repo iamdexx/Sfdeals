@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-06",
- "updated": "2026-12-06T01:25:44Z",
- "count": 149878,
- "hot": 22744,
+ "updated": "2026-12-06T06:38:02Z",
+ "count": 149881,
+ "hot": 22748,
  "leads": [
   {
    "tag": "252456300",
@@ -19086,7 +19086,7 @@
       "tag": "512034800",
       "addr": "5245 UPLAND ST",
       "case": "CF-2025-062624",
-      "kind": "VACANT & OPEN"
+      "kind": "UNSAFE STRUCTURE"
      },
      {
       "sig": "unsafe",
@@ -19095,7 +19095,7 @@
       "tag": "512034800",
       "addr": "5245 UPLAND ST",
       "case": "CF-2025-062624",
-      "kind": "UNSAFE STRUCTURE"
+      "kind": "VACANT & OPEN"
      }
     ],
     "vacant_viol": [
@@ -23543,16 +23543,6 @@
       "case": "CF-2024-001777",
       "kind": "VACANT & OPEN",
       "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855413744&hash=92A5F1B1E60F946A8E9B7DD685C34D6B6B57C7AA102CBD1E30EBFA5EDCB7FD9C"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "651055400",
-      "addr": "4741 SHELMIRE AVE",
-      "case": "CF-2025-079988",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=902139085&hash=1BE5FC9DDD9BF7F50E3F55DCBEFE2582CBBF167A7318A8E31FFF9BCC678C9CDB"
      }
     ],
     "vacant_bldg": [
@@ -37725,106 +37715,6 @@
    "as_of": "2026-12-06"
   },
   {
-   "tag": "324062900",
-   "cid": "324062900",
-   "addr": "3136 CLIFFORD ST",
-   "zip": "19121",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "VENTURA CONSTRUCTION COMPANY LLC",
-   "careof": "",
-   "mail": "2053 E FLETCHER ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19125",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1800,
-   "year": 1915,
-   "value": 108200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-08-12",
-   "sale_price": 78000,
-   "home_state": "PA",
-   "mkt": 108200,
-   "score": 125,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "324062900",
-      "addr": "3136 CLIFFORD ST",
-      "case": "CF-2026-035637",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "324062900",
-      "addr": "3136 CLIFFORD ST",
-      "case": "CF-2025-037332",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871720722&hash=71F373255BA862D2090A37A4220645C27781638C1CD6A840019B15812775FE0D"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "324062900",
-      "addr": "3136 CLIFFORD ST",
-      "case": "CF-2025-037332",
-      "kind": "VACANT PROPERTIES- BLIGHTED CONDITION",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871720722&hash=71F373255BA862D2090A37A4220645C27781638C1CD6A840019B15812775FE0D"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "324062900",
-      "addr": "3136 CLIFFORD ST",
-      "case": "CF-2025-037506",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871724433&hash=4DF11AA92799559EF61DF517DED405392CF31BFCDB2689568D4B33572482E9C1"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "324062900",
-      "addr": "3136 CLIFFORD ST",
-      "kind": "ROW CONV/APT 3STY MASONRY"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
    "tag": "282355300",
    "cid": "282355300",
    "addr": "3327 W FIRTH ST",
@@ -38675,6 +38565,73 @@
       "tag": "421108500",
       "addr": "435 E ELEANOR ST",
       "kind": "ROW W/DET GAR 2STY MASONR"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
+   "tag": "882000647",
+   "cid": "882000647",
+   "addr": "4682-86 DARRAH ST",
+   "zip": "19124",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "BONAPARTE RICHARD",
+   "careof": "",
+   "mail": "64 S 10TH ST",
+   "mail_city": "Brooklyn Ny",
+   "mail_state": "NY",
+   "mail_zip": "11249",
+   "occ": null,
+   "landuse": "WAREHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3110,
+   "year": 1926,
+   "value": 155500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-08-05",
+   "sale_price": 149000,
+   "home_state": "PA",
+   "mkt": 155500,
+   "score": 125,
+   "why": [
+    "absentee",
+    "out of state",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "882000647",
+      "addr": "4682-86 DARRAH ST",
+      "case": "CF-2024-005203",
+      "kind": "UNSAFE STRUCTURE"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884344610",
+      "addr": "4682-86 DARRAH ST",
+      "kind": null
      }
     ],
     "sealed": [
@@ -170654,6 +170611,94 @@
    "as_of": "2026-12-06"
   },
   {
+   "tag": "324062900",
+   "cid": "324062900",
+   "addr": "3136 CLIFFORD ST",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "VENTURA CONSTRUCTION COMPANY LLC",
+   "careof": "",
+   "mail": "2053 E FLETCHER ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19125",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1800,
+   "year": 1915,
+   "value": 108200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-08-12",
+   "sale_price": 78000,
+   "home_state": "PA",
+   "mkt": 108200,
+   "score": 85,
+   "why": [
+    "absentee",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "324062900",
+      "addr": "3136 CLIFFORD ST",
+      "case": "CF-2025-037332",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871720722&hash=71F373255BA862D2090A37A4220645C27781638C1CD6A840019B15812775FE0D"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "324062900",
+      "addr": "3136 CLIFFORD ST",
+      "case": "CF-2025-037332",
+      "kind": "VACANT PROPERTIES- BLIGHTED CONDITION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871720722&hash=71F373255BA862D2090A37A4220645C27781638C1CD6A840019B15812775FE0D"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "324062900",
+      "addr": "3136 CLIFFORD ST",
+      "case": "CF-2025-037506",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=871724433&hash=4DF11AA92799559EF61DF517DED405392CF31BFCDB2689568D4B33572482E9C1"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "324062900",
+      "addr": "3136 CLIFFORD ST",
+      "kind": "ROW CONV/APT 3STY MASONRY"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
+  },
+  {
    "tag": "111209700",
    "cid": "111209700",
    "addr": "3148 N 17TH ST",
@@ -216993,64 +217038,7 @@
     ]
    },
    "as_of": "2026-12-06"
-  },
-  {
-   "tag": "213133000",
-   "cid": "213133000",
-   "addr": "640 JAMESTOWN AVE",
-   "zip": "19128",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "POWELL ALEC",
-   "careof": "",
-   "mail": "640 JAMESTOWN ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19128",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1269,
-   "year": 1950,
-   "value": 304600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-11-08",
-   "sale_price": 244500,
-   "home_state": "PA",
-   "mkt": 304600,
-   "score": 80,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "213133000",
-      "addr": "640 JAMESTOWN AVE",
-      "case": "627211",
-      "kind": "UNSAFE STRUCTURE"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "213133000",
-      "addr": "640 JAMESTOWN AVE",
-      "kind": "ROW B/GAR 2STY MASONRY"
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
   }
  ],
- "absentee_only": 127134
+ "absentee_only": 127133
 }

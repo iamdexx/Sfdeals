@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-06",
- "updated": "2026-12-06T01:23:22Z",
+ "updated": "2026-12-06T06:36:51Z",
  "count": 24244,
- "hot": 3312,
+ "hot": 3311,
  "leads": [
   {
    "tag": "110.36-4-17",
@@ -12748,63 +12748,6 @@
       "weight": 35,
       "label": "building condition poor (city assessor)",
       "value": "Poor"
-     }
-    ]
-   },
-   "as_of": "2026-12-06"
-  },
-  {
-   "tag": "90.57-3-2",
-   "cid": "90.57-3-2",
-   "addr": "19 ERSKINE",
-   "zip": "14215",
-   "county": "Erie County",
-   "muni": "",
-   "owner": "KABIR MOHAMMAD",
-   "careof": "",
-   "mail": "394 MINNESOTA AVE",
-   "mail_city": "Buffalo, Ny",
-   "mail_state": "",
-   "mail_zip": "14215",
-   "occ": null,
-   "landuse": "220",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2054,
-   "year": 1930,
-   "value": 159000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 140000,
-   "home_state": "NY",
-   "mkt": 159000,
-   "score": 40,
-   "why": [
-    "absentee",
-    "foreclosure or tax sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure or tax sale deed in the last 2 years",
-      "tag": "90.57-3-2",
-      "addr": "",
-      "deed_date": 1733461200000,
-      "deed_type": "Foreclosure",
-      "price": 140000
-     },
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure or tax sale deed in the last 2 years",
-      "tag": "90.57-3-2",
-      "addr": "",
-      "deed_date": 1733461200000,
-      "deed_type": "Foreclosure",
-      "price": 140000
      }
     ]
    },
@@ -113979,7 +113922,49 @@
     ]
    },
    "as_of": "2026-12-06"
+  },
+  {
+   "tag": "111.29-2-11.2",
+   "cid": "111.29-2-11.2",
+   "addr": "21 WEST",
+   "zip": "14201",
+   "county": "Erie County",
+   "muni": "",
+   "owner": "ALVIRA HECTOR",
+   "careof": "",
+   "mail": "21 WEST",
+   "mail_city": "Buffalo, Ny",
+   "mail_state": "",
+   "mail_zip": "14201",
+   "occ": null,
+   "landuse": "210",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1768,
+   "year": 1850,
+   "value": 169000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 10000,
+   "home_state": "NY",
+   "mkt": 169000,
+   "score": 15,
+   "why": [
+    "building condition fair, below normal (city assessor)"
+   ],
+   "signals": {
+    "condition_fair": [
+     {
+      "sig": "condition_fair",
+      "weight": 15,
+      "label": "building condition fair, below normal (city assessor)",
+      "value": "Fair"
+     }
+    ]
+   },
+   "as_of": "2026-12-06"
   }
  ],
- "absentee_only": 20932
+ "absentee_only": 20933
 }
