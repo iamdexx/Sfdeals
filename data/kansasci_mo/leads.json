@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-08",
- "updated": "2026-12-08T01:05:05Z",
- "count": 41314,
- "hot": 4310,
+ "updated": "2026-12-08T10:25:05Z",
+ "count": 41310,
+ "hot": 4303,
  "leads": [
   {
    "tag": "11651",
@@ -3094,6 +3094,69 @@
       "kind": "NPD - Property Violations",
       "status": "Case Pending",
       "opened": 1796080781000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "89183",
+   "cid": "89183",
+   "addr": "7715 NE 56TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Kabolizadeh Kamran",
+   "careof": "",
+   "mail": "15000 VALLEY VISTA BLVD",
+   "mail_city": "Sherman Oaks",
+   "mail_state": "CA",
+   "mail_zip": "91403",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 19670,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 19670,
+   "score": 70,
+   "why": [
+    "absentee",
+    "out of state",
+    "open property maintenance case (city)",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "89183",
+      "addr": "7715 NE 56TH ST",
+      "case": "NPD-2026-10330",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1783069451000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "89183",
+      "addr": "7715 NE 56TH ST",
+      "case": "NPD-2026-19050",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796693391000
      }
     ]
    },
@@ -8873,7 +8936,7 @@
       "addr": "1717 W 45TH ST",
       "case": "NPD-2026-18933",
       "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
+      "status": "In-Violation",
       "opened": 1796390287000
      }
     ]
@@ -11425,55 +11488,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "89183",
-   "cid": "89183",
-   "addr": "7715 NE 56TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Kabolizadeh Kamran",
-   "careof": "",
-   "mail": "15000 VALLEY VISTA BLVD",
-   "mail_city": "Sherman Oaks",
-   "mail_state": "CA",
-   "mail_zip": "91403",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 19670,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 19670,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "89183",
-      "addr": "7715 NE 56TH ST",
-      "case": "NPD-2026-10330",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1783069451000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "72243",
    "cid": "72243",
    "addr": "7812 E 113TH TER",
@@ -13832,6 +13846,56 @@
       "kind": "NPD - Dangerous Buildings",
       "status": "In-Violation",
       "opened": 1766413411000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "47012",
+   "cid": "47012",
+   "addr": "508 BLUE RIDGE BLVD",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "KDM Primero Casa LLC",
+   "careof": "",
+   "mail": "17398 CAMINITO CANASTO",
+   "mail_city": "San Diego",
+   "mail_state": "CA",
+   "mail_zip": "92127",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 12734,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 12734,
+   "score": 50,
+   "why": [
+    "absentee",
+    "out of state",
+    "fire damage case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "47012",
+      "addr": "508 BLUE RIDGE BLVD",
+      "case": "CPIN-FD-2026-00400",
+      "kind": "CPIN - Fire Damage",
+      "status": "In-Violation",
+      "opened": 1796693829000
      }
     ]
    },
@@ -33773,54 +33837,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "106308",
-   "cid": "106308",
-   "addr": "6112 CHARLOTTE ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Gravatt Mary Irene Trustee",
-   "careof": "",
-   "mail": "6112 CHARLOTTE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64110",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 42062,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 42062,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "106308",
-      "addr": "6112 CHARLOTTE ST",
-      "case": "NPD-2026-05290",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1778079368000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "106355",
    "cid": "106355",
    "addr": "6142 HARRISON ST",
@@ -44535,7 +44551,7 @@
       "addr": "1600 W 49TH ST",
       "case": "NPD-2026-18719",
       "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
+      "status": "In-Violation",
       "opened": 1795167814000
      }
     ]
@@ -48284,56 +48300,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1782246491000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "139221",
-   "cid": "139221",
-   "addr": "4346 LOCUST ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Ad Astra Enterprises LLC",
-   "careof": "",
-   "mail": "10304 MOHAWK RD",
-   "mail_city": "Leawood",
-   "mail_state": "KS",
-   "mail_zip": "66206",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 29577,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 29577,
-   "score": 40,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "139221",
-      "addr": "4346 LOCUST ST",
-      "case": "NPD-2026-18673",
-      "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
-      "opened": 1795031065000
      }
     ]
    },
@@ -66719,54 +66685,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1733260442000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "141322",
-   "cid": "141322",
-   "addr": "4317 STATE LINE RD",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Earl Andrew",
-   "careof": "",
-   "mail": "913 N PIUTE AVE",
-   "mail_city": "Independence",
-   "mail_state": "MO",
-   "mail_zip": "64056",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 48830,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 48830,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "141322",
-      "addr": "4317 STATE LINE RD",
-      "case": "NPD-2026-09522",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1782407066000
      }
     ]
    },
@@ -87803,55 +87721,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1760455719000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "113859",
-   "cid": "113859",
-   "addr": "2202 E 69TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Thompson Irrevocable Trust",
-   "careof": "",
-   "mail": "2201 E 69TH ST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64132",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 8128,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 8128,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "113859",
-      "addr": "2202 E 69TH ST",
-      "case": "NPD-2025-01806",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1741614639000
      }
     ]
    },
@@ -123259,7 +123128,148 @@
     ]
    },
    "as_of": "2026-12-08"
+  },
+  {
+   "tag": "78115",
+   "cid": "78115",
+   "addr": "3109 NE 39TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Gust Lowell E & Leota E",
+   "careof": "",
+   "mail": "3109 NE 39TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64117",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 14000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 14000,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "78115",
+      "addr": "3109 NE 39TH ST",
+      "case": "NPD-2026-16571",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1790344208000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "10986",
+   "cid": "10986",
+   "addr": "3118 E 12TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Abdelhameed Abdelhameed A",
+   "careof": "",
+   "mail": "3118 E 12TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64127",
+   "occ": null,
+   "landuse": 2200,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 11520,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 11520,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "10986",
+      "addr": "3118 E 12TH ST",
+      "case": "NPD-2026-18890",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1796159362000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "78123",
+   "cid": "78123",
+   "addr": "3118 NE 39TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Long Kevin",
+   "careof": "",
+   "mail": "3118 NE 39TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64117",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 14350,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 14350,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "78123",
+      "addr": "3118 NE 39TH ST",
+      "case": "NPD-2026-16572",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1790344368000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
   }
  ],
- "absentee_only": 37004
+ "absentee_only": 37007
 }

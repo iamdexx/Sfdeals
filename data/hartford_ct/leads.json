@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-08",
- "updated": "2026-12-08T01:03:18Z",
- "count": 30084,
+ "updated": "2026-12-08T10:22:01Z",
+ "count": 30083,
  "hot": 1227,
  "leads": [
   {
@@ -850,106 +850,6 @@
       "kind": "Building Code Case",
       "status": "In Violation",
       "opened": "2026-05-04"
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "202421041",
-   "cid": "202421041",
-   "addr": "248 PUTNAM ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "PAUL ETIENNE",
-   "careof": "",
-   "mail": "248 PUTNAM ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2258,
-   "year": 1900,
-   "value": 217200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-11-24",
-   "sale_price": 179900,
-   "home_state": "CT",
-   "mkt": 217200,
-   "score": 135,
-   "why": [
-    "city ordered the building or a unit vacated",
-    "city posted the building unfit to live in",
-    "city blight survey found the building vacant",
-    "open housing code violation"
-   ],
-   "signals": {
-    "vacate": [
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "202421041",
-      "addr": "248 PUTNAM ST",
-      "case": "HCE-VACATE-2025-000209",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2025-11-04"
-     },
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "202421041",
-      "addr": "248 PUTNAM ST",
-      "case": "HCE-VACATE-2025-000210",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2025-11-04"
-     }
-    ],
-    "placard": [
-     {
-      "sig": "placard",
-      "weight": 40,
-      "label": "city posted the building unfit to live in",
-      "tag": "202421041",
-      "addr": "248 PUTNAM ST",
-      "case": "HCE-PLAC-2025-000056",
-      "kind": "Placard",
-      "status": "Placard Compliance Required",
-      "opened": "2025-11-04"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "city blight survey found the building vacant",
-      "tag": "202421041",
-      "addr": "248 PUTNAM ST",
-      "case": "BRT-SURVINSP-2026-000177",
-      "kind": "BRT Survey Inspection",
-      "status": "Vacant - In Violation - 2026",
-      "opened": "2026-03-06"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "202421041",
-      "addr": "248 PUTNAM ST",
-      "case": "BLDG-CASE-25-000629",
-      "kind": "Building Code Case",
-      "status": "In Violation",
-      "opened": "2025-11-04"
      }
     ]
    },
@@ -6178,6 +6078,92 @@
       "kind": "PW Illegal Dumping",
       "status": "Inspector Follow UP",
       "opened": "2026-06-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "202421041",
+   "cid": "202421041",
+   "addr": "248 PUTNAM ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "PAUL ETIENNE",
+   "careof": "",
+   "mail": "248 PUTNAM ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06106",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2258,
+   "year": 1900,
+   "value": 217200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-11-24",
+   "sale_price": 179900,
+   "home_state": "CT",
+   "mkt": 217200,
+   "score": 95,
+   "why": [
+    "city ordered the building or a unit vacated",
+    "city blight survey found the building vacant",
+    "open housing code violation"
+   ],
+   "signals": {
+    "vacate": [
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "202421041",
+      "addr": "248 PUTNAM ST",
+      "case": "HCE-VACATE-2025-000209",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2025-11-04"
+     },
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "202421041",
+      "addr": "248 PUTNAM ST",
+      "case": "HCE-VACATE-2025-000210",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2025-11-04"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "city blight survey found the building vacant",
+      "tag": "202421041",
+      "addr": "248 PUTNAM ST",
+      "case": "BRT-SURVINSP-2026-000177",
+      "kind": "BRT Survey Inspection",
+      "status": "Vacant - In Violation - 2026",
+      "opened": "2026-03-06"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "202421041",
+      "addr": "248 PUTNAM ST",
+      "case": "BLDG-CASE-25-000629",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2025-11-04"
      }
     ]
    },
@@ -17274,6 +17260,17 @@
       "kind": "Non-Urgent Case",
       "status": "NOV Issued",
       "opened": "2026-06-16"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "221272120",
+      "addr": "39 WILLIAMS ST",
+      "case": "HCE-NUC-2026-001938",
+      "kind": "Non-Urgent Case",
+      "status": "NOV Issued",
+      "opened": "2026-11-18"
      }
     ]
    },
@@ -54861,53 +54858,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "161505097",
-   "cid": "161505097",
-   "addr": "214 SAYBROOKE ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "JAMES SHELLY ANN",
-   "careof": "",
-   "mail": "214 SAYBROOKE ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL ONE FAMILY",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1117,
-   "year": 1942,
-   "value": 171700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2003-12-04",
-   "sale_price": 1,
-   "home_state": "CT",
-   "mkt": 171700,
-   "score": 25,
-   "why": [
-    "open housing code violation"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "161505097",
-      "addr": "214 SAYBROOKE ST",
-      "case": "BLDG-CASE-25-000617",
-      "kind": "Building Code Case",
-      "status": "In Violation",
-      "opened": "2025-10-30"
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "78250-85",
    "cid": "78250-85",
    "addr": "22 SENECA DR",
@@ -60233,6 +60183,53 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "222280050",
+   "cid": "222280050",
+   "addr": "70 EDWARDS ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "BLAKE PRIMROSE",
+   "careof": "",
+   "mail": "70 EDWARDS ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06120",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2516,
+   "year": 2022,
+   "value": 268100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-12-01",
+   "sale_price": 285000,
+   "home_state": "CT",
+   "mkt": 268100,
+   "score": 25,
+   "why": [
+    "open housing code violation"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "222280050",
+      "addr": "70 EDWARDS ST",
+      "case": "BLDG-CASE-26-000688",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-07"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "72090-00084100",
    "cid": "72090-00084100",
    "addr": "71 COLBURN RD",
@@ -64025,5 +64022,5 @@
    "as_of": "2026-12-08"
   }
  ],
- "absentee_only": 28857
+ "absentee_only": 28856
 }

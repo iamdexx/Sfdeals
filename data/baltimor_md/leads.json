@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-08",
- "updated": "2026-12-08T01:05:42Z",
- "count": 119210,
- "hot": 7971,
+ "updated": "2026-12-08T10:24:29Z",
+ "count": 119211,
+ "hot": 7972,
  "leads": [
   {
    "tag": "2475C026",
@@ -1218,6 +1218,85 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "2975 013",
+   "cid": "2975 013",
+   "addr": "3926 FERNHILL AVE",
+   "zip": "21215",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "SAMUEL, ELLEN  (LIFE)",
+   "careof": "",
+   "mail": "3924 ROLLING RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1407,
+   "year": 1930,
+   "value": 73967,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 73967,
+   "score": 135,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "Open housing code case",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2975 013",
+      "addr": "3926 FERNHILL AVE",
+      "lien": 1191.84
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2975 013",
+      "addr": "3926 FERNHILL AVE",
+      "noticed": 1508771580000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2975 013",
+      "addr": "3926 FERNHILL AVE",
+      "type": "General Inspection",
+      "date": 1779926400000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2975 013",
+      "addr": "3926 FERNHILL AVE",
+      "type": "Boarding"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "0270 032",
    "cid": "0270 032",
    "addr": "414 S BENTALOU ST",
@@ -1961,6 +2040,83 @@
       "tag": "5053 017",
       "addr": "4632 YORK RD",
       "noticed": 1530822660000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "5053 029",
+   "cid": "5053 029",
+   "addr": "4658 YORK RD",
+   "zip": "21212",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "HASSAN, ALHAJI AJIBADE",
+   "careof": "",
+   "mail": "4658 YORK RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1792,
+   "year": 1920,
+   "value": 51733,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 51733,
+   "score": 125,
+   "why": [
+    "On 2026 tax sale list",
+    "Receivership case open",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5053 029",
+      "addr": "4658 YORK RD",
+      "lien": 183669.28
+     }
+    ],
+    "receivership": [
+     {
+      "sig": "receivership",
+      "weight": 35,
+      "label": "Receivership case open",
+      "tag": "5053 029",
+      "addr": "4658 YORK RD",
+      "filed": 1491969600000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "5053 029",
+      "addr": "4658 YORK RD",
+      "noticed": 1385493180000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "5053 029",
+      "addr": "4658 YORK RD",
+      "type": "Boarding"
      }
     ]
    },
@@ -4118,74 +4274,6 @@
       "addr": "3903 BOARMAN AVE",
       "type": "Maintenance Structure",
       "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "2975 013",
-   "cid": "2975 013",
-   "addr": "3926 FERNHILL AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "SAMUEL, ELLEN  (LIFE)",
-   "careof": "",
-   "mail": "3924 ROLLING RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1407,
-   "year": 1930,
-   "value": 73967,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 73967,
-   "score": 120,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "Open housing code case"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2975 013",
-      "addr": "3926 FERNHILL AVE",
-      "lien": 1191.84
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2975 013",
-      "addr": "3926 FERNHILL AVE",
-      "noticed": 1508771580000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2975 013",
-      "addr": "3926 FERNHILL AVE",
-      "type": "General Inspection",
-      "date": 1779926400000
      }
     ]
    },
@@ -7127,6 +7215,84 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "2441 007",
+   "cid": "2441 007",
+   "addr": "1612 N ELLAMONT ST",
+   "zip": "21216",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "JOSEPH N JONES & WF",
+   "careof": "",
+   "mail": "1612 N ELLAMONT ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1484,
+   "year": 1915,
+   "value": 55200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 55200,
+   "score": 110,
+   "why": [
+    "City in rem tax foreclosure",
+    "Vacant building notice",
+    "Open housing code case",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "2441 007",
+      "addr": "1612 N ELLAMONT ST",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2441 007",
+      "addr": "1612 N ELLAMONT ST",
+      "noticed": 1220545800000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2441 007",
+      "addr": "1612 N ELLAMONT ST",
+      "type": "Vacant Building",
+      "date": null
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2441 007",
+      "addr": "1612 N ELLAMONT ST",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "3250 032",
    "cid": "3250 032",
    "addr": "2412 LIBERTY HEIGHTS AVE",
@@ -7472,72 +7638,6 @@
       "tag": "3307A017",
       "addr": "4235 PARK HEIGHTS AVE",
       "noticed": 1487175120000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "5053 029",
-   "cid": "5053 029",
-   "addr": "4658 YORK RD",
-   "zip": "21212",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HASSAN, ALHAJI AJIBADE",
-   "careof": "",
-   "mail": "4658 YORK RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 1792,
-   "year": 1920,
-   "value": 51733,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 51733,
-   "score": 110,
-   "why": [
-    "On 2026 tax sale list",
-    "Receivership case open",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5053 029",
-      "addr": "4658 YORK RD",
-      "lien": 183669.28
-     }
-    ],
-    "receivership": [
-     {
-      "sig": "receivership",
-      "weight": 35,
-      "label": "Receivership case open",
-      "tag": "5053 029",
-      "addr": "4658 YORK RD",
-      "filed": 1491969600000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5053 029",
-      "addr": "4658 YORK RD",
-      "noticed": 1385493180000
      }
     ]
    },
@@ -11422,6 +11522,73 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "2717A049",
+   "cid": "2717A049",
+   "addr": "4017 OAKFORD AVE",
+   "zip": "21215",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "CANN, JAMES E",
+   "careof": "",
+   "mail": "P O BOX 11914",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2506,
+   "year": 1935,
+   "value": 69833,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 35000,
+   "home_state": "MD",
+   "mkt": 69833,
+   "score": 105,
+   "why": [
+    "absentee",
+    "City in rem tax foreclosure",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "2717A049",
+      "addr": "4017 OAKFORD AVE",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2717A049",
+      "addr": "4017 OAKFORD AVE",
+      "noticed": 1705081620000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2717A049",
+      "addr": "4017 OAKFORD AVE",
+      "type": "Boarding"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "2230F021",
    "cid": "2230F021",
    "addr": "41 N ABINGTON AVE",
@@ -11491,15 +11658,15 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "5898H047",
-   "cid": "5898H047",
-   "addr": "4107 EIERMAN AVE",
-   "zip": "21206",
+   "tag": "5197 015B",
+   "cid": "5197 015B",
+   "addr": "4417 OLD YORK RD",
+   "zip": "21212",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "KNIGHT-AUSTIN, WILLIE MAE",
+   "owner": "4 SPRINGS PROPERTIES LLC",
    "careof": "",
-   "mail": "8106 CARLSON LN",
+   "mail": "43315 COTTON COMMONS DR LEESBURG VA",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -11507,31 +11674,32 @@
    "landuse": "R ",
    "units": 1,
    "sqft": null,
-   "res_sqft": 1136,
-   "year": 1927,
-   "value": 116267,
+   "res_sqft": 1356,
+   "year": 1930,
+   "value": 107500,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
-   "sale_price": 36900,
+   "sale_price": 50000,
    "home_state": "MD",
-   "mkt": 116267,
+   "mkt": 107500,
    "score": 105,
    "why": [
     "absentee",
-    "City in rem tax foreclosure",
+    "On 2026 tax sale list",
     "Vacant building notice",
-    "City cleaning or boarding order"
+    "Open housing code case",
+    "investor owned"
    ],
    "signals": {
-    "inrem": [
+    "tax_sale": [
      {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "5898H047",
-      "addr": "4107 EIERMAN AVE",
-      "status": "VBN - In Rem"
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "lien": 25666.33
      }
     ],
     "vacant": [
@@ -11539,19 +11707,29 @@
       "sig": "vacant",
       "weight": 30,
       "label": "Vacant building notice",
-      "tag": "5898H047",
-      "addr": "4107 EIERMAN AVE",
-      "noticed": 1594133940000
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "noticed": 1796671140000
      }
     ],
-    "workorder": [
+    "code": [
      {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5898H047",
-      "addr": "4107 EIERMAN AVE",
-      "type": "Cleaning"
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "type": "Systems",
+      "date": null
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "5197 015B",
+      "addr": "4417 OLD YORK RD",
+      "type": "Systems",
+      "date": null
      }
     ]
    },
@@ -16286,73 +16464,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "2441 007",
-   "cid": "2441 007",
-   "addr": "1612 N ELLAMONT ST",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "JOSEPH N JONES & WF",
-   "careof": "",
-   "mail": "1612 N ELLAMONT ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1484,
-   "year": 1915,
-   "value": 55200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 55200,
-   "score": 95,
-   "why": [
-    "City in rem tax foreclosure",
-    "Vacant building notice",
-    "Open housing code case"
-   ],
-   "signals": {
-    "inrem": [
-     {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "2441 007",
-      "addr": "1612 N ELLAMONT ST",
-      "status": "VBN - In Rem"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2441 007",
-      "addr": "1612 N ELLAMONT ST",
-      "noticed": 1220545800000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2441 007",
-      "addr": "1612 N ELLAMONT ST",
-      "type": "Vacant Building",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "1127 066",
    "cid": "1127 066",
    "addr": "1614 E OLIVER ST",
@@ -16403,74 +16514,6 @@
       "tag": "1127 066",
       "addr": "1614 E OLIVER ST",
       "noticed": 1608598860000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "7184A025",
-   "cid": "7184A025",
-   "addr": "1621 CEREAL ST",
-   "zip": "21226",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DOLPHINS ENTERPRISES CORP",
-   "careof": "",
-   "mail": "400 SUNNY ISLES BLVD APT 1104 SUNNY ISLES BEACH FL",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 840,
-   "year": 1900,
-   "value": 60000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 40500,
-   "home_state": "MD",
-   "mkt": 60000,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "7184A025",
-      "addr": "1621 CEREAL ST",
-      "lien": 1472.49
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "7184A025",
-      "addr": "1621 CEREAL ST",
-      "noticed": 1773501000000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "7184A025",
-      "addr": "1621 CEREAL ST",
-      "type": "Boarding"
      }
     ]
    },
@@ -20507,74 +20550,6 @@
       "tag": "7446 058",
       "addr": "2350 SIDNEY AVE",
       "noticed": 1678399260000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "2548 009",
-   "cid": "2548 009",
-   "addr": "24 S AUGUSTA AVE",
-   "zip": "21229",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "BAIJI LLC",
-   "careof": "",
-   "mail": "1134 HIGH VISTA DR MILLS RINER NC",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2815,
-   "year": 1897,
-   "value": 206300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 195000,
-   "home_state": "MD",
-   "mkt": 206300,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2548 009",
-      "addr": "24 S AUGUSTA AVE",
-      "lien": 4841.98
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2548 009",
-      "addr": "24 S AUGUSTA AVE",
-      "noticed": 1749142020000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2548 009",
-      "addr": "24 S AUGUSTA AVE",
-      "type": "Boarding"
      }
     ]
    },
@@ -33421,15 +33396,15 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "2395 034",
-   "cid": "2395 034",
-   "addr": "2757 RIGGS AVE",
-   "zip": "21216",
+   "tag": "5412A017",
+   "cid": "5412A017",
+   "addr": "2803 EVERGREEN AVE",
+   "zip": "21214",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "BRYAN, LIZABETH A BRYAN, YHASMINE M",
+   "owner": "SALISBURY, DONALD SALISBURY, DOLORES",
    "careof": "",
-   "mail": "14104 DUNWOOD VALLEY BOWIE MD",
+   "mail": "2803 EVERGREEN AVE",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -33437,51 +33412,40 @@
    "landuse": "R ",
    "units": 1,
    "sqft": null,
-   "res_sqft": 1590,
-   "year": 1920,
-   "value": 50100,
+   "res_sqft": 2308,
+   "year": 1926,
+   "value": 72000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "MD",
-   "mkt": 50100,
+   "mkt": 72000,
    "score": 90,
    "why": [
-    "absentee",
+    "On 2026 tax sale list",
     "Vacant building notice",
-    "Open housing code case",
     "City cleaning or boarding order"
    ],
    "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5412A017",
+      "addr": "2803 EVERGREEN AVE",
+      "lien": 25655.91
+     }
+    ],
     "vacant": [
      {
       "sig": "vacant",
       "weight": 30,
       "label": "Vacant building notice",
-      "tag": "2395 034",
-      "addr": "2757 RIGGS AVE",
-      "noticed": 1770060420000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2395 034",
-      "addr": "2757 RIGGS AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1767830400000
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "2395 034",
-      "addr": "2757 RIGGS AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1767830400000
+      "tag": "5412A017",
+      "addr": "2803 EVERGREEN AVE",
+      "noticed": 1734701640000
      }
     ],
     "workorder": [
@@ -33489,9 +33453,9 @@
       "sig": "workorder",
       "weight": 15,
       "label": "City cleaning or boarding order",
-      "tag": "2395 034",
-      "addr": "2757 RIGGS AVE",
-      "type": "Cleaning"
+      "tag": "5412A017",
+      "addr": "2803 EVERGREEN AVE",
+      "type": "Boarding"
      }
     ]
    },
@@ -33666,72 +33630,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "5773 007",
-   "cid": "5773 007",
-   "addr": "3107 EVERGREEN AVE",
-   "zip": "21214",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MALONDE, EKUA",
-   "careof": "",
-   "mail": "3107 EVERGREEN AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2980,
-   "year": 1924,
-   "value": 255567,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 255567,
-   "score": 90,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5773 007",
-      "addr": "3107 EVERGREEN AVE",
-      "lien": 1210.0
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5773 007",
-      "addr": "3107 EVERGREEN AVE",
-      "noticed": 1792604400000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5773 007",
-      "addr": "3107 EVERGREEN AVE",
-      "type": "Boarding"
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "2916 001E",
    "cid": "2916 001E",
    "addr": "3407 SPRINGDALE AVE",
@@ -33844,15 +33742,15 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "2717A049",
-   "cid": "2717A049",
-   "addr": "4017 OAKFORD AVE",
-   "zip": "21215",
+   "tag": "5898H047",
+   "cid": "5898H047",
+   "addr": "4107 EIERMAN AVE",
+   "zip": "21206",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "CANN, JAMES E",
+   "owner": "KNIGHT-AUSTIN, WILLIE MAE",
    "careof": "",
-   "mail": "P O BOX 11914",
+   "mail": "8106 CARLSON LN",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -33860,15 +33758,15 @@
    "landuse": "R ",
    "units": 1,
    "sqft": null,
-   "res_sqft": 2506,
-   "year": 1935,
-   "value": 69833,
+   "res_sqft": 1136,
+   "year": 1927,
+   "value": 116267,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
-   "sale_price": 35000,
+   "sale_price": 36900,
    "home_state": "MD",
-   "mkt": 69833,
+   "mkt": 116267,
    "score": 90,
    "why": [
     "absentee",
@@ -33881,8 +33779,8 @@
       "sig": "inrem",
       "weight": 40,
       "label": "City in rem tax foreclosure",
-      "tag": "2717A049",
-      "addr": "4017 OAKFORD AVE",
+      "tag": "5898H047",
+      "addr": "4107 EIERMAN AVE",
       "status": "VBN - In Rem"
      }
     ],
@@ -33891,9 +33789,9 @@
       "sig": "vacant",
       "weight": 30,
       "label": "Vacant building notice",
-      "tag": "2717A049",
-      "addr": "4017 OAKFORD AVE",
-      "noticed": 1705081620000
+      "tag": "5898H047",
+      "addr": "4107 EIERMAN AVE",
+      "noticed": 1594133940000
      }
     ]
    },
@@ -34286,72 +34184,6 @@
       "tag": "5200 092",
       "addr": "710 E 43RD ST",
       "noticed": 1646672220000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "5476 001",
-   "cid": "5476 001",
-   "addr": "7100 HARFORD RD",
-   "zip": "21234",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "AJEBON, JOSEPHINE",
-   "careof": "",
-   "mail": "7100 HARFORD RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 2674,
-   "year": 1930,
-   "value": 56200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 180000,
-   "home_state": "MD",
-   "mkt": 56200,
-   "score": 90,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5476 001",
-      "addr": "7100 HARFORD RD",
-      "lien": 1584.58
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5476 001",
-      "addr": "7100 HARFORD RD",
-      "noticed": 1742309820000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5476 001",
-      "addr": "7100 HARFORD RD",
-      "type": "Boarding"
      }
     ]
    },
@@ -34801,6 +34633,72 @@
       "tag": "7779 002",
       "addr": "2534 WASHINGTON BLVD",
       "noticed": 1663178760000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "3170 011",
+   "cid": "3170 011",
+   "addr": "2807 ULMAN AVE",
+   "zip": "21215",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "LITTLEJOHN, RUTH",
+   "careof": "",
+   "mail": "2807 ULMAN AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 56967,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 93000,
+   "home_state": "MD",
+   "mkt": 56967,
+   "score": 85,
+   "why": [
+    "City in rem tax foreclosure",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "3170 011",
+      "addr": "2807 ULMAN AVE",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3170 011",
+      "addr": "2807 ULMAN AVE",
+      "noticed": 1463772900000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "3170 011",
+      "addr": "2807 ULMAN AVE",
+      "type": "Cleaning"
      }
     ]
    },
@@ -38953,6 +38851,63 @@
       "tag": "1466 088",
       "addr": "1618 N REGESTER ST",
       "noticed": 1634847720000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "7184A025",
+   "cid": "7184A025",
+   "addr": "1621 CEREAL ST",
+   "zip": "21226",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "DOLPHINS ENTERPRISES CORP",
+   "careof": "",
+   "mail": "400 SUNNY ISLES BLVD APT 1104 SUNNY ISLES BEACH FL",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 840,
+   "year": 1900,
+   "value": 60000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 40500,
+   "home_state": "MD",
+   "mkt": 60000,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "7184A025",
+      "addr": "1621 CEREAL ST",
+      "lien": 1472.49
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "7184A025",
+      "addr": "1621 CEREAL ST",
+      "noticed": 1773501000000
      }
     ]
    },
@@ -43834,6 +43789,63 @@
       "tag": "1690 038",
       "addr": "236 N MILTON AVE",
       "noticed": 1786761840000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "2548 009",
+   "cid": "2548 009",
+   "addr": "24 S AUGUSTA AVE",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "BAIJI LLC",
+   "careof": "",
+   "mail": "1134 HIGH VISTA DR MILLS RINER NC",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2815,
+   "year": 1897,
+   "value": 206300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 195000,
+   "home_state": "MD",
+   "mkt": 206300,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2548 009",
+      "addr": "24 S AUGUSTA AVE",
+      "lien": 4841.98
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2548 009",
+      "addr": "24 S AUGUSTA AVE",
+      "noticed": 1749142020000
      }
     ]
    },
@@ -50917,63 +50929,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "2748C005",
-   "cid": "2748C005",
-   "addr": "4111 FAIRVIEW AVE",
-   "zip": "21216",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "W.C.F. PROPERTIES, LLC",
-   "careof": "",
-   "mail": "10731 WICKWOOD CT ELLICOTT CITY MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1340,
-   "year": 1926,
-   "value": 131833,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 12000,
-   "home_state": "MD",
-   "mkt": 131833,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2748C005",
-      "addr": "4111 FAIRVIEW AVE",
-      "lien": 3250.61
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2748C005",
-      "addr": "4111 FAIRVIEW AVE",
-      "noticed": 1744315620000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "3814 062",
    "cid": "3814 062",
    "addr": "412 E 21ST ST",
@@ -51025,63 +50980,6 @@
       "tag": "3814 062",
       "addr": "412 E 21ST ST",
       "noticed": 1587576240000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "1672 054",
-   "cid": "1672 054",
-   "addr": "416 N MILTON AVE",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "RL RPD LLC",
-   "careof": "",
-   "mail": "5426 BAY CENTER DR STE 300 TAMPA FL",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1260,
-   "year": 1880,
-   "value": 152933,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 147750,
-   "home_state": "MD",
-   "mkt": 152933,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1672 054",
-      "addr": "416 N MILTON AVE",
-      "lien": 2260.48
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1672 054",
-      "addr": "416 N MILTON AVE",
-      "noticed": 1700672640000
      }
     ]
    },
@@ -52906,63 +52804,6 @@
       "tag": "5832C075",
       "addr": "5109 PEMBROKE AVE",
       "noticed": 1658583060000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "1658 084",
-   "cid": "1658 084",
-   "addr": "511 N BELNORD AVE",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CSW SFR 1 LLC",
-   "careof": "",
-   "mail": "1750 TYSONS BLVD STE 1500 MCLEAN VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1907,
-   "value": 84133,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 179653,
-   "home_state": "MD",
-   "mkt": 84133,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1658 084",
-      "addr": "511 N BELNORD AVE",
-      "lien": 4445.96
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1658 084",
-      "addr": "511 N BELNORD AVE",
-      "noticed": 1722811080000
      }
     ]
    },
@@ -63861,15 +63702,15 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "5412A017",
-   "cid": "5412A017",
-   "addr": "2803 EVERGREEN AVE",
-   "zip": "21214",
+   "tag": "2395 034",
+   "cid": "2395 034",
+   "addr": "2757 RIGGS AVE",
+   "zip": "21216",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "SALISBURY, DONALD SALISBURY, DOLORES",
+   "owner": "BRYAN, LIZABETH A BRYAN, YHASMINE M",
    "careof": "",
-   "mail": "2803 EVERGREEN AVE",
+   "mail": "14104 DUNWOOD VALLEY BOWIE MD",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -63877,39 +63718,50 @@
    "landuse": "R ",
    "units": 1,
    "sqft": null,
-   "res_sqft": 2308,
-   "year": 1926,
-   "value": 72000,
+   "res_sqft": 1590,
+   "year": 1920,
+   "value": 50100,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "MD",
-   "mkt": 72000,
+   "mkt": 50100,
    "score": 75,
    "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice"
+    "absentee",
+    "Vacant building notice",
+    "Open housing code case"
    ],
    "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5412A017",
-      "addr": "2803 EVERGREEN AVE",
-      "lien": 25655.91
-     }
-    ],
     "vacant": [
      {
       "sig": "vacant",
       "weight": 30,
       "label": "Vacant building notice",
-      "tag": "5412A017",
-      "addr": "2803 EVERGREEN AVE",
-      "noticed": 1734701640000
+      "tag": "2395 034",
+      "addr": "2757 RIGGS AVE",
+      "noticed": 1770060420000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2395 034",
+      "addr": "2757 RIGGS AVE",
+      "type": "HCD Sanitation Property",
+      "date": 1767830400000
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2395 034",
+      "addr": "2757 RIGGS AVE",
+      "type": "HCD Sanitation Property",
+      "date": 1767830400000
      }
     ]
    },
@@ -64931,6 +64783,61 @@
       "tag": "2451 054",
       "addr": "3105 BAKER ST",
       "noticed": 1769521800000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "5773 007",
+   "cid": "5773 007",
+   "addr": "3107 EVERGREEN AVE",
+   "zip": "21214",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "MALONDE, EKUA",
+   "careof": "",
+   "mail": "3107 EVERGREEN AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2980,
+   "year": 1924,
+   "value": 255567,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 255567,
+   "score": 75,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5773 007",
+      "addr": "3107 EVERGREEN AVE",
+      "lien": 1210.0
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "5773 007",
+      "addr": "3107 EVERGREEN AVE",
+      "noticed": 1792604400000
      }
     ]
    },
@@ -68641,73 +68548,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "5197 015B",
-   "cid": "5197 015B",
-   "addr": "4417 OLD YORK RD",
-   "zip": "21212",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "4 SPRINGS PROPERTIES LLC",
-   "careof": "",
-   "mail": "43315 COTTON COMMONS DR LEESBURG VA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1356,
-   "year": 1930,
-   "value": 107500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 50000,
-   "home_state": "MD",
-   "mkt": 107500,
-   "score": 75,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "lien": 25666.33
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "type": "Systems",
-      "date": null
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "5197 015B",
-      "addr": "4417 OLD YORK RD",
-      "type": "Systems",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "5197 016",
    "cid": "5197 016",
    "addr": "4423 OLD YORK RD",
@@ -70229,6 +70069,61 @@
       "addr": "626 N CURLEY ST",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "5476 001",
+   "cid": "5476 001",
+   "addr": "7100 HARFORD RD",
+   "zip": "21234",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "AJEBON, JOSEPHINE",
+   "careof": "",
+   "mail": "7100 HARFORD RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 2674,
+   "year": 1930,
+   "value": 56200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 180000,
+   "home_state": "MD",
+   "mkt": 56200,
+   "score": 75,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "5476 001",
+      "addr": "7100 HARFORD RD",
+      "lien": 1584.58
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "5476 001",
+      "addr": "7100 HARFORD RD",
+      "noticed": 1742309820000
      }
     ]
    },
@@ -71914,61 +71809,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "3170 011",
-   "cid": "3170 011",
-   "addr": "2807 ULMAN AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "LITTLEJOHN, RUTH",
-   "careof": "",
-   "mail": "2807 ULMAN AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 56967,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 93000,
-   "home_state": "MD",
-   "mkt": 56967,
-   "score": 70,
-   "why": [
-    "City in rem tax foreclosure",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "inrem": [
-     {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "3170 011",
-      "addr": "2807 ULMAN AVE",
-      "status": "VBN - In Rem"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3170 011",
-      "addr": "2807 ULMAN AVE",
-      "noticed": 1463772900000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "2132 027",
    "cid": "2132 027",
    "addr": "2835 LITTLE STAFFORD ST",
@@ -73256,6 +73096,63 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "2283 028",
+   "cid": "2283 028",
+   "addr": "513 N EDGEWOOD ST",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "SEVENS REAL ESTATE HOLDINGS ACQUISITION, LLC",
+   "careof": "",
+   "mail": "49 TRUMAN DR WOOD-RIDGE NJ",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1570,
+   "year": 1925,
+   "value": 124200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 22000,
+   "home_state": "MD",
+   "mkt": 124200,
+   "score": 70,
+   "why": [
+    "absentee",
+    "Receivership case open",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "receivership": [
+     {
+      "sig": "receivership",
+      "weight": 35,
+      "label": "Receivership case open",
+      "tag": "2283 028",
+      "addr": "513 N EDGEWOOD ST",
+      "filed": 1664856000000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2283 028",
+      "addr": "513 N EDGEWOOD ST",
+      "noticed": 1796669700000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "5165A021",
    "cid": "5165A021",
    "addr": "5217 YORK RD",
@@ -73307,73 +73204,6 @@
       "tag": "5165A021",
       "addr": "5217 YORK RD",
       "noticed": 1682954640000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "4511A039A",
-   "cid": "4511A039A",
-   "addr": "5317 CORDELIA AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "JONES, ANTHONY DURANT, MARIA",
-   "careof": "",
-   "mail": "5317 CORDELIA AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1288,
-   "year": 1926,
-   "value": 80200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 42000,
-   "home_state": "MD",
-   "mkt": 80200,
-   "score": 70,
-   "why": [
-    "Vacant building notice",
-    "Open housing code case",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "4511A039A",
-      "addr": "5317 CORDELIA AVE",
-      "noticed": 1764957420000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "4511A 039A",
-      "addr": "5317 CORDELIA AVE",
-      "type": "General Inspection",
-      "date": 1796342400000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "4511A039A",
-      "addr": "5317 CORDELIA AVE",
-      "type": "Boarding"
      }
     ]
    },
@@ -73545,6 +73375,62 @@
       "tag": "6235 018",
       "addr": "6624 QUAD AVE",
       "noticed": 1697550480000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "0251 032",
+   "cid": "0251 032",
+   "addr": "1020 W PRATT ST",
+   "zip": "21223",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "1020 CORPORATION, THE",
+   "careof": "",
+   "mail": "11920 EMERALD CT ELLICOTT CITY MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "I ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1925,
+   "value": 404700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 105000,
+   "home_state": "MD",
+   "mkt": 404700,
+   "score": 65,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "0251 032",
+      "addr": "1020 W PRATT ST",
+      "noticed": 1677793440000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "0251 032",
+      "addr": "1020 W PRATT ST",
+      "type": "Cleaning"
      }
     ]
    },
@@ -73806,6 +73692,62 @@
       "addr": "202 S LOUDON AVE",
       "type": "General Inspection",
       "date": 1783555200000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "3242 007I",
+   "cid": "3242 007I",
+   "addr": "2219 BRYANT AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "JAMES, EDWIN LEONARD (LIFE) JAMES, ENID          (LIFE)",
+   "careof": "",
+   "mail": "7423 RICKS WAY RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1428,
+   "year": 1920,
+   "value": 80567,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 80567,
+   "score": 65,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3242 007I",
+      "addr": "2219 BRYANT AVE",
+      "noticed": 1796343600000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "3242 007I",
+      "addr": "2219 BRYANT AVE",
+      "type": "Boarding"
      }
     ]
    },
@@ -75035,62 +74977,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "5136 007",
-   "cid": "5136 007",
-   "addr": "515 CORDING AVE",
-   "zip": "21212",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CARTER, MICHELLE RENEE DACAJ, ERIS",
-   "careof": "",
-   "mail": "199 PROSPECT CIRCLE SHREWSBURY PA",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1546,
-   "year": 1923,
-   "value": 230233,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 230233,
-   "score": 65,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "5136 007",
-      "addr": "515 CORDING AVE",
-      "noticed": 1756149600000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "5136 007",
-      "addr": "515 CORDING AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "3903A046",
    "cid": "3903A046",
    "addr": "515 E 39TH ST",
@@ -75524,6 +75410,62 @@
       "addr": "714 MCKEWIN AVE",
       "type": "HCD Sanitation Property",
       "date": null
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "0392 052",
+   "cid": "0392 052",
+   "addr": "812 W LANVALE ST",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "ANDERSON, CARMEN N.",
+   "careof": "",
+   "mail": "679 HENDRIX ST 2R BROOKLYN NY",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 2376,
+   "year": 1900,
+   "value": 133333,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 179999,
+   "home_state": "MD",
+   "mkt": 133333,
+   "score": 65,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "0392 052",
+      "addr": "812 W LANVALE ST",
+      "noticed": 1693341960000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "0392 052",
+      "addr": "812 W LANVALE ST",
+      "type": "Cleaning"
      }
     ]
    },
@@ -84451,64 +84393,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "1590 049",
-   "cid": "1590 049",
-   "addr": "920 N MONTFORD AVE",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "GARZA HOLDINGS LLC",
-   "careof": "",
-   "mail": "57 W TIMONIUM RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 60000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 80000,
-   "home_state": "MD",
-   "mkt": 60000,
-   "score": 60,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "Open housing code case",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1590 049",
-      "addr": "920 N MONTFORD AVE",
-      "noticed": 1753806780000
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "1590 049",
-      "addr": "920 N MONTFORD AVE",
-      "type": "HCD Sanitation Property",
-      "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "1523156240",
    "cid": "1523156240",
    "addr": "1008 MIDDLEBOROUGH RD",
@@ -93302,51 +93186,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "0251 032",
-   "cid": "0251 032",
-   "addr": "1020 W PRATT ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "1020 CORPORATION, THE",
-   "careof": "",
-   "mail": "11920 EMERALD CT ELLICOTT CITY MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "I ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1925,
-   "value": 404700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 105000,
-   "home_state": "MD",
-   "mkt": 404700,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "0251 032",
-      "addr": "1020 W PRATT ST",
-      "noticed": 1677793440000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "2394 022",
    "cid": "2394 022",
    "addr": "1021 POPLAR GROVE ST",
@@ -95295,63 +95134,6 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "1503 008",
-   "cid": "1503 008",
-   "addr": "1415 N PATTERSON PARK AVE",
-   "zip": "21213",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "STILL STANDING RESTORATIONS, LLC",
-   "careof": "",
-   "mail": "1618 ASHLAND AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 150000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 150000,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1503 008",
-      "addr": "1415 N PATTERSON PARK AVE",
-      "noticed": 1190127540000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1503 008",
-      "addr": "1415 N PATTERSON PARK AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
    "tag": "7188 001",
    "cid": "7188 001",
    "addr": "1432 CHERRY ST",
@@ -96427,6 +96209,63 @@
       "tag": "3241 007",
       "addr": "1713 GWYNNS FALLS PKWY",
       "noticed": 1580212680000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "0007 008",
+   "cid": "0007 008",
+   "addr": "1714 N MONROE ST",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "ZULIMA, LLC",
+   "careof": "",
+   "mail": "5000 THAYER CTR OAKLAND MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 64667,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 118000,
+   "home_state": "MD",
+   "mkt": 64667,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "0007 008",
+      "addr": "1714 N MONROE ST",
+      "noticed": 1759159500000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "0007 008",
+      "addr": "1714 N MONROE ST",
+      "type": "Boarding"
      }
     ]
    },
@@ -99149,51 +98988,6 @@
       "tag": "0159A031",
       "addr": "2215 W SARATOGA ST",
       "noticed": 1582150380000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "3242 007I",
-   "cid": "3242 007I",
-   "addr": "2219 BRYANT AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "JAMES, EDWIN LEONARD (LIFE) JAMES, ENID          (LIFE)",
-   "careof": "",
-   "mail": "7423 RICKS WAY RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1428,
-   "year": 1920,
-   "value": 80567,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 80567,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3242 007I",
-      "addr": "2219 BRYANT AVE",
-      "noticed": 1796343600000
      }
     ]
    },
@@ -109073,6 +108867,97 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "2748C005",
+   "cid": "2748C005",
+   "addr": "4111 FAIRVIEW AVE",
+   "zip": "21216",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "W.C.F. PROPERTIES, LLC",
+   "careof": "",
+   "mail": "10731 WICKWOOD CT ELLICOTT CITY MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1340,
+   "year": 1926,
+   "value": 131833,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 12000,
+   "home_state": "MD",
+   "mkt": 131833,
+   "score": 50,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2748C005",
+      "addr": "4111 FAIRVIEW AVE",
+      "lien": 3250.61
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "2298B019",
+   "cid": "2298B019",
+   "addr": "412 LYNDHURST ST",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "FORD JR. ETAL, LEVI",
+   "careof": "",
+   "mail": "0412 LYNDHURST ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1392,
+   "year": 1923,
+   "value": 81200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 81200,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2298B019",
+      "addr": "412 LYNDHURST ST",
+      "noticed": 1796672160000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "2530D031",
    "cid": "2530D031",
    "addr": "4123 POTTER ST",
@@ -109343,15 +109228,15 @@
    "as_of": "2026-12-08"
   },
   {
-   "tag": "1672 053",
-   "cid": "1672 053",
-   "addr": "418 N MILTON AVE",
+   "tag": "1672 054",
+   "cid": "1672 054",
+   "addr": "416 N MILTON AVE",
    "zip": "21224",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "JENKINS-DAUGHTERY, CHETARRA",
+   "owner": "RL RPD LLC",
    "careof": "",
-   "mail": "0418 N MILTON AVE",
+   "mail": "5426 BAY CENTER DR STE 300 TAMPA FL",
    "mail_city": "",
    "mail_state": "",
    "mail_zip": "",
@@ -109361,27 +109246,28 @@
    "sqft": null,
    "res_sqft": 1260,
    "year": 1880,
-   "value": 122433,
+   "value": 152933,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
-   "sale_price": 115000,
+   "sale_price": 147750,
    "home_state": "MD",
-   "mkt": 122433,
+   "mkt": 152933,
    "score": 50,
    "why": [
     "absentee",
-    "Vacant building notice"
+    "On 2026 tax sale list",
+    "investor owned"
    ],
    "signals": {
-    "vacant": [
+    "tax_sale": [
      {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1672 053",
-      "addr": "418 N MILTON AVE",
-      "noticed": 1710333600000
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1672 054",
+      "addr": "416 N MILTON AVE",
+      "lien": 2260.48
      }
     ]
    },
@@ -111270,6 +111156,52 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "1658 084",
+   "cid": "1658 084",
+   "addr": "511 N BELNORD AVE",
+   "zip": "21205",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "CSW SFR 1 LLC",
+   "careof": "",
+   "mail": "1750 TYSONS BLVD STE 1500 MCLEAN VA",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1907,
+   "value": 84133,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 179653,
+   "home_state": "MD",
+   "mkt": 84133,
+   "score": 50,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1658 084",
+      "addr": "511 N BELNORD AVE",
+      "lien": 4445.96
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "2216 026",
    "cid": "2216 026",
    "addr": "512 POPLAR GROVE ST",
@@ -111444,6 +111376,51 @@
       "tag": "5798 059H",
       "addr": "5133 HARFORD RD",
       "noticed": 1746203700000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
+   "tag": "5136 007",
+   "cid": "5136 007",
+   "addr": "515 CORDING AVE",
+   "zip": "21212",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "CARTER, MICHELLE RENEE DACAJ, ERIS",
+   "careof": "",
+   "mail": "199 PROSPECT CIRCLE SHREWSBURY PA",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1546,
+   "year": 1923,
+   "value": 230233,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 230233,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "5136 007",
+      "addr": "515 CORDING AVE",
+      "noticed": 1756149600000
      }
     ]
    },
@@ -114639,51 +114616,6 @@
       "tag": "1222 036",
       "addr": "804 N CENTRAL AVE",
       "noticed": 1716383100000
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "0392 052",
-   "cid": "0392 052",
-   "addr": "812 W LANVALE ST",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ANDERSON, CARMEN N.",
-   "careof": "",
-   "mail": "679 HENDRIX ST 2R BROOKLYN NY",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 2376,
-   "year": 1900,
-   "value": 133333,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 179999,
-   "home_state": "MD",
-   "mkt": 133333,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "0392 052",
-      "addr": "812 W LANVALE ST",
-      "noticed": 1693341960000
      }
     ]
    },
@@ -129535,6 +129467,61 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "3267 010",
+   "cid": "3267 010",
+   "addr": "2009 BRYANT AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "FITCHETT, JOYCE",
+   "careof": "",
+   "mail": "2009 BRYANT AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1526,
+   "year": 1920,
+   "value": 124500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 124500,
+   "score": 45,
+   "why": [
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3267 010",
+      "addr": "2009 BRYANT AVE",
+      "noticed": 1717792020000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "3267 010",
+      "addr": "2009 BRYANT AVE",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "1502003320",
    "cid": "1502003320",
    "addr": "2012 MIDDLEBOROUGH RD",
@@ -132675,6 +132662,52 @@
    "as_of": "2026-12-08"
   },
   {
+   "tag": "0162 114",
+   "cid": "0162 114",
+   "addr": "218 N MONROE ST",
+   "zip": "21223",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "ALI, SAQIB",
+   "careof": "",
+   "mail": "10703 LESTER ST SILVER SPRING MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 55200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": 11500,
+   "home_state": "MD",
+   "mkt": 55200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "Open housing code case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "0162 114",
+      "addr": "218 N MONROE ST",
+      "type": "Systems",
+      "date": 1796256000000
+     }
+    ]
+   },
+   "as_of": "2026-12-08"
+  },
+  {
    "tag": "3639 051",
    "cid": "3639 051",
    "addr": "218 W LORRAINE AVE",
@@ -135358,52 +135391,6 @@
       "addr": "2323 DRUID HILL AVE",
       "type": "HCD Sanitation Property",
       "date": null
-     }
-    ]
-   },
-   "as_of": "2026-12-08"
-  },
-  {
-   "tag": "6301 002",
-   "cid": "6301 002",
-   "addr": "233 S HIGHLAND AVE",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "BIRHANEMESKEL, YONAS",
-   "careof": "",
-   "mail": "0233 S HIGHLAND AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1456,
-   "year": 1920,
-   "value": 210633,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": 245000,
-   "home_state": "MD",
-   "mkt": 210633,
-   "score": 45,
-   "why": [
-    "absentee",
-    "Open housing code case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "Open housing code case",
-      "tag": "6301 002",
-      "addr": "233 S HIGHLAND AVE",
-      "type": "HCD Sanitation Property",
-      "date": 1786060800000
      }
     ]
    },
