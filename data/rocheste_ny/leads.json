@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-10",
- "updated": "2026-12-10T02:03:09Z",
- "count": 22982,
- "hot": 6117,
+ "updated": "2026-12-10T13:48:56Z",
+ "count": 22971,
+ "hot": 6105,
  "leads": [
   {
    "tag": "09179000010050000000",
@@ -972,89 +972,6 @@
       "sig": "dangerous",
       "weight": 40,
       "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "10621000030110000000",
-   "cid": "10621000030110000000",
-   "addr": "255 AVENUE C",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Hasabu Properties LLC",
-   "careof": "",
-   "mail": "78 STONECREST DR",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14615",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 90100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-12-15",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 90100,
-   "score": 130,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
-    "fire damage (city inspector)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "10621000030110000000",
-      "addr": "",
-      "case": "CE-833388",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "32",
-      "opened": 1751241600000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10621000030110000000",
-      "addr": "",
-      "case": "CE-845945",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "2",
-      "opened": 1780444800000
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 30,
-      "label": "fire damage (city inspector)",
       "value": "Yes"
      }
     ],
@@ -2352,6 +2269,74 @@
       "addr": "",
       "owed": 18109.52,
       "interest": 2187.56
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "10621000030110000000",
+   "cid": "10621000030110000000",
+   "addr": "255 AVENUE C",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Hasabu Properties LLC",
+   "careof": "",
+   "mail": "78 STONECREST DR",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14615",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1910,
+   "value": 90100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-12-15",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 90100,
+   "score": 105,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "fire damage (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10621000030110000000",
+      "addr": "",
+      "case": "CE-833388",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "32",
+      "opened": 1751241600000
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 30,
+      "label": "fire damage (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -4663,7 +4648,7 @@
       "addr": "",
       "case": "CE-833552",
       "kind": "Referral",
-      "status": "Open - Default",
+      "status": "Open - Ticketing",
       "open_violations": "19",
       "opened": 1751500800000
      },
@@ -5331,80 +5316,6 @@
       "addr": "",
       "owed": 3210.42,
       "interest": 256.5
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "09172000020520000000",
-   "cid": "09172000020520000000",
-   "addr": "286 WEAVER ST",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Rochester Hsg Dev Fund Corp",
-   "careof": "",
-   "mail": "16 E MAIN ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14614",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 63200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-05-15",
-   "sale_price": 10000,
-   "home_state": "NY",
-   "mkt": 63200,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "09172000020520000000",
-      "addr": "",
-      "case": "BCO-24-813006",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "23",
-      "opened": 1714953600000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09172000020520000000",
-      "addr": "",
-      "case": "CE-846052",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1780531200000
      }
     ],
     "vacant": [
@@ -7145,11 +7056,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10640000020620010000",
       "addr": "",
-      "case": "CE-847790",
-      "kind": "Get Tough",
+      "case": "746859",
+      "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1783555200000
+      "open_violations": "22",
+      "opened": 1663632000000
      },
      {
       "sig": "code_case",
@@ -7157,11 +7068,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10640000020620010000",
       "addr": "",
-      "case": "746859",
-      "kind": "Survey",
+      "case": "CE-847790",
+      "kind": "Get Tough",
       "status": "Open - Ticketing",
-      "open_violations": "22",
-      "opened": 1663632000000
+      "open_violations": "1",
+      "opened": 1783555200000
      }
     ],
     "tax_late": [
@@ -7686,7 +7597,7 @@
       "case": "748216",
       "kind": "Complaint",
       "status": "Open - Ticketing",
-      "open_violations": "16",
+      "open_violations": "17",
       "opened": 1666224000000
      }
     ],
@@ -8319,74 +8230,6 @@
       "status": "Open - Ticketing",
       "open_violations": "2",
       "opened": 1729814400000
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "10630000020480000000",
-   "cid": "10630000020480000000",
-   "addr": "976 N CLINTON AVE",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Renpro LLC",
-   "careof": "",
-   "mail": "9069 ELPIS RD",
-   "mail_city": "Camden Ny",
-   "mail_state": "",
-   "mail_zip": "13316",
-   "occ": null,
-   "landuse": "3 Family Residential",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 97500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-07-26",
-   "sale_price": 3650000,
-   "home_state": "NY",
-   "mkt": 97500,
-   "score": 95,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10630000020480000000",
-      "addr": "",
-      "case": "CE-845205",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "2",
-      "opened": 1779840000000
      }
     ],
     "dangerous": [
@@ -12671,7 +12514,7 @@
       "addr": "",
       "case": "CE-852686",
       "kind": "Survey",
-      "status": "Open",
+      "status": "Open - Default",
       "open_violations": "5",
       "opened": 1793664000000
      }
@@ -14462,6 +14305,67 @@
       "addr": "",
       "owed": 3280.15,
       "interest": 224.74
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "12036000010690000000",
+   "cid": "12036000010690000000",
+   "addr": "112-114 JEFFERSON AVE",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Collins Dondre",
+   "careof": "",
+   "mail": "213 WILDFLOWER DR",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14623",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1924,
+   "value": 89600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-02-21",
+   "sale_price": 15500,
+   "home_state": "NY",
+   "mkt": 89600,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "city taxes past due"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "12036000010690000000",
+      "addr": "",
+      "case": "CE-851276",
+      "kind": "Survey",
+      "status": "Open",
+      "open_violations": "7",
+      "opened": 1789430400000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12036000010690000000",
+      "addr": "",
+      "owed": 6523.3,
+      "interest": 514.21
      }
     ]
    },
@@ -18463,11 +18367,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12051000030320000000",
       "addr": "",
-      "case": "642202",
-      "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "5",
-      "opened": 1520294400000
+      "case": "CE-840892",
+      "kind": "ExpiredCO",
+      "status": "Open - Default",
+      "open_violations": "2",
+      "opened": 1773187200000
      },
      {
       "sig": "code_case",
@@ -18475,11 +18379,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12051000030320000000",
       "addr": "",
-      "case": "CE-840892",
-      "kind": "ExpiredCO",
-      "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1773187200000
+      "case": "642202",
+      "kind": "Survey",
+      "status": "Open - Ticketing",
+      "open_violations": "5",
+      "opened": 1520294400000
      }
     ],
     "tax_late": [
@@ -20557,6 +20461,65 @@
       "addr": "",
       "owed": 10013.4,
       "interest": 843.87
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "09172000020520000000",
+   "cid": "09172000020520000000",
+   "addr": "286 WEAVER ST",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Rochester Hsg Dev Fund Corp",
+   "careof": "",
+   "mail": "16 E MAIN ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14614",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 63200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-05-15",
+   "sale_price": 10000,
+   "home_state": "NY",
+   "mkt": 63200,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "09172000020520000000",
+      "addr": "",
+      "case": "BCO-24-813006",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "23",
+      "opened": 1714953600000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
      }
     ]
    },
@@ -23684,67 +23647,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "10579000010340000000",
-   "cid": "10579000010340000000",
-   "addr": "431 GLIDE ST",
-   "zip": "14606",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Hamdy Saleha",
-   "careof": "",
-   "mail": "431 GLILDE ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14606",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1926,
-   "value": 74200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-03-23",
-   "sale_price": 40000,
-   "home_state": "NY",
-   "mkt": 74200,
-   "score": 75,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "city taxes past due"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10579000010340000000",
-      "addr": "",
-      "case": "755621",
-      "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "16",
-      "opened": 1682899200000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10579000010340000000",
-      "addr": "",
-      "owed": 3000.0,
-      "interest": 107.43
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "10583000020460000000",
    "cid": "10583000020460000000",
    "addr": "432 JAY ST",
@@ -25076,6 +24978,67 @@
       "addr": "",
       "owed": 4867.7,
       "interest": 304.67
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "10574000030140000000",
+   "cid": "10574000030140000000",
+   "addr": "52 LIME ST",
+   "zip": "14606",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Hussain Syed",
+   "careof": "",
+   "mail": "77 W BLOOMFIELD RD",
+   "mail_city": "Pittsford Ny",
+   "mail_state": "",
+   "mail_zip": "14534",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1880,
+   "value": 55100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-07-08",
+   "sale_price": 187985,
+   "home_state": "NY",
+   "mkt": 55100,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "city taxes past due"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10574000030140000000",
+      "addr": "",
+      "case": "CE-853322",
+      "kind": "Get Tough",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1796774400000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "10574000030140000000",
+      "addr": "",
+      "owed": 14351.84,
+      "interest": 1864.27
      }
     ]
    },
@@ -27607,7 +27570,7 @@
       "case": "CE-836963",
       "kind": "ExpiredCO",
       "status": "Open - Ticketing",
-      "open_violations": "9",
+      "open_violations": "6",
       "opened": 1758585600000
      }
     ],
@@ -28602,7 +28565,7 @@
       "case": "CE-841949",
       "kind": "ExpiredCO",
       "status": "Open - Default",
-      "open_violations": "8",
+      "open_violations": "5",
       "opened": 1776643200000
      }
     ],
@@ -32838,11 +32801,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "09177000050190000000",
       "addr": "",
-      "case": "CE-840853",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1773014400000
+      "case": "CE-824628",
+      "kind": "Referral",
+      "status": "Open - Default",
+      "open_violations": "2",
+      "opened": 1734912000000
      },
      {
       "sig": "code_case",
@@ -32850,11 +32813,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "09177000050190000000",
       "addr": "",
-      "case": "CE-824628",
-      "kind": "Referral",
-      "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1734912000000
+      "case": "CE-840853",
+      "kind": "Get Tough",
+      "status": "Open - Ticketing",
+      "open_violations": "1",
+      "opened": 1773014400000
      }
     ],
     "vacant": [
@@ -37759,6 +37722,59 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "10630000020480000000",
+   "cid": "10630000020480000000",
+   "addr": "976 N CLINTON AVE",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Renpro LLC",
+   "careof": "",
+   "mail": "9069 ELPIS RD",
+   "mail_city": "Camden Ny",
+   "mail_state": "",
+   "mail_zip": "13316",
+   "occ": null,
+   "landuse": "3 Family Residential",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 97500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-07-26",
+   "sale_price": 3650000,
+   "home_state": "NY",
+   "mkt": 97500,
+   "score": 70,
+   "why": [
+    "absentee",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "10633000020380000000",
    "cid": "10633000020380000000",
    "addr": "984 CLIFFORD AVE",
@@ -40604,7 +40620,7 @@
       "addr": "",
       "case": "CE-852304",
       "kind": "Interior",
-      "status": "Open - Default",
+      "status": "Open - Work Schedule",
       "open_violations": "14",
       "opened": 1792454400000
      }
@@ -41918,11 +41934,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10551000010270000000",
       "addr": "",
-      "case": "747285",
-      "kind": "CodeEnf",
-      "status": "Open - Ticketing",
-      "open_violations": "5",
-      "opened": 1664236800000
+      "case": "CE-853291",
+      "kind": "Get Tough",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1796601600000
      },
      {
       "sig": "code_case",
@@ -41930,11 +41946,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10551000010270000000",
       "addr": "",
-      "case": "CE-853291",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1796601600000
+      "case": "747285",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "6",
+      "opened": 1664236800000
      }
     ],
     "tax_late": [
@@ -46952,11 +46968,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10644000030320010000",
       "addr": "",
-      "case": "CE-851515",
-      "kind": "Interior",
+      "case": "CE-849345",
+      "kind": "Survey",
       "status": "Open - Work Schedule",
-      "open_violations": "15",
-      "opened": 1790121600000
+      "open_violations": "8",
+      "opened": 1786060800000
      },
      {
       "sig": "code_case",
@@ -46964,11 +46980,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "10644000030320010000",
       "addr": "",
-      "case": "CE-849345",
-      "kind": "Survey",
+      "case": "CE-851515",
+      "kind": "Interior",
       "status": "Open - Work Schedule",
-      "open_violations": "8",
-      "opened": 1786060800000
+      "open_violations": "15",
+      "opened": 1790121600000
      }
     ],
     "tax_late": [
@@ -49124,8 +49140,8 @@
       "label": "city taxes past due",
       "tag": "09168000030300000000",
       "addr": "",
-      "owed": 3353.93,
-      "interest": 134.28
+      "owed": 3053.93,
+      "interest": 106.16
      }
     ]
    },
@@ -52955,8 +52971,8 @@
       "label": "city taxes past due",
       "tag": "12044000020600000000",
       "addr": "",
-      "owed": 5472.66,
-      "interest": 448.26
+      "owed": 5172.66,
+      "interest": 404.67
      }
     ]
    },
@@ -53064,7 +53080,7 @@
       "addr": "",
       "case": "CE-852701",
       "kind": "Survey",
-      "status": "Open",
+      "status": "Open - Default",
       "open_violations": "12",
       "opened": 1793664000000
      }
@@ -56226,11 +56242,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12153000010840000000",
       "addr": "",
-      "case": "CE-850252",
+      "case": "CE-811433",
       "kind": "Survey",
-      "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1787270400000
+      "status": "Open - Ticketing",
+      "open_violations": "3",
+      "opened": 1711324800000
      },
      {
       "sig": "code_case",
@@ -56238,11 +56254,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "12153000010840000000",
       "addr": "",
-      "case": "CE-811433",
+      "case": "CE-850252",
       "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "3",
-      "opened": 1711324800000
+      "status": "Open - Default",
+      "open_violations": "2",
+      "opened": 1787270400000
      }
     ],
     "tax_late": [
@@ -57543,11 +57559,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13525000020550000000",
       "addr": "",
-      "case": "665885",
-      "kind": "CodeEnf",
-      "status": "Open - Ticketing",
-      "open_violations": "13",
-      "opened": 1551139200000
+      "case": "CE-804510",
+      "kind": "Interior",
+      "status": "Open - Default",
+      "open_violations": "8",
+      "opened": 1691020800000
      },
      {
       "sig": "code_case",
@@ -57555,11 +57571,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13525000020550000000",
       "addr": "",
-      "case": "CE-804510",
-      "kind": "Interior",
-      "status": "Open - Default",
-      "open_violations": "8",
-      "opened": 1691020800000
+      "case": "665885",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "13",
+      "opened": 1551139200000
      }
     ],
     "tax_late": [
@@ -59102,18 +59118,6 @@
       "status": "Open - Ticketing",
       "open_violations": "21",
       "opened": 1625788800000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09170000020220000000",
-      "addr": "",
-      "case": "CE-843593",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1778803200000
      }
     ],
     "vacant": [
@@ -60789,66 +60793,6 @@
       "weight": 25,
       "label": "vacant house (city vacant list)",
       "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "10632000020030000000",
-   "cid": "10632000020030000000",
-   "addr": "77 BERNARD ST",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Deburgomaster Rowena",
-   "careof": "",
-   "mail": "77 BERNARD ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14621",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1890,
-   "value": 67500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2012-01-27",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 67500,
-   "score": 55,
-   "why": [
-    "open code case with unfixed violations (city)",
-    "city taxes past due"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10632000020030000000",
-      "addr": "",
-      "case": "CE-849594",
-      "kind": "Survey",
-      "status": "Open - Default",
-      "open_violations": "7",
-      "opened": 1786492800000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10632000020030000000",
-      "addr": "",
-      "owed": 2993.7,
-      "interest": 223.57
      }
     ]
    },
@@ -63566,8 +63510,8 @@
       "label": "city taxes past due",
       "tag": "10626000030890000000",
       "addr": "",
-      "owed": 4357.94,
-      "interest": 505.9
+      "owed": 4237.94,
+      "interest": 478.92
      }
     ]
    },
@@ -63796,11 +63740,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13624000020380000000",
       "addr": "",
-      "case": "723459",
-      "kind": "Survey",
+      "case": "CE-842437",
+      "kind": "CodeEnf",
       "status": "Open - Ticketing",
-      "open_violations": "9",
-      "opened": 1628035200000
+      "open_violations": "1",
+      "opened": 1778025600000
      },
      {
       "sig": "code_case",
@@ -63808,11 +63752,11 @@
       "label": "open code case with unfixed violations (city)",
       "tag": "13624000020380000000",
       "addr": "",
-      "case": "CE-842437",
-      "kind": "CodeEnf",
+      "case": "723459",
+      "kind": "Survey",
       "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1778025600000
+      "open_violations": "9",
+      "opened": 1628035200000
      }
     ],
     "vacant": [
@@ -65094,8 +65038,8 @@
       "label": "city taxes past due",
       "tag": "12153000030440000000",
       "addr": "",
-      "owed": 4831.73,
-      "interest": 346.86
+      "owed": 4331.73,
+      "interest": 274.21
      }
     ]
    },
@@ -65234,52 +65178,6 @@
       "addr": "",
       "owed": 3329.2,
       "interest": 162.36
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "12036000010690000000",
-   "cid": "12036000010690000000",
-   "addr": "112-114 JEFFERSON AVE",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Collins Dondre",
-   "careof": "",
-   "mail": "213 WILDFLOWER DR",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14623",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1924,
-   "value": 89600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-02-21",
-   "sale_price": 15500,
-   "home_state": "NY",
-   "mkt": 89600,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12036000010690000000",
-      "addr": "",
-      "owed": 6523.3,
-      "interest": 514.21
      }
     ]
    },
@@ -65611,8 +65509,8 @@
       "label": "city taxes past due",
       "tag": "10650000020010000000",
       "addr": "",
-      "owed": 9601.52,
-      "interest": 1277.81
+      "owed": 6008.52,
+      "interest": 510.89
      }
     ]
    },
@@ -72704,8 +72602,8 @@
       "label": "city taxes past due",
       "tag": "10568000010320000000",
       "addr": "",
-      "owed": 18627.05,
-      "interest": 1306.44
+      "owed": 14627.05,
+      "interest": 730.35
      }
     ]
    },
@@ -75348,8 +75246,8 @@
       "label": "city taxes past due",
       "tag": "10729000010230000000",
       "addr": "",
-      "owed": 4146.42,
-      "interest": 256.38
+      "owed": 3377.23,
+      "interest": 152.12
      }
     ]
    },
@@ -82772,8 +82670,8 @@
       "label": "city taxes past due",
       "tag": "12050000020140000000",
       "addr": "",
-      "owed": 3748.97,
-      "interest": 313.81
+      "owed": 3348.97,
+      "interest": 255.69
      }
     ]
    },
@@ -84450,8 +84348,8 @@
       "label": "city taxes past due",
       "tag": "10668000030130000000",
       "addr": "",
-      "owed": 11720.25,
-      "interest": 2004.01
+      "owed": 11055.24,
+      "interest": 1793.36
      }
     ]
    },
@@ -92528,8 +92426,8 @@
       "label": "city taxes past due",
       "tag": "09171000010340000000",
       "addr": "",
-      "owed": 2686.18,
-      "interest": 167.63
+      "owed": 2486.18,
+      "interest": 138.57
      }
     ]
    },
@@ -92666,8 +92564,8 @@
       "label": "city taxes past due",
       "tag": "10542000010880010000",
       "addr": "",
-      "owed": 24843.23,
-      "interest": 5336.9
+      "owed": 9434.51,
+      "interest": 696.61
      }
     ]
    },
@@ -95524,52 +95422,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "12081000010050000000",
-   "cid": "12081000010050000000",
-   "addr": "421 WOODBINE AVE",
-   "zip": "14619",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Morrow Levern Sr",
-   "careof": "",
-   "mail": "78 TIMON ST",
-   "mail_city": "Buffalo Ny",
-   "mail_state": "",
-   "mail_zip": "14211",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1922,
-   "value": 158500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2005-11-07",
-   "sale_price": 71000,
-   "home_state": "NY",
-   "mkt": 158500,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12081000010050000000",
-      "addr": "",
-      "owed": 3863.84,
-      "interest": 173.36
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "12181000010430000000",
    "cid": "12181000010430000000",
    "addr": "425 CAROLINE ST",
@@ -98241,8 +98093,8 @@
       "label": "city taxes past due",
       "tag": "09033000020310000000",
       "addr": "",
-      "owed": 9093.86,
-      "interest": 1270.13
+      "owed": 9301.57,
+      "interest": 1325.19
      }
     ]
    },
@@ -98563,8 +98415,8 @@
       "label": "city taxes past due",
       "tag": "09182000020580000000",
       "addr": "",
-      "owed": 4562.29,
-      "interest": 315.58
+      "owed": 4312.29,
+      "interest": 279.26
      }
     ]
    },
@@ -100412,8 +100264,8 @@
       "label": "city taxes past due",
       "tag": "10573000020780000000",
       "addr": "",
-      "owed": 2680.32,
-      "interest": 142.42
+      "owed": 2480.33,
+      "interest": 116.34
      }
     ]
    },
@@ -100688,8 +100540,8 @@
       "label": "city taxes past due",
       "tag": "12036000010440000000",
       "addr": "",
-      "owed": 6498.97,
-      "interest": 456.8
+      "owed": 6298.97,
+      "interest": 427.74
      }
     ]
    },
@@ -101023,52 +100875,6 @@
       "addr": "",
       "owed": 3085.2,
       "interest": 173.36
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "10574000030140000000",
-   "cid": "10574000030140000000",
-   "addr": "52 LIME ST",
-   "zip": "14606",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Hussain Syed",
-   "careof": "",
-   "mail": "77 W BLOOMFIELD RD",
-   "mail_city": "Pittsford Ny",
-   "mail_state": "",
-   "mail_zip": "14534",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1880,
-   "value": 55100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-07-08",
-   "sale_price": 187985,
-   "home_state": "NY",
-   "mkt": 55100,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10574000030140000000",
-      "addr": "",
-      "owed": 14351.84,
-      "interest": 1864.27
      }
     ]
    },
@@ -103448,52 +103254,6 @@
       "addr": "",
       "owed": 5508.31,
       "interest": 394.06
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "12176000010650000000",
-   "cid": "12176000010650000000",
-   "addr": "59 AVONDALE PARK",
-   "zip": "14620",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Allen Paul D",
-   "careof": "",
-   "mail": "59 AVONDALE PK",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14620",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 185600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1993-02-25",
-   "sale_price": 87500,
-   "home_state": "NY",
-   "mkt": 185600,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city taxes past due"
-   ],
-   "signals": {
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12176000010650000000",
-      "addr": "",
-      "owed": 3795.03,
-      "interest": 169.39
      }
     ]
    },
@@ -112270,8 +112030,8 @@
       "label": "city taxes past due",
       "tag": "10575000020420000000",
       "addr": "",
-      "owed": 6100.18,
-      "interest": 724.26
+      "owed": 5835.36,
+      "interest": 664.73
      }
     ]
    },
@@ -116195,55 +115955,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "10771000020710000000",
-   "cid": "10771000020710000000",
-   "addr": "10 MAXSON ST",
-   "zip": "14609",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Avetisyan Vadim",
-   "careof": "",
-   "mail": "16 SIMONE TER",
-   "mail_city": "Webster Ny",
-   "mail_state": "",
-   "mail_zip": "14580",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1954,
-   "value": 171000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2004-03-05",
-   "sale_price": 23000,
-   "home_state": "NY",
-   "mkt": 171000,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10771000020710000000",
-      "addr": "",
-      "case": "CE-848246",
-      "kind": "Complaint",
-      "status": "Open - Default",
-      "open_violations": "1",
-      "opened": 1784246400000
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "12058000030470000000",
    "cid": "12058000030470000000",
    "addr": "10 ORLEANS ST",
@@ -118192,6 +117903,55 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "09173000030220000000",
+   "cid": "09173000030220000000",
+   "addr": "114 ERNST ST",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Taylor Desmond",
+   "careof": "",
+   "mail": "39 BRADHURST AVE",
+   "mail_city": "New York Ny",
+   "mail_state": "",
+   "mail_zip": "10030",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1914,
+   "value": 88700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-05-30",
+   "sale_price": 48500,
+   "home_state": "NY",
+   "mkt": 88700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "09173000030220000000",
+      "addr": "",
+      "case": "CE-853312",
+      "kind": "Interior",
+      "status": "Open",
+      "open_violations": "11",
+      "opened": 1796688000000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "09066000020020000000",
    "cid": "09066000020020000000",
    "addr": "1140 DEWEY AVE",
@@ -118817,6 +118577,55 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "12036000010680010000",
+   "cid": "12036000010680010000",
+   "addr": "118-120 JEFFERSON AVE",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Avies Samantha D Avies Eddie J",
+   "careof": "",
+   "mail": "453 RED SPRUCE LN",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14616",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1994,
+   "value": 115500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1994-11-23",
+   "sale_price": 79500,
+   "home_state": "NY",
+   "mkt": 115500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "12036000010680010000",
+      "addr": "",
+      "case": "CE-851277",
+      "kind": "Referral",
+      "status": "Open",
+      "open_violations": "5",
+      "opened": 1789516800000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "12071000030010000000",
    "cid": "12071000030010000000",
    "addr": "1182 GENESEE PARK BLVD",
@@ -119231,7 +119040,7 @@
       "addr": "",
       "case": "CE-852681",
       "kind": "Survey",
-      "status": "Open",
+      "status": "Open - Default",
       "open_violations": "2",
       "opened": 1793664000000
      }
@@ -122035,18 +121844,6 @@
    ],
    "signals": {
     "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "12082000010260000000",
-      "addr": "",
-      "case": "CE-846267",
-      "kind": "",
-      "status": "Open - Default",
-      "open_violations": "1",
-      "opened": 1780963200000
-     },
      {
       "sig": "code_case",
       "weight": 25,
@@ -127553,7 +127350,7 @@
       "case": "750363",
       "kind": "CodeEnf",
       "status": "Open - Default",
-      "open_violations": "11",
+      "open_violations": "8",
       "opened": 1670630400000
      }
     ]
@@ -130056,6 +129853,55 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "10629000010310000000",
+   "cid": "10629000010310000000",
+   "addr": "3 ARIEL PARK",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Green Mandel",
+   "careof": "",
+   "mail": "78 VINEDALE AVE",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14622",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 84800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-12-04",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 84800,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10629000010310000000",
+      "addr": "",
+      "case": "CE-853324",
+      "kind": "Interior",
+      "status": "Open",
+      "open_violations": "12",
+      "opened": 1796774400000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "10652000020170000000",
    "cid": "10652000020170000000",
    "addr": "3 EIGHTH ST",
@@ -130342,7 +130188,7 @@
       "case": "CE-837728",
       "kind": "Interior",
       "status": "Open - Default",
-      "open_violations": "2",
+      "open_violations": "12",
       "opened": 1760918400000
      }
     ]
@@ -132633,7 +132479,105 @@
     ]
    },
    "as_of": "2026-12-10"
+  },
+  {
+   "tag": "12176000010580000000",
+   "cid": "12176000010580000000",
+   "addr": "36 AVONDALE PARK",
+   "zip": "14620",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Nitzsche Tobias",
+   "careof": "",
+   "mail": "3107 S 18TH ST",
+   "mail_city": "Tacoma Wa",
+   "mail_state": "",
+   "mail_zip": "98405",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1910,
+   "value": 287600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2012-02-01",
+   "sale_price": 140000,
+   "home_state": "NY",
+   "mkt": 287600,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "12176000010580000000",
+      "addr": "",
+      "case": "638259",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "22",
+      "opened": 1511136000000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "10764000010200000000",
+   "cid": "10764000010200000000",
+   "addr": "36 LOCKWOOD ST",
+   "zip": "14609",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Shank Sarah E Lacroix David",
+   "careof": "",
+   "mail": "75 EASTLAND AVE",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14618",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1925,
+   "value": 237700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-03-23",
+   "sale_price": 230000,
+   "home_state": "NY",
+   "mkt": 237700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10764000010200000000",
+      "addr": "",
+      "case": "733326",
+      "kind": "CodeEnf",
+      "status": "Open - Default",
+      "open_violations": "3",
+      "opened": 1647993600000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
   }
  ],
- "absentee_only": 16865
+ "absentee_only": 16866
 }

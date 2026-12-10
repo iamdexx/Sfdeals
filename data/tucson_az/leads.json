@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-10",
- "updated": "2026-12-10T02:05:13Z",
- "count": 63935,
- "hot": 3624,
+ "updated": "2026-12-10T13:47:02Z",
+ "count": 63906,
+ "hot": 3629,
  "leads": [
   {
    "tag": "119041240",
@@ -76,6 +76,104 @@
       "status": "Citation",
       "note": "VANS: TPD REQUEST-SQUATTERS AND CRIMINAL ACTIVITY IN DILAPITATED DWELLING WITH NO UTILITIES",
       "parcel": "119041240"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "115081580",
+   "cid": "115081580",
+   "addr": "1109 N 11TH AVE",
+   "zip": "85705",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "LUNA CARLOS SERGIO",
+   "careof": "",
+   "mail": "9849 N CROOK LN",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85742",
+   "occ": null,
+   "landuse": "0121",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 170568,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 170568,
+   "score": 90,
+   "why": [
+    "absentee",
+    "vacant or neglected building case (city)",
+    "housing or building code case (city)",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant or neglected building case (city)",
+      "tag": "CE-VIO0926-03654",
+      "addr": "1109 N 11TH AVE",
+      "kind": "Vacant/Nuisance Buildings",
+      "status": "Citation",
+      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
+      "parcel": "115081580"
+     },
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant or neglected building case (city)",
+      "tag": "CE-VIO0926-03654",
+      "addr": "1109 N 11TH AVE",
+      "kind": "VANS Program",
+      "status": "Citation",
+      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
+      "parcel": "115081580"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0926-03904",
+      "addr": "1109 N 11TH AVE",
+      "kind": "Building",
+      "status": "Assigned",
+      "note": "RFIR - TFD Emergency Callout for a residential structure fire",
+      "parcel": "115081580"
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0726-02793",
+      "addr": "1109 N 11TH AVE",
+      "kind": "Property Maintenance",
+      "status": "Referred",
+      "note": "REFERRED CE-VIO0926-03654:\nPMMULT / Construction of shanty town home in backyard. Numerous piles of trash and other refuse visible from street view. Heavy\nhomeless foot traffic to property.\n",
+      "parcel": "115081580"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0926-03654",
+      "addr": "1109 N 11TH AVE",
+      "kind": "Property Maintenance",
+      "status": "Citation",
+      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
+      "parcel": "115081580"
      }
     ]
    },
@@ -752,103 +850,6 @@
       "status": "Closed - City Abated",
       "note": "RVAC/PMMULT: People breaking into vacant property; boards removed. (W2)",
       "parcel": "135040950"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "115081580",
-   "cid": "115081580",
-   "addr": "1109 N 11TH AVE",
-   "zip": "85705",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "LUNA CARLOS SERGIO",
-   "careof": "",
-   "mail": "1109 N 11TH AVE",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85705",
-   "occ": null,
-   "landuse": "0121",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 170568,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 170568,
-   "score": 70,
-   "why": [
-    "vacant or neglected building case (city)",
-    "housing or building code case (city)",
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant or neglected building case (city)",
-      "tag": "CE-VIO0926-03654",
-      "addr": "1109 N 11TH AVE",
-      "kind": "Vacant/Nuisance Buildings",
-      "status": "Citation",
-      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
-      "parcel": "115081580"
-     },
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant or neglected building case (city)",
-      "tag": "CE-VIO0926-03654",
-      "addr": "1109 N 11TH AVE",
-      "kind": "VANS Program",
-      "status": "Citation",
-      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
-      "parcel": "115081580"
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO0926-03904",
-      "addr": "1109 N 11TH AVE",
-      "kind": "Building",
-      "status": "Assigned",
-      "note": "RFIR - TFD Emergency Callout for a residential structure fire",
-      "parcel": "115081580"
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0726-02793",
-      "addr": "1109 N 11TH AVE",
-      "kind": "Property Maintenance",
-      "status": "Referred",
-      "note": "REFERRED CE-VIO0926-03654:\nPMMULT / Construction of shanty town home in backyard. Numerous piles of trash and other refuse visible from street view. Heavy\nhomeless foot traffic to property.\n",
-      "parcel": "115081580"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0926-03654",
-      "addr": "1109 N 11TH AVE",
-      "kind": "Property Maintenance",
-      "status": "Citation",
-      "note": "VANS-Dilapidated building, egress issues, electrical issues, health hazards",
-      "parcel": "115081580"
      }
     ]
    },
@@ -2383,6 +2384,68 @@
       "status": "Closed - Resolved",
       "note": "WEEDS: Overgrown weeds in the front yard",
       "parcel": "124121690"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "112060210",
+   "cid": "112060210",
+   "addr": "1970 E GLENN ST",
+   "zip": "85719",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "HUYNH BANG PHI & DUNG THANH CP/RS",
+   "careof": "",
+   "mail": "5365 N ESTELLE DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85718",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 390422,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 390422,
+   "score": 60,
+   "why": [
+    "absentee",
+    "housing or building code case (city)",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1226-04948",
+      "addr": "1970 E GLENN ST",
+      "kind": "Minimum  Housing",
+      "status": "Assigned",
+      "note": "RMIN / Leaking coming from the attic and multiple damaged electrical outlets. ",
+      "parcel": "112060210"
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0425-01711",
+      "addr": "1970 E GLENN ST",
+      "kind": "Property Maintenance",
+      "status": "Closed - Resolved",
+      "note": "MULT / Buffelgrass along ROW,; weeds and debris in alley back of property, and unpermitted large shed in front yard",
+      "parcel": "112060210"
      }
     ]
    },
@@ -18301,7 +18364,7 @@
       "tag": "CE-VIO1026-04463",
       "addr": "911 S MARVIN AVE",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WEEDS: Tall grass and weeds in both front and back yard",
       "parcel": "134160220"
      }
@@ -19577,7 +19640,7 @@
       "tag": "CE-VIO0326-01031",
       "addr": "1731 E MINORKA ST",
       "kind": "Building",
-      "status": "Assigned",
+      "status": "Notice of Violation",
       "note": "HOUSE FIRE",
       "parcel": "140211460"
      }
@@ -19590,7 +19653,7 @@
       "tag": "CE-VIO0326-01031",
       "addr": "1731 E MINORKA ST",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Notice of Violation",
       "note": "HOUSE FIRE",
       "parcel": "140211460"
      }
@@ -26028,7 +26091,7 @@
       "tag": "CE-VIO1126-04690",
       "addr": "1077 S SPECKLED STONE WY",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "TREES/ Property has a tree in their backyard that is overgrown and affecting the wash drainage. ",
       "parcel": "134052300"
      }
@@ -27401,7 +27464,7 @@
       "tag": "CE-VIO1126-04861",
       "addr": "125 N 3RD AVE",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WEEDS/Overgrown weeds and trash including stacks of weathered cardboard on front side and back yard. ",
       "parcel": "117063110"
      }
@@ -27545,7 +27608,7 @@
       "tag": "CE-VIO0926-03878",
       "addr": "1303 N WALNUT BL",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "REFS/ Filled garbage bags south of property. ",
       "parcel": "12213101F"
      }
@@ -28516,7 +28579,7 @@
       "tag": "CE-VIO0726-03179",
       "addr": "1504 N PLAZA DE LIRIOS",
       "kind": "Property Maintenance",
-      "status": "Citation",
+      "status": "Court Hearing",
       "note": "REFS / trash and more than 10 portable restrooms in the backyard. ",
       "parcel": "116061580"
      }
@@ -29416,6 +29479,54 @@
       "status": "Closed - Resolved",
       "note": "JMV/inoperable motorhome and a inoperable van stored in the front yard in plain view.",
       "parcel": "122162830"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "121090870",
+   "cid": "121090870",
+   "addr": "1738 N CLOVERLAND AVE",
+   "zip": "85712",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "MUTWARE ALEX & ALINE CP/RS",
+   "careof": "",
+   "mail": "2789 W ROSALYNN PL",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85705",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 265542,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 265542,
+   "score": 35,
+   "why": [
+    "absentee",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-04957",
+      "addr": "1738 N CLOVERLAND AVE",
+      "kind": "Property Maintenance",
+      "status": "Received",
+      "note": "REFS/multiple mattresses, box springs, and some furniture out on their property for multiple months. Mattresses have notes stating that they have bed bugs. ",
+      "parcel": "121090870"
      }
     ]
    },
@@ -30347,54 +30458,6 @@
       "status": "Closed - Resolved",
       "note": "JMV: there are multiple cars in the backyard. A couple with license plate & some with NO license plates most appear to be inoperable. They have been back there for many many months. It appears more vehicles are accumulating over the months. I do still believe there is an RV trailer still back there as well and this can be seen from the alleyway which is accessible by the public. Too many vehicles to list or take pictures of.",
       "parcel": "132101790"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "112060210",
-   "cid": "112060210",
-   "addr": "1970 E GLENN ST",
-   "zip": "85719",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "HUYNH BANG PHI & DUNG THANH CP/RS",
-   "careof": "",
-   "mail": "5365 N ESTELLE DR",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85718",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 390422,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 390422,
-   "score": 35,
-   "why": [
-    "absentee",
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0425-01711",
-      "addr": "1970 E GLENN ST",
-      "kind": "Property Maintenance",
-      "status": "Closed - Resolved",
-      "note": "MULT / Buffelgrass along ROW,; weeds and debris in alley back of property, and unpermitted large shed in front yard",
-      "parcel": "112060210"
      }
     ]
    },
@@ -31782,6 +31845,54 @@
       "status": "Closed - Resolved",
       "note": "WEEDS: Overgrown vegetation on the property ",
       "parcel": "13821024B"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "132102690",
+   "cid": "132102690",
+   "addr": "2110 E HANCOCK VISTA",
+   "zip": "85713",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "ALLEN JAMES G & ROMERO WENDY FAY & ARTHUR JUNIOR",
+   "careof": "",
+   "mail": "2110 E HANCOCK VIS",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85713",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 186120,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 186120,
+   "score": 35,
+   "why": [
+    "absentee",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-04958",
+      "addr": "2110 E HANCOCK VISTA",
+      "kind": "Property Maintenance",
+      "status": "Assigned",
+      "note": "JMV- MANY JUNK SALVAGE VEHICLES APX. 6 TO 10. WITH A 1-2 BODY SHOPS IN BACK YARD. SCRAP METAL IN BACK\nYARD. SEVERAL YEARS AGO ONE JUNK SALVAGE VEHICLE CAUGHT FIRE. ONE VEHICLE IS AGAINST THE\nFENCE ON THE WEST SIDE OF PROPERTY AT 2118 E. HANCOCK VISTA. MULTIPLE ANIMALS ON BOTH SIDES OF\nHOUSE.\n",
+      "parcel": "132102690"
      }
     ]
    },
@@ -34289,7 +34400,7 @@
       "tag": "CE-VIO0626-02649",
       "addr": "2557 E TOWNER ST",
       "kind": "Property Maintenance",
-      "status": "Citation",
+      "status": "Court Hearing",
       "note": "RVAC: House is vacant, no visible signs of utility operation, looks abandoned. Storage container sitting in front yard, broken car and junk toilet visible in carport.",
       "parcel": "112071910"
      }
@@ -36925,7 +37036,7 @@
       "tag": "CE-VIO0926-03656",
       "addr": "3033 E KAIBAB VISTA",
       "kind": "Property Maintenance",
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "note": "WEEDS/ Property has overgrown weeds/ buckwheat. ",
       "parcel": "132092110"
      }
@@ -37069,7 +37180,7 @@
       "tag": "CE-VIO0926-03657",
       "addr": "3049 E KAIBAB VISTA",
       "kind": "Property Maintenance",
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "note": "WEEDS/ Property has overgrown buckwheat/weeds in their alleyway.",
       "parcel": "132092130"
      }
@@ -39126,7 +39237,7 @@
       "tag": "CE-VIO1026-04419",
       "addr": "37 N AVENIDA DE SAN RAMON",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "JMV: There are constantly junked cars left all over the yard",
       "parcel": "133210400"
      }
@@ -44567,7 +44678,7 @@
       "tag": "CE-VIO1026-04228",
       "addr": "6002 E 26TH ST",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Closed - Resolved",
       "note": "PMMULT / Multiple cars parked in front yard that have not moved in months, if ever. Tall dry grass, weeds, and miscellaneous junk littering the front yard.",
       "parcel": "131081170"
      }
@@ -45213,7 +45324,7 @@
       "tag": "CE-VIO0825-03587",
       "addr": "6269 E ROSEWOOD ST",
       "kind": "Property Maintenance",
-      "status": "Citation",
+      "status": "Closed - Resolved",
       "note": "DUMP - In early July, the tenants at this residence started dumping items in the alley (one picture of items attached). I tolerated the immense amount of garbage for over two months, as our neighborhood was scheduled for Brush and Bulky pickup the week of August 18. The Brush and Bulky crew arrived on Tuesday, August 19. I was talking with one of the workers who said they should be able to clean it all out. Although they did a remarkable job taking items that I'm sure did not meet the Brush and Bulky standards, they were not able to take a large sheet of glass and a large pile of broken ceramic floor tiles. The tiles have sharp corners and are sliding into the alley, potentially puncturing tires of residence and city vehicles that use the alley. I've attached two pictures of what currently remains in the alley. Thank you for your assistance in getting this cleaned up. (8/27 constituent reached out, wrong address was provided. refer to case #CE-VIO0825-03664)**New complaint made on 7/31/2026: REFS/ Property has a yard that is entirely full of junk that is overflowing into the driveway and now onto the street and sidewalk area .The house appears to be abandoned.**",
       "parcel": "127101490"
      },
@@ -46407,6 +46518,54 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "135100290",
+   "cid": "135100290",
+   "addr": "7102 E 30TH ST",
+   "zip": "85710",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "FIALA EDWARD& FIALA LAVERNE JT/RS",
+   "careof": "",
+   "mail": "60 N EVELYN AVE",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85710",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 244594,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 244594,
+   "score": 35,
+   "why": [
+    "absentee",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0525-02327",
+      "addr": "7102 E 30TH ST",
+      "kind": "Property Maintenance",
+      "status": "Referred",
+      "note": "JMV / Refer to TPD East / Black Jeep Wrangler plate 55207YP all flat tires in front of property on ROW",
+      "parcel": "135100290"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "133221360",
    "cid": "133221360",
    "addr": "7142 E FLAMENCO DR",
@@ -46494,7 +46653,7 @@
       "tag": "CE-VIO1026-04297",
       "addr": "717 S MARVIN AVE",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "PMMULT/Overgrown vegetation, trash accumulation and inoperative vehicles.",
       "parcel": "134172130"
      }
@@ -50622,7 +50781,7 @@
       "tag": "CE-VIO1226-04944",
       "addr": "9235 E WIDE CREEK WY",
       "kind": "Property Maintenance",
-      "status": "Received",
+      "status": "Courtesy Notice",
       "note": "DUMP- Full size spongy mattress in the front side yard of the house.",
       "parcel": "141280990"
      }
@@ -52124,7 +52283,7 @@
       "tag": "CE-VIO1126-04855",
       "addr": "1430 S AVENIDA SIRIO",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WEEDS/ Overgrown vegetation and trash on property. ",
       "parcel": "135020490"
      }
@@ -54432,7 +54591,7 @@
       "tag": "CE-VIO1226-04945",
       "addr": "2442 E MABEL ST",
       "kind": "Building",
-      "status": "Received",
+      "status": "Assigned",
       "note": "RWOP-Fence installed on East side of property; interior remodeling; HVAC work all at 2442 E Mabel\nSt",
       "parcel": "123071800"
      }
@@ -54641,7 +54800,7 @@
       "tag": "CE-VIO1126-04772",
       "addr": "2598 E LEE ST",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WEEDS / Thick, high weeds along the corner",
       "parcel": "123031400"
      }
@@ -59051,7 +59210,7 @@
       "tag": "CE-VIO1126-04586",
       "addr": "7841 S HIDDEN PLACES LP",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WASTE: Accumulation of dog feces in the yard ",
       "parcel": "141097280"
      }
@@ -59371,7 +59530,7 @@
       "tag": "CE-VIO0426-01695",
       "addr": "812 E LANDERS DR",
       "kind": "Building",
-      "status": "Citation",
+      "status": "Court Hearing",
       "note": "TFD - Garage fire",
       "parcel": "140202310"
      }
@@ -70011,6 +70170,53 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "120091400",
+   "cid": "120091400",
+   "addr": "431 E RODEO DR",
+   "zip": "85714",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "LOPEZ LAWRENCE MICHAEL",
+   "careof": "",
+   "mail": "431 E RODEO DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85714",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 186585,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 186585,
+   "score": 25,
+   "why": [
+    "housing or building code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1226-04965",
+      "addr": "431 E RODEO DR",
+      "kind": "Building",
+      "status": "Notice of Violation",
+      "note": "TPD CAR IN BUILDING",
+      "parcel": "120091400"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "119031810",
    "cid": "119031810",
    "addr": "431 W 40TH ST",
@@ -70287,6 +70493,53 @@
       "status": "Courtesy Notice",
       "note": "RWOP: Garage being turned into a living space and adding plumbing.",
       "parcel": "119033690"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "136307100",
+   "cid": "136307100",
+   "addr": "4504 S GATWICK DR",
+   "zip": "85730",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "BLYTHE JENNIFER A",
+   "careof": "",
+   "mail": "4504 S GATWICK DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85730",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 237623,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 237623,
+   "score": 25,
+   "why": [
+    "housing or building code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1226-04964",
+      "addr": "4504 S GATWICK DR",
+      "kind": "Building",
+      "status": "Notice of Violation",
+      "note": "TPD Car in building",
+      "parcel": "136307100"
      }
     ]
    },
@@ -70577,7 +70830,7 @@
       "tag": "CE-VIO0726-02868",
       "addr": "4704 E SENECA ST",
       "kind": "Building",
-      "status": "Assigned",
+      "status": "Notice of Violation",
       "note": "RWOP / The occupant has built a very tall, stand alone carport structure for their RV. There are no structures this high in the entire\nsquare half mile and this is not consistent with the character of the residences in the area. In addition, the front posts of\nthis structure appear to be in the COT ROW. There are no pedestrian sidewalks in the area, so this ROW is needed for\npedestrians. This appears to have been constructed very recently.\n",
       "parcel": "121100630"
      }
@@ -72870,7 +73123,7 @@
       "tag": "CE-VIO0926-03923",
       "addr": "6236 S SUNRISE VALLEY DR",
       "kind": "Building",
-      "status": "Assigned",
+      "status": "Notice of Violation",
       "note": "TPD Car in building",
       "parcel": "140294410"
      }
@@ -73919,7 +74172,7 @@
       "tag": "CE-VIO0226-00547",
       "addr": "6910 E NEW HAMPSHIRE DR",
       "kind": "Building",
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "note": "MULT: Construction being done to the home (no permits on file), excessive storage in the front yard, and oxy-acetylene hoses going in and out of removed windows",
       "parcel": "134261220"
      }
@@ -78087,7 +78340,7 @@
       "tag": "CE-VIO1126-04843",
       "addr": "9737 E SASCHA ST",
       "kind": "Minimum  Housing",
-      "status": "Notice of Violation",
+      "status": "Pre-citation",
       "note": "RMIN / heater hasn't been working the 24th, landlord is refusing to fix the issue. ",
       "parcel": "136089790"
      }
@@ -78620,7 +78873,7 @@
       "tag": "CE-VIO1126-04606",
       "addr": "1106 W HURON ST",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Closed - Administrative",
       "note": "LIGHTS / Individual LEDs are visible, causing severe glare. Requesting a nighttime inspection for compliance with Tucson Outdoor\nLighting Code §401.3, including shielding requirements.\n",
       "parcel": "11617077A"
      }
@@ -83655,6 +83908,55 @@
       "status": "Closed - Resolved",
       "note": "PMMULT : Trash and debris throughout the property, owner allowing people to camp in the backyard",
       "parcel": "11007392B"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "112072630",
+   "cid": "112072630",
+   "addr": "2526 E ALTA VISTA ST",
+   "zip": "85716",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "GELETY TIMOTHY J REVOC TR",
+   "careof": "",
+   "mail": "5190 E FARNESS DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85712",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 227103,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 227103,
+   "score": 20,
+   "why": [
+    "absentee",
+    "property upkeep case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-04949",
+      "addr": "2526 E ALTA VISTA ST",
+      "kind": "Property Maintenance",
+      "status": "Assigned",
+      "note": "DUMP-Old couch has been in front of this house for at least 3 months (previously reported). There are now other items piled on\ntop of the couch.",
+      "parcel": "112072630"
      }
     ]
    },
@@ -91910,7 +92212,7 @@
       "tag": "CE-VIO1126-04834",
       "addr": "6767 E CALLE LUNA",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "JMV / Crashed vehicle sitting in front yard for over six months. Make and model undetermined due to severe damage.\n",
       "parcel": "135060510"
      }
@@ -93914,7 +94216,7 @@
       "tag": "CE-VIO0926-03784",
       "addr": "8041 E 2ND ST",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "PMMULT/ Excessive trash and weeds in the front yard. There are people living in the two camper trailers located in the back.",
       "parcel": "133270720"
      }
@@ -97113,7 +97415,7 @@
       "tag": "CE-VIO1126-04554",
       "addr": "10238 E ESSEX VILLAGE DR",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "WEEDS: Overgrown weeds in the backyard ",
       "parcel": "133398140"
      }
@@ -98122,7 +98424,7 @@
       "tag": "CE-VIO1126-04689",
       "addr": "10561 E CALLE DEL ESTE",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "PMMULT/Debris, trailers, Non-running cars, engine blocks, and a boat. Multiple people living on the property in the trailers and camping in the front yard.\n",
       "parcel": "133380690"
      }
@@ -98592,7 +98894,7 @@
       "tag": "CE-VIO0726-02827",
       "addr": "1117 W PENNSYLVANIA ST",
       "kind": "Property Maintenance",
-      "status": "Citation",
+      "status": "Court Hearing",
       "note": "PMMULT / Rodents, roaches, smell, community I sore\nNo license plates. No tires on Jack where children play in open front yard 4 Camry 1 Toyota trucks",
       "parcel": "120030620"
      }
@@ -115576,7 +115878,7 @@
       "tag": "CE-VIO1126-04573",
       "addr": "2309 N WALNUT AVE",
       "kind": "Property Maintenance",
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "note": "REFS / Trash and refuse in the front to side yards. Witnesses states they are throwing their trash into the staging area of the City of Tucson DTM project. Possible illigal dumping from their yard to DTM area.",
       "parcel": "122080510"
      }
@@ -116325,7 +116627,7 @@
       "tag": "CE-VIO0326-01093",
       "addr": "239 S CHERRY AVE",
       "kind": "Property Maintenance",
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "note": "WEEDS: Overgrown weeds in the front yard and back yard ",
       "parcel": "124110630"
      }
@@ -124241,7 +124543,7 @@
       "tag": "CE-VIO1226-04943",
       "addr": "301 N MEDFORD DR",
       "kind": "Property Maintenance",
-      "status": "Received",
+      "status": "Assigned",
       "note": "PMMULT- The front of the property is used for hoarding and storage. It's full of junk and is a blight on the surrounding homes.\n",
       "parcel": "133281470"
      }
@@ -127015,289 +127317,7 @@
     ]
    },
    "as_of": "2026-12-10"
-  },
-  {
-   "tag": "130100240",
-   "cid": "130100240",
-   "addr": "3226 E 22ND ST",
-   "zip": "85713",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "TOPETE ARISTEO & MARIA JT/RS",
-   "careof": "",
-   "mail": "3226 E 22ND ST",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85713",
-   "occ": null,
-   "landuse": "0121",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 149862,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 149862,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00133",
-      "addr": "3226 E 22ND ST",
-      "kind": "Property Maintenance",
-      "status": "Closed - Resolved",
-      "note": "TREES: Unmaintained palm facing 22nd",
-      "parcel": "130100240"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "10604109A",
-   "cid": "10604109A",
-   "addr": "323 E MOHAVE RD",
-   "zip": "85705",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "JIOCAMEA MARICELA & TRUJILLO ANNABELLE M",
-   "careof": "",
-   "mail": "323 E MOHAVE RD",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85705",
-   "occ": null,
-   "landuse": "0121",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 156553,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 156553,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0326-01087",
-      "addr": "323 E MOHAVE RD",
-      "kind": "Property Maintenance",
-      "status": "Closed - Resolved",
-      "note": "PMMULT: Multiple JMV's in the front/backyard, back porch enclosed using all kinds of different pieces of wood and what looks like old doors, and makeshift gate was added.",
-      "parcel": "10604109A"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "11507239A",
-   "cid": "11507239A",
-   "addr": "323 W LEE ST",
-   "zip": "85705",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "SEARS JASMINE",
-   "careof": "",
-   "mail": "323 W LEE ST",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85705",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 232904,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 232904,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0725-03145",
-      "addr": "323 W LEE ST",
-      "kind": "Property Maintenance",
-      "status": "Closed - Resolved",
-      "note": "TREES : Overgrown Palo Verde tree on the west side of the property that is making it difficult for cars to go through",
-      "parcel": "11507239A"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "103082380",
-   "cid": "103082380",
-   "addr": "3234 N DALES CROSSING DR",
-   "zip": "85745",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "BLANCO BUSTAMANTE EDGAR R & BLANCO MICHELLY R CP/RS",
-   "careof": "",
-   "mail": "3234 N DALES CROSSING DR",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85745",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 351287,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 351287,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1224-05151",
-      "addr": "3234 N DALES CROSSING DR",
-      "kind": "Property Maintenance",
-      "status": "Referred",
-      "note": "JMV / Refer to TPD West / Black Lexus GS300 plate BHH5233 in front of property on ROW",
-      "parcel": "103082380"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "122173270",
-   "cid": "122173270",
-   "addr": "3238 E CAMDEN ST",
-   "zip": "85716",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "SOTELO RAMON ANTONIO & MICHELLE L JT/RS",
-   "careof": "",
-   "mail": "3238 E CAMDEN ST",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85716",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 281242,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 281242,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1222-01020",
-      "addr": "3238 E CAMDEN ST",
-      "kind": "Property Maintenance",
-      "status": "Referred",
-      "note": "REFS / Tree trimmings, trash and full trash bags on east side of home and driveway",
-      "parcel": "122173270"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "138100440",
-   "cid": "138100440",
-   "addr": "324 E DELTA RD",
-   "zip": "85706",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "MENDIVIL LUIS A & GUADALUPE M CP/RS",
-   "careof": "",
-   "mail": "324 E DELTA RD",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85706",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 218618,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 218618,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00060",
-      "addr": "324 E DELTA RD",
-      "kind": "Property Maintenance",
-      "status": "Closed - Resolved",
-      "note": "URBAG : Rooster on property, crowing different hours of day",
-      "parcel": "138100440"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
   }
  ],
- "absentee_only": 60311
+ "absentee_only": 60277
 }

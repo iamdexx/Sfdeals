@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-10",
- "updated": "2026-12-10T02:14:00Z",
- "count": 74238,
- "hot": 7978,
+ "updated": "2026-12-10T13:59:11Z",
+ "count": 74236,
+ "hot": 7970,
  "leads": [
   {
    "tag": "1059113",
@@ -1183,97 +1183,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "8004401",
-   "cid": "8004401",
-   "addr": "6150 MICHIGAN RD",
-   "zip": "46228",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "STRICKLAND, CARRIE B, , ,",
-   "careof": "",
-   "mail": "3912 CORNELIUS AVE",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46208",
-   "occ": null,
-   "landuse": "RES ONE FAMILY UNPLAT 0-9.99-511",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 264400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 264400,
-   "score": 125,
-   "why": [
-    "absentee",
-    "demolition order (city code enforcement)",
-    "unsafe building repair order (city)",
-    "vacant, city ordered it boarded up"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM25-00136",
-      "addr": "6150 MICHIGAN RD",
-      "case": "DEM25-00136",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "Affirmed to Bid",
-      "opened": 1756872000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=07976&agencyCode=INDY"
-     },
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM25-00137",
-      "addr": "6150 MICHIGAN RD",
-      "case": "DEM25-00137",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "Affirmed to Bid",
-      "opened": 1756872000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=07982&agencyCode=INDY"
-     }
-    ],
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH25-00816",
-      "addr": "6150 MICHIGAN RD",
-      "case": "RNH25-00816",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1756872000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=00816&agencyCode=INDY"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01153",
-      "addr": "6150 MICHIGAN RD",
-      "case": "VBO26-01153",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794805200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EQU&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "1066385",
    "cid": "1066385",
    "addr": "1112 EUGENE ST",
@@ -1600,6 +1509,86 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "7018194",
+   "cid": "7018194",
+   "addr": "3520 N HAWTHORNE LN",
+   "zip": "46218",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "TOPSTONE INV IND 1 LLC, , ,",
+   "careof": "",
+   "mail": "1221 SW STATE ROUTE 7",
+   "mail_city": "Blue Springs",
+   "mail_state": "MO",
+   "mail_zip": "64014",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 65200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 65200,
+   "score": 120,
+   "why": [
+    "absentee",
+    "out of state",
+    "at county tax sale, owner can still redeem",
+    "unsafe building repair order (city)",
+    "vacant, city ordered it boarded up",
+    "investor owned"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "at county tax sale, owner can still redeem",
+      "tag": "7018194",
+      "addr": "",
+      "status": "Sold",
+      "tax_year": "2025 PAYABLE 2026",
+      "min_bid": 9090,
+      "status_date": 1785801600000
+     }
+    ],
+    "repair_order": [
+     {
+      "sig": "repair_order",
+      "weight": 30,
+      "label": "unsafe building repair order (city)",
+      "tag": "RNH25-01161",
+      "addr": "3520 N HAWTHORNE LN",
+      "case": "RNH25-01161",
+      "kind": "Enforcement/Violation/Repair No Hearing/NA",
+      "status": "In Violation",
+      "opened": 1764738000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=01161&agencyCode=INDY"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 30,
+      "label": "vacant, city ordered it boarded up",
+      "tag": "VBO26-01240",
+      "addr": "3520 N HAWTHORNE LN",
+      "case": "VBO26-01240",
+      "kind": "Enforcement/Violation/Vacant Board Order/NA",
+      "status": "NOV Issued",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00FNA&agencyCode=INDY"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "1047232",
    "cid": "1047232",
    "addr": "4324 E NEW YORK ST",
@@ -1751,90 +1740,9 @@
       "addr": "439 N COLORADO AVE",
       "case": "VBO26-01171",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Not Secure",
+      "status": "Contractor Notified",
       "opened": 1795150800000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EYR&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1059914",
-   "cid": "1059914",
-   "addr": "814 N LINWOOD AVE",
-   "zip": "46201",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "TODOS TONY INVESTMENTS LLC, , ,",
-   "careof": "",
-   "mail": "16291 SAYBROOK LN",
-   "mail_city": "Huntington Beach",
-   "mail_state": "CA",
-   "mail_zip": "92649",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 138000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 138000,
-   "score": 120,
-   "why": [
-    "absentee",
-    "out of state",
-    "demolition order (city code enforcement)",
-    "unsafe building repair order (city)",
-    "vacant, city ordered it boarded up",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM26-00103",
-      "addr": "814 N LINWOOD AVE",
-      "case": "DEM26-00103",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "In Violation",
-      "opened": 1794805200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=09450&agencyCode=INDY"
-     }
-    ],
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH26-00592",
-      "addr": "814 N LINWOOD AVE",
-      "case": "RNH26-00592",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1786939200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26REP&capID2=00000&capID3=00592&agencyCode=INDY"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01152",
-      "addr": "814 N LINWOOD AVE",
-      "case": "VBO26-01152",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794805200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EQS&agencyCode=INDY"
      }
     ]
    },
@@ -3507,7 +3415,7 @@
       "addr": "2153 S MERIDIAN ST",
       "case": "VBO26-01179",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "NOV Issued",
+      "status": "Not Secure",
       "opened": 1795410000000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00F0I&agencyCode=INDY"
      }
@@ -3918,7 +3826,7 @@
       "addr": "5035 E 39TH ST",
       "case": "VBO26-01181",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "NOV Issued",
+      "status": "Not Secure",
       "opened": 1795410000000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00F1C&agencyCode=INDY"
      },
@@ -3930,7 +3838,7 @@
       "addr": "5035 E 39TH ST",
       "case": "VBO26-01182",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "NOV Issued",
+      "status": "Not Secure",
       "opened": 1795410000000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00F1E&agencyCode=INDY"
      }
@@ -4200,6 +4108,83 @@
       "label": "on the city abandoned and vacant list",
       "tag": "1017866",
       "addr": "701 W 30TH ST",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1077536",
+   "cid": "1077536",
+   "addr": "1407 KAPPES ST",
+   "zip": "46221",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "CASCADE INVESTMENTS LLC, , ,",
+   "careof": "",
+   "mail": "924 NW 35TH AVE",
+   "mail_city": "Camas",
+   "mail_state": "WA",
+   "mail_zip": "98607",
+   "occ": null,
+   "landuse": "RES TWO FAMILY PLATTED LOT-520",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 143100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 143100,
+   "score": 105,
+   "why": [
+    "absentee",
+    "out of state",
+    "demolition order (city code enforcement)",
+    "open building code case (city)",
+    "on the city abandoned and vacant list",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM25-00044",
+      "addr": "1407 KAPPES ST",
+      "case": "DEM25-00044",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "Affirmed to Bid",
+      "opened": 1741064400000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=01626&agencyCode=INDY"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open building code case (city)",
+      "tag": "VIO26-009939",
+      "addr": "1407 KAPPES ST",
+      "case": "VIO26-009939",
+      "kind": "Enforcement/Violation/Building/NA",
+      "status": "Inspections",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=10050&agencyCode=INDY"
+     }
+    ],
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1077536",
+      "addr": "1407 KAPPES ST",
       "status": "Abandoned"
      }
     ]
@@ -5853,6 +5838,81 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "1085857",
+   "cid": "1085857",
+   "addr": "3553 PROSPECT ST",
+   "zip": "46203",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "DAVIS, JEFF JR, , ,",
+   "careof": "",
+   "mail": "1121 ST PAUL ST",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46203",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 60000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 60000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "unsafe building repair order (city)",
+    "vacant, city ordered it boarded up",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "repair_order": [
+     {
+      "sig": "repair_order",
+      "weight": 30,
+      "label": "unsafe building repair order (city)",
+      "tag": "RNH26-00213",
+      "addr": "3553 PROSPECT ST",
+      "case": "RNH26-00213",
+      "kind": "Enforcement/Violation/Repair No Hearing/NA",
+      "status": "In Violation",
+      "opened": 1773028800000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26REP&capID2=00000&capID3=00213&agencyCode=INDY"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 30,
+      "label": "vacant, city ordered it boarded up",
+      "tag": "VBO26-01236",
+      "addr": "3553 PROSPECT ST",
+      "case": "VBO26-01236",
+      "kind": "Enforcement/Violation/Vacant Board Order/NA",
+      "status": "NOV Issued",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00FLX&agencyCode=INDY"
+     }
+    ],
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1085857",
+      "addr": "3553 PROSPECT ST",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "1011074",
    "cid": "1011074",
    "addr": "3832 E 10TH ST",
@@ -6252,82 +6312,6 @@
       "tag": "7000071",
       "addr": "6624 MASSACHUSETTS AVE",
       "status": "Vacant"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1071013",
-   "cid": "1071013",
-   "addr": "727 W 25TH ST",
-   "zip": "46208",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "CG LEGACY HOLDINGS LLC S, 727 W 25TH ST SERIES, ,",
-   "careof": "",
-   "mail": "7745 E 89TH ST",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46236",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 40000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 40000,
-   "score": 100,
-   "why": [
-    "absentee",
-    "demolition order (city code enforcement)",
-    "vacant, city ordered it boarded up",
-    "on the city abandoned and vacant list",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM25-00160",
-      "addr": "727 W 25TH ST",
-      "case": "DEM25-00160",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "In Violation",
-      "opened": 1760414400000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=09394&agencyCode=INDY"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01141",
-      "addr": "727 W 25TH ST",
-      "case": "VBO26-01141",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794286800000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EK5&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1071013",
-      "addr": "727 W 25TH ST",
-      "status": "Abandoned"
      }
     ]
    },
@@ -7822,70 +7806,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "5002469",
-   "cid": "5002469",
-   "addr": "3318 S KEYSTONE AVE",
-   "zip": "46237",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "STINSON, PETER M &, PEGGY M, ,",
-   "careof": "",
-   "mail": "2433 WALKER AVE",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46203",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 95200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 95200,
-   "score": 95,
-   "why": [
-    "absentee",
-    "demolition order (city code enforcement)",
-    "vacant, city ordered it boarded up"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM24-00176",
-      "addr": "3318 S KEYSTONE AVE",
-      "case": "DEM24-00176",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "Affirmed to Bid",
-      "opened": 1729656000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=24VIO&capID2=00000&capID3=09013&agencyCode=INDY"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01144",
-      "addr": "3318 S KEYSTONE AVE",
-      "case": "VBO26-01144",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794459600000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EMZ&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "9030474",
    "cid": "9030474",
    "addr": "3427 W MICHIGAN ST",
@@ -8656,6 +8576,82 @@
       "tag": "7004166",
       "addr": "5502 E 16TH ST",
       "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "8004401",
+   "cid": "8004401",
+   "addr": "6150 MICHIGAN RD",
+   "zip": "46228",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "STRICKLAND, CARRIE B, , ,",
+   "careof": "",
+   "mail": "3912 CORNELIUS AVE",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46208",
+   "occ": null,
+   "landuse": "RES ONE FAMILY UNPLAT 0-9.99-511",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 264400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 264400,
+   "score": 95,
+   "why": [
+    "absentee",
+    "demolition order (city code enforcement)",
+    "unsafe building repair order (city)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM25-00136",
+      "addr": "6150 MICHIGAN RD",
+      "case": "DEM25-00136",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "Affirmed to Bid",
+      "opened": 1756872000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=07976&agencyCode=INDY"
+     },
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM25-00137",
+      "addr": "6150 MICHIGAN RD",
+      "case": "DEM25-00137",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "Affirmed to Bid",
+      "opened": 1756872000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=07982&agencyCode=INDY"
+     }
+    ],
+    "repair_order": [
+     {
+      "sig": "repair_order",
+      "weight": 30,
+      "label": "unsafe building repair order (city)",
+      "tag": "RNH25-00816",
+      "addr": "6150 MICHIGAN RD",
+      "case": "RNH25-00816",
+      "kind": "Enforcement/Violation/Repair No Hearing/NA",
+      "status": "In Violation",
+      "opened": 1756872000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=00816&agencyCode=INDY"
      }
     ]
    },
@@ -9572,71 +9568,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "7018194",
-   "cid": "7018194",
-   "addr": "3520 N HAWTHORNE LN",
-   "zip": "46218",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "TOPSTONE INV IND 1 LLC, , ,",
-   "careof": "",
-   "mail": "1221 SW STATE ROUTE 7",
-   "mail_city": "Blue Springs",
-   "mail_state": "MO",
-   "mail_zip": "64014",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 65200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 65200,
-   "score": 90,
-   "why": [
-    "absentee",
-    "out of state",
-    "at county tax sale, owner can still redeem",
-    "unsafe building repair order (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "at county tax sale, owner can still redeem",
-      "tag": "7018194",
-      "addr": "",
-      "status": "Sold",
-      "tax_year": "2025 PAYABLE 2026",
-      "min_bid": 9090,
-      "status_date": 1785801600000
-     }
-    ],
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH25-01161",
-      "addr": "3520 N HAWTHORNE LN",
-      "case": "RNH25-01161",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1764738000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=01161&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "1037616",
    "cid": "1037616",
    "addr": "732 N GLADSTONE AVE",
@@ -9711,6 +9642,72 @@
       "status": "DCE Legal Review",
       "opened": 1774238400000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=02367&agencyCode=INDY"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1059914",
+   "cid": "1059914",
+   "addr": "814 N LINWOOD AVE",
+   "zip": "46201",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "TODOS TONY INVESTMENTS LLC, , ,",
+   "careof": "",
+   "mail": "16291 SAYBROOK LN",
+   "mail_city": "Huntington Beach",
+   "mail_state": "CA",
+   "mail_zip": "92649",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 138000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 138000,
+   "score": 90,
+   "why": [
+    "absentee",
+    "out of state",
+    "demolition order (city code enforcement)",
+    "unsafe building repair order (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM26-00103",
+      "addr": "814 N LINWOOD AVE",
+      "case": "DEM26-00103",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "In Violation",
+      "opened": 1794805200000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=09450&agencyCode=INDY"
+     }
+    ],
+    "repair_order": [
+     {
+      "sig": "repair_order",
+      "weight": 30,
+      "label": "unsafe building repair order (city)",
+      "tag": "RNH26-00592",
+      "addr": "814 N LINWOOD AVE",
+      "case": "RNH26-00592",
+      "kind": "Enforcement/Violation/Repair No Hearing/NA",
+      "status": "In Violation",
+      "opened": 1786939200000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26REP&capID2=00000&capID3=00592&agencyCode=INDY"
      }
     ]
    },
@@ -13470,68 +13467,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "1077536",
-   "cid": "1077536",
-   "addr": "1407 KAPPES ST",
-   "zip": "46221",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "CASCADE INVESTMENTS LLC, , ,",
-   "careof": "",
-   "mail": "924 NW 35TH AVE",
-   "mail_city": "Camas",
-   "mail_state": "WA",
-   "mail_zip": "98607",
-   "occ": null,
-   "landuse": "RES TWO FAMILY PLATTED LOT-520",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 143100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 143100,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "demolition order (city code enforcement)",
-    "on the city abandoned and vacant list",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "demolition order (city code enforcement)",
-      "tag": "DEM25-00044",
-      "addr": "1407 KAPPES ST",
-      "case": "DEM25-00044",
-      "kind": "Enforcement/Violation/Demolition/NA",
-      "status": "Affirmed to Bid",
-      "opened": 1741064400000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=01626&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1077536",
-      "addr": "1407 KAPPES ST",
-      "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "1107363",
    "cid": "1107363",
    "addr": "1409 N GRANT AVE",
@@ -13853,7 +13788,7 @@
       "addr": "1613 VILLA AVE",
       "case": "VBO26-01172",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Not Secure",
+      "status": "Contractor Notified",
       "opened": 1795150800000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EYS&agencyCode=INDY"
      }
@@ -14586,7 +14521,7 @@
       "addr": "2479 MADISON AVE",
       "case": "VBO26-01180",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "NOV Issued",
+      "status": "Not Secure",
       "opened": 1795410000000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00F0R&agencyCode=INDY"
      }
@@ -15493,67 +15428,6 @@
       "label": "on the city abandoned and vacant list",
       "tag": "1077887",
       "addr": "3117 MASSACHUSETTS AVE",
-      "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1024098",
-   "cid": "1024098",
-   "addr": "3124 N KENWOOD AVE",
-   "zip": "46208",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "ROBINSON, KENDRICK, , ,",
-   "careof": "",
-   "mail": "8143 S SPAULDING AVE",
-   "mail_city": "Chicago",
-   "mail_state": "IL",
-   "mail_zip": "60652",
-   "occ": null,
-   "landuse": "RES TWO FAMILY PLATTED LOT-520",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 134600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 134600,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "vacant, city ordered it boarded up",
-    "on the city abandoned and vacant list"
-   ],
-   "signals": {
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01147",
-      "addr": "3124 N KENWOOD AVE",
-      "case": "VBO26-01147",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794546000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EOW&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1024098",
-      "addr": "3124 N KENWOOD AVE",
       "status": "Abandoned"
      }
     ]
@@ -21932,7 +21806,7 @@
       "status": "Sold",
       "tax_year": "2025 PAYABLE 2026",
       "min_bid": 6735,
-      "status_date": 1783382400000
+      "status_date": 1796774400000
      }
     ],
     "abandoned": [
@@ -25973,66 +25847,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "1085857",
-   "cid": "1085857",
-   "addr": "3553 PROSPECT ST",
-   "zip": "46203",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "DAVIS, JEFF JR, , ,",
-   "careof": "",
-   "mail": "1121 ST PAUL ST",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46203",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 60000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 60000,
-   "score": 70,
-   "why": [
-    "absentee",
-    "unsafe building repair order (city)",
-    "on the city abandoned and vacant list"
-   ],
-   "signals": {
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH26-00213",
-      "addr": "3553 PROSPECT ST",
-      "case": "RNH26-00213",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1773028800000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26REP&capID2=00000&capID3=00213&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1085857",
-      "addr": "3553 PROSPECT ST",
-      "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "7004799",
    "cid": "7004799",
    "addr": "3601 N EMERSON AVE",
@@ -27233,6 +27047,67 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "1071013",
+   "cid": "1071013",
+   "addr": "727 W 25TH ST",
+   "zip": "46208",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "CG LEGACY HOLDINGS LLC S, 727 W 25TH ST SERIES, ,",
+   "careof": "",
+   "mail": "7745 E 89TH ST",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46236",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 40000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 40000,
+   "score": 70,
+   "why": [
+    "absentee",
+    "demolition order (city code enforcement)",
+    "on the city abandoned and vacant list",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM25-00160",
+      "addr": "727 W 25TH ST",
+      "case": "DEM25-00160",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "In Violation",
+      "opened": 1760414400000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=09394&agencyCode=INDY"
+     }
+    ],
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1071013",
+      "addr": "727 W 25TH ST",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "1001920",
    "cid": "1001920",
    "addr": "744 N CHESTER AVE",
@@ -28273,68 +28148,6 @@
       "status": "Affirmed to Bid",
       "opened": 1752465600000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=06148&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1079940",
-   "cid": "1079940",
-   "addr": "1149 W 31ST ST",
-   "zip": "46208",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "BUCCANEER DEVELOPMENT LLC, , ,",
-   "careof": "",
-   "mail": "2733 W FIR AVE",
-   "mail_city": "Fresno",
-   "mail_state": "CA",
-   "mail_zip": "93711",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 62500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 62500,
-   "score": 65,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe building repair order (city)",
-    "on the city abandoned and vacant list",
-    "investor owned"
-   ],
-   "signals": {
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH18-00249",
-      "addr": "1149 W 31ST ST",
-      "case": "RNH18-00249",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "Hearing",
-      "opened": 1517547600000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=18REP&capID2=00000&capID3=00249&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1079940",
-      "addr": "1149 W 31ST ST",
-      "status": "Abandoned"
      }
     ]
    },
@@ -29546,13 +29359,13 @@
       "sig": "vacant_order",
       "weight": 30,
       "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01175",
+      "tag": "VBO26-01241",
       "addr": "1747 S RANDOLPH ST",
-      "case": "VBO26-01175",
+      "case": "VBO26-01241",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
       "status": "NOV Issued",
-      "opened": 1795410000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EZO&agencyCode=INDY"
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00FNT&agencyCode=INDY"
      }
     ]
    },
@@ -32837,6 +32650,55 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "5002469",
+   "cid": "5002469",
+   "addr": "3318 S KEYSTONE AVE",
+   "zip": "46237",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "STINSON, PETER M &, PEGGY M, ,",
+   "careof": "",
+   "mail": "2433 WALKER AVE",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46203",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 95200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 95200,
+   "score": 65,
+   "why": [
+    "absentee",
+    "demolition order (city code enforcement)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "demolition order (city code enforcement)",
+      "tag": "DEM24-00176",
+      "addr": "3318 S KEYSTONE AVE",
+      "case": "DEM24-00176",
+      "kind": "Enforcement/Violation/Demolition/NA",
+      "status": "Affirmed to Bid",
+      "opened": 1729656000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=24VIO&capID2=00000&capID3=09013&agencyCode=INDY"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "1093773",
    "cid": "1093773",
    "addr": "3330 N TACOMA AVE",
@@ -35085,6 +34947,68 @@
       "status": "In Violation",
       "opened": 1788148800000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VAC&capID2=00000&capID3=00092&agencyCode=INDY"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1067237",
+   "cid": "1067237",
+   "addr": "501 N TACOMA AVE",
+   "zip": "46201",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "LEFT COAST PROPERTY SOLUTIONS LLC, , ,",
+   "careof": "",
+   "mail": "5173 WARING RD",
+   "mail_city": "San Diego",
+   "mail_state": "CA",
+   "mail_zip": "92120",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 164100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 164100,
+   "score": 65,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant, city ordered it boarded up",
+    "on the city abandoned and vacant list",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 30,
+      "label": "vacant, city ordered it boarded up",
+      "tag": "VBO26-01237",
+      "addr": "501 N TACOMA AVE",
+      "case": "VBO26-01237",
+      "kind": "Enforcement/Violation/Vacant Board Order/NA",
+      "status": "NOV Issued",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00FLY&agencyCode=INDY"
+     }
+    ],
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1067237",
+      "addr": "501 N TACOMA AVE",
+      "status": "Abandoned"
      }
     ]
    },
@@ -38690,7 +38614,7 @@
       "addr": "1635 FINLEY AVE",
       "case": "VBO26-01169",
       "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Not Secure",
+      "status": "Contractor Notified",
       "opened": 1795064400000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EW7&agencyCode=INDY"
      }
@@ -43660,71 +43584,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "9011171",
-   "cid": "9011171",
-   "addr": "820 S WORTH AVE",
-   "zip": "46241",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "ARA GHAR LLC, , ,",
-   "careof": "",
-   "mail": "13256 MINK LN",
-   "mail_city": "Carmel",
-   "mail_state": "IN",
-   "mail_zip": "46074",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 68800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 68800,
-   "score": 60,
-   "why": [
-    "absentee",
-    "vacant, city ordered it boarded up",
-    "open building code case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01140",
-      "addr": "820 S WORTH AVE",
-      "case": "VBO26-01140",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794286800000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EJR&agencyCode=INDY"
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open building code case (city)",
-      "tag": "VIO25-009578",
-      "addr": "820 S WORTH AVE",
-      "case": "VIO25-009578",
-      "kind": "Enforcement/Violation/Building/NA",
-      "status": "Collections",
-      "opened": 1761192000000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25VIO&capID2=00000&capID3=09742&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "1107628",
    "cid": "1107628",
    "addr": "835 N GRAY ST",
@@ -46642,67 +46501,6 @@
       "label": "on the city abandoned and vacant list",
       "tag": "1092960",
       "addr": "3043 ENGLISH AVE",
-      "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1068523",
-   "cid": "1068523",
-   "addr": "318 N COLORADO AVE",
-   "zip": "46201",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "MP HOLDINGS GROUP LLC, , ,",
-   "careof": "",
-   "mail": "11650 OLIO RD STE 1000",
-   "mail_city": "Fishers",
-   "mail_state": "IN",
-   "mail_zip": "46037",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 88600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 88600,
-   "score": 55,
-   "why": [
-    "absentee",
-    "vacant, city ordered it boarded up",
-    "on the city abandoned and vacant list",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01135",
-      "addr": "318 N COLORADO AVE",
-      "case": "VBO26-01135",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794200400000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EI0&agencyCode=INDY"
-     }
-    ],
-    "abandoned": [
-     {
-      "sig": "abandoned",
-      "weight": 20,
-      "label": "on the city abandoned and vacant list",
-      "tag": "1068523",
-      "addr": "318 N COLORADO AVE",
       "status": "Abandoned"
      }
     ]
@@ -52579,55 +52377,6 @@
       "tag": "1032229",
       "addr": "1261 W 34TH ST",
       "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "7014359",
-   "cid": "7014359",
-   "addr": "1280 N POST RD",
-   "zip": "46219",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "GREENWALT POST ROAD, UROLOGY LLC, ,",
-   "careof": "",
-   "mail": "749 N STATE ST",
-   "mail_city": "Greenfield",
-   "mail_state": "IN",
-   "mail_zip": "46140",
-   "occ": null,
-   "landuse": "COM MEDICAL CLINIC OR OFFICES-442",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 59800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 59800,
-   "score": 50,
-   "why": [
-    "absentee",
-    "at county tax sale, owner can still redeem",
-    "investor owned"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "at county tax sale, owner can still redeem",
-      "tag": "7014359",
-      "addr": "",
-      "status": "Sold",
-      "tax_year": "2024 PAYABLE 2025",
-      "min_bid": 5873,
-      "status_date": 1794441600000
      }
     ]
    },
@@ -63526,7 +63275,7 @@
       "addr": "2619 W WASHINGTON ST",
       "case": "VIO26-006967",
       "kind": "Enforcement/Violation/Building/NA",
-      "status": "Inspections",
+      "status": "Supervisor Review",
       "opened": 1787630400000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=07052&agencyCode=INDY"
      },
@@ -63538,7 +63287,7 @@
       "addr": "2619 W WASHINGTON ST",
       "case": "VIO26-008064",
       "kind": "Enforcement/Violation/Building/NA",
-      "status": "Inspections",
+      "status": "Supervisor Review",
       "opened": 1790654400000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=08155&agencyCode=INDY"
      }
@@ -67506,6 +67255,52 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "1024098",
+   "cid": "1024098",
+   "addr": "3124 N KENWOOD AVE",
+   "zip": "46208",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "ROBINSON, KENDRICK, , ,",
+   "careof": "",
+   "mail": "8143 S SPAULDING AVE",
+   "mail_city": "Chicago",
+   "mail_state": "IL",
+   "mail_zip": "60652",
+   "occ": null,
+   "landuse": "RES TWO FAMILY PLATTED LOT-520",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 134600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 134600,
+   "score": 50,
+   "why": [
+    "absentee",
+    "out of state",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1024098",
+      "addr": "3124 N KENWOOD AVE",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "7017243",
    "cid": "7017243",
    "addr": "3124 PRISCILLA AVE",
@@ -69830,55 +69625,6 @@
       "tag": "1006014",
       "addr": "3434 N KENWOOD AVE",
       "status": "Abandoned"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "8012567",
-   "cid": "8012567",
-   "addr": "344 W 38TH ST",
-   "zip": "46208",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "HENLEY, MICHAEL, , ,",
-   "careof": "",
-   "mail": "2016 W 75TH PL",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46260",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 95500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 95500,
-   "score": 50,
-   "why": [
-    "absentee",
-    "vacant, city ordered it boarded up"
-   ],
-   "signals": {
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 30,
-      "label": "vacant, city ordered it boarded up",
-      "tag": "VBO26-01138",
-      "addr": "344 W 38TH ST",
-      "case": "VBO26-01138",
-      "kind": "Enforcement/Violation/Vacant Board Order/NA",
-      "status": "Contractor Notified",
-      "opened": 1794286800000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26CAP&capID2=00000&capID3=00EJJ&agencyCode=INDY"
      }
     ]
    },
@@ -75216,6 +74962,91 @@
       "tax_year": "2025 PAYABLE 2026",
       "min_bid": 10351,
       "status_date": 1783382400000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "5013099",
+   "cid": "5013099",
+   "addr": "4376 MADISON AVE",
+   "zip": "46227",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "NIRMAL ENTERPRISES INC, , ,",
+   "careof": "",
+   "mail": "3901 MADISON AVE",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46227",
+   "occ": null,
+   "landuse": "OTHER COMMERCIAL STRUCTURES-499",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 407000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 407000,
+   "score": 50,
+   "why": [
+    "absentee",
+    "open building code case (city)",
+    "on the city abandoned and vacant list",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open building code case (city)",
+      "tag": "VIO26-009955",
+      "addr": "4376 MADISON AVE",
+      "case": "VIO26-009955",
+      "kind": "Enforcement/Violation/Building/NA",
+      "status": "Open",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=10067&agencyCode=INDY"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open building code case (city)",
+      "tag": "VIO26-009956",
+      "addr": "4376 MADISON AVE",
+      "case": "VIO26-009956",
+      "kind": "Enforcement/Violation/Building/NA",
+      "status": "Open",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=10068&agencyCode=INDY"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open building code case (city)",
+      "tag": "VIO26-009957",
+      "addr": "4376 MADISON AVE",
+      "case": "VIO26-009957",
+      "kind": "Enforcement/Violation/Building/NA",
+      "status": "Open",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=10069&agencyCode=INDY"
+     }
+    ],
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "5013099",
+      "addr": "4376 MADISON AVE",
+      "status": "Abandoned"
      }
     ]
    },
@@ -97024,7 +96855,7 @@
       "addr": "4514 W 30TH ST",
       "case": "VIO26-007483",
       "kind": "Enforcement/Violation/Building/NA",
-      "status": "Inspections",
+      "status": "Supervisor Review",
       "opened": 1789012800000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=07573&agencyCode=INDY"
      }
@@ -97167,60 +96998,9 @@
       "addr": "455 N CENTENNIAL ST",
       "case": "VIO26-006947",
       "kind": "Enforcement/Violation/Building/NA",
-      "status": "Inspections",
+      "status": "Supervisor Review",
       "opened": 1787544000000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=07032&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "2000899",
-   "cid": "2000899",
-   "addr": "4610 S HIGH SCHOOL RD",
-   "zip": "46241",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "CLEARLEAF SHORT ALTERNATIVE FUND LP, , ,",
-   "careof": "",
-   "mail": "2307 WATTERSON TRL",
-   "mail_city": "Louisville",
-   "mail_state": "KY",
-   "mail_zip": "40299",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 300300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 300300,
-   "score": 45,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe building repair order (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH25-00551",
-      "addr": "4610 S HIGH SCHOOL RD",
-      "case": "RNH25-00551",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1749009600000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=00551&agencyCode=INDY"
      }
     ]
    },
@@ -102498,108 +102278,6 @@
       "tax_year": "2025 PAYABLE 2026",
       "min_bid": 3460,
       "status_date": 1783382400000
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1107992",
-   "cid": "1107992",
-   "addr": "841 N LASALLE ST",
-   "zip": "46201",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "COHEN TURNER PROPERTIES LLC, , ,",
-   "careof": "",
-   "mail": "1050 E 4TH ST",
-   "mail_city": "Brooklyn",
-   "mail_state": "NY",
-   "mail_zip": "11230",
-   "occ": null,
-   "landuse": "CONDO PLATTED-550",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 86200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 86200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe building repair order (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH25-00526",
-      "addr": "841 N LASALLE ST",
-      "case": "RNH25-00526",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1748491200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=00526&agencyCode=INDY"
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "1107993",
-   "cid": "1107993",
-   "addr": "843 N LASALLE ST",
-   "zip": "46201",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "COHEN TURNER PROPERTIES LLC, , ,",
-   "careof": "",
-   "mail": "1050 E 4TH ST",
-   "mail_city": "Brooklyn",
-   "mail_state": "NY",
-   "mail_zip": "11230",
-   "occ": null,
-   "landuse": "CONDO PLATTED-550",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 86200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 86200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe building repair order (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "repair_order": [
-     {
-      "sig": "repair_order",
-      "weight": 30,
-      "label": "unsafe building repair order (city)",
-      "tag": "RNH25-00527",
-      "addr": "843 N LASALLE ST",
-      "case": "RNH25-00527",
-      "kind": "Enforcement/Violation/Repair No Hearing/NA",
-      "status": "In Violation",
-      "opened": 1748491200000,
-      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=25REP&capID2=00000&capID3=00527&agencyCode=INDY"
      }
     ]
    },
@@ -127057,6 +126735,18 @@
       "status": "Inspections",
       "opened": 1793246400000,
       "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=09071&agencyCode=INDY"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open building code case (city)",
+      "tag": "VIO26-009911",
+      "addr": "2422 PROSPECT ST",
+      "case": "VIO26-009911",
+      "kind": "Enforcement/Violation/Building/NA",
+      "status": "Inspections",
+      "opened": 1796706000000,
+      "link": "http://permitsandcases.indy.gov/citizenaccess/Cap/CapDetail.aspx?Module=Enforcement&capID1=26VIO&capID2=00000&capID3=10022&agencyCode=INDY"
      }
     ]
    },
@@ -132064,6 +131754,276 @@
    "as_of": "2026-12-10"
   },
   {
+   "tag": "1012393",
+   "cid": "1012393",
+   "addr": "2754 DR A J BROWN AVE",
+   "zip": "46205",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "RICHARDSON, MICHAEL L SR &, OLLIE M THOMAS RICHARDSON, ,",
+   "careof": "",
+   "mail": "6824 ANTIETAM PL",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46278",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 53600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 53600,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1012393",
+      "addr": "2754 DR A J BROWN AVE",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "9012790",
+   "cid": "9012790",
+   "addr": "2756 MAYWOOD RD",
+   "zip": "46241",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "LIANG, LEI, , ,",
+   "careof": "",
+   "mail": "4836 DENTON DR",
+   "mail_city": "Zionsville",
+   "mail_state": "IN",
+   "mail_zip": "46077",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 157900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 157900,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "9012790",
+      "addr": "2756 MAYWOOD RD",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1034088",
+   "cid": "1034088",
+   "addr": "279 MILEY AVE",
+   "zip": "46222",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "RATCLIFF, MICHAEL III, , ,",
+   "careof": "",
+   "mail": "261 N HOLMES AVE",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46222",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 72200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 72200,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1034088",
+      "addr": "279 MILEY AVE",
+      "status": "Vacant"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1091433",
+   "cid": "1091433",
+   "addr": "2802 HILLSIDE AVE",
+   "zip": "46218",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "KEATON, EVELYN PECOLIA MILLS, , ,",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46218",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 87600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 87600,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1091433",
+      "addr": "2802 HILLSIDE AVE",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "1050762",
+   "cid": "1050762",
+   "addr": "2802 N CHESTER AVE",
+   "zip": "46218",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "MANN, LOUELLA, , ,",
+   "careof": "",
+   "mail": "5246 MOONLIGHT DR",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46226",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 62100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 62100,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1050762",
+      "addr": "2802 N CHESTER AVE",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "9001421",
+   "cid": "9001421",
+   "addr": "2805 LOCKBURN ST",
+   "zip": "46241",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "BARDELL, FRANK, , ,",
+   "careof": "",
+   "mail": "2805 S LOCKBURN ST",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46241",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 208400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 208400,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "9001421",
+      "addr": "2805 LOCKBURN ST",
+      "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
    "tag": "1104792",
    "cid": "1104792",
    "addr": "1 N ILLINOIS ST",
@@ -133120,5 +133080,5 @@
    "as_of": "2026-12-10"
   }
  ],
- "absentee_only": 66260
+ "absentee_only": 66266
 }

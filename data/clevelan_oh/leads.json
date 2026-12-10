@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-10",
- "updated": "2026-12-10T02:03:34Z",
+ "updated": "2026-12-10T13:46:45Z",
  "count": 45827,
- "hot": 11591,
+ "hot": 11590,
  "leads": [
   {
    "tag": "00527037",
@@ -4956,81 +4956,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 47425.92
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "00723061",
-   "cid": "00723061",
-   "addr": "2612 W 28 ST",
-   "zip": "44113",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "EVERSOLE, SCOTT",
-   "careof": "",
-   "mail": "2612 W 28TH ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44113",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 778,
-   "year": 1880,
-   "value": 105000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-02-29",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 105000,
-   "score": 150,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "00723061",
-      "addr": "2612 W 28TH PL",
-      "date": 1733893200000
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "00723061",
-      "addr": "2612 W 28TH PL",
-      "case": "B24034703",
-      "date": 1733806800000
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 13294.88
      }
     ]
    },
@@ -11192,6 +11117,69 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 10732.85
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "00723061",
+   "cid": "00723061",
+   "addr": "2612 W 28 ST",
+   "zip": "44113",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "EVERSOLE, SCOTT",
+   "careof": "",
+   "mail": "2612 W 28TH ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44113",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 778,
+   "year": 1880,
+   "value": 105000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2008-02-29",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 105000,
+   "score": 130,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "00723061",
+      "addr": "2612 W 28TH PL",
+      "date": 1733893200000
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 13294.88
      }
     ]
    },
@@ -148361,5 +148349,5 @@
    "as_of": "2026-12-10"
   }
  ],
- "absentee_only": 34236
+ "absentee_only": 34237
 }

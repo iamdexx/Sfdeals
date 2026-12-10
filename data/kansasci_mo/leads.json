@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-10",
- "updated": "2026-12-10T02:02:29Z",
+ "updated": "2026-12-10T13:49:04Z",
  "count": 41270,
- "hot": 4245,
+ "hot": 4244,
  "leads": [
   {
    "tag": "11651",
@@ -203,6 +203,98 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1754809233000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "19213",
+   "cid": "19213",
+   "addr": "2435 CHELSEA AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "HWG Properties LLC",
+   "careof": "",
+   "mail": "2163 S PARK AVE",
+   "mail_city": "Buffalo",
+   "mail_state": "NY",
+   "mail_zip": "14220",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 29382,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 29382,
+   "score": 140,
+   "why": [
+    "absentee",
+    "out of state",
+    "dangerous building case (city)",
+    "fire damage case (city)",
+    "vacant: board up, open to entry or unregistered vacant (city)",
+    "open nuisance case: weeds, trash or junk (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 45,
+      "label": "dangerous building case (city)",
+      "tag": "19213",
+      "addr": "2435 CHELSEA AVE",
+      "case": "NPDDB-2026-00336",
+      "kind": "NPD - Dangerous Buildings",
+      "status": "Case Pending",
+      "opened": 1796902878000
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "19213",
+      "addr": "2435 CHELSEA AVE",
+      "case": "CPIN-FD-2026-00403",
+      "kind": "CPIN - Fire Damage",
+      "status": "Case Pending",
+      "opened": 1796832513000
+     }
+    ],
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant: board up, open to entry or unregistered vacant (city)",
+      "tag": "19213",
+      "addr": "2435 CHELSEA AVE",
+      "case": "NPDBU-2026-01116",
+      "kind": "NPD - Board Up",
+      "status": "Pending Investigation",
+      "opened": 1796841230000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "19213",
+      "addr": "2435 CHELSEA AVE",
+      "case": "NPD-2026-03038",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1774554588000
      }
     ]
    },
@@ -1001,84 +1093,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1678411314000
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
-   "tag": "19213",
-   "cid": "19213",
-   "addr": "2435 CHELSEA AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "HWG Properties LLC",
-   "careof": "",
-   "mail": "2163 S PARK AVE",
-   "mail_city": "Buffalo",
-   "mail_state": "NY",
-   "mail_zip": "14220",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 29382,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 29382,
-   "score": 95,
-   "why": [
-    "absentee",
-    "out of state",
-    "fire damage case (city)",
-    "vacant: board up, open to entry or unregistered vacant (city)",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage case (city)",
-      "tag": "19213",
-      "addr": "2435 CHELSEA AVE",
-      "case": "CPIN-FD-2026-00403",
-      "kind": "CPIN - Fire Damage",
-      "status": "Case Pending",
-      "opened": 1796832513000
-     }
-    ],
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant: board up, open to entry or unregistered vacant (city)",
-      "tag": "19213",
-      "addr": "2435 CHELSEA AVE",
-      "case": "NPDBU-2026-01116",
-      "kind": "NPD - Board Up",
-      "status": "Pending Investigation",
-      "opened": 1796841230000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "19213",
-      "addr": "2435 CHELSEA AVE",
-      "case": "NPD-2026-03038",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1774554588000
      }
     ]
    },
@@ -56025,54 +56039,6 @@
    "as_of": "2026-12-10"
   },
   {
-   "tag": "116553",
-   "cid": "116553",
-   "addr": "1300 E 81ST ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Dunteman Caleb",
-   "careof": "",
-   "mail": "1203 DUCK RD",
-   "mail_city": "Grandview",
-   "mail_state": "MO",
-   "mail_zip": "64030",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 12257,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 12257,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "116553",
-      "addr": "1300 E 81ST ST",
-      "case": "NPD-2026-16296",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1789999571000
-     }
-    ]
-   },
-   "as_of": "2026-12-10"
-  },
-  {
    "tag": "12306",
    "cid": "12306",
    "addr": "1303 WABASH AVE",
@@ -70357,6 +70323,54 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1795445437000
+     }
+    ]
+   },
+   "as_of": "2026-12-10"
+  },
+  {
+   "tag": "219563",
+   "cid": "219563",
+   "addr": "5603 NE PALMER DR",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Sorrentino Thomas E",
+   "careof": "",
+   "mail": "5603 N PALMER AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64119",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 20240,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 20240,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "219563",
+      "addr": "5603 NE PALMER DR",
+      "case": "NPD-2026-19110",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1796898774000
      }
     ]
    },
@@ -123263,5 +123277,5 @@
    "as_of": "2026-12-10"
   }
  ],
- "absentee_only": 37025
+ "absentee_only": 37026
 }
