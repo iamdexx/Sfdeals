@@ -56,3 +56,18 @@ test('map is its own stacking context so Leaflet panes never cover the sticky he
   const css = require('fs').readFileSync(require('path').join(__dirname, '..', 'ui.css'), 'utf8');
   assert.match(css, /\.mt-map\{[^}]*isolation:isolate/);
 });
+
+test('a market with no listed leads shows a short notice, no empty list, map or filters, and no raw status', () => {
+  const el = {innerHTML: '', querySelector: () => null, querySelectorAll: () => []};
+  const meta = {count: 4870, hot: 0, as_of: '2026-12-11', stale_reason: 'source guard tripped: HTTP Error 403: Forbidden'};
+  const out = T.render({name: 'Riverside, CA', dataPath: 'data/riversid_ca/', meta, rows: [], sigs: ['all'], el, open() {}});
+  assert.equal(out.length, 0);
+  assert.match(el.innerHTML, /Riverside records aren\u2019t available yet/);
+  assert.match(el.innerHTML, /Check back soon/);
+  for (const bad of ['mt-filters', 'mt-map', 'mt-grid', 'No leads match', 'failed_sources', 'stale', '403', 'guard', '4,870']) assert.ok(!el.innerHTML.includes(bad), bad);
+  // a market with leads still renders the list
+  const el2 = {innerHTML: '', querySelector: () => ({onchange: null, oninput: null}), querySelectorAll: () => []};
+  T.render({name: 'San Diego, CA', dataPath: 'data/sandiego_ca/', meta: {count: 7982, hot: 75}, rows: [{tag: '1', addr: '1 A ST', owner: 'X', score: 50, why: ['absentee'], signals: {}}], sigs: ['all'], el: el2, open() {}});
+  assert.match(el2.innerHTML, /mt-grid/);
+  assert.ok(!el2.innerHTML.includes('mt-unavailable'));
+});

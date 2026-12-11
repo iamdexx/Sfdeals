@@ -112,6 +112,14 @@
     else if (st.sort === 'value') list = list.slice().sort(function (a, b) { return (b.value || 0) - (a.value || 0) || b.score - a.score; });
     var m = c.meta || {}, count = m.count != null ? m.count : c.rows.length, hot = m.hot != null ? m.hot : c.rows.filter(function (l) { return (l.why || []).some(function (w) { return WEAK.indexOf(w) < 0; }); }).length;
     var sigs = (c.sigs || ['all']).map(function (s) { return {s: s, n: qm.filter(function (l) { return match(l, s); }).length}; }).filter(function (x) { return x.n || x.s === 'all' || x.s === st.sig; });
+    if (!c.rows || !c.rows.length) {
+      // Market with no listed leads: one short notice instead of an empty list, map and filters. No status values or error text.
+      var place = String(c.name || 'This market').replace(/,\s*[A-Z]{2}$/, '');
+      c.el.innerHTML = '<section class="mt-hero" data-data-path="' + esc(c.dataPath) + '"><h2>' + esc(c.name) + '</h2></section>' +
+        '<div class="card" id="mt-unavailable"><b>' + esc(place) + ' records aren\u2019t available yet</b><div class="mut">We\u2019re working on getting them. Check back soon.</div></div>';
+      if (c.onChange) c.onChange([]);
+      return [];
+    }
     var focus = document.activeElement && document.activeElement.id === 'mt-q' ? document.activeElement.selectionStart : null;
     c.el.innerHTML =
       '<section class="mt-hero" data-data-path="' + esc(c.dataPath) + '"><h2>' + esc(c.name) + '</h2><div class="mt-kpis"><div><b>' + Number(count).toLocaleString() + '</b><span>leads</span></div><div class="hot"><b>' + Number(hot).toLocaleString() + '</b><span>hot leads</span></div></div>' + (m.as_of ? '<div class="mut">Data as of ' + esc(m.as_of) + '</div>' : '') + '</section>' +
