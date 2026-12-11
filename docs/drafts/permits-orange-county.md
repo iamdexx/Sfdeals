@@ -1,11 +1,17 @@
 # Draft 2: Building permits scraper, Orange County
 
-Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
+Status: **superseded by main — for record** · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/orangeco_ca.json`
 
 
 > **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
 > For this draft: add `"optional": true`; no units field in OC parcels, so no `units_max`.
+
+
+> **Status (updated 2026-12-11 12:15 UTC, checked against `main` at `a591be4`): superseded by main — for record.** Code Engineer review `review/permits-orange-county.review.md`: thumbs up.
+> - **Already on main:** Anaheim Accela expired residential permits as `permit_expired` (`anaheim_permits`, weight 20, tag_only + optional) (commit `05b0084`), with CC BY attribution in the sources string.
+> - **Still new / not built:** the optional `permit_expired_after_case` (`REF:INV`) variant, which the review said to skip for now. No public permit feed for Santa Ana or unincorporated OC was found.
+> The 11:25 UTC reconciliation notes below are kept for history.
 
 ## 0. Coverage
 

@@ -1,11 +1,17 @@
 # Draft 1: 311 / complaint-heatmap scraper, Orange County
 
-Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
+Status: **superseded by main — for record** · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/orangeco_ca.json` (existing key `orangeco_ca`)
 
 
 > **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
 > For this draft: put `"tag_only": true, "optional": true` on both `complaint_311` entries (the windows are already relative).
+
+
+> **Status (updated 2026-12-11 12:15 UTC, checked against `main` at `a591be4`): superseded by main — for record.** Code Engineer review `review/311-orange-county.review.md`: thumbs up.
+> - **Already on main:** `complaint_311` from the Anaheim code-complaint log (`anaheim_complaints_12mo`) and the Irvine case layer (`irvine_complaints_12mo`), weight 10, tag_only + optional, last 12 months (commit `f38da7e`), as specified.
+> - **Still new / not built:** nothing from this draft. Santa Ana and other OC cities still have no public feed; a Public Records Act request would be a Deaven action. Irvine terms unverified (same service as the existing `irvine_code`).
+> The 11:25 UTC reconciliation notes below are kept for history.
 
 ## 0. Bottom line
 

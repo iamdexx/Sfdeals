@@ -1,11 +1,17 @@
 # Draft 2: Building permits scraper, Los Angeles County (City of LA + unincorporated county)
 
-Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
+Status: **superseded by main — for record** · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/losangel_ca.json`
 
 
 > **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
 > For this draft: LADBS `where` can use `status_date > '{since:730}'`; EPIC-LA can keep `CURRENT_DATE - 1095` or use `APPLY_DATE >= DATE '{since:1095}'`; add `"units_max": 4` and `"optional": true` (EPIC-LA showed intermittent 400s). Not tag-only.
+
+
+> **Status (updated 2026-12-11 12:15 UTC, checked against `main` at `a591be4`): superseded by main — for record.** Code Engineer review `review/permits-la-county.review.md`: thumbs up for the EPIC-LA part only; LADBS `permit_expired` already live.
+> - **Already on main:** LADBS `pi9x-tg5x` expired house permits as `permit_expired` (weight 10, tag_only + optional, `status_date > '{since:730}'`), plus LADBS `fire_damage` (25) and `demolition` (10, tag_only) (commit `0a3cb85`); EPIC-LA unincorporated-county expired permits as `permit_expired` (`epicla_permits`, weight 20, tag_only + optional, `units_max: 4`, `APPLY_DATE >= '{since:1095}'`) (commit `3ec1df4`).
+> - **Still new / not built:** nothing from this draft. Differences vs the draft: main ships LADBS at weight 10 tag_only rather than 20 hot-capable, and does not include `Intent to Revoke` / `No Progress` statuses or `Apartment` permits.
+> The 11:25 UTC reconciliation notes below are kept for history.
 
 ## 0. What a permit means for SF Deals
 
