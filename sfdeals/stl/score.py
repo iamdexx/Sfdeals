@@ -2,6 +2,7 @@
 import datetime as dt
 from collections import defaultdict
 from ..util import load, save, GOVBANK, ENTITY
+from ..metro.score import cash_buyers
 
 W = {"absentee": 20, "out_of_state": 10, "tax": 30, "tax_big": 10, "vacant_new": 30, "vacant_mid": 15, "vacant_old": 5, "vacant_bad": 10,
      "condemned": 35, "secure": 25, "violation": 15, "landtax": 35, "county_vacant": 15, "taxsale": 45, "trustee": 60, "preforeclosure": 50, "entity": -15}
@@ -169,7 +170,9 @@ def run():
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads), "hot": len(hot), "leads": top,
                         "absentee_only": len(leads) - len(hot),
                         "city": sum(l["county"] == "St. Louis City" for l in hot), "county": sum(l["county"] == "St. Louis County" for l in hot)})
-    save("buyers.json", [])
+    # cash buyer list: entity owners with 2+ recent arm's-length buys. Only the city layer carries sale price/date
+    # (ResSalePrice/ResSaleDate); the county AGS_Parcels layer has deed dates but no price, so county buys are not counted.
+    save("buyers.json", cash_buyers([p for p in parcels if p["county"] == "St. Louis City"]))
     return len(hot), len(leads)
 
 

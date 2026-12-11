@@ -108,3 +108,19 @@ def test_hot_cap(monkeypatch):
     assert score.hot_cap({"hot_cap": 6000}) is None
     from sfdeals.metro import metros
     assert metros.METROS["phx"]["hot_cap"] == 6000
+
+
+def test_stl_buyers(tmp_path, monkeypatch):
+    import datetime as dt
+    from sfdeals.stl import score
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    util.set_market("stl")
+    d = (dt.date.today() - dt.timedelta(days=60)).isoformat()
+    base = {"county": "St. Louis City", "occ": None, "mail": "47 DOMAIN ST", "mail_city": "St Louis", "mail_state": "MO", "mail_zip": "63101",
+            "tax_bal": 0, "vac_year": 0, "value": 20000, "sale_date": d}
+    ps = [dict(base, tag=str(i), addr="%d MAIN ST" % i, owner="REXUS REALTY LLC", sale_price=100000 + i) for i in range(3)]
+    ps.append(dict(base, tag="9", addr="9 MAIN ST", owner="JOHN SMITH", sale_price=90000))
+    util.save("city_parcels.json.gz", ps)
+    score.run()
+    b = util.load("buyers.json")
+    assert len(b) == 1 and b[0]["name"] == "REXUS REALTY LLC" and b[0]["buys"] == 3
