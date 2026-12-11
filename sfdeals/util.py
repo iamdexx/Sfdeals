@@ -139,3 +139,63 @@ def norm_addr(a):
 
 ENTITY = re.compile(r"\b(LLC|L\.L\.C|INC|CORP|CO\b|LP|LLP|TRUST|TR\b|BANK|CHURCH|CITY OF|COUNTY|STATE OF|USA|HOUSING|AUTHORITY|ASSOC|PARTNERS|PROPERTIES|HOLDINGS|DEVELOPMENT|HOMES|CONSTRUCTION|BUILDERS)\b", re.I)
 GOVBANK = re.compile(r"\b(BANK|CITY OF|COUNTY|STATE OF|USA|UNITED STATES|HOUSING|AUTHORITY|SCHOOL|CHURCH|FEDERAL|CREDIT UNION|MORTGAGE|HUD|FANNIE|FREDDIE|VETERANS|LAND REUTILIZATION|LRA|LCRA|SLDC|LAND CLEARANCE|METROPOLITAN SEWER|MSD|REDEVELOPMENT CORP|LAND BANK|GSPDC|PROPERTY DEVELOPMENT CORP)\b", re.I)
+
+
+# ---- source health guards (no more warn-and-carry-on) ---------------------------------------------
+# Every source pull records its row count in data/<market>/sources.json. A source that errors, returns 0 rows,
+# or drops more than DROP_LIMIT versus its last non-zero count "trips" the market: score keeps the previous
+# leads.json (stamped stale_since) and the run exits non-zero so the Actions job goes red.
+DROP_LIMIT = 0.5
+TRIPPED = {}  # market -> list of problems this run
+
+
+def _sources_path():
+    return market_dir() / "sources.json"
+
+
+def source_check(name, rows, error=None, allow_empty=False):
+    """Record a source's result and return a problem string (or None). allow_empty=True is for lists that are
+    legitimately empty between postings (e.g. a sale list published two weeks before each sale): zero rows
+    is logged as a warning, not a failure."""
+    import datetime as _dt
+    p = _sources_path()
+    hist = json.loads(p.read_text()) if p.exists() else {}
+    prev = hist.get(name, {})
+    now = _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    last = prev.get("last_nonzero_rows") or 0
+    problem = None
+    if error is not None:
+        problem = f"{name}: error: {str(error)[:200]}"
+    elif rows == 0 and not allow_empty:
+        problem = f"{name}: 0 rows (last non-zero {last} at {prev.get('last_nonzero_at') or 'never'})"
+    elif rows and last and rows < last * (1 - DROP_LIMIT):
+        problem = f"{name}: {rows} rows, down more than {int(DROP_LIMIT * 100)}% from {last}"
+    rec = {"rows": rows, "error": str(error)[:200] if error is not None else None, "fetched_at": now,
+           "allow_empty": allow_empty, "status": "failed" if problem else ("empty-ok" if rows == 0 else "ok"),
+           "last_nonzero_rows": rows if rows else last, "last_nonzero_at": now if rows else prev.get("last_nonzero_at")}
+    if problem and rows and error is None:  # a sharp drop keeps the old baseline so the next run is compared fairly
+        rec["last_nonzero_rows"], rec["last_nonzero_at"] = last, prev.get("last_nonzero_at")
+    hist[name] = rec
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(hist, indent=1, sort_keys=True) + "\n")
+    if problem:
+        TRIPPED.setdefault(MARKET, []).append(problem)
+        print(f"::error title={MARKET} source guard::{problem}", flush=True)
+    elif rows == 0:
+        print(f"::warning title={MARKET} empty source::{name}: 0 rows (allowed empty)", flush=True)
+    return problem
+
+
+def tripped(market=None):
+    return TRIPPED.get(market or MARKET, [])
+
+
+def keep_previous_leads(reason):
+    """Keep the last good leads.json, stamp it stale, and fail the step loudly."""
+    import datetime as _dt
+    prev = load("leads.json", {}) or {}
+    if prev:
+        prev.setdefault("stale_since", prev.get("updated") or _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        prev["stale_reason"] = reason[:300]
+        save("leads.json", prev)
+    raise RuntimeError(f"{MARKET} score: {reason}; kept previous leads.json ({prev.get('hot', 0)} hot), marked stale")
