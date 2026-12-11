@@ -108,23 +108,33 @@ def build():
         # seller landing page per metro
         sdir = OUT / "sell" / mslug
         sdir.mkdir(parents=True, exist_ok=True)
-        sell = f"""<p class="mut">{city}, {st}</p><h1>Sell your {city} house as is, for cash, on your timeline</h1>
-<p>No repairs, no showings, no agent fees. Tell us about the house and we aim to follow up promptly, typically within 1-2 business days, to talk about a cash offer. Behind on taxes, inherited a house, tired of tenants, facing foreclosure: we have seen it all. Closing timelines vary; some sales can close in a few weeks depending on title, financing and other factors.</p>
+        # Calm seller copy: no urgency, no hardship hooks, no promises on speed, price or closing date.
+        sell = f"""<p class="mut">{city}, {st}</p><h1>Thinking about selling your {city} house? Start with a conversation.</h1>
+<p>Every homeowner's situation is different, and there's no right timeline but your own. If you're thinking about selling a house in {city}, you can share a few details below. We'll follow up to learn about the property and explain how an as-is sale could work, including what to expect and what questions to ask.</p>
+<p>An as-is sale usually means no repairs, no cleaning and no showings. Whether that's the right fit depends on your situation, and you're free to compare it with listing through an agent or any other option.</p>
+<p>There's no obligation to accept any offer, and you can stop the conversation at any time. Before making a decision, consider talking with a licensed real estate professional, an attorney, a tax professional, or a HUD-approved housing counselor. Housing counselors offer free or low-cost, independent guidance.</p>
 <form class="card" method="post" action="/api/inbound" onsubmit="return send(event)">
+<p class="mut">Share the property address and the best way to reach you. Add anything about the house or your timing if you'd like. We'll follow up at a pace that suits you. Sending this form doesn't commit you to anything.</p>
 <input type="hidden" name="market" value="{key}"><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
-<label>Property address<br><input name="address" required placeholder="123 Main St, {city}"></label><br>
+<label>Property address<br><input name="address" required placeholder="Street address, {city}"></label><br>
 <label>Your name<br><input name="name" placeholder="First and last"></label><br>
 <label>Phone<br><input name="phone" type="tel" required placeholder="(555) 555-5555"></label><br>
 <label>Email (optional)<br><input name="email" type="email"></label><br>
-<label>What is going on with the house? (optional)<br><textarea name="situation" rows="3"></textarea></label><br>
+<label>Anything you'd like to share about the house or your timing? (optional)<br><textarea name="situation" rows="3"></textarea></label><br>
 <label style="font-size:14px"><input type="checkbox" name="consent" value="1" required> You may call or text me about my property. Message and data rates may apply. Reply STOP to opt out.</label><br>
-<button class="cta" type="submit">Get my cash offer</button><div id="msg" class="mut"></div>
+<button class="cta" type="submit">Send my details</button><div id="msg" class="mut"></div>
 <p class="mut" style="font-size:13px;margin:4px 0 0">No obligation. Submitting this form does not guarantee an offer, a price or a closing date. Timelines and any offer depend on the property, its condition, title, and market conditions.</p></form>
-<h2>How it works</h2><ol><li>You send the address.</li><li>We aim to follow up promptly, typically within 1-2 business days, ask a few questions, and may make an as-is cash offer.</li><li>If you choose to move forward, we discuss a closing timeline that works for you. A local title company handles the paperwork and pays you at closing.</li></ol>
-<style>input,textarea{{width:100%;box-sizing:border-box;background:#0f1115;color:#f2f4f8;border:1px solid #2a2f3a;border-radius:8px;padding:10px;font-size:16px;margin:4px 0 10px}}label{{display:block}}</style>
+<h2>Questions</h2>
+<p><b>Do I have to sell if I send the form?</b><br>No. Sending the form only starts a conversation. You decide whether to continue, and you can stop at any time.</p>
+<p><b>Do I need to make repairs or clean the house?</b><br>Not for an as-is sale. You can share the house as it is. If you'd prefer to repair and list it, that's a valid option too, and an agent can help you compare.</p>
+<p><b>How quickly would I need to decide?</b><br>There's no deadline from us. Take the time you need, and talk it over with family or an advisor if that helps.</p>
+<p><b>How is an offer determined?</b><br>A buyer typically looks at the property's condition, recent comparable sales and repair needs. You're welcome to get more than one opinion, including from a licensed agent or appraiser.</p>
+<p><b>Who can help me understand my options?</b><br>A licensed real estate professional, a real estate attorney, a tax professional, or a HUD-approved housing counselor.</p>
+<p><b>Can you advise me on taxes, an inherited property or a loan issue?</b><br>We can't give legal, tax or financial advice. A housing counselor, attorney or tax professional can walk you through the options specific to your situation.</p>
+<style>input,textarea{{width:100%;box-sizing:border-box;background:#0f1115;color:#f2f4f8;border:1px solid #2a2f3a;border-radius:8px;padding:10px;font-size:16px;margin:4px 0 10px}}input[type=checkbox]{{width:auto}}label{{display:block}}</style>
 <script>async function send(e){{e.preventDefault();const f=e.target,b=Object.fromEntries(new FormData(f).entries());b.consent=!!b.consent;const m=document.getElementById('msg');m.textContent='Sending...';
-const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify(b)}});m.textContent=r.ok?'Thanks, we received your information. We aim to follow up promptly, typically within 1-2 business days.':'Something went wrong, call or text us instead.';if(r.ok)f.reset();return false}}</script>"""
-        (sdir / "index.html").write_text(page(f"Sell my house in {city}, {st}: as is, cash offer, no obligation", f"Sell your {city} house as is for cash. No repairs, no fees. Request a no-obligation cash offer.", sell, f"/sell/{mslug}/", f"{{SITE}}/sell/{mslug}/"))
+const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify(b)}});m.textContent=r.ok?"Thank you. We've got your details and will be in touch. If you'd rather not hear from us, just let us know.":'Something went wrong. Please try again later.';if(r.ok)f.reset();return false}}</script>"""
+        (sdir / "index.html").write_text(page(f"Thinking about selling your {city}, {st} house?", f"Share a few details about your {city} house. We'll follow up to explain how an as-is sale could work. No obligation.", sell, f"/sell/{mslug}/", f"{{SITE}}/sell/{mslug}/"))
         urls.append(f"/sell/{mslug}/")
     fn = Path(__file__).parent / "pages_functions"
     if fn.exists():
