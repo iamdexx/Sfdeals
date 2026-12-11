@@ -1,6 +1,6 @@
 # St. Louis distress data sources (probed 2026-11-10)
 
-Repo: https://github.com/iamdexx/Sfdeals (main). Cloudflare Pages project "sfdeals", https://sfdeals.pages.dev, deployed by the heartbeat `site` job (static: index.html + data/).
+Repo: https://github.com/iamdexx/Sfdeals (main). Vercel project "sfdeals" (team team_qoj8KCEJXcaB8GNp3bMJmM4D), prod alias sfdeals.vercel.app, deployed by the Vercel GitHub integration on every push to main (static: index.html + data/).
 
 ## St. Louis City
 | Source | URL | Notes | Status |

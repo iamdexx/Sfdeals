@@ -2,8 +2,7 @@ name: heartbeat
 on:
   schedule:
     # every 2 hours, 6am to 10pm Central (UTC-6; an hour earlier in summer). Minute 17, not :00: GitHub delays
-    # and drops top-of-hour schedules, which is why only ~2 of 9 daily runs happened. The Cloudflare Worker in
-    # cloudflare/heartbeat-trigger/ also dispatches this workflow every 2 hours as a reliable backup trigger.
+    # and drops top-of-hour schedules, which is why only ~2 of 9 daily runs happened.
     - cron: "17 12,14,16,18,20,22 * * *"
     - cron: "17 0,2,4 * * *"
   workflow_dispatch:
@@ -117,35 +116,17 @@ jobs:
           echo "::error title=heartbeat::could not push data to main after 5 tries"
           exit 1
   site:
+    # Vercel only: the app is deployed by the Vercel GitHub integration, which builds every push to main
+    # (including the data commit this run's commit job pushes). No separate deploy step here.
+    # This job only rebuilds the static marketing site as a check: the build fails on an empty site or if any
+    # lead street address appears in public output (privacy guard).
     needs: commit
     if: always()
     runs-on: ubuntu-latest
-    env:
-      # Required repo secret. Account id and project are not secret and live here.
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: fa38e4e6ce251caba23555f398017263
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      # site build fails on an empty site or if any lead street address appears in public output (privacy guard)
-      - run: python -m sfdeals.site https://deals-site.pages.dev
-      - name: require deploy token
-        # This used to be a silent `if: env.CLOUDFLARE_API_TOKEN != ''` skip: the job stayed green while the live
-        # site froze on 2026-11-30. A missing token now fails the run.
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::error title=deploy::CLOUDFLARE_API_TOKEN repo secret is missing; the public site was NOT deployed"
-            echo "### Site NOT deployed: CLOUDFLARE_API_TOKEN secret missing" >> "$GITHUB_STEP_SUMMARY"
-            exit 1
-          fi
-      - name: deploy to Cloudflare Pages
-        run: cd site && npx -y wrangler@3 pages deploy . --project-name=deals-site --branch=main --commit-dirty=true
-      - name: deploy the app to Cloudflare Pages
-        if: env.CLOUDFLARE_API_TOKEN != ''
-        run: |
-          mkdir app && cp -r index.html manifest.json sw.js icon-192.png icon-512.png data app/
-          printf '/data/*\n  Cache-Control: no-cache\n' > app/_headers
-          cd app && npx -y wrangler@3 pages deploy . --project-name=sfdeals --branch=main --commit-dirty=true
+      - run: python -m sfdeals.site https://sfdeals.vercel.app
