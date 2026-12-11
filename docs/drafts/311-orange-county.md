@@ -3,6 +3,10 @@
 Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/orangeco_ca.json` (existing key `orangeco_ca`)
 
+
+> **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
+> For this draft: put `"tag_only": true, "optional": true` on both `complaint_311` entries (the windows are already relative).
+
 ## 0. Bottom line
 
 **No Orange County city publishes a 311 service-request feed that I could verify.** Searched this run: ArcGIS Online item search for 311/service-request/code-enforcement layers in Santa Ana, Anaheim, Huntington Beach, Garden Grove, Fullerton, Costa Mesa, Orange, Westminster, Tustin, Irvine; the Socrata catalog (api.us.socrata.com) for the same cities; Santa Ana's public GIS server (`gis.santa-ana.org/server/rest/services/Public`, 70+ services, none for code cases or service requests); Anaheim's `gis.anaheim.net/map/rest/services/OpenData2` (no complaints layer). SeeClickFix's public API was tried but its location filter did not return OC results, so it is **unverified**, not ruled out.

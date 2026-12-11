@@ -3,6 +3,10 @@
 Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (all fetches below run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/losangel_ca.json` (existing key `losangel_ca`)
 
+
+> **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
+> **Mostly superseded:** `main` already ships this source as `blight_311` (`2cy6-i7zn`, `type IN ('Private Property Violation','Animal Complaint/Violation') AND createddate > '{since:90}'`, weight 8, `tag_only`, `optional`, `addr_only`) plus a ZIP-level heatmap (`data/losangel_ca/heatmap_311.json`, commit `2b4ea4f`). What this draft still adds: (a) the Mar-Dec 2025 dataset `73a2-6ar5` if Code Engineer wants a 12-month instead of 90-day window; (b) the year-rollover test for the dataset id. Otherwise treat this draft as review-only.
+
 ## 1. Source
 
 | Item | Value | Verified |

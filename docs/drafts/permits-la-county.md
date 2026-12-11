@@ -3,6 +3,10 @@
 Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/losangel_ca.json`
 
+
+> **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
+> For this draft: LADBS `where` can use `status_date > '{since:730}'`; EPIC-LA can keep `CURRENT_DATE - 1095` or use `APPLY_DATE >= DATE '{since:1095}'`; add `"units_max": 4` and `"optional": true` (EPIC-LA showed intermittent 400s). Not tag-only.
+
 ## 0. What a permit means for SF Deals
 
 Most permits mean an owner is *investing*, which is the opposite of distress. The distress reading is narrower: **a permit that expired or is being revoked** (work started or planned, then abandoned: money, contractor or health trouble, or unpermitted work flagged by the city and never cleared). That is the only permit signal proposed for scoring. "Recent big remodel = already flipped, suppress" is useful too but needs a negative-weight signal, which the scorer does not support safely (see §8), so it is deferred.
