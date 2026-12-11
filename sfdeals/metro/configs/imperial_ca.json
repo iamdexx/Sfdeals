@@ -1,0 +1,74 @@
+{
+ "name": "Imperial County, CA",
+ "short": "Imperial",
+ "state": "CA",
+ "min_value": 0,
+ "counties": [
+  {
+   "name": "Imperial County",
+   "parcels": {
+    "url": "https://services1.arcgis.com/fwUrSNrE506Uxp7v/arcgis/rest/services/Assesors_Parcels_Update_2026/FeatureServer/0",
+    "page": 2000,
+    "order": "FID",
+    "where": "LandUse1 LIKE 'R%' AND F_Situs1 <> ' ' AND A_Street <> F_Situs1",
+    "res_where": "LandUse1 LIKE 'R%'",
+    "map": {
+     "tag": "APN",
+     "addr": "F_Situs1",
+     "zip": "Sit_Zip",
+     "muni": "City_Id",
+     "owner": "Assessee",
+     "mail": "A_Street",
+     "mail_city": "A_City",
+     "mail_state": "A_State",
+     "mail_zip": "A_Zip",
+     "landuse": "LandUse1",
+     "value": "Imp_"
+    }
+   },
+   "signals": [
+    {
+     "name": "taxsale",
+     "weight": 45,
+     "label": "tax defaulted, on the 2026 default list",
+     "url": "https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/Parcels_Default_2026/FeatureServer/0",
+     "order": "OBJECTID",
+     "map": {
+      "tag": "APN",
+      "addr": "F_Situs1",
+      "owed": "Original_Defalut_Amount",
+      "as_of": "DefaultDate",
+      "owner": "Assessee",
+      "payplan": "Defaulted_Pay_Plan"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://www.co.imperial.ca.us/assessor/"
+  }
+ ],
+ "ui": {
+  "name": "Imperial",
+  "st": "CA",
+  "q": " Imperial County CA",
+  "sigs": [
+   "all",
+   "tax defaulted",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "APN {tag}: <a href=\"https://www.co.imperial.ca.us/assessor/\" target=\"_blank\">Imperial County Assessor</a> \u00b7 <a href=\"https://www.co.imperial.ca.us/treasurer/\" target=\"_blank\">Treasurer-Tax Collector</a>",
+  "title_cos": "First American Title, Fidelity National Title, Lawyers Title, all with Riverside offices",
+  "title_call": "First American Title or Fidelity National Title",
+  "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",
+  "groups": "\"SoCal Real Estate Investors\", \"California REIA\"",
+  "prefc": "<b>Tax defaulted</b>: the parcel is on Imperial County's 2026 tax-default parcel layer, with the original default amount and date on the card; the owner can still redeem, so check the current bill. <b>Absentee</b>: the tax bill mails somewhere other than the house; <b>out of state</b> when the mailing state is not CA.",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Imperial County's layer has no sale prices, so no automatic buyer list yet.",
+  "buyers_empty": "No cash buyer list yet.",
+  "repairs": "Repairs, Imperial rough numbers per house: cosmetic 15-25k, kitchen+baths 25-45k, roof 12-20k, HVAC 9-14k, full gut 60-100k.",
+  "sources": "Imperial County Assessor parcels 2026 (owner, mailing address, land use, improvement value), Imperial County 2026 tax-default parcels",
+  "contracts": "mo"
+ }
+}
