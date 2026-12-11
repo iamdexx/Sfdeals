@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-11",
- "updated": "2026-12-11T05:07:17Z",
- "count": 30085,
+ "updated": "2026-12-11T09:52:03Z",
+ "count": 30082,
  "hot": 1230,
  "leads": [
   {
@@ -10879,69 +10879,6 @@
       "weight": 25,
       "label": "owner of record is an estate",
       "value": "TAYLOR CHARLES SR AKA TAYLOR CHARLES J SR ESTATE"
-     }
-    ]
-   },
-   "as_of": "2026-12-11"
-  },
-  {
-   "tag": "251678218",
-   "cid": "251678218",
-   "addr": "24 BOND ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "DASILVA TILE & MARBLE LLC",
-   "careof": "",
-   "mail": "35 AMITY ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2440,
-   "year": 1920,
-   "value": 176500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-07-08",
-   "sale_price": 55000,
-   "home_state": "CT",
-   "mkt": 176500,
-   "score": 75,
-   "why": [
-    "absentee",
-    "city posted the building unfit to live in",
-    "city blight survey found the building vacant",
-    "investor owned"
-   ],
-   "signals": {
-    "placard": [
-     {
-      "sig": "placard",
-      "weight": 40,
-      "label": "city posted the building unfit to live in",
-      "tag": "251678218",
-      "addr": "24 BOND ST",
-      "case": "HCE-PLAC-2022-000284",
-      "kind": "Placard",
-      "status": "Issued",
-      "opened": "2022-04-01"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "city blight survey found the building vacant",
-      "tag": "251678218",
-      "addr": "24 BOND ST",
-      "case": "BRT-SURVINSP-2026-000271",
-      "kind": "BRT Survey Inspection",
-      "status": "Vacant - 2026",
-      "opened": "2026-03-13"
      }
     ]
    },
@@ -33904,6 +33841,17 @@
       "kind": "Non-Urgent Case",
       "status": "NOV Issued",
       "opened": "2026-12-01"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "204422138",
+      "addr": "179 BABCOCK ST",
+      "case": "HCE-NUC-2026-002046",
+      "kind": "Non-Urgent Case",
+      "status": "NOV Issued",
+      "opened": "2026-12-07"
      }
     ]
    },
@@ -40174,6 +40122,55 @@
    "as_of": "2026-12-11"
   },
   {
+   "tag": "251678218",
+   "cid": "251678218",
+   "addr": "24 BOND ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "DASILVA TILE & MARBLE LLC",
+   "careof": "",
+   "mail": "35 AMITY ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06106",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2440,
+   "year": 1920,
+   "value": 176500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-07-08",
+   "sale_price": 55000,
+   "home_state": "CT",
+   "mkt": 176500,
+   "score": 35,
+   "why": [
+    "absentee",
+    "city blight survey found the building vacant",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "city blight survey found the building vacant",
+      "tag": "251678218",
+      "addr": "24 BOND ST",
+      "case": "BRT-SURVINSP-2026-000271",
+      "kind": "BRT Survey Inspection",
+      "status": "Vacant - 2026",
+      "opened": "2026-03-13"
+     }
+    ]
+   },
+   "as_of": "2026-12-11"
+  },
+  {
    "tag": "25990-000200020040",
    "cid": "25990-000200020040",
    "addr": "26 BAILEY RD",
@@ -41477,6 +41474,54 @@
       "kind": "BRT Survey Inspection",
       "status": "Vacant - In Violation - 2025",
       "opened": "2025-03-27"
+     }
+    ]
+   },
+   "as_of": "2026-12-11"
+  },
+  {
+   "tag": "152192121",
+   "cid": "152192121",
+   "addr": "69 ADAMS ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "JEAN MARIE B",
+   "careof": "",
+   "mail": "69-71 ADAMS ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06112",
+   "occ": null,
+   "landuse": "RESIDENTIAL THREE FAMILY",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 3551,
+   "year": 1910,
+   "value": 261000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2013-01-23",
+   "sale_price": 181000,
+   "home_state": "CT",
+   "mkt": 261000,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open trash or overgrowth case"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open trash or overgrowth case",
+      "tag": "152192121",
+      "addr": "69 ADAMS ST",
+      "case": "ENF-HHS-RAT-2026-000016",
+      "kind": "Rodent Complaint",
+      "status": "In Violation",
+      "opened": "2026-11-17"
      }
     ]
    },
@@ -59286,53 +59331,6 @@
    "as_of": "2026-12-11"
   },
   {
-   "tag": "184518170",
-   "cid": "184518170",
-   "addr": "58 WARD PL",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "NEWELL NICKISHA",
-   "careof": "",
-   "mail": "58 WARD PL",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL THREE FAMILY",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 3192,
-   "year": 1924,
-   "value": 266500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-08-08",
-   "sale_price": 314000,
-   "home_state": "CT",
-   "mkt": 266500,
-   "score": 25,
-   "why": [
-    "open housing code violation"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "184518170",
-      "addr": "58 WARD PL",
-      "case": "HCE-UC-2026-000577",
-      "kind": "Urgent Case",
-      "status": "NOV Issued",
-      "opened": "2026-10-26"
-     }
-    ]
-   },
-   "as_of": "2026-12-11"
-  },
-  {
    "tag": "185522222",
    "cid": "185522222",
    "addr": "59 ARNOLD ST",
@@ -64165,5 +64163,5 @@
    "as_of": "2026-12-11"
   }
  ],
- "absentee_only": 28855
+ "absentee_only": 28852
 }
