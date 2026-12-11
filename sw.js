@@ -1,11 +1,11 @@
 // SF Deals service worker.
 // Bump VERSION on any change to this file or to the precached shell; the
 // activate step deletes every older cache, so users can't be pinned to an old build.
-const VERSION = 'v4-agent-handoff-1';
+const VERSION = 'v4-agent-handoff-3';
 const SHELL = 'sfdeals-shell-' + VERSION;
 const DATA = 'sfdeals-data-' + VERSION;
 // vercel.json has cleanUrls, so /index.html and /offline.html redirect; cache the clean URLs.
-const PRECACHE = ['/', '/offline', '/manifest.json', '/icon-192.png', '/icon-512.png', '/nav.js', '/agent.css', '/lib/agent-route.js'];
+const PRECACHE = ['/', '/offline', '/manifest.json', '/icon-192.png', '/icon-512.png', '/nav.js', '/agent.js', '/agent.css', '/lib/credits.js', '/lib/agent-route.js', '/lib/agent-thread.js', '/lib/agent-template.js'];
 
 self.addEventListener('install', e => {
   // Cache shell files one by one so one missing file can't block the update.

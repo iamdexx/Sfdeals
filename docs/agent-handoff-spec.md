@@ -82,7 +82,7 @@ Today's list has search + signal select only. There is no sort control and no in
 
 ### How the agent writes lead links into answers
 
-Agents (templates now, an LLM later) emit tokens, not URLs:
+Agents (templates now, an LLM later) emit link markers, not URLs:
 
 ```
 [[lead:<tag>|<label>]]      a lead card
@@ -91,8 +91,8 @@ Agents (templates now, an LLM later) emit tokens, not URLs:
 
 The client turns them into anchors `#lead:<enc tag>?t=<tid>&agent=1` / `#leads?<params>&t=<tid>&agent=1`. Rules:
 
-- A `lead:` token whose tag is not in the loaded dataset is rendered as plain text (an LLM cannot invent a clickable lead).
-- Text is HTML-escaped first, tokens expanded second.
+- A `lead:` marker whose tag is not in the loaded dataset is rendered as plain text (an LLM cannot invent a clickable lead).
+- Text is HTML-escaped first, markers expanded second.
 - Clicking a link is an in-app route change (push), so Back returns to the previous lead; the thread and panel persist.
 - Each lead header and each turn has **Copy link**, which produces the absolute URL including `?m=` and `t=`.
 
@@ -191,21 +191,23 @@ When not wired:
 
 | File | Role |
 |---|---|
-| `lib/agent-route.js` | pure: parse/build hashes, encode list params, link tokens to hrefs, absolute URLs |
+| `lib/agent-route.js` | pure: parse/build hashes, encode list params, link markers to hrefs, absolute URLs |
 | `lib/agent-thread.js` | pure: thread store on a storage adapter |
 | `lib/agent-template.js` | pure: canned questions, matcher, template answers |
 | `lib/credits.js` | extended with COSTS, estimate(), charge() |
-| `agent.js`, `agent.css` | browser glue: panel, detail action bar, routing hooks |
-| `index.html`, `sw.js` | minimal hooks (`go()`, `popstate`, `card()` data attribute, script tags); SW cache version bump |
-| `tests/agent-*.test.cjs` | Node tests (`node --test tests/*.test.cjs`) |
-| `tests/e2e/agent-handoff.e2e.cjs` | optional Playwright walk-through (not part of CI) |
+| `nav.js` | browser: history push/replace, popstate, scroll restore, thread/panel params carried across routes |
+| `agent.js`, `agent.css` | browser: the panel, composer, credit line, template/AI answer paths, `GET /api/agent/status` probe |
+| `index.html`, `sw.js` | minimal hooks (`go()` delegates to nav.js, `card()` data attribute, detail action bar, script tags); SW cache version bump and precache |
+| `tests/agent-handoff.test.cjs`, `agent-thread.test.cjs`, `agent-credits.test.cjs`, `agent-template.test.cjs` | Node tests (`node --test tests/*.test.cjs`) |
+| `tests/test_agent_handoff.py` | pytest: JS shard rule equals `dossier.shard()`; template answers on real market data restate only dossier values; possible-estate wording on the real obit fixture |
+| `tests/e2e/agent-handoff.e2e.cjs` | optional Playwright walk-through that produces the phone and desktop screenshots (not part of CI) |
 
 ## 8. LLM adapter contract (not built; for whoever funds one)
 
 ```
 GET  /api/agent/status  -> {"wired": true, "label": "<model label>"}   anything else = not wired
 POST /api/agent         {v:1, market, scope, question, lead_tag, lead_tags, history:[{role,text,lead}]}
-                        -> {text}   (link tokens only from section 2; any other URL is stripped)
+                        -> {text}   (link markers only from section 2; any other URL is stripped)
 ```
 
 The function loads the dossier itself from the public data files, applies `guard.py`-equivalent checks to the answer, holds `SFD_LLM_API_KEY` server-side, and rate-limits by IP. A paid LLM account is an infrastructure/spend decision, so it stays with Deaven.
@@ -241,3 +243,13 @@ The function loads the dossier itself from the public data files, applies `guard
 2. Wire an LLM? Needs an LLM account and a serverless function (spend). The client side is ready for it.
 3. Should "Copy link" links include the thread id by default? (They do. A recipient on another device sees a fresh thread.)
 4. Sort and a map view are reserved in the grammar but not built (no competitor capture to anchor them yet and a map needs paid keys).
+
+## 12. Implementation notes (what differs from the plan above, and why)
+
+- The "leads in this conversation" scope chip (cost 2) only appears when an AI model is wired in. The template engine answers one lead at a time and says so if asked to compare.
+- The no-AI banner sits at the top of the transcript, not above it, so the phone sheet keeps room for the conversation. Every template answer also carries its own `Template answer · 0 credits` label.
+- Suggested-question pills and scope chips scroll horizontally on phones (Goliath filter pills) and wrap on desktop.
+- Opening a different lead resets the scope chip to "This lead" (a new lead is a new subject); dossier shards are fetched once per opened lead and cached for the session.
+- Dataset answers (top 5, counts, 3+ signals) use the same lead pool the list shows, so the count in the answer equals the count after tapping its list link.
+- The list search box used to lose focus after each keystroke (the whole list re-rendered, input included). `leadsView()` now restores focus and caret; without it filters in the URL could not be typed.
+- `sort` and a map viewport are reserved in the URL grammar and not built (see section 2).
