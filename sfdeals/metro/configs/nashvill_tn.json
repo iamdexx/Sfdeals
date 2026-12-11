@@ -1,0 +1,75 @@
+{
+ "name": "Nashville, TN",
+ "short": "Nashville",
+ "state": "TN",
+ "min_value": 60000,
+ "counties": [
+  {
+   "name": "Davidson County",
+   "parcels": {
+    "url": "https://maps.nashville.gov/arcgis/rest/services/Cadastral/Parcels/MapServer/0",
+    "page": 2000,
+    "res_where": "LUCode IN ('011','012','013','014','081','082')",
+    "where": "LUCode IN ('011','012','013','014','081','082') AND (OwnState <> 'TN' OR OwnZip <> PropZip)",
+    "map": {
+     "tag": "STANPAR",
+     "addr": "PropAddr",
+     "zip": "PropZip",
+     "muni": "PropCity",
+     "owner": "Owner",
+     "mail": "OwnAddr1",
+     "mail_city": "OwnCity",
+     "mail_state": "OwnState",
+     "mail_zip": "OwnZip",
+     "landuse": "LUDesc",
+     "value": "TotlAppr",
+     "sale_date": "OwnDate",
+     "sale_price": "SalePrice"
+    }
+   },
+   "signals": [
+    {
+     "name": "housing_case",
+     "weight": 15,
+     "label": "open property standards case (Metro Codes)",
+     "url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Property_Standards_Violations_2/FeatureServer/0",
+     "order": "ObjectId",
+     "where": "Status = 'OPEN'",
+     "map": {
+      "tag": "Property_APN",
+      "addr": "Property_Address",
+      "case": "Request_Nbr",
+      "kind": "Reported_Problem",
+      "date": "Date_Received"
+     },
+     "page": 1000
+    }
+   ],
+   "lookup": "https://maps.nashville.gov/arcgis/rest/services/Cadastral/Parcels/MapServer/0/query?where=STANPAR%3D%27{tag}%27&outFields=*&f=html"
+  }
+ ],
+ "ui": {
+  "name": "Nashville",
+  "st": "TN",
+  "q": " Nashville TN",
+  "sigs": [
+   "all",
+   "property standards",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://maps.nashville.gov/arcgis/rest/services/Cadastral/Parcels/MapServer/0/query?where=STANPAR%3D%27{tag}%27&outFields=*&f=html\" target=\"_blank\">Metro parcel record</a>",
+  "title_cos": "a Nashville title company",
+  "title_call": "a local title company",
+  "law": "Tennessee lets title companies close, no attorney required. You can assign a purchase contract; tell the seller in writing that you may assign it, and market your contract, not the house. Foreclosures are non-judicial: the trustee advertises the sale three times, starting at least 20 days ahead, then sells at the courthouse.",
+  "groups": "local Nashville real estate investor groups",
+  "prefc": "<b>Property standards case</b>: an open Metro Codes complaint on the house. Many are minor (tall grass, junk), so read the case before you call. <b>Absentee</b> means the tax mail goes to another state or ZIP. The parcel layer has no year built or living area.",
+  "sos": "<a href=\"https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx\" target=\"_blank\">Tennessee SOS search</a>",
+  "buyers_h": "Active cash buyers (Metro parcel sale records)",
+  "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the Davidson County parcel sale data. Look up the owner on the Tennessee Secretary of State and call.",
+  "buyers_empty": "No repeat buyers in the sale data yet.",
+  "repairs": "Repairs, rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 10-16k, HVAC 7-12k, foundation 8-20k, full gut 55-90k.",
+  "sources": "Metro Nashville / Davidson County ownership parcels (owner, mailing address, appraised value, last sale), Metro Codes property standards cases",
+  "contracts": "mo"
+ }
+}

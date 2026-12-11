@@ -140,3 +140,27 @@ def test_socrata_paging(monkeypatch):
     assert [r["pin"] for r in rows] == ["0", "1", "2", "3", "4"] and len(calls) == 3
     assert "%24where=year%3D%272025%27" in calls[0] and "%24select=pin" in calls[0]
     assert socrata.is_socrata({"url": "https://x/resource/abcd-1234.json"}) and not socrata.is_socrata({"url": "https://x/FeatureServer/0"})
+
+
+@pytest.mark.parametrize("key", ["syracuse_ny", "nashvill_tn", "tulsa_ok"])
+def test_new_metro_configs_match_schema(key):
+    from sfdeals.metro import metros
+    from sfdeals.markets import MARKETS
+    cfg, ref = metros.METROS[key], metros.METROS["rocheste_ny"]
+    assert {"name", "short", "state", "min_value", "counties", "ui"} <= set(cfg)
+    assert set(cfg["ui"]) == set(ref["ui"])
+    for c in cfg["counties"]:
+        p = c["parcels"]
+        assert p["url"].endswith(("/0", "/3")) and p["where"] and {"tag", "addr", "owner", "mail"} <= set(p["map"])
+        for s in c.get("signals", []):
+            assert {"name", "weight", "label", "url", "map"} <= set(s) and "tag" in s["map"]
+        for r in c.get("derived", []):
+            assert r["field"] in p.get("extra", [])
+        assert "{tag}" in c["lookup"]
+    assert key in MARKETS and set(MARKETS[key]["steps"]) == {"signals", "parcels", "score", "markets"}
+
+
+def test_sale_date_formats():
+    from sfdeals.metro.parcels import sale_date
+    assert sale_date("01-30-2014") == "2014-01-30" and sale_date("3/1/2013") == "2013-03-01"
+

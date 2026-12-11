@@ -1,0 +1,123 @@
+{
+ "name": "Syracuse, NY",
+ "short": "Syracuse",
+ "state": "NY",
+ "min_value": 30000,
+ "counties": [
+  {
+   "name": "Onondaga County (City of Syracuse)",
+   "parcels": {
+    "url": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/QPD_2026_10_19_L1_ODP_view/FeatureServer/0",
+    "page": 2000,
+    "order": "FID",
+    "res_where": "n_ResUnits >= 1 AND n_ResUnits <= 4",
+    "where": "n_ResUnits >= 1 AND n_ResUnits <= 4 AND (Add2_OwnSt <> FullAddres OR Add4_OwnCi NOT LIKE '% NY %')",
+    "map": {
+     "tag": "SBL",
+     "addr": "FullAddres",
+     "zip": "Zip",
+     "owner": "Owner",
+     "mail": "Add2_OwnSt",
+     "mail_city": "Add4_OwnCi",
+     "landuse": "LU_parcel",
+     "units": "n_ResUnits",
+     "year": "yr_built",
+     "value": "total_av"
+    },
+    "extra": [
+     "IPSVacant",
+     "IPS_Condit",
+     "WTR_ACTIVE"
+    ],
+    "addr_strip": "\\s+(REAR|&.*)$"
+   },
+   "signals": [
+    {
+     "name": "code_case",
+     "weight": 25,
+     "label": "open city code violation",
+     "url": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/Code_Violations_V2/FeatureServer/0",
+     "order": "ObjectId",
+     "where": "status_type_name = 'Open'",
+     "map": {
+      "tag": "SBL",
+      "addr": "complaint_address",
+      "case": "violation_number",
+      "kind": "violation",
+      "date": "violation_date"
+     },
+     "page": 1000
+    },
+    {
+     "name": "vacant_reg",
+     "weight": 20,
+     "label": "on the city vacant property registry",
+     "url": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/Vacant_Properties/FeatureServer/0",
+     "order": "ObjectId",
+     "map": {
+      "tag": "SBL",
+      "addr": "PropertyAddress",
+      "date": "completion_date"
+     },
+     "page": 1000
+    }
+   ],
+   "derived": [
+    {
+     "name": "vacant",
+     "weight": 20,
+     "label": "city flags the house vacant",
+     "field": "IPSVacant",
+     "in": [
+      "Residential"
+     ]
+    },
+    {
+     "name": "water_off",
+     "weight": 20,
+     "label": "water account inactive",
+     "field": "WTR_ACTIVE",
+     "in": [
+      "I"
+     ]
+    },
+    {
+     "name": "poor_condition",
+     "weight": 25,
+     "label": "city rates the building condition worst",
+     "field": "IPS_Condit",
+     "in": [
+      "1-Worst"
+     ]
+    }
+   ],
+   "lookup": "https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/QPD_2026_10_19_L1_ODP_view/FeatureServer/0/query?where=SBL%3D%27{tag}%27&outFields=*&f=html"
+  }
+ ],
+ "ui": {
+  "name": "Syracuse",
+  "st": "NY",
+  "q": " Syracuse NY",
+  "sigs": [
+   "all",
+   "code violation",
+   "vacant",
+   "water",
+   "condition",
+   "absentee"
+  ],
+  "lookup": "<a href=\"https://services6.arcgis.com/bdPqSfflsdgFRVVM/arcgis/rest/services/QPD_2026_10_19_L1_ODP_view/FeatureServer/0/query?where=SBL%3D%27{tag}%27&outFields=*&f=html\" target=\"_blank\">City parcel record</a>",
+  "title_cos": "a local abstract company (your attorney will name one)",
+  "title_call": "a Syracuse real estate attorney",
+  "law": "New York is an attorney state: both sides use a lawyer and the attorney holds the deposit, so your closing runs through a real estate attorney with an abstract company doing the title search. You can assign a purchase contract; put the assignment right in the contract and never market the house itself. Foreclosure is judicial and slow (often 2 to 3 years), so owners behind on taxes or a mortgage have time to sell to you.",
+  "groups": "local Syracuse real estate investor groups",
+  "prefc": "<b>Code violation</b>: an open City of Syracuse code enforcement violation. <b>Vacant registry</b>: the house is on the city vacant property registry. <b>Vacant</b>, <b>water inactive</b> and <b>worst condition</b> come from flags on the city parcel record. Leads cover the City of Syracuse only. Out-of-state flags are not shown yet: the parcel layer keeps the owner's city, state and ZIP in one field.",
+  "sos": "<a href=\"https://apps.dos.ny.gov/publicInquiry/\" target=\"_blank\">NY Department of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "The Syracuse parcel layer has no sale date or price, so this list stays empty until a sales source is added.",
+  "buyers_empty": "No sale data in the Syracuse parcel layer yet.",
+  "repairs": "Repairs, rough numbers per house: cosmetic 12-20k, kitchen+baths 25-45k, roof 10-18k, boiler or furnace 6-12k, lead paint and old wiring 8-20k, full gut 60-100k.",
+  "sources": "City of Syracuse quarterly parcel layer (owner, mailing address, assessed value, vacancy, condition and water flags), City code violations, City vacant property registry",
+  "contracts": "mo"
+ }
+}

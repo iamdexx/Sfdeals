@@ -1,0 +1,60 @@
+{
+ "name": "Tulsa, OK",
+ "short": "Tulsa",
+ "state": "OK",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Tulsa County",
+   "parcels": {
+    "url": "https://utility.arcgis.com/usrsvcs/servers/adf4244abba14b428e977333d3b36191/rest/services/Lucity/PROD_Base/MapServer/3",
+    "page": 2000,
+    "occ_field": "HomesteadExemption",
+    "res_where": "PropertyType='Residential'",
+    "where": "PropertyType='Residential' AND HomesteadExemption IS NULL AND YearBuilt > 0",
+    "map": {
+     "tag": "ParcelNo",
+     "addr": "PropertyAddress",
+     "zip": "PropertyZIP",
+     "muni": "PropertyCity",
+     "owner": "Owner",
+     "mail": "Address1",
+     "mail_city": "City",
+     "mail_state": "State",
+     "mail_zip": "ZIPCode",
+     "landuse": "PropertyType",
+     "units": "UnitsTotal",
+     "year": "YearBuilt",
+     "value": "TotalAcctValue",
+     "sale_date": "SaleDate",
+     "sale_price": "SalePrice"
+    }
+   },
+   "signals": [],
+   "lookup": "https://utility.arcgis.com/usrsvcs/servers/adf4244abba14b428e977333d3b36191/rest/services/Lucity/PROD_Base/MapServer/3/query?where=ParcelNo%3D%27{tag}%27&outFields=*&f=html"
+  }
+ ],
+ "ui": {
+  "name": "Tulsa",
+  "st": "OK",
+  "q": " Tulsa OK",
+  "sigs": [
+   "all",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://utility.arcgis.com/usrsvcs/servers/adf4244abba14b428e977333d3b36191/rest/services/Lucity/PROD_Base/MapServer/3/query?where=ParcelNo%3D%27{tag}%27&outFields=*&f=html\" target=\"_blank\">County parcel record</a>",
+  "title_cos": "a Tulsa title company",
+  "title_call": "a local title company",
+  "law": "Oklahoma lets you assign a purchase contract, but the Predatory Real Estate Wholesaler Prohibition Act (2021) makes you tell the seller in writing that you are a wholesaler and gives the seller a short right to cancel, so read it before you use a contract. Oklahoma foreclosures go through the district court and end in a sheriff sale, so filings are public on OSCN.",
+  "groups": "local Tulsa real estate investor groups",
+  "prefc": "<b>No homestead</b>: Oklahoma owners file a homestead exemption on the house they live in, so a house with no exemption is usually a rental or an empty inherited house. No code, tax or foreclosure list is matched yet, so every Tulsa lead is absentee only.",
+  "sos": "<a href=\"https://www.sos.ok.gov/corp/corpInquiryFind.aspx\" target=\"_blank\">Oklahoma Secretary of State search</a>",
+  "buyers_h": "Active cash buyers (county sale records)",
+  "buyers_note": "Companies with 2 or more purchases in the last 18 months, from the Tulsa County parcel sale data. Look up the owner on the Secretary of State search and call.",
+  "buyers_empty": "No repeat buyers in the sale data yet.",
+  "repairs": "Repairs, rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 10-18k (hail), HVAC 7-12k, foundation 8-20k, full gut 50-85k.",
+  "sources": "Tulsa County parcel layer served through the City of Tulsa GIS (owner, mailing address, homestead exemption, value, last sale)",
+  "contracts": "mo"
+ }
+}
