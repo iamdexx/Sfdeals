@@ -1,0 +1,74 @@
+{
+ "name": "Orange County, CA",
+ "short": "Orange County",
+ "state": "CA",
+ "min_value": 0,
+ "no_owner": true,
+ "counties": [
+  {
+   "name": "Orange County",
+   "parcels": {
+    "url": "https://ocgis.com/arcpub/rest/services/LegalLotsAttributeOpenData/FeatureServer/0",
+    "page": 2000,
+    "where": "SiteAddress IS NOT NULL AND ImprovedVal IS NOT NULL AND ImprovedVal <> '0' AND MailAddress NOT LIKE '%926__' AND MailAddress NOT LIKE '%926__-____' AND MailAddress NOT LIKE '%927__' AND MailAddress NOT LIKE '%927__-____' AND MailAddress NOT LIKE '%928__' AND MailAddress NOT LIKE '%928__-____' AND MailAddress NOT LIKE '%906__' AND MailAddress NOT LIKE '%906__-____' AND MailAddress NOT LIKE '%907__' AND MailAddress NOT LIKE '%907__-____'",
+    "res_where": "SiteAddress IS NOT NULL AND ImprovedVal IS NOT NULL AND ImprovedVal <> '0'",
+    "mail_tail": true,
+    "map": {
+     "tag": "AssessmentNo",
+     "addr": "SiteAddress",
+     "zip": "SiteZip5",
+     "muni": "SiteCityState",
+     "mail": "MailAddress",
+     "landuse": "ZC_DESCR",
+     "value": "ImprovedVal"
+    }
+   },
+   "signals": [
+    {
+     "name": "code",
+     "weight": 25,
+     "label": "open city code enforcement case",
+     "url": "https://services3.arcgis.com/hPs600I3X0RTaaaq/arcgis/rest/services/CodeEnforcementCasesPublic/FeatureServer/0",
+     "where": "casestatus IN ('Received','Review')",
+     "order": "objectid",
+     "page": 2000,
+     "addr_strip": "[\\s,]+Anaheim,?\\s*Ca\\b.*$",
+     "map": {
+      "tag": "parcel",
+      "addr": "address",
+      "case": "casenumber",
+      "status": "casestatus",
+      "opened": "opendate",
+      "what": "description"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://www.ocassessor.gov/page/property-information-and-parcel-maps"
+  }
+ ],
+ "ui": {
+  "name": "Orange County",
+  "st": "CA",
+  "q": " Orange County CA",
+  "sigs": [
+   "all",
+   "code case",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "APN {tag}: <a href=\"https://www.ocassessor.gov/page/property-information-and-parcel-maps\" target=\"_blank\">OC Assessor</a> \u00b7 <a href=\"https://taxbill.octreasurer.gov/\" target=\"_blank\">OC Treasurer-Tax Collector</a>",
+  "title_cos": "First American Title, Fidelity National Title, Chicago Title, all with Orange County offices",
+  "title_call": "First American Title or Fidelity National Title",
+  "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court. Have California counsel review your agreements and outreach.",
+  "groups": "\"OC Real Estate Investors\", \"Orange County REIA\", \"SoCal Wholesale Deals\"",
+  "prefc": "<b>Absentee</b>: the county mails the tax bill outside Orange County (a different ZIP region or another state), so the owner does not live at the house. <b>Code case</b>: an open City of Anaheim code enforcement case (status Received or Review) at the address; it is a complaint under review, not a confirmed violation. Owner names are not in the county's public parcel layer; look them up on the assessor or tax bill. <b>Values</b> are the assessor's improvement value; Prop 13 keeps them far below market for long time owners.",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "The county parcel layer has no owner names or sale prices, so there is no automatic buyer list for Orange County yet. Build yours from recorded grant deeds, local investor meetings and the LLC owners you find on the assessor lookup.",
+  "buyers_empty": "No sale data in the Orange County parcel layer, so no buyer list yet.",
+  "repairs": "Repairs, Orange County rough numbers per house: cosmetic 25-40k, kitchen+baths 45-80k, roof 18-30k, HVAC 12-20k, full gut 120-200k.",
+  "sources": "Orange County Public Works legal-lot parcel attributes (situs, mailing address, assessed values), City of Anaheim open code enforcement cases",
+  "contracts": "mo"
+ }
+}
