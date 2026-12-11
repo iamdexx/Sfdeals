@@ -1,5 +1,5 @@
-/* SF Deals trace meter, browser side: quotes and the plan/meter card only.
-   The server (/api/trace, sfdeals/billing/service.py) is authoritative for counting and billing. */
+/* SF Deals trace meter math (pure, no storage, no identity). Mirrors sfdeals/billing/meter.py (parity-tested).
+   Nothing enforces this: with zero authentication there is no one to count against. It only quotes. */
 (function (root) {
   'use strict';
   // Allocation order (spec 5.3.3): trial -> included -> overage under cap -> blocked.
@@ -8,7 +8,6 @@
     if (ent.plan === 'free') return 'blocked';
     if (ent.plan === 'trial') return ent.traces_used < ent.included_traces ? 'trial' : 'blocked';
     if (ent.traces_used < ent.included_traces) return 'included';
-    if (ent.status === 'past_due') return 'blocked';
     return (ent.overage_used + 1) * ent.overage_price_cents <= ent.overage_cap_cents ? 'overage' : 'blocked';
   }
   function quote(ent) {
