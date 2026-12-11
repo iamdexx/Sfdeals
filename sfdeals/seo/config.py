@@ -23,7 +23,7 @@ PUBLISH_INVESTOR_PAGES = True
 
 # Which phase of pages to publish: 1 = 12 situation pages + 5 metro hubs; 2 = adds the other 13 situation pages,
 # 6 situation guides and the guides index. Phase 3 (pre-foreclosure, Orange County) is held for compliance review.
-PUBLISH_PHASE = 1
+PUBLISH_PHASE = 2
 
 # Name of the person who reviewed pre-foreclosure copy; the gate refuses to publish those pages without it.
 FORECLOSURE_REVIEWED_BY = ""
