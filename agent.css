@@ -1,0 +1,5 @@
+/* SF Deals agent handoff styles. Spec: docs/agent-handoff-spec.md. Dark palette from index.html (--bg, --card, --acc, --line). */
+/* Returning to the list: the card you just left is outlined for a moment so you can see where you were (DealMachine list-under-sheet pattern). */
+.card.just-opened{outline:2px solid var(--acc);outline-offset:-2px;animation:sfd-fade 2.6s ease-out forwards}
+@keyframes sfd-fade{0%,70%{outline-color:var(--acc)}100%{outline-color:transparent}}
+.sfd-notice{border-color:var(--warn);color:var(--fg)}
