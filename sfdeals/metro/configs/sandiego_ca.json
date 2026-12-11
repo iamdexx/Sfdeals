@@ -32,7 +32,38 @@
      "DOCDATE"
     ]
    },
-   "signals": [],
+   "signals": [
+    {
+     "name": "blight_311",
+     "source": "get_it_done_open",
+     "kind": "csv",
+     "weight": 8,
+     "tag_only": true,
+     "optional": true,
+     "addr_only": true,
+     "label": "open Get It Done report: private-property code issue (City of San Diego)",
+     "url": "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv",
+     "filter": {
+      "service_name": [
+       "Waste on Private Property",
+       "Graffiti - Code Enforcement",
+       "Graffiti - Private",
+       "Building and Land Use Enforcement",
+       "Environmental Services Code Compliance",
+       "Weed Cleanup"
+      ]
+     },
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": null,
+      "addr": "street_address",
+      "zip": "zipcode",
+      "request": "service_name",
+      "opened": "date_requested",
+      "case": "service_request_id"
+     }
+    }
+   ],
    "derived": [
     {
      "name": "held_pre1990",
@@ -49,7 +80,31 @@
      "tag_only": true
     }
    ],
-   "lookup": "https://arcc.sdcounty.ca.gov/Pages/Assessors-Roll-Tax.aspx"
+   "lookup": "https://arcc.sdcounty.ca.gov/Pages/Assessors-Roll-Tax.aspx",
+   "heatmap": {
+    "kind": "csv",
+    "source": "City of San Diego Get It Done (data.sandiego.gov, open + closed 2026)",
+    "urls": [
+     "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_open_datasd.csv",
+     "https://seshat.datasd.org/get_it_done_reports/get_it_done_requests_closed_2026_datasd.csv"
+    ],
+    "date": "date_requested",
+    "zip": "zipcode",
+    "type": "service_name",
+    "days": 90,
+    "types": [
+     "Illegal Dumping",
+     "Encampment",
+     "Graffiti - Public",
+     "Graffiti - Code Enforcement",
+     "Graffiti - Private",
+     "Waste on Private Property",
+     "Environmental Services Code Compliance",
+     "Building and Land Use Enforcement",
+     "Weed Cleanup",
+     "Vegetation Encroachment"
+    ]
+   }
   },
   {
    "name": "San Diego County",
