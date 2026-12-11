@@ -61,6 +61,22 @@ def via_proxy(url):
     return fetch_text("https://r.jina.ai/" + url, headers={"Accept": "text/plain"})
 
 
+def health(name, rows, status="ok", reason="", **extra):
+    """Record per-source health in data/<market>/health.json so a 0-row result is never silent.
+    status: ok | empty (source says there is nothing right now) | failed (parser or fetch broke)
+    | stale (data is older than it should be) | manual (no automated pull; filled by hand)."""
+    h = load("health.json", {}) or {}
+    h[name] = {"rows": rows, "status": status, "reason": reason,
+               "checked": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **extra}
+    save("health.json", h)
+    return h[name]
+
+
+class EmptySource(RuntimeError):
+    """A scraper returned 0 rows where rows are expected. Raised so the step counts as failed and
+    the previous good file is kept instead of being overwritten with an empty list."""
+
+
 def save(name, obj):
     d = market_dir()
     d.mkdir(parents=True, exist_ok=True)

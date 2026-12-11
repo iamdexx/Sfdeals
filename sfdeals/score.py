@@ -27,7 +27,7 @@ def run():
         if p:
             sig[p["tag"]]["tax"].append(d)
     sh = load("sheriff.json", {"upcoming": [], "results": []})
-    for s in sh["upcoming"] + load("lincoln.json", []):
+    for s in sh["upcoming"] + [x for x in load("lincoln.json", []) if x.get("kind", "upcoming") == "upcoming"]:
         p = by_addr.get(s["addr"])
         if p:
             sig[p["tag"]]["foreclosure"].append(s)

@@ -1,0 +1,38 @@
+"""Tests for feat/metro-sources: source health, Lincoln sheriff sales, and friends."""
+import pytest
+from sfdeals import util, lincoln
+
+LIST = '''<div class="calendars" style="x"><ol><li><h3><a id="eventTitle_1176" href="/Calendar.aspx?EID=1176"><span>Sheriff's Sale - 315 W. 5th St. Canton, SD</span></a></h3>
+<div class="subHeader"><div class="date">December&nbsp;3,&nbsp;2026,&nbsp;10:05 AM</div><div class="eventLocation">@ <div class="name"><p>Tucker Property Holding LLC</p><p>6300 S Connie Ave Sioux Falls SD 57108 &nbsp;Winning Bid &nbsp; $81,349.00</p></div></div></div></li>
+<li><h3><a id="eventTitle_1181" href="/Calendar.aspx?EID=1181"><span>[CANCELLED] Sheriff's Sale -  5104 E. 63rd St. SF SD</span></a></h3>
+<div class="subHeader"><div class="date">December&nbsp;10,&nbsp;2026,&nbsp;10:05 AM</div></div></li>
+<li><h3><a id="eventTitle_1182" href="/Calendar.aspx?EID=1182"><span>Sheriff's Sale - 912 S. Blaine St., Lennox SD</span></a></h3>
+<div class="subHeader"><div class="date">January&nbsp;7,&nbsp;2027,&nbsp;10:00 AM</div></div></li></ol></div>'''
+DETAIL = "<p>Thursday January 7 th 2027 10:00AM 41CIV25-001536 loanDepot vs. Bethlee Jo Burke &amp; James Burke et.al , Location: 912 S. Blaine St., Lennox SD. Judgment Amt: $292,167.65</p>"
+
+
+def test_lincoln_list():
+    ev = lincoln.parse_list(LIST)
+    assert [e["addr"] for e in ev] == ["315 W 5TH ST", "5104 E 63RD ST", "912 S BLAINE ST"]
+    assert ev[0]["bid"] == 81349.0 and ev[1]["cancelled"] and ev[2]["sale_date"] == "2027-01-07"
+
+
+def test_lincoln_detail():
+    d = lincoln.parse_detail(DETAIL)
+    assert d["case"] == "41CIV25-001536" and d["judgment"] == 292167.65 and d["plaintiff"] == "loanDepot"
+
+
+def test_lincoln_layout_change_is_failure():
+    with pytest.raises(util.EmptySource):
+        lincoln.parse_list("<html>no calendar here</html>")
+
+
+def test_lincoln_zero_rows_fails_and_keeps_file(tmp_path, monkeypatch):
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    util.set_market("sf")
+    util.save("lincoln.json", [{"addr": "1 OLD ST"}])
+    monkeypatch.setattr(lincoln, "fetch_text", lambda *a, **k: '<div class="calendars"></div>')
+    with pytest.raises(util.EmptySource):
+        lincoln.run()
+    assert util.load("lincoln.json") == [{"addr": "1 OLD ST"}]
+    assert util.load("health.json")["lincoln"]["status"] == "failed"
