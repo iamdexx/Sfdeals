@@ -9,7 +9,8 @@ export async function onRequestPost({ request, env }) {
   if (addr.length < 5 || phone.length < 10) return json({ ok: false, error: "address and phone required" }, 400);
   const id = Date.now() + "-" + Math.random().toString(36).slice(2, 8);
   await env.INBOUND.put("lead:" + id, JSON.stringify({ id, at: new Date().toISOString(), market: String(b.market || "").slice(0, 40), address: addr.slice(0, 120),
-    name: String(b.name || "").slice(0, 80), phone, email: String(b.email || "").slice(0, 120), situation: String(b.situation || "").slice(0, 600), consent: !!b.consent }), { expirationTtl: 60 * 60 * 24 * 90 });
+    name: String(b.name || "").slice(0, 80), phone, email: String(b.email || "").slice(0, 120), situation: String(b.situation || "").slice(0, 600), consent: !!b.consent,
+    src_metro: String(b.src_metro || "").slice(0, 60), src_situation: String(b.src_situation || "").slice(0, 60), src_path: String(b.src_path || "").slice(0, 200) }), { expirationTtl: 60 * 60 * 24 * 90 });
   return json({ ok: true });
 }
 export async function onRequestGet({ request, env }) {
