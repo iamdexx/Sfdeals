@@ -5,7 +5,7 @@ import datetime as dt
 import re
 import time
 from collections import defaultdict
-from ..util import load, save, GOVBANK, ENTITY
+from ..util import load, save, GOVBANK, ENTITY, tripped, keep_previous_leads
 from . import metros
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
@@ -33,10 +33,13 @@ def derived(p, rules, today_ms):
 def run(key):
     cfg = metros.METROS[key]
     parcels = load("parcels.json.gz", []) or []
-    if not parcels:  # the pull failed (or never ran on this runner): keep the last good leads file instead of publishing an empty one
-        prev = load("leads.json", {}) or {}
-        print(f"{key} score: no parcels, keeping previous leads.json ({prev.get('hot', 0)} hot)")
-        return prev.get("hot", 0), prev.get("count", 0)
+    has_signal_layers = any(c.get("signals") for c in cfg["counties"])
+    if tripped(key):  # a source failed its row guard this run: never publish a list built on partial data
+        keep_previous_leads(f"source guard tripped: {'; '.join(tripped(key))[:300]}")
+    if not parcels:  # the pull failed (or never ran on this runner)
+        keep_previous_leads("no parcels on this runner")
+    if has_signal_layers and load("signals.json.gz") is None:  # signals are gitignored; a fresh runner without them would publish a signal-less list
+        keep_previous_leads("signals.json.gz missing")
     phones = load("phones.json", {}) or {}
     sig = defaultdict(lambda: defaultdict(list))
     by_addr = {p["addr"]: p["tag"] for p in parcels if p["addr"]}
@@ -75,6 +78,16 @@ def run(key):
         ph = phones.get(p["tag"])
         leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "hot": bool(s and house and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
+    # derived signals (fields on the parcel record, e.g. Tampa's condition/deed type) get the same row guard as layers
+    from ..util import source_check
+    dhits = {r["name"]: 0 for c in cfg["counties"] for r in c.get("derived", [])}
+    for l in leads:
+        for n in l["signals"]:
+            if n in dhits:
+                dhits[n] += 1
+    bad = [n for n, v in dhits.items() if source_check(f"derived:{n}", v, allow_empty=any(r.get("allow_empty") for c in cfg["counties"] for r in c.get("derived", []) if r["name"] == n))]
+    if bad:
+        keep_previous_leads(f"derived signals failed the row guard: {bad}")
     leads.sort(key=lambda x: (-x["score"], x["addr"]))
     hot = [l for l in leads if l.pop("hot")]
     top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]

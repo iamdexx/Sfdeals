@@ -1,6 +1,6 @@
 """Pull every signal layer named in the metro config into one list: {sig, weight, label, tag, addr, ...}."""
 import re
-from ..util import save, norm_addr
+from ..util import save, norm_addr, source_check
 from ..stl import arcgis
 from . import metros
 
@@ -24,13 +24,20 @@ def run(key):
     for c in cfg["counties"]:
         for s in c.get("signals", []):
             flds = ",".join(dict.fromkeys(s["map"].values()))
+            src = f"signal:{c['name']}:{s['name']}"
             try:
                 rows = arcgis(s["url"], s.get("where", "1=1"), flds, page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
-                out += [r for r in (row(a, s) for a in rows) if r["tag"]]
-            except Exception as e:  # noqa: BLE001  a flaky city layer must not blank the metro's other signals
-                print(f"{key} signals: {c['name']} {s['name']} failed: {str(e)[:200]}")
+                got = [r for r in (row(a, s) for a in rows) if r["tag"]]
+                out += got
+                print(f"{key} signals: {src} {len(got)} rows", flush=True)
+                if source_check(src, len(got), allow_empty=s.get("allow_empty", False)):
+                    failed.append(s["name"])
+            except Exception as e:  # noqa: BLE001  keep pulling the other layers, but the guard trips the market (no silent partial)
+                source_check(src, 0, error=e)
                 failed.append(s["name"])
     if failed and not out:
-        raise RuntimeError(f"{key}: every signal source failed: {failed}")  # keep last good file
+        raise RuntimeError(f"{key}: every signal source failed: {failed}")
     save("signals.json.gz", out)
+    if failed:
+        raise RuntimeError(f"{key}: signal sources failed the row guard: {failed} (previous leads.json is kept)")
     return len(out)
