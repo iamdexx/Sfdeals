@@ -4,14 +4,14 @@
  * Client-side only: threads live in localStorage (through the app's STORAGE), no accounts, nothing is sent anywhere. */
 (function () {
   'use strict';
-  var R = window.SFDRoute, N = window.SFDNav, TH = window.SFDThread, C = window.SFDCredits;
-  if (!R || !N || !TH || !C) return;
+  var R = window.SFDRoute, N = window.SFDNav, TH = window.SFDThread, C = window.SFDCredits, T = window.SFDTemplate;
+  if (!R || !N || !TH || !C || !T) return;
   var esc = R.esc;
   var storage = {getItem: function (k) { var v = STORAGE[k]; return v == null ? null : v; }, setItem: function (k, v) { STORAGE[k] = v; }};
   var store = TH.createStore({storage: storage});
   // Credit meter: display only (allow() is always true). Spec section 5.
   var meter = C.createMeter({backend: C.localStorageBackend(storage)});
-  var st = {open: false, scope: 'lead', lead: null, thread: null, busy: false, draft: ''};
+  var st = {open: false, scope: 'lead', lead: null, dossier: null, thread: null, busy: false, draft: ''};
   var els = {};
   var api = {answerer: null};
 
@@ -21,6 +21,16 @@
   function threadObj() { return st.thread ? store.get(st.thread) : null; }
   function labelOf(tag, fallback) { var l = leadRow(tag); return l ? l.addr : (fallback || tag); }
   function threadLeads() { return st.thread ? store.leadsIn(st.thread) : []; }
+
+  // ---- dossiers: one shard file per opened lead (docs/ai-enrichment.md); missing shard = template answers fall back to the lead row ----
+  var shards = {};
+  function shardP(sh) {
+    var k = mk + '/' + sh;
+    return shards[k] || (shards[k] = fetch(DATA_ROOT + '/' + mk + '/dossiers/' + sh + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }));
+  }
+  function loadDossier(tag) { return shardP(T.shardOf(tag)).then(function (m) { return m && m[tag] || null; }); }
+  // the leads the list shows (so counts in template answers match the list link)
+  function pool() { return PILOT ? leads : leads.filter(function (l) { return heldTags().has(l.tag) || touched(S.crm[l.tag] || {status: 'new'}); }); }
 
   // ---- scope -------------------------------------------------------------------------------------------------------
   function effectiveScope() {
@@ -39,7 +49,6 @@
       '<header class="sfd-head"><b>Agent</b><select class="sfd-threads" aria-label="Conversation"></select>' +
       '<button type="button" class="sfd-x" aria-label="Close the agent">\u00d7</button></header>' +
       '<div class="sfd-ctx"></div>' +
-      '<div class="sfd-banner" hidden></div>' +
       '<div class="sfd-log" role="log" aria-live="polite"></div>' +
       '<form class="sfd-composer" autocomplete="off">' +
       '<div class="sfd-scope" role="group" aria-label="What to ask about"></div>' +
@@ -49,7 +58,7 @@
       '</form></section>';
     document.body.appendChild(a);
     els.root = a; els.dock = a.querySelector('.sfd-dock'); els.sheet = a.querySelector('.sfd-sheet'); els.threads = a.querySelector('.sfd-threads');
-    els.ctx = a.querySelector('.sfd-ctx'); els.banner = a.querySelector('.sfd-banner'); els.log = a.querySelector('.sfd-log');
+    els.ctx = a.querySelector('.sfd-ctx'); els.log = a.querySelector('.sfd-log');
     els.scope = a.querySelector('.sfd-scope'); els.canned = a.querySelector('.sfd-canned'); els.input = a.querySelector('.sfd-input');
     els.meter = a.querySelector('.sfd-meter'); els.send = a.querySelector('.sfd-send'); els.form = a.querySelector('.sfd-composer');
     els.dock.onclick = function () { api.open(); };
@@ -107,10 +116,10 @@
   function renderLog() {
     var t = threadObj(), h = '', prev = {v: undefined};
     if (!t || !t.turns.length) {
-      h = '<p class="mut sfd-empty">Ask about this lead or the whole market. Open another lead any time: the conversation stays.</p>';
+      h = '<p class="mut sfd-empty">' + (adapter() ? 'Ask about this lead or the whole market.' : 'Tap a suggested question below.') + ' Open another lead any time: the conversation stays.</p>';
       if (t && t.fromLink) h += '<p class="mut sfd-empty">This link started a new conversation here. Earlier messages live in the browser that wrote them.</p>';
     } else t.turns.forEach(function (x) { h += turnHtml(x, prev); });
-    els.log.innerHTML = h;
+    els.log.innerHTML = bannerHtml() + h;
     els.log.scrollTop = els.log.scrollHeight;
   }
 
@@ -122,10 +131,27 @@
     var sc = effectiveScope(), btn = function (id, label, disabled) {
       return '<button type="button" class="sfd-sc" data-scope="' + id + '" aria-pressed="' + (sc === id) + '"' + (disabled ? ' disabled' : '') + '>' + label + scopeCost(id) + '</button>';
     };
-    els.scope.innerHTML = btn('lead', 'This lead', !st.lead) + (threadLeads().length > 1 ? btn('thread', 'This conversation\u2019s leads', false) : '') + btn('dataset', 'Whole market', false);
+    els.scope.innerHTML = btn('lead', 'This lead', !st.lead) + (threadLeads().length > 1 && adapter() ? btn('thread', 'This conversation\u2019s leads', false) : '') + btn('dataset', 'Whole market', false);
     els.input.placeholder = sc === 'lead' ? 'Ask about ' + (st.lead ? st.lead.addr : 'this lead') : sc === 'thread' ? 'Compare the leads in this conversation' : 'Ask about the whole market';
+    renderCanned(sc);
     renderMeter();
   }
+  // Empty state when no AI model is wired in: say so plainly, then offer questions the templates can answer (all free).
+  function bannerHtml() {
+    var sc = effectiveScope();
+    if (adapter()) return '';
+    var what = sc === 'dataset' ? 'your lead list' : 'this lead\u2019s public-record dossier';
+    var h = '<b>No AI model is connected yet.</b> Answers here are template-based: they restate ' + what + '. Template answers cost 0 credits.';
+    if (sc === 'lead' && st.lead && st.dossier === false) h += ' The full dossier is not built for this market yet, so answers use the lead row only.';
+    return '<div class="sfd-banner">' + h + '</div>';
+  }
+  function renderCanned(sc) {
+    var qs = sc === 'lead' && st.lead ? T.leadQuestions(st.dossier || null) : sc === 'dataset' ? T.datasetQuestions({sigs: MK.sigs}) : [];
+    els.canned.innerHTML = qs.length ? '<div class="mut sfd-hint">Suggested questions \u00b7 instant, free</div><div class="sfd-row">' + qs.map(function (q) {
+      return '<button type="button" class="sfd-q" data-q="' + esc(q.id) + '" data-label="' + esc(q.label) + '">' + esc(q.label) + '</button>';
+    }).join('') + '</div>' : '';
+  }
+
   // The cost is on the Send button and under the composer before anything is sent (DealMachine export dialog pattern).
   function renderMeter() {
     var e = meter.estimate(kindFor(effectiveScope()));
@@ -185,14 +211,37 @@
       });
   }
 
-  // Default answerer: the registered AI adapter when there is one (charged only after it succeeds), else the template placeholder.
+  // Template answers: built from the dossier (or the lead row), never charged.
+  function templateAnswer(req) {
+    var row = req.scope === 'lead' && req.lead ? leadRow(req.lead) : null;
+    return (row ? loadDossier(row.tag) : Promise.resolve(null)).then(function (d) {
+      if (row && st.lead && st.lead.tag === row.tag) st.dossier = d || false;
+      var r = T.answer({qid: req.qid, text: req.text, scope: req.scope, lead: row, dossier: d, pool: pool(), filters: N.lastList(), sigs: MK.sigs, marketName: MK.name});
+      return {text: r.text, kind: 'template', cost: 0};
+    });
+  }
+  // Canned questions are always template answers (free), even when an AI model is wired in. Typed questions go to the AI model when
+  // there is one, and are charged only after it answers; without one they are matched to a canned question.
   function answer(req) {
     var ad = adapter();
-    if (!ad) return {text: 'No answer source is registered yet.', kind: 'template', cost: 0};
+    if (req.qid || !ad) return templateAnswer(req);
     return Promise.resolve(ad.ask(req)).then(function (r) {
       var cost = meter.charge(C.KIND_BY_SCOPE[req.scope], {tag: req.scope === 'lead' ? req.lead : undefined});
       return {text: String(r && r.text || ''), kind: 'llm', cost: cost};
     });
+  }
+
+  // Is an AI model wired in? A server function answers GET /api/agent/status {"wired": true}; static hosting answers 404, which is the default.
+  function probe() {
+    if (location.protocol === 'file:' || window.SFDAgentAdapter) return;
+    fetch('/api/agent/status', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || j.wired !== true || window.SFDAgentAdapter) return;
+      window.SFDAgentAdapter = {name: String(j.label || 'AI'), ask: function (req) {
+        return fetch('/api/agent', {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({v: 1, market: req.market, scope: req.scope, question: req.text, lead_tag: req.lead, lead_tags: req.leads, history: req.history})})
+          .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+      }};
+      renderAll();
+    }).catch(function () { /* not wired */ });
   }
 
   // ---- open / close / route ----------------------------------------------------------------------------------------
@@ -215,14 +264,18 @@
   api.meter = meter;
 
   function onRoute(r) {
+    var prevLead = st.lead && st.lead.tag;
     st.lead = r.view === 'lead' ? leadRow(r.arg) : null;
+    if ((st.lead && st.lead.tag) !== prevLead) { st.dossier = null; st.scope = st.lead ? 'lead' : 'dataset'; }   // a different lead is a different subject
     if (r.params.t) { var t = store.ensure(market(), r.params.t); st.thread = t.id; }
     st.open = r.params.agent === '1';
     if (st.open) adoptCurrent();
     renderAll();
+    if (st.lead && st.dossier === null) { var tag = st.lead.tag; loadDossier(tag).then(function (d) { if (st.lead && st.lead.tag === tag) { st.dossier = d || false; renderLog(); renderComposer(); } }); }
   }
 
   build();
   window.SFDAgent = api;
   N.on(onRoute);
+  probe();
 })();
