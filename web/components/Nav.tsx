@@ -7,14 +7,14 @@ type M = { key: string; name: string; st: string; listed: number };
 
 export function ThemeToggle() {
   const flip = () => {
-    const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem("sfd_theme", next); } catch {}
   };
   return (
     <button type="button" onClick={flip} aria-label="Switch between dark and light theme"
       className="grid size-10 shrink-0 place-items-center rounded-xl text-muted transition hover:bg-hover hover:text-text">
-      <span aria-hidden className="when-dark text-lg">☀</span><span aria-hidden className="when-light text-lg">☾</span>
+      <span aria-hidden className="when-light-hide text-lg">☀</span><span aria-hidden className="when-dark-hide text-lg">☾</span>
     </button>
   );
 }
