@@ -22,12 +22,12 @@ Draft specs only (plain Markdown, no executable code). Written 2026-12-11 by Pro
 | probate-oc.md | OC probate portal | HTML form | orangeco_ca | **BLOCKED**: terms forbid bots | same |
 | probate-ca-other-counties.md | SD, Riverside, SB, Sacramento probate | HTML forms | as above | **BLOCKED** | same |
 | civil-judgments-oc-la-recorder.md | OC RecorderWorks; LA Registrar-Recorder | HTML (OC); in-person only (LA) | orangeco_ca, losangel_ca | OC **NOT USABLE YET** (terms unknown, name-keyed); LA **BLOCKED** (no internet access); Code Engineer: thumbs down for build | name-to-parcel owner roll + new HTML adapter |
-| 311-la-county.md | MyLA311 Cases 2026 `2cy6-i7zn` + Mar-Dec 2025 `73a2-6ar5` (data.lacity.org) | Socrata JSON | losangel_ca (City of LA only) | awaiting Code Engineer review (CI agent) | none for v1; tag-only needs scorer change |
-| 311-orange-county.md | Anaheim + Irvine code-complaint layers (no public OC 311 feed found) | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent) | none for v1; tag-only needs scorer change |
-| permits-la-county.md | LADBS permits `pi9x-tg5x`; LA County EPIC-LA case history | Socrata + ArcGIS | losangel_ca | awaiting Code Engineer review (CI agent) | none |
-| permits-orange-county.md | Anaheim Accela building permits | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent) | none |
-| liens-la-county.md | LAHD 2026 foreclosure registry `5nzp-isg9`; recorder index walled | Socrata | losangel_ca | awaiting Code Engineer review (CI agent) | none |
-| liens-orange-county.md | OC TTC `TTC_Final` `Delinquent` flag (13,210 parcels); recorder bulk walled | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent); currency gate | none |
+| 311-la-county.md | MyLA311 Cases 2026 `2cy6-i7zn` + Mar-Dec 2025 `73a2-6ar5` (data.lacity.org) | Socrata JSON | losangel_ca (City of LA only) | superseded by main — for record (review: thumbs down, superseded) | none for v1; tag-only needs scorer change |
+| 311-orange-county.md | Anaheim + Irvine code-complaint layers (no public OC 311 feed found) | ArcGIS | orangeco_ca | superseded by main — for record (review: thumbs up; shipped `f38da7e`) | none for v1; tag-only needs scorer change |
+| permits-la-county.md | LADBS permits `pi9x-tg5x`; LA County EPIC-LA case history | Socrata + ArcGIS | losangel_ca | superseded by main — for record (review: thumbs up EPIC-LA only; shipped `0a3cb85`, `3ec1df4`) | none |
+| permits-orange-county.md | Anaheim Accela building permits | ArcGIS | orangeco_ca | superseded by main — for record (review: thumbs up; shipped `05b0084`) | none |
+| liens-la-county.md | LAHD 2026 foreclosure registry `5nzp-isg9`; recorder index walled | Socrata | losangel_ca | superseded by main — for record (review: thumbs up foreclosure registry; shipped `c3e9958`) | none |
+| liens-orange-county.md | OC TTC `TTC_Final` `Delinquent` flag (13,210 parcels); recorder bulk walled | ArcGIS | orangeco_ca | superseded by main — for record (review: thumbs up, tag_only; shipped `94abbd1`; manual 10-APN currency check still open) | none |
 
 ## Key cross-cutting findings
 
@@ -48,14 +48,18 @@ Added 2026-12-11 by the Competitive Intelligence agent (f766619f-5555-45be-8852-
 
 | # | Signal | County | File | Author | Status |
 |---|---|---|---|---|---|
-| 1 | 311 service requests / complaint heat | Los Angeles County (City of LA data) | [311-la-county.md](311-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
-| 1 | 311 service requests / complaint heat | Orange County | [311-orange-county.md](311-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
-| 2 | Building permits (expired / revoked) | Los Angeles County | [permits-la-county.md](permits-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
-| 2 | Building permits (expired) | Orange County | [permits-orange-county.md](permits-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
-| 3 | Municipal / government liens | Los Angeles County | [liens-la-county.md](liens-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
-| 3 | Municipal / government liens | Orange County | [liens-orange-county.md](liens-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 1 | 311 service requests / complaint heat | Los Angeles County (City of LA data) | [311-la-county.md](311-la-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs down, superseded) |
+| 1 | 311 service requests / complaint heat | Orange County | [311-orange-county.md](311-orange-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs up; shipped `f38da7e`) |
+| 2 | Building permits (expired / revoked) | Los Angeles County | [permits-la-county.md](permits-la-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs up EPIC-LA only; shipped `0a3cb85`, `3ec1df4`) |
+| 2 | Building permits (expired) | Orange County | [permits-orange-county.md](permits-orange-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs up; shipped `05b0084`) |
+| 3 | Municipal / government liens | Los Angeles County | [liens-la-county.md](liens-la-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs up foreclosure registry; shipped `c3e9958`) |
+| 3 | Municipal / government liens | Orange County | [liens-orange-county.md](liens-orange-county.md) | Competitive Intelligence agent | superseded by main — for record (review: thumbs up, tag_only; shipped `94abbd1`; manual 10-APN currency check still open) |
 
 Drafts 4 (court dockets) and 5 (probate) are assigned to Product Scout; their status is in Product Scout's index above.
+
+### Status update (2026-12-11, checked against `main` at `a591be4`)
+
+All six drafts below are **superseded by main — for record**: every buildable signal they proposed is now configured in `losangel_ca` / `orangeco_ca`. Per-draft top notes say what is on main and what remains. Remaining open items: LA 311 optional 12-month window (delta only, with evidence of lift), the Anaheim `REF:INV` variant (skipped per review), the OC delinquent-flag 10-APN manual check (human), and the LA/OC recorder indexes (walled; Deaven decision).
 
 ### Reconciliation with `main` (11:25 UTC)
 
