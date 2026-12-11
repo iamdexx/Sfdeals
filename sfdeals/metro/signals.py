@@ -1,8 +1,37 @@
 """Pull every signal layer named in the metro config into one list: {sig, weight, label, tag, addr, ...}."""
+import datetime as dt
 import re
+from collections import Counter, defaultdict
 from ..util import save, norm_addr, source_check
+from .. import util
 from ..stl import arcgis
 from . import metros
+
+
+def since(text):
+    """'{since:365}' in a where clause -> the ISO date 365 days ago, so date windows roll instead of going stale."""
+    return re.sub(r"\{since:(\d+)\}", lambda m: (dt.date.today() - dt.timedelta(days=int(m.group(1)))).isoformat(), text or "")
+
+
+def slot_rows(a, slots):
+    """Layers that list several charges per row in numbered slots (LA County direct-assessment liens: F1_AGENCY_NAME ..
+    F25_AGENCY_NAME with F<n>_LIEN_AMT): keep the row when any slot's agency is in the wanted list, with that agency
+    name and amount (summed over matching slots) in _agency / _amt."""
+    hit, amt = [], 0.0
+    for i in range(1, slots["n"] + 1):
+        name = str(a.get(slots["name"] % i) or "").strip()
+        try:
+            v = float(a.get(slots["amt"] % i) or 0)
+        except (TypeError, ValueError):
+            v = 0.0
+        if name in slots["match"] and slots.get("min_amt", float("-inf")) <= v < slots.get("max_amt", float("inf")):
+            hit.append(slots["labels"].get(name, name) if slots.get("labels") else name)
+            amt += v
+    if hit:
+        a["_agency"] = "; ".join(dict.fromkeys(hit))
+        a["_amt"] = round(amt, 2)
+        return a
+    return None
 
 
 def row(a, s):
@@ -18,6 +47,10 @@ def row(a, s):
     for k, f in m.items():
         if k not in ("tag", "addr"):
             r[k] = a.get(f)
+    if s.get("tag_only"):
+        r["tag_only"] = True
+    if s.get("units_max"):
+        r["units_max"], r["units_min"] = s["units_max"], s.get("units_min", 1)
     return r
 
 
@@ -30,8 +63,27 @@ def source_rows(s):
     """Rows from one signal source: an ArcGIS layer (default), a CSV download, or a parsed official notice."""
     kind = s.get("kind", "arcgis")
     if kind == "arcgis":
-        flds = ",".join(dict.fromkeys(v for v in s["map"].values() if v))
-        yield from arcgis(s["url"], s.get("where", "1=1"), flds, page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
+        sl = s.get("slots")
+        flds = [v for v in s["map"].values() if v and not v.startswith("_")]
+        kw = dict(page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
+        if not sl:
+            yield from arcgis(s["url"], since(s.get("where", "1=1")), ",".join(dict.fromkeys(flds)), **kw)
+            return
+        # one small indexed query per slot (an OR across all 25 slots makes the server rescan per page: ~25 s a page)
+        flds += [f % i for i in range(1, sl["n"] + 1) for f in (sl["name"], sl["amt"])] + ["OBJECTID"]
+        inn = ",".join("'%s'" % x.replace("'", "''") for x in sl["match"])
+        seen = set()
+        for i in range(1, sl["n"] + 1):
+            where = "%s IN (%s)" % (sl["name"] % i, inn)
+            if s.get("where"):
+                where = "(%s) AND %s" % (since(s["where"]), where)
+            for a in arcgis(s["url"], where, ",".join(dict.fromkeys(flds)), **kw):
+                if a.get("OBJECTID") in seen:
+                    continue
+                seen.add(a.get("OBJECTID"))
+                a = slot_rows(a, sl)
+                if a is not None:
+                    yield a
     elif kind == "csv":
         import csv, io
         from ..util import fetch_text
@@ -47,7 +99,7 @@ def source_rows(s):
     elif kind == "socrata":  # anonymous SODA reads (no app token), e.g. LADBS code cases on data.lacity.org
         from .socrata import socrata
         cols = list(dict.fromkeys([v for k, v in s["map"].items() if v and v != "_addr"] + s.get("join", {}).get("addr", [])))
-        for a in socrata(s["url"], s.get("where", ""), ",".join(cols), page=s.get("page", 5000), order=s.get("order", ":id")):
+        for a in socrata(s["url"], since(s.get("where", "")), ",".join(cols), page=s.get("page", 5000), order=s.get("order", ":id")):
             if s.get("join"):
                 a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
             yield a
@@ -67,6 +119,7 @@ def run(key):
     for c in cfg["counties"]:
         for s in c.get("signals", []):
             src = f"signal:{c['name']}:{s.get('source', s['name'])}"
+            n_trip = len(util.TRIPPED.get(util.MARKET, []))
             try:
                 got = [r for r in (row(a, s) for a in source_rows(s)) if keep(r, s)]
                 out += got
@@ -76,9 +129,58 @@ def run(key):
             except Exception as e:  # noqa: BLE001  keep pulling the other layers, but the guard trips the market (no silent partial)
                 source_check(src, 0, error=e)
                 failed.append(s["name"])
+            if s.get("optional") and s["name"] in failed:
+                # descriptive (tag-only) layers: the failure stays recorded in sources.json, but it does not hold back
+                # the hot list built from the strong layers
+                print(f"::warning title={key} optional signal failed::{src}", flush=True)
+                failed.remove(s["name"])
+                del util.TRIPPED.get(util.MARKET, [])[n_trip:]
     if failed and not out:
         raise RuntimeError(f"{key}: every signal source failed: {failed}")
     save("signals.json.gz", out)
+    for c in cfg["counties"]:
+        if c.get("heatmap"):
+            try:
+                heatmap(c["heatmap"])
+            except Exception as e:  # noqa: BLE001  an area-level aggregate never blocks the lead list
+                print(f"::warning title={key} heatmap failed::{str(e)[:200]}", flush=True)
     if failed:
         raise RuntimeError(f"{key}: signal sources failed the row guard: {failed} (previous leads.json is kept)")
     return len(out)
+
+
+def heatmap(h):
+    """ZIP-level 311 aggregate (no parcel join, no reporter data): counts by ZIP and request type over the last
+    h['days'] days, written to data/<market>/heatmap_311.json. Socrata sources are grouped server-side; CSV sources
+    (San Diego Get It Done) are read and counted here."""
+    days = h.get("days", 90)
+    start = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    counts = defaultdict(Counter)
+    if h.get("kind") == "socrata":
+        from .socrata import socrata
+        types = ",".join("'%s'" % t.replace("'", "''") for t in h["types"])
+        where = "%s >= '%s' AND %s IN (%s)" % (h["date"], start, h["type"], types)
+        sel = "%s AS z, %s AS t, count(*) AS n" % (h["zip"], h["type"])
+        from ..util import fetch_json
+        import urllib.parse
+        q = {"$select": sel, "$where": where, "$group": "%s, %s" % (h["zip"], h["type"]), "$limit": 50000}
+        for r in fetch_json(h["url"] + "?" + urllib.parse.urlencode(q), timeout=180):
+            z = str(r.get("z") or "")[:5]
+            if z.isdigit():
+                counts[z][r["t"]] += int(r["n"])
+    else:
+        import csv, io
+        from ..util import fetch_text
+        for url in h["urls"]:
+            for r in csv.DictReader(io.StringIO(fetch_text(url, timeout=600).lstrip("\ufeff"))):
+                if str(r.get(h["date"]) or "")[:10] >= start and r.get(h["type"]) in h["types"]:
+                    z = str(r.get(h["zip"]) or "")[:5]
+                    if z.isdigit():
+                        counts[z][r[h["type"]]] += 1
+    zips = [{"zip": z, "total": sum(c.values()), "by_type": dict(c.most_common())} for z, c in counts.items()]
+    zips.sort(key=lambda x: (-x["total"], x["zip"]))
+    out = {"as_of": dt.date.today().isoformat(), "window_days": days, "since": start, "source": h["source"],
+           "types": h["types"], "total": sum(x["total"] for x in zips), "zips": zips}
+    save("heatmap_311.json", out)
+    print(f"heatmap_311: {out['total']} requests in {len(zips)} ZIPs since {start}", flush=True)
+    return out

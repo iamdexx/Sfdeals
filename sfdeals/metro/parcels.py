@@ -98,7 +98,7 @@ def row(a, spec, county, state):
         "owner": (g("owner") or "").strip(), "careof": "", "mail": norm_addr(mail),
         "mail_city": (g("mail_city") or "").strip().title(), "mail_state": mail_state,
         "mail_zip": mail_zip, "occ": occ, "landuse": g("landuse"),
-        "units": int(num(g("units")) or 1), "sqft": None, "res_sqft": int(num(g("res_sqft")) or 0) or None,
+        "units": int(num(g("units")) or 1), "units_raw": int(num(g("units")) or 0), "sqft": None, "res_sqft": int(num(g("res_sqft")) or 0) or None,
         "year": int(year) if year else None, "value": int(value) if value else None, "tax_bal": 0, "vac_year": 0,
         "sale_date": sale_date(g("sale_date")), "sale_price": int(price) if price else None,
         "home_state": state,

@@ -83,16 +83,21 @@ def run(key):
         t = s["tag"] if s["tag"] in tags else match(s)
         if t:
             sig[t][s["sig"]].append(s)
+    # raw unit count (parcels.row turns a blank/zero Units1 into 1 for display; a units-capped signal must not)
+    units = {p["tag"]: p.get("units_raw", p.get("units") or 0) or 0 for p in parcels}
     today = dt.date.today().isoformat()
     today_ms = time.time() * 1000
     rules = [r for c in cfg["counties"] for r in c.get("derived", [])]
     tag_rules = {r["name"] for r in rules if r.get("tag_only")}  # descriptive tags (e.g. long-held owner): ranked and shown, never hot
+    tag_rules |= {x["name"] for c in cfg["counties"] for x in c.get("signals", []) if x.get("tag_only")}  # medium layers (311, eviction notices): same
     has_bld = {c["name"]: any(k in c["parcels"]["map"] for k in ("res_sqft", "year")) for c in cfg["counties"]}
     leads = []
     for p in parcels:
-        s = dict(sig.get(p["tag"]) or {})
+        s = {n: v for n, v in (sig.get(p["tag"]) or {}).items()
+             if not (v[0].get("units_max") and not v[0].get("units_min", 1) <= units.get(p["tag"], 0) <= v[0]["units_max"])}
+        p.pop("units_raw", None)
         s.update(derived(p, rules, today_ms))
-        tags = {n: s.pop(n) for n in list(s) if n in tag_rules}
+        tags = {n: s.pop(n) for n in list(s) if n in tag_rules or s[n][0].get("tag_only")}
         p.pop("x", None)
         if not p["owner"]:  # owner-less parcel layers: take the assessee named on an official notice, if any
             p["owner"] = next((str(i.get("owner")).strip() for items in s.values() for i in items if i.get("owner")), "")
@@ -118,7 +123,7 @@ def run(key):
         cheap = (p.get("value") or 0) < cfg.get("min_value", 25000)
         house = p["addr"][:1] not in ("", "0") and (p.get("res_sqft") or p.get("year") or not has_bld.get(p["county"], True))
         ph = phones.get(p["tag"])
-        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "tags": sorted(tags), "hot": bool(s and house and not cheap),
+        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "tags": sorted(tags), **({"tag_info": ti} if (ti := {n: v[:3] for n, v in tags.items() if "value" not in v[0]}) else {}), "hot": bool(s and house and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
     # derived signals (fields on the parcel record, e.g. Tampa's condition/deed type) get the same row guard as layers
     from ..util import source_check
