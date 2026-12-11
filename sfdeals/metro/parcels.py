@@ -59,12 +59,20 @@ def row(a, spec, county, state):
     addr = g("addr") or ""
     if spec.get("addr_strip"):
         addr = re.sub(spec["addr_strip"], "", addr.strip(), flags=re.I)
+    mail, mail_zip = g("mail") or "", str(g("mail_zip") or "").strip()[:5]
+    if spec.get("mail_tail"):
+        # one-line mailing address "STREET  CITY 92801-1234": take the ZIP off the end, and when the
+        # line starts with the situs street the owner gets mail at the house (owner occupied)
+        mz = re.search(r"\b(\d{5})(?:-\d{4})?\s*$", mail)
+        mail_zip = mail_zip or (mz.group(1) if mz else "")
+        if addr and norm_addr(mail).startswith(norm_addr(addr) + " "):
+            mail = addr
     return {
         "tag": str(g("tag")).strip(), "cid": str(g("tag")).strip(), "addr": norm_addr(addr),
         "zip": str(g("zip") or "")[:5], "county": county, "muni": (g("muni") or "").strip().title(),
-        "owner": (g("owner") or "").strip(), "careof": "", "mail": norm_addr(g("mail") or ""),
+        "owner": (g("owner") or "").strip(), "careof": "", "mail": norm_addr(mail),
         "mail_city": (g("mail_city") or "").strip().title(), "mail_state": st_abbr(g("mail_state")),
-        "mail_zip": str(g("mail_zip") or "").strip()[:5], "occ": occ, "landuse": g("landuse"),
+        "mail_zip": mail_zip, "occ": occ, "landuse": g("landuse"),
         "units": int(num(g("units")) or 1), "sqft": None, "res_sqft": int(num(g("res_sqft")) or 0) or None,
         "year": int(year) if year else None, "value": int(value) if value else None, "tax_bal": 0, "vac_year": 0,
         "sale_date": sale_date(g("sale_date")), "sale_price": int(price) if price else None,

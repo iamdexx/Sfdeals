@@ -60,7 +60,8 @@ def run(key):
         absentee = p["occ"] == "N" or (p["mail"] and p["addr"] and p["mail"] != p["addr"])
         if not s and not absentee:
             continue
-        if GOVBANK.search(p["owner"]) or not p["owner"]:
+        # metros whose public parcel layer withholds owner names (CA counties) set "no_owner": true
+        if GOVBANK.search(p["owner"]) or (not p["owner"] and not cfg.get("no_owner")):
             continue
         score, why, signals = 0, [], {}
         if absentee:
