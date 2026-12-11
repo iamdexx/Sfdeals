@@ -164,3 +164,11 @@ def test_sale_date_formats():
     from sfdeals.metro.parcels import sale_date
     assert sale_date("01-30-2014") == "2014-01-30" and sale_date("3/1/2013") == "2013-03-01"
 
+
+def test_arcgis_follows_transfer_limit(monkeypatch):
+    import sfdeals.stl as stl
+    pages = [{"features": [{"attributes": {"i": i}} for i in range(1000)], "exceededTransferLimit": True},
+             {"features": [{"attributes": {"i": i}} for i in range(500)]}]
+    monkeypatch.setattr(stl, "fetch_json", lambda *a, **k: pages.pop(0))
+    monkeypatch.setattr(stl.time, "sleep", lambda s: None)
+    assert len(list(stl.arcgis("u", "1=1", "*", page=2000))) == 1500

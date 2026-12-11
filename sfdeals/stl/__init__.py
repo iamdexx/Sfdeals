@@ -26,9 +26,11 @@ def arcgis(url, where, fields, page=2000, order="OBJECTID", limit=1_000_000, pag
         feats = d.get("features", [])
         for f in feats:
             yield f["attributes"]
-        if len(feats) < page:
+        # a layer whose maxRecordCount is below `page` returns a short page with exceededTransferLimit=true;
+        # stopping there silently truncated the pull to the first 1,000 rows
+        if not feats or (len(feats) < page and not d.get("exceededTransferLimit")):
             break
-        offset += page
+        offset += len(feats)
         time.sleep(0.2)
 
 
@@ -60,7 +62,7 @@ def _arcgis_by_id(url, where, fields, page, idf, limit):
         for f in feats:
             yield f["attributes"]
         n += len(feats)
-        if len(feats) < page:
+        if not feats or (len(feats) < page and not d.get("exceededTransferLimit")):
             break
         last = feats[-1]["attributes"][idf]
         time.sleep(0.2)
