@@ -1,0 +1,32 @@
+// One metro template for every market: metro-template.js, parameterized only by metro name + data path.
+const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const path=require('node:path');
+const root=path.join(__dirname,'..');const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const ctx={window:{},document:{},fetch:()=>{}};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'metro-template.js'),'utf8'),ctx);const T=ctx.window.SFDMetro;
+test('no separate OC/SoCal workspace, research page or raw status headings remain',()=>{
+  assert.ok(!fs.existsSync(path.join(root,'pilot/index.html')));
+  for(const s of ['research=1','Separate code-only research','Documented tax-default notices','current balance unverified','Orange County & Southern California','pilotStart','pilotMore','OC_RESEARCH'])assert.ok(!html.includes(s),s);
+  assert.match(html,/location\.replace\('\/\?m=orangeco_ca'/);
+});
+test('Leads renders through the shared template with only name + data path as metro inputs',()=>{
+  assert.match(html,/SFDMetro\.render\(\{name:MK\.name\+', '\+MK\.st,dataPath:`\$\{DATA_ROOT\}\/\$\{mk\}\/`/);
+  assert.match(html,/<h3>Signals<\/h3>\$\{SFDMetro\.signalsSection\(l\)\}/);
+});
+test('Signals section uses human labels with amounts and dates, never raw keys',()=>{
+  const l={why:['absentee','on the 2026A county tax sale list'],signals:{taxsale:[{sig:'taxsale',weight:45,label:'on the 2026A county tax sale list',min_bid:14114,item:196}],code:[{sig:'code',weight:25,label:'open LADBS code case (City of LA)',case:'1019167',opened:'2024-09-05T00:00:00.000'}]}};
+  const h=T.signalsSection(l);
+  assert.match(h,/on the 2026A county tax sale list<\/b> <span class="mut">\$14,114 minimum bid/);assert.match(h,/case 1019167 · dated 2024-09-05/);
+  for(const k of ['taxsale','min_bid','sig','weight','item'])assert.ok(!new RegExp('>'+k+'<').test(h),k);
+  assert.equal(T.severity(l,'on the 2026A county tax sale list'),'hot');assert.equal(T.severity(l,'absentee'),'tag');
+});
+test('every registered market loads the same template (no per-metro page files)',()=>{
+  const m=JSON.parse(fs.readFileSync(path.join(root,'data/markets.json'),'utf8'));assert.ok(Object.keys(m).length>=50);
+  const pages=fs.readdirSync(root).filter(f=>/\.html$/.test(f));assert.deepEqual(pages.sort(),['index.html','offline.html']);
+});
+test('central label map: raw status tokens never reach users',()=>{
+  assert.equal(T.human('not_run'),'Not checked yet');assert.equal(T.human('tag_only'),'');assert.equal(T.human('some_new_status'),'Some new status');
+  for(const x of [undefined,null,'undefined','NaN',''])assert.equal(T.human(x),'');
+  const h=T.chips({why:['not_run','on the 2026A county tax sale list'],signals:{}});assert.ok(!/not_run|_/.test(h.replace(/class="[^"]*"/g,'')),h);
+  // user-facing literal text in the app shell and template has no snake_case status token
+  const shown=(html+fs.readFileSync(path.join(root,'metro-template.js'),'utf8')).match(/>[^<>{}]*</g)||[];
+  for(const t of shown)assert.ok(!/\b(not_run|tag_only|research_only|TODO)\b/.test(t),t);
+});
