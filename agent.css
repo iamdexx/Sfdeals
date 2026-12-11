@@ -51,3 +51,6 @@
   .sfd-dock{left:auto;right:16px;width:360px}
 }
 @media (prefers-reduced-motion:no-preference){.sfd-sheet{animation:sfd-up .18s ease-out}@keyframes sfd-up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}}
+.sfd-cost{opacity:.8;font-weight:600}
+.sfd-meter.over{color:var(--warn)}
+.sfd-send{min-width:132px}

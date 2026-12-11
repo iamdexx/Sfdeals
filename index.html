@@ -80,7 +80,7 @@ nav button:focus-visible{outline-offset:-3px}
 header:has(>.card){position:relative}header>.card{margin:0 0 8px}
 </style>
 <!-- sfd:billing-script: feat/billing loads its script here (it fills #sfd-paywall-banner and #sfd-plan-screen). -->
-<link rel="stylesheet" href="/agent.css"><script src="/lib/agent-route.js"></script><script src="/lib/agent-thread.js"></script><script src="/nav.js"></script>
+<link rel="stylesheet" href="/agent.css"><script src="/lib/credits.js"></script><script src="/lib/agent-route.js"></script><script src="/lib/agent-thread.js"></script><script src="/nav.js"></script>
 </head><body>
 <header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div></header>
 <!-- HOOK: paywall banner slot. Empty and hidden until the billing feature (branch feat/billing) fills it. Layout only, no logic here. -->

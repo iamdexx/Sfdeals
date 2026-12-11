@@ -4,11 +4,13 @@
  * Client-side only: threads live in localStorage (through the app's STORAGE), no accounts, nothing is sent anywhere. */
 (function () {
   'use strict';
-  var R = window.SFDRoute, N = window.SFDNav, TH = window.SFDThread;
-  if (!R || !N || !TH) return;
+  var R = window.SFDRoute, N = window.SFDNav, TH = window.SFDThread, C = window.SFDCredits;
+  if (!R || !N || !TH || !C) return;
   var esc = R.esc;
   var storage = {getItem: function (k) { var v = STORAGE[k]; return v == null ? null : v; }, setItem: function (k, v) { STORAGE[k] = v; }};
   var store = TH.createStore({storage: storage});
+  // Credit meter: display only (allow() is always true). Spec section 5.
+  var meter = C.createMeter({backend: C.localStorageBackend(storage)});
   var st = {open: false, scope: 'lead', lead: null, thread: null, busy: false, draft: ''};
   var els = {};
   var api = {answerer: null};
@@ -99,7 +101,8 @@
     else h += '<div class="sfd-meta">About the whole market</div>';
     return h + '</div>';
   }
-  function metaLine(x) { return esc(x.kind === 'llm' ? 'AI answer' : 'Template answer'); }
+  function plural(n) { return n + ' credit' + (n === 1 ? '' : 's'); }
+  function metaLine(x) { return x.kind === 'llm' ? 'AI answer \u00b7 used ' + plural(x.cost || 0) : 'Template answer \u00b7 0 credits'; }
 
   function renderLog() {
     var t = threadObj(), h = '', prev = {v: undefined};
@@ -111,7 +114,10 @@
     els.log.scrollTop = els.log.scrollHeight;
   }
 
-  function scopeCost(scope) { return ''; }   // filled in by the credit meter (next commit)
+  // A registered adapter ({name, ask(req) -> Promise<{text}>}) means an AI model is wired in; without one every answer is a template.
+  function adapter() { return window.SFDAgentAdapter || null; }
+  function kindFor(scope) { return adapter() ? C.KIND_BY_SCOPE[scope] : 'template'; }
+  function scopeCost(scope) { var n = C.COSTS[kindFor(scope)]; return ' <span class="sfd-cost">\u00b7 ' + (n ? n : 'free') + '</span>'; }
   function renderComposer() {
     var sc = effectiveScope(), btn = function (id, label, disabled) {
       return '<button type="button" class="sfd-sc" data-scope="' + id + '" aria-pressed="' + (sc === id) + '"' + (disabled ? ' disabled' : '') + '>' + label + scopeCost(id) + '</button>';
@@ -120,7 +126,14 @@
     els.input.placeholder = sc === 'lead' ? 'Ask about ' + (st.lead ? st.lead.addr : 'this lead') : sc === 'thread' ? 'Compare the leads in this conversation' : 'Ask about the whole market';
     renderMeter();
   }
-  function renderMeter() { els.send.textContent = 'Send'; els.meter.textContent = ''; }
+  // The cost is on the Send button and under the composer before anything is sent (DealMachine export dialog pattern).
+  function renderMeter() {
+    var e = meter.estimate(kindFor(effectiveScope()));
+    els.send.textContent = 'Send \u00b7 ' + (e.free ? 'free' : plural(e.credits));
+    els.send.setAttribute('aria-label', 'Send, ' + (e.free ? 'free, template answer' : plural(e.credits)));
+    els.meter.textContent = e.text;
+    els.meter.className = 'sfd-meter' + (e.over ? ' over' : '');
+  }
 
   function renderDock() {
     var t = threadObj(), n = t ? t.turns.length : 0;
@@ -164,12 +177,22 @@
     st.busy = true; renderAll();
     var history = (threadObj().turns || []).slice(-7, -1).map(function (x) { return {role: x.role, text: x.text, lead: x.lead || null}; });
     var req = {text: text, qid: opts.qid || null, scope: scope, lead: lead ? lead.tag : null, leads: base.leads || [], market: market(), thread: tid, history: history};
-    Promise.resolve().then(function () { return api.answerer ? api.answerer(req) : {text: 'No answer source is registered yet.', kind: 'template', cost: 0}; })
+    Promise.resolve().then(function () { return api.answerer ? api.answerer(req) : answer(req); })
       .catch(function (e) { return {text: 'That did not work (' + String(e && e.message || e) + '). Nothing was charged.', kind: 'template', cost: 0}; })
       .then(function (ans) {
         store.addTurn(tid, Object.assign({role: 'agent', text: ans.text, kind: ans.kind || 'template', cost: ans.cost || 0}, base));
         st.busy = false; renderAll();
       });
+  }
+
+  // Default answerer: the registered AI adapter when there is one (charged only after it succeeds), else the template placeholder.
+  function answer(req) {
+    var ad = adapter();
+    if (!ad) return {text: 'No answer source is registered yet.', kind: 'template', cost: 0};
+    return Promise.resolve(ad.ask(req)).then(function (r) {
+      var cost = meter.charge(C.KIND_BY_SCOPE[req.scope], {tag: req.scope === 'lead' ? req.lead : undefined});
+      return {text: String(r && r.text || ''), kind: 'llm', cost: cost};
+    });
   }
 
   // ---- open / close / route ----------------------------------------------------------------------------------------
@@ -189,6 +212,7 @@
   }
   api.state = function () { return {open: st.open, thread: st.thread, lead: st.lead && st.lead.tag, scope: effectiveScope()}; };
   api.store = store;
+  api.meter = meter;
 
   function onRoute(r) {
     st.lead = r.view === 'lead' ? leadRow(r.arg) : null;
