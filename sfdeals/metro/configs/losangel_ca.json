@@ -1,0 +1,126 @@
+{
+ "name": "Los Angeles County, CA",
+ "short": "Los Angeles",
+ "state": "CA",
+ "min_value": 0,
+ "no_owner": true,
+ "counties": [
+  {
+   "name": "Los Angeles County",
+   "parcels": {
+    "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+    "page": 1000,
+    "where": "1=0",
+    "res_where": "UseType = 'Residential'",
+    "occ_field": "Roll_HomeOwnersExemp",
+    "addr_field": "SitusAddress",
+    "addr_where": "SitusCity = 'LOS ANGELES CA'",
+    "map": {
+     "tag": "AIN",
+     "addr": "SitusAddress",
+     "zip": "SitusZIP",
+     "muni": "SitusCity",
+     "landuse": "UseDescription",
+     "value": "Roll_ImpValue",
+     "year": "YearBuilt1",
+     "res_sqft": "SQFTmain1",
+     "units": "Units1"
+    }
+   },
+   "signals": [
+    {
+     "name": "taxdefault",
+     "weight": 35,
+     "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Secured%20Defaulted%20Tax%20Roll/FeatureServer/0",
+     "where": "Record_Type = '01' AND Redemption_Amount > 0",
+     "order": "OBJECTID",
+     "map": {
+      "tag": "Group_Number",
+      "owed": "Redemption_Amount",
+      "since": "Defaulted_Year",
+      "defaults": "Default_Count"
+     }
+    },
+    {
+     "name": "taxsale",
+     "source": "tax_sale_2026a",
+     "weight": 45,
+     "label": "on the 2026A county tax sale list",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/2026A_Tax_Defaulted_Parcels/FeatureServer/0",
+     "order": "OBJECTID",
+     "map": {
+      "tag": "AIN_1",
+      "min_bid": "MIN_BID",
+      "item": "ITEM"
+     }
+    },
+    {
+     "name": "taxsale",
+     "source": "tax_sale_2026c",
+     "weight": 45,
+     "label": "on the 2026C county tax sale list",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/2026C_Tax_Defaulted_Parcels/FeatureServer/0",
+     "order": "OBJECTID",
+     "map": {
+      "tag": "AIN_1",
+      "min_bid": "MIN_BID",
+      "item": "ITEM"
+     }
+    },
+    {
+     "name": "code",
+     "source": "ladbs",
+     "kind": "socrata",
+     "weight": 25,
+     "label": "open LADBS code case (City of LA)",
+     "addr_only": true,
+     "url": "https://data.lacity.org/resource/u82d-eh7z.json",
+     "where": "stat='O' AND adddttm > '2023-01-01'",
+     "order": "apno",
+     "join": {
+      "addr": [
+       "stno",
+       "predir",
+       "stname",
+       "suffix"
+      ]
+     },
+     "map": {
+      "addr": "_addr",
+      "case": "apno",
+      "case_type": "aptype",
+      "opened": "adddttm"
+     }
+    }
+   ],
+   "derived": [],
+   "lookup": "https://portal.assessor.lacounty.gov/"
+  }
+ ],
+ "ui": {
+  "name": "Los Angeles",
+  "st": "CA",
+  "q": " Los Angeles County CA",
+  "sigs": [
+   "all",
+   "tax sale",
+   "tax defaulted",
+   "code case",
+   "absentee"
+  ],
+  "lookup": "AIN {tag}: <a href=\"https://portal.assessor.lacounty.gov/\" target=\"_blank\">LA County Assessor</a> \u00b7 <a href=\"https://vcheck.ttc.lacounty.gov/\" target=\"_blank\">Treasurer-Tax Collector</a>",
+  "title_cos": "First American Title, Fidelity National Title, Lawyers Title, all with Riverside offices",
+  "title_call": "First American Title or Fidelity National Title",
+  "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",
+  "groups": "\"SoCal Real Estate Investors\", \"California REIA\"",
+  "prefc": "<b>Tax sale</b>: the parcel is on the county's 2026A or 2026C tax-defaulted property auction list. <b>Tax defaulted</b>: the parcel is on the Treasurer-Tax Collector's secured defaulted tax roll; the card shows the redemption amount and the year it went into default. <b>Code case</b>: an open City of Los Angeles building and safety (LADBS) code case opened since 2023, matched by address. <b>Absentee</b>: no homeowner's exemption on the parcel. LA County does not publish owner names or mailing addresses online, so the owner field is blank; look the owner up by AIN.",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "LA County's public parcel layer has no owner names or sale prices, so no automatic buyer list yet.",
+  "buyers_empty": "No cash buyer list yet.",
+  "repairs": "Repairs, LA rough numbers per house: cosmetic 30-50k, kitchen+baths 55-90k, roof 20-35k, HVAC 12-20k, full gut 130-220k.",
+  "sources": "LA County Treasurer-Tax Collector secured defaulted tax roll; LA County 2026A and 2026C tax-defaulted parcel auction layers; LA County Assessor parcel layer (situs, use, improvement value, homeowner's exemption); City of LA LADBS code enforcement cases (data.lacity.org)",
+  "contracts": "mo"
+ }
+}
