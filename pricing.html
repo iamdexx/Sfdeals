@@ -19,7 +19,7 @@ h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:28px 0 8
 .trust{font-size:14px;color:#cfd5e1}
 @media(min-width:720px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .card{margin:0}}
 </style></head><body><main>
-<p><a href="/">← Back to the app</a></p>
+<p><a href="/" data-app>← Back to the app</a></p>
 <h1>Distressed owners, before the newspaper does.</h1>
 <p class="lead">Public county records, pulled every 2 hours from 6 am to 10 pm Central, scored for 1 to 4 unit homes, in a phone-first CRM. <span data-n>53</span> metros.</p>
 <p class="mut" id="updated"></p>
@@ -27,7 +27,7 @@ h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:28px 0 8
 <div class="grid">
 <section class="card" id="card-free"><h2 style="margin-top:0">Free</h2><div class="price">$0</div>
 <p>One metro. Top 25 leads by score. Your notes and call log stay on your phone.</p>
-<a class="btn alt" href="/">Start free</a></section>
+<a class="btn alt" href="/" data-app>Start free</a></section>
 <section class="card" id="card-pro"><h2 style="margin-top:0">Pro: $200 / month</h2>
 <p>All <span data-n>53</span> metros. A 300 lead call list. <b>200 skip traces included every month.</b> CSV export. Live sync to your CRM. Seller form leads.</p>
 <p class="mut" id="under-pro">Skip traces beyond 200 are $0.30 each. You only pay for traces that return a phone or email. You set a monthly cap, default $60. Unused traces do not roll over.</p>
@@ -59,15 +59,16 @@ h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:28px 0 8
 (function(){
   const $=s=>document.querySelector(s), msg=t=>{$('#msg').textContent=t};
   fetch('/billing/config.json',{cache:'no-cache'}).then(r=>r.json()).then(cfg=>{
-    const C=window.SFBilling.checkout, cta=$('#cta');
-    cta.textContent=C.ctaLabel(cfg,null);
-    if(!C.checkoutReachable(cfg)){$('#founding').hidden=false;
+    const C=window.SFBilling.checkout, cta=$('#cta'), url=C.checkoutUrl(cfg);
+    cta.textContent=C.ctaLabel(cfg);
+    if(url){cta.onclick=()=>{location.href=url};}   // hosted checkout: identity stays with the payment provider
+    else{$('#founding').hidden=false;
       cta.onclick=async()=>{const e=$('#email').value.trim();if(!/.+@.+\..+/.test(e))return msg('Enter your email to join the founding list.');
         const r=await C.joinFoundingList(e);msg(r.ok?"You're on the founding list. No payment taken.":'Could not save that right now. Try again later.')};}
-    else cta.onclick=async()=>{const t=localStorage.getItem('sfdeals_session');const r=await C.startCheckout(cfg,t);if(!r.ok)msg('Checkout is unavailable right now.')};
   }).catch(()=>msg('Could not load plan details. Refresh to try again.'));
-  // {N} = Object.keys(MARKETS).length: the app's built-in sf + stl plus the registry.
-  fetch('/data/markets.json').then(r=>r.json()).then(d=>{const n=new Set(['sf','stl',...Object.keys(d)]).size;document.querySelectorAll('[data-n]').forEach(e=>e.textContent=n)}).catch(()=>{});
-  setTimeout(()=>fetch('/data/sf/leads.json').then(r=>r.ok?r.json():null).then(m=>{if(m&&m.updated)$('#updated').textContent='Data updated '+new Date(m.updated).toLocaleString('en-US',{timeZone:'America/Chicago'})+' Central'}).catch(()=>{}),1500);
+  // {N} = Object.keys(MARKETS).length. billing/meta.json is built with the site (aggregates only); the static 53 stays if absent.
+  fetch('/billing/meta.json').then(r=>r.ok?r.json():null).then(m=>{if(!m)return;
+    if(m.markets)document.querySelectorAll('[data-n]').forEach(e=>e.textContent=m.markets);
+    if(m.updated)$('#updated').textContent='Data updated '+new Date(m.updated).toLocaleString('en-US',{timeZone:'America/Chicago'})+' Central'}).catch(()=>{});
 })();
 </script></body></html>

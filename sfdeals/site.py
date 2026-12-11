@@ -50,6 +50,26 @@ table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:8px 4
 <p class="mut" style="margin-top:40px">Public records only. Not a consumer report, not for credit, tenant or employment screening. Call rules: honor Do Not Call requests.</p></main></body></html>"""
 
 
+NOT_FOUND = """<h1>Page not found</h1><p>That page doesn't exist or has moved.</p><p><a class="cta" href="/">Go to the home page</a> <a href="/metros/">See all metros</a></p>"""
+
+
+def copy_billing(n_markets, updated):
+    """Ship the pricing page and the (public, secret-free) billing scripts/config with the public site.
+    meta.json carries only aggregates (market count, freshest pull time): no lead data reaches the public site."""
+    src = ROOT / "pricing.html"
+    if not src.exists():
+        return
+    page_html = src.read_text().replace('href="/" data-app', f'href="{APP}" data-app')
+    (OUT / "pricing.html").write_text(page_html)
+    bdir = OUT / "billing"
+    bdir.mkdir(exist_ok=True)
+    for name in ("config.json", "meter.js", "checkout.js", "billing.css", "sfd-billing.js"):
+        f = ROOT / "billing" / name
+        if f.exists():
+            shutil.copy(f, bdir / name)
+    (bdir / "meta.json").write_text(json.dumps({"markets": n_markets, "updated": updated}))
+
+
 def signal_counts(leads):
     c = Counter()
     for l in leads:
@@ -64,7 +84,7 @@ def signal_counts(leads):
 def build():
     OUT.mkdir(exist_ok=True)
     (OUT / "metros").mkdir(exist_ok=True)
-    urls, metro_rows = [], []
+    urls, metro_rows, updated_seen = [], [], []
     today = dt.date.today().isoformat()
     for key, m in MARKETS.items():
         f = ROOT / "data" / key / "leads.json"
@@ -78,6 +98,7 @@ def build():
         mdir = OUT / "metros" / mslug
         mdir.mkdir(parents=True, exist_ok=True)
         updated = d.get("updated", "")[:16].replace("T", " ") + " UTC"
+        updated_seen.append(d.get("updated", ""))
         rows = "".join(f'<tr><td><a href="/metros/{mslug}/{slug(k)}/">{html.escape(SIGNAL_COPY[k][0])}</a></td><td>{v:,}</td></tr>' for k, v in counts.most_common())
         body = f"""<p class="mut">{city}, {st}</p><h1>Distressed property leads in {city}, {st}</h1>
 <div class="card"><div class="big">{d.get('hot', 0):,}</div><div>houses with a real distress signal right now<br><span class="mut">updated {updated}, refreshed every 2 hours from public records</span></div></div>
@@ -108,26 +129,38 @@ def build():
         # seller landing page per metro
         sdir = OUT / "sell" / mslug
         sdir.mkdir(parents=True, exist_ok=True)
-        sell = f"""<p class="mut">{city}, {st}</p><h1>Sell your {city} house as is, for cash, on your timeline</h1>
-<p>No repairs, no showings, no agent fees. Tell us about the house and a local buyer calls you back the same day with a fair cash offer. Behind on taxes, inherited a house, tired of tenants, facing foreclosure: we have seen it all and we can close in as little as 2 weeks or on the date you pick.</p>
+        # Calm seller copy: no urgency, no hardship hooks, no promises on speed, price or closing date.
+        sell = f"""<p class="mut">{city}, {st}</p><h1>Thinking about selling your {city} house? Start with a conversation.</h1>
+<p>Every homeowner's situation is different, and there's no right timeline but your own. If you're thinking about selling a house in {city}, you can share a few details below. We'll follow up to learn about the property and explain how an as-is sale could work, including what to expect and what questions to ask.</p>
+<p>An as-is sale usually means no repairs, no cleaning and no showings. Whether that's the right fit depends on your situation, and you're free to compare it with listing through an agent or any other option.</p>
+<p>There's no obligation to accept any offer, and you can stop the conversation at any time. Before making a decision, consider talking with a licensed real estate professional, an attorney, a tax professional, or a HUD-approved housing counselor. Housing counselors offer free or low-cost, independent guidance.</p>
 <form class="card" method="post" action="/api/inbound" onsubmit="return send(event)">
+<p class="mut">Share the property address and the best way to reach you. Add anything about the house or your timing if you'd like. We'll follow up at a pace that suits you. Sending this form doesn't commit you to anything.</p>
 <input type="hidden" name="market" value="{key}"><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
-<label>Property address<br><input name="address" required placeholder="123 Main St, {city}"></label><br>
+<label>Property address<br><input name="address" required placeholder="Street address, {city}"></label><br>
 <label>Your name<br><input name="name" placeholder="First and last"></label><br>
 <label>Phone<br><input name="phone" type="tel" required placeholder="(555) 555-5555"></label><br>
 <label>Email (optional)<br><input name="email" type="email"></label><br>
-<label>What is going on with the house? (optional)<br><textarea name="situation" rows="3"></textarea></label><br>
+<label>Anything you'd like to share about the house or your timing? (optional)<br><textarea name="situation" rows="3"></textarea></label><br>
 <label style="font-size:14px"><input type="checkbox" name="consent" value="1" required> You may call or text me about my property. Message and data rates may apply. Reply STOP to opt out.</label><br>
-<button class="cta" type="submit">Get my cash offer</button><div id="msg" class="mut"></div></form>
-<h2>How it works</h2><ol><li>You send the address.</li><li>We call within a few hours, ask a few questions, and make an as-is cash offer.</li><li>You pick the closing date. A local title company handles the paperwork and pays you.</li></ol>
-<style>input,textarea{{width:100%;box-sizing:border-box;background:#0f1115;color:#f2f4f8;border:1px solid #2a2f3a;border-radius:8px;padding:10px;font-size:16px;margin:4px 0 10px}}label{{display:block}}</style>
+<button class="cta" type="submit">Send my details</button><div id="msg" class="mut"></div>
+<p class="mut" style="font-size:13px;margin:4px 0 0">No obligation. Submitting this form does not guarantee an offer, a price or a closing date. Timelines and any offer depend on the property, its condition, title, and market conditions.</p></form>
+<h2>Questions</h2>
+<p><b>Do I have to sell if I send the form?</b><br>No. Sending the form only starts a conversation. You decide whether to continue, and you can stop at any time.</p>
+<p><b>Do I need to make repairs or clean the house?</b><br>Not for an as-is sale. You can share the house as it is. If you'd prefer to repair and list it, that's a valid option too, and an agent can help you compare.</p>
+<p><b>How quickly would I need to decide?</b><br>There's no deadline from us. Take the time you need, and talk it over with family or an advisor if that helps.</p>
+<p><b>How is an offer determined?</b><br>A buyer typically looks at the property's condition, recent comparable sales and repair needs. You're welcome to get more than one opinion, including from a licensed agent or appraiser.</p>
+<p><b>Who can help me understand my options?</b><br>A licensed real estate professional, a real estate attorney, a tax professional, or a HUD-approved housing counselor.</p>
+<p><b>Can you advise me on taxes, an inherited property or a loan issue?</b><br>We can't give legal, tax or financial advice. A housing counselor, attorney or tax professional can walk you through the options specific to your situation.</p>
+<style>input,textarea{{width:100%;box-sizing:border-box;background:#0f1115;color:#f2f4f8;border:1px solid #2a2f3a;border-radius:8px;padding:10px;font-size:16px;margin:4px 0 10px}}input[type=checkbox]{{width:auto}}label{{display:block}}</style>
 <script>async function send(e){{e.preventDefault();const f=e.target,b=Object.fromEntries(new FormData(f).entries());b.consent=!!b.consent;const m=document.getElementById('msg');m.textContent='Sending...';
-const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify(b)}});m.textContent=r.ok?'Got it. Expect a call shortly.':'Something went wrong, call or text us instead.';if(r.ok)f.reset();return false}}</script>"""
-        (sdir / "index.html").write_text(page(f"Sell my house fast in {city}, {st}: cash offer, as is, close in 2 weeks", f"Sell your {city} house as is for cash. No repairs, no fees, close on your date. Get a cash offer today.", sell, f"/sell/{mslug}/", f"{{SITE}}/sell/{mslug}/"))
+const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify(b)}});m.textContent=r.ok?"Thank you. We've got your details and will be in touch. If you'd rather not hear from us, just let us know.":'Something went wrong. Please try again later.';if(r.ok)f.reset();return false}}</script>"""
+        (sdir / "index.html").write_text(page(f"Thinking about selling your {city}, {st} house?", f"Share a few details about your {city} house. We'll follow up to explain how an as-is sale could work. No obligation.", sell, f"/sell/{mslug}/", f"{{SITE}}/sell/{mslug}/"))
         urls.append(f"/sell/{mslug}/")
     fn = Path(__file__).parent / "pages_functions"
     if fn.exists():
         shutil.copytree(fn, OUT / "functions", dirs_exist_ok=True)
+    copy_billing(len(MARKETS), max(updated_seen, default=""))
     metro_list = "".join(f'<div class="card"><a href="/metros/{s}/"><b>{c}, {st}</b></a> · {h:,} distressed houses</div>' for c, st, s, h in metro_rows)
     (OUT / "metros" / "index.html").write_text(page(f"{BRAND}: metros", "Every metro we cover, with live counts.", f"<h1>Metros</h1>{metro_list}<p class='mut'>Want your metro? Request it in the app.</p>", "/metros/", "{SITE}/metros/"))
     total = sum(h for *_, h in metro_rows)
@@ -140,8 +173,11 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     (OUT / "index.html").write_text(page(f"{BRAND}: distressed property leads updated every 2 hours", f"{total:,} distressed houses across {len(metro_rows)} metros, from public records, refreshed every 2 hours. Phone-first CRM for wholesalers.", home, "/", "{SITE}/"))
     urls.insert(0, "/")
     urls.insert(1, "/metros/")
+    urls.insert(2, "/pricing")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{{SITE}}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls) + "</urlset>")
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    # Cloudflare Pages serves 404.html with a real 404 status for unknown paths (no soft-404 homepage)
+    (OUT / "404.html").write_text(page(f"{BRAND}: page not found", "Page not found.", NOT_FOUND, "/404", "{SITE}/").replace("<head>", '<head><meta name="robots" content="noindex">', 1))
     return len(urls)
 
 
