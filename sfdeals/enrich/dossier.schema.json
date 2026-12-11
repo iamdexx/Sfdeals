@@ -1,0 +1,45 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "sfdeals/dossier/1.0",
+ "title": "SF Deals lead dossier",
+ "description": "Built only from data/<market>/leads.json fields. Versioned by schema_version in dossiers/index.json; bump the major on breaking changes. See docs/ai-enrichment.md.",
+ "type": "object",
+ "required": ["tag", "as_of", "parcel", "owner", "signals", "signal_count", "categories", "first_signal_date", "latest_signal_date", "hold", "equity", "score", "possible_deceased_owner", "narrative"],
+ "properties": {
+  "tag": {"type": "string", "description": "lead tag (parcel id) = key in leads.json"},
+  "as_of": {"type": "string"},
+  "parcel": {"type": "object", "required": ["apn", "situs"], "properties": {
+   "apn": {"type": "string"}, "situs": {"type": "string"}, "zip": {"type": ["string", "null"]}, "county": {"type": ["string", "null"]},
+   "city": {"type": ["string", "null"]}, "units": {"type": ["number", "null"]}, "living_sqft": {"type": ["number", "null"]},
+   "year_built": {"type": ["number", "null"]}, "land_use": {"type": ["string", "null"]}}},
+  "owner": {"type": "object", "required": ["name", "absentee", "out_of_state"], "properties": {
+   "name": {"type": ["string", "null"], "description": "null where the county withholds owner names (LA, most of OC)"},
+   "entity": {"type": "boolean"}, "mailing": {"type": ["string", "null"]}, "mail_state": {"type": ["string", "null"]},
+   "absentee": {"type": "boolean"}, "out_of_state": {"type": "boolean"}, "home_state": {"type": ["string", "null"]}}},
+  "signals": {"type": "array", "items": {"type": "object", "required": ["signal", "category", "label"], "properties": {
+   "signal": {"type": "string"},
+   "category": {"enum": ["tax_sale", "tax_default", "foreclosure", "abatement", "condition", "vacancy", "estate", "long_held", "code", "other"]},
+   "label": {"type": "string"}, "points": {"type": ["number", "null"]},
+   "dates": {"type": "object", "additionalProperties": {"type": "string", "description": "YYYY-MM-DD or YYYY"}},
+   "amounts": {"type": "object", "additionalProperties": {"type": "number"}},
+   "ids": {"type": "object", "additionalProperties": {"type": "string"}},
+   "detail": {"type": "object", "additionalProperties": {"type": "string"}},
+   "source_url": {"type": "string"}, "tag_only": {"type": "boolean"}}}},
+  "signal_count": {"type": "integer"},
+  "categories": {"type": "array", "items": {"type": "string"}},
+  "first_signal_date": {"type": ["string", "null"]},
+  "latest_signal_date": {"type": ["string", "null"]},
+  "hold": {"type": ["object", "null"], "properties": {"since": {"type": ["string", "null"]}, "years": {"type": ["number", "null"]}, "basis": {"type": "string"}}},
+  "equity": {"type": ["object", "null"], "properties": {"assessed_value": {"type": "number"}, "basis": {"type": "string"},
+   "last_sale_price": {"type": ["number", "null"]}, "public_claims": {"type": ["number", "null"]}, "claims_to_value": {"type": ["number", "null"]}}},
+  "score": {"type": "object", "required": ["total", "breakdown"], "properties": {"total": {"type": ["number", "null"]},
+   "breakdown": {"type": "array", "items": {"type": "object", "required": ["label", "points"], "properties": {
+    "label": {"type": "string"}, "points": {"type": "number"}, "signal": {"type": "string"}, "unattributed": {"type": "boolean"}}}}}},
+  "possible_deceased_owner": {"type": ["object", "null"], "description": "slot for feat/obituary-signal; null until it ships",
+   "properties": {"published": {"type": "string"}, "source": {"type": "string"}, "source_url": {"type": "string"},
+    "match_basis": {"type": "string"}, "confidence": {"enum": ["low", "medium", "high"]}}},
+  "narrative": {"type": "object", "required": ["why_this_lead", "why_now", "opener", "provider", "version", "guard"], "properties": {
+   "why_this_lead": {"type": "string"}, "why_now": {"type": "string"}, "opener": {"type": "string"},
+   "provider": {"enum": ["template", "llm"]}, "version": {"type": "string"}, "guard": {"const": "pass"}}}
+ }
+}
