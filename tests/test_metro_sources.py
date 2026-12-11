@@ -36,3 +36,21 @@ def test_lincoln_zero_rows_fails_and_keeps_file(tmp_path, monkeypatch):
         lincoln.run()
     assert util.load("lincoln.json") == [{"addr": "1 OLD ST"}]
     assert util.load("health.json")["lincoln"]["status"] == "failed"
+
+
+def test_proxy_bypass_disabled():
+    with pytest.raises(RuntimeError):
+        util.via_proxy("https://example.com/")
+
+
+def test_sheriff_manual(tmp_path, monkeypatch):
+    from sfdeals import sheriff
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    util.set_market("sf")
+    assert sheriff.run() == (0, 0)
+    assert util.load("health.json")["sheriff"]["status"] == "manual"
+    (tmp_path / "sf" / "sheriff-manual.txt").write_text(
+        "UPCOMING\n### Wednesday, December 16th, 2026\n49CIV25-004911 BANK VS JOHN DOE (X). 5301 W PRITCHARD DR SFSD 57106. JUDGMENT AMT $237,153.14\n"
+        "RESULTS\n### Wednesday, December 2nd, 2026\n49CIV25-001111 BANK VS JANE DOE (X). 100 N MAIN AVE SFSD 57104. JUDGMENT AMT $100,000.00 BID BY TUCKER $120,500.00\n")
+    assert sheriff.run() == (1, 1)
+    assert util.load("sheriff.json")["upcoming"][0]["addr"] == "5301 W PRITCHARD DR"

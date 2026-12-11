@@ -57,8 +57,11 @@ def fetch_text(url, **kw):
 
 
 def via_proxy(url):
-    """Read-only text proxy for pages behind a bot challenge."""
-    return fetch_text("https://r.jina.ai/" + url, headers={"Accept": "text/plain"})
+    """Disabled 2026-12-11. This used to route pages that serve a bot challenge (CAPTCHA) through a
+    third-party text proxy (r.jina.ai). SF Deals never gets around anti-bot protections: if a public
+    page blocks scripts, the source is marked manual/blocked and filled by hand or by a records
+    request instead. Kept as a hard error so nothing can quietly re-enable the bypass."""
+    raise RuntimeError("via_proxy is disabled: we do not bypass bot challenges (%s)" % url)
 
 
 def health(name, rows, status="ok", reason="", **extra):
