@@ -9,7 +9,7 @@ from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previou
 from . import metros
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
-KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
+KEEP = ("taxsale", "trustee", "recorder", "preforeclosure", "deceased")
 BUILDER = re.compile(r"\b(HOMES? (OF|INC|LLC|CORP)|BUILDERS?|CONSTRUCTION|DEVELOPMENT|DEVELOPERS?|COMMUNITIES|LENNAR|PULTE|HORTON|MERITAGE|RYAN HOMES|TOLL BROTHERS|NVR|MATTAMY|TAYLOR MORRISON|KB HOME|ASHTON WOODS|TRUE HOMES|DREAM FINDERS)\b", re.I)
 
 
@@ -83,10 +83,11 @@ def run(key):
         t = s["tag"] if s["tag"] in tags else match(s)
         if t:
             sig[t][s["sig"]].append(s)
+    obit_tags, obit_best = deceased_signals(key, parcels, sig)
     today = dt.date.today().isoformat()
     today_ms = time.time() * 1000
     rules = [r for c in cfg["counties"] for r in c.get("derived", [])]
-    tag_rules = {r["name"] for r in rules if r.get("tag_only")}  # descriptive tags (e.g. long-held owner): ranked and shown, never hot
+    tag_rules = {r["name"] for r in rules if r.get("tag_only")} | obit_tags  # descriptive tags (e.g. long-held owner): ranked and shown, never hot
     has_bld = {c["name"]: any(k in c["parcels"]["map"] for k in ("res_sqft", "year")) for c in cfg["counties"]}
     leads = []
     for p in parcels:
@@ -118,6 +119,9 @@ def run(key):
         cheap = (p.get("value") or 0) < cfg.get("min_value", 25000)
         house = p["addr"][:1] not in ("", "0") and (p.get("res_sqft") or p.get("year") or not has_bld.get(p["county"], True))
         ph = phones.get(p["tag"])
+        ob = obit_best.get(p["tag"])
+        if ob:  # card detail for both confidences (the medium tag itself carries no data)
+            p["obit"] = {k: ob[k] for k in ("confidence", "died", "seen", "obit_name", "obit_city", "url", "age")}
         leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "tags": sorted(tags), "hot": bool(s and house and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
     # derived signals (fields on the parcel record, e.g. Tampa's condition/deed type) get the same row guard as layers
@@ -137,6 +141,33 @@ def run(key):
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
     save("buyers.json", cash_buyers(parcels))
     return len(hot), len(leads)
+
+
+DECEASED = {"high": ("deceased", 35, "recently deceased owner"), "medium": ("deceased_possible", 10, "possible deceased owner")}
+
+
+def deceased_signals(key, parcels, sig):
+    """Recently deceased owner (sfdeals/obits): obituaries from data/<key>/obituaries.json matched against every owner
+    name in the FULL parcel roll (plus owners named on notices, e.g. OC tax-default notices). A high-confidence match
+    is a distress signal (hot); a medium one is a ranked tag only. Evidence for every match: data/<key>/obit_matches.json.
+    Returns (tag-only signal names, {tag: match})."""
+    from ..obits import fetch as obit_fetch, match as obit_match
+    if key not in obit_fetch.METROS:
+        return set(), {}
+    state = load("obituaries.json") or {}
+    obits = state.get("obits") or []
+    # notice owners keyed by the parcel tag the notice resolved to
+    extra = {t: v for t, v in ((t, [str(i.get("owner")).strip() for its in items.values() for i in its if i.get("owner")]) for t, items in sig.items()) if v}
+    best, stats = obit_match.match(parcels, obits, extra) if obits else ({}, {"parcels": len(parcels), "obituaries": 0, "high": 0, "medium": 0})
+    by_tag = {p["tag"]: p for p in parcels}
+    for tag, m in best.items():
+        name, weight, label = DECEASED[m["confidence"]]
+        sig[tag][name].append({"sig": name, "weight": weight, "label": label, "died": m["died"], "seen": m["seen"], "url": m["url"],
+                               "obit_name": m["obit_name"], "obit_city": m["obit_city"], "confidence": m["confidence"], "score": m["score"]})
+    save("obit_matches.json", {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "obits_updated": state.get("updated"),
+                               "stats": stats, "matches": [{"tag": t, "addr": by_tag.get(t, {}).get("addr", ""), **m}
+                                                           for t, m in sorted(best.items(), key=lambda x: (-x[1]["score"], x[0]))]})
+    return {DECEASED["medium"][0]}, best
 
 
 def cash_buyers(parcels, months=18, min_buys=2):
