@@ -54,3 +54,35 @@ def test_sheriff_manual(tmp_path, monkeypatch):
         "RESULTS\n### Wednesday, December 2nd, 2026\n49CIV25-001111 BANK VS JANE DOE (X). 100 N MAIN AVE SFSD 57104. JUDGMENT AMT $100,000.00 BID BY TUCKER $120,500.00\n")
     assert sheriff.run() == (1, 1)
     assert util.load("sheriff.json")["upcoming"][0]["addr"] == "5301 W PRITCHARD DR"
+
+
+def test_delinquent_due_year():
+    import datetime as dt
+    from sfdeals import delinquent
+    assert delinquent.due_year(dt.date(2026, 12, 11)) == 2025
+    assert delinquent.due_year(dt.date(2026, 12, 31)) == 2026
+    assert delinquent.due_year(dt.date(2027, 1, 5)) == 2026
+
+
+def test_delinquent_candidates_and_stale(tmp_path, monkeypatch):
+    import datetime as dt
+    from sfdeals import delinquent
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    util.set_market("sf")
+    cfg = tmp_path / "config.json"
+    cfg.write_text('{"delinquent_pdfs":[{"year":2025,"url":"u25"},{"year":2026,"url":"","candidates":["c1","c2"]}]}')
+    monkeypatch.setattr(delinquent, "ROOT", tmp_path)
+    monkeypatch.setattr(delinquent, "parse_pdf", lambda d: [{"owner": "X", "cid": "000001", "amount": 1.0, "legal": "", "section": d.decode()}])
+
+    def get(url, **k):
+        if url in ("u25",):
+            return b"%PDF-25"
+        raise OSError("404")
+    assert delinquent.run(dt.date(2027, 1, 5), get) == 1
+    h = util.load("health.json")["delinquent"]
+    assert h["status"] == "stale" and h["pending"] == [2026]
+
+    def get2(url, **k):
+        return b"%PDF-" + url.encode() if url in ("u25", "c2") else (_ for _ in ()).throw(OSError("404"))
+    assert delinquent.run(dt.date(2027, 1, 5), get2) == 2
+    assert util.load("health.json")["delinquent"]["status"] == "ok"
