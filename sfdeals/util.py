@@ -128,6 +128,7 @@ GOVBANK = re.compile(r"\b(BANK|CITY OF|COUNTY|STATE OF|USA|UNITED STATES|HOUSING
 # leads.json (stamped stale_since) and the run exits non-zero so the Actions job goes red.
 DROP_LIMIT = 0.5
 TRIPPED = {}  # market -> list of problems this run
+SEEN = {}  # market -> {source name: times checked this run}; configs may list two layers under one name
 
 
 def _sources_path():
@@ -139,6 +140,10 @@ def source_check(name, rows, error=None, allow_empty=False):
     legitimately empty between postings (e.g. a sale list published two weeks before each sale): zero rows
     is logged as a warning, not a failure."""
     import datetime as _dt
+    seen = SEEN.setdefault(MARKET, {})
+    seen[name] = seen.get(name, 0) + 1
+    if seen[name] > 1:  # e.g. two county parcel layers or two 'vacant' layers: give each its own baseline (config order is stable)
+        name = f"{name}#{seen[name]}"
     p = _sources_path()
     hist = json.loads(p.read_text()) if p.exists() else {}
     prev = hist.get(name, {})

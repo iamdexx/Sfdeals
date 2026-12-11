@@ -9,6 +9,7 @@ from sfdeals.markets import MARKETS, NONBLOCKING
 def market(tmp_path, monkeypatch):
     monkeypatch.setattr(util, "DATA", tmp_path)
     monkeypatch.setattr(util, "TRIPPED", {})
+    monkeypatch.setattr(util, "SEEN", {})
     util.set_market("t")
     yield tmp_path / "t"
     util.set_market("sf")
@@ -33,10 +34,11 @@ def test_error_trips(market):
 
 def test_drop_over_half_trips_and_keeps_baseline(market):
     assert util.source_check("s", 1000) is None
+    util.SEEN.clear()  # next run (each heartbeat run is a fresh process)
     assert util.source_check("s", 400)
     rec = json.loads((market / "sources.json").read_text())["s"]
     assert rec["last_nonzero_rows"] == 1000
-    util.TRIPPED.clear()
+    util.TRIPPED.clear(); util.SEEN.clear()
     assert util.source_check("s", 900) is None
 
 
@@ -84,3 +86,11 @@ def test_metro_without_signal_layers_may_return_zero_signals(market):
 def test_tampa_signals_step_is_allowed_empty():
     assert "signals" in MARKETS["tpa"]["allow_empty"]
     assert "signals" not in MARKETS["phx"]["allow_empty"]
+
+
+def test_duplicate_source_names_get_their_own_baseline(market):
+    """Columbus lists two 'vacant' layers: the second must not be compared against the first."""
+    assert util.source_check("signal:X:vacant", 2395) is None
+    assert util.source_check("signal:X:vacant", 1124) is None
+    hist = json.loads((market / "sources.json").read_text())
+    assert hist["signal:X:vacant"]["rows"] == 2395 and hist["signal:X:vacant#2"]["rows"] == 1124
