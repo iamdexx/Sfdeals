@@ -1,0 +1,82 @@
+{
+  "_doc": "Single source of truth for SF Deals plans, paywall, trial, skip-trace metering and checkout. Read by billing/*.js in the browser and by sfdeals/billing/*.py on the server. Change numbers here, nowhere else. Money is in US cents unless a key says otherwise.",
+  "version": 1,
+  "currency": "usd",
+  "plans": {
+    "free": {
+      "name": "Free",
+      "price_cents": 0,
+      "interval": null,
+      "included_traces": 0,
+      "overage_allowed": false
+    },
+    "trial": {
+      "name": "Pro trial",
+      "price_cents": 0,
+      "interval": null,
+      "included_traces": 10,
+      "overage_allowed": false
+    },
+    "pro": {
+      "name": "Pro",
+      "price_cents": 20000,
+      "interval": "month",
+      "included_traces": 500,
+      "overage_allowed": true,
+      "stripe_product_key": "sfdeals_pro",
+      "stripe_price_key": "sfdeals_pro_monthly"
+    }
+  },
+  "trial": {
+    "days": 7,
+    "card_required": false,
+    "plan_during_trial": "trial",
+    "plan_after_trial": "free",
+    "_note": "During the trial the user gets every Pro feature with the limits in features.*.trial and plans.trial.included_traces. When it ends they drop to Free until they pay."
+  },
+  "features": {
+    "_doc": "Feature matrix. true/false = on/off. A number = a limit (null = unlimited).",
+    "metros":                {"label": "Metros you can open",               "free": 1,     "trial": null,  "pro": null},
+    "leads_per_metro":       {"label": "Ranked leads visible per metro",    "free": 25,    "trial": 250,   "pro": null},
+    "owner_mailing_address": {"label": "Owner name and mailing address",    "free": false, "trial": true,  "pro": true},
+    "contact_data":          {"label": "Phones and emails (skip trace)",     "free": false, "trial": true,  "pro": true},
+    "skip_trace":            {"label": "Skip trace from the lead card",      "free": false, "trial": true,  "pro": true},
+    "crm":                   {"label": "Full CRM: notes, statuses, follow-ups, held call list", "free": false, "trial": true, "pro": true},
+    "signals_detail":        {"label": "Every signal with its source record","free": false, "trial": true,  "pro": true},
+    "fresh_every_2h":        {"label": "Refresh every 2 hours",              "free": false, "trial": true,  "pro": true},
+    "exports_per_month":     {"label": "CSV export rows per month",          "free": 0,     "trial": 100,   "pro": 5000},
+    "seller_inbound":        {"label": "Seller inbound leads in your inbox", "free": false, "trial": true,  "pro": true}
+  },
+  "skip_trace": {
+    "unit": "hit",
+    "_unit_doc": "Users are charged only for hits (a trace that returns contact data). Misses are free to the user, as they are from the provider.",
+    "default_provider": "mock",
+    "markup": 2.0,
+    "min_markup": 2.0,
+    "published_overage_cents": 10,
+    "modes": {
+      "standard": {"credits": 1, "label": "Standard trace (results in a few minutes)"},
+      "instant":  {"credits": 2, "label": "Instant trace (results on screen)"}
+    },
+    "providers": {
+      "mock":     {"standard_cost_cents": 4,  "instant_cost_cents": 10, "note": "Test double. Costs mirror Tracerfy so tests exercise real margins."},
+      "tracerfy": {"standard_cost_cents": 4,  "instant_cost_cents": 10, "note": "Advanced trace (address only) 2 credits = $0.04/hit; instant lookup 5 credits = $0.10/hit; misses free. Public pricing, Dec 2026."},
+      "skipsherpa": {"standard_cost_cents": 10, "instant_cost_cents": 10, "note": "Backup. $100/mo plan incl. 1,000 hits then $0.10/hit; blocks $0.07-$0.12."}
+    }
+  },
+  "checkout": {
+    "provider": "stripe",
+    "enabled": false,
+    "_todo": "TODO(stripe): Deaven opens the Stripe account (human-only wall). Then set enabled=true, put the PUBLISHABLE key in publishable_key, create the product/price in Stripe and paste their ids below. The SECRET key never goes in this repo: set STRIPE_SECRET_KEY as a Cloudflare Pages / Vercel env var.",
+    "publishable_key": "",
+    "success_url": "/?checkout=success",
+    "cancel_url": "/pricing.html?checkout=cancel",
+    "products": {
+      "sfdeals_pro": {"name": "SF Deals Pro", "stripe_product_id": ""}
+    },
+    "prices": {
+      "sfdeals_pro_monthly": {"product": "sfdeals_pro", "unit_amount_cents": 20000, "interval": "month", "stripe_price_id": ""},
+      "sfdeals_trace_overage": {"product": "sfdeals_pro", "unit_amount_cents": 10, "usage_type": "metered", "aggregate_usage": "sum", "stripe_price_id": "", "_note": "Metered price: report overage credits each period."}
+    }
+  }
+}
