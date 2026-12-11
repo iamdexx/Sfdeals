@@ -63,3 +63,29 @@ def test_permit_tag_adds_score_but_never_hot(tmp_path, monkeypatch):
     out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("permit_expired", True), ("code", False)))
     assert out["count"] == 2 and out["hot"] == 1 and [l["tag"] for l in out["leads"]] == ["2"]
     assert out["leads"][0]["score"] == 45 and "permit_expired" in out["leads"][0]["tags"]
+
+
+def test_oc_complaint_entries_are_medium_and_parcel_level():
+    a, i = by_source("orangeco_ca", "anaheim_complaints_12mo"), by_source("orangeco_ca", "irvine_complaints_12mo")
+    for s in (a, i):
+        medium(s)
+        assert s["name"] == "complaint_311" and s["weight"] == 10 and "CURRENT_DATE - 365" in s["where"] and s["addr_only"]
+        assert not {"ownername", "complainant", "phone", "contact"} & {v.lower() for v in s["map"].values() if v}  # no complainant or owner fields
+    assert a["map"]["tag"] == "parcel" and i["map"]["tag"] is None
+    r = signals.row({"parcel": "07116214", "address": "922 N Monterey St\nAnaheim, Ca 92801", "casenumber": "COD2026-11649", "description": "Unpermitted Construction",
+                     "casestatus": "Received", "opendate": 1796860800000}, a)
+    assert r["tag"] == "071-162-14" and r["addr"] == "922 N MONTEREY ST"
+    r = signals.row({"USER_FULL_ADDRESS": "8065 Marine Way", "USER_Case_": "25-1952", "USER_Topic": "Property Maintenance & Public Nuisance", "USER_Status": "Closed", "USER_Date_opened": 1765497600000}, i)
+    assert r["tag"] == "" and r["addr"] == "8065 MARINE WAY" and signals.keep(r, i)
+    for old in ("anaheim_code", "irvine_code"):  # existing open-case signals untouched
+        s = by_source("orangeco_ca", old)
+        assert s["name"] == "code" and s["weight"] == 25 and not s.get("tag_only")
+
+
+def test_two_complaint_layers_share_one_signal_name_without_double_counting(tmp_path, monkeypatch):
+    parcels = [{**BASE, "tag": "1", "addr": "1 A ST"}, {**BASE, "tag": "2", "addr": "2 A ST"}]
+    c = {"sig": "complaint_311", "weight": 10, "label": "c", "addr": "", "tag_only": True}
+    sg = [{**c, "tag": "1"}, {**c, "tag": "1"}, {"sig": "code", "weight": 25, "label": "y", "tag": "2", "addr": ""}, {**c, "tag": "2"}]
+    out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("complaint_311", True), ("code", False)))
+    assert out["hot"] == 1 and out["count"] == 2
+    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 35

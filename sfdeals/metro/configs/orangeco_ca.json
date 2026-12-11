@@ -104,6 +104,49 @@
       "since": "applicationreceived",
       "what": "description"
      }
+    },
+    {
+     "name": "complaint_311",
+     "source": "anaheim_complaints_12mo",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+     "url": "https://services3.arcgis.com/hPs600I3X0RTaaaq/arcgis/rest/services/CodeEnforcementCasesPublic/FeatureServer/0",
+     "where": "opendate >= CURRENT_DATE - 365 AND (UPPER(description) LIKE '%OVERGROWN%' OR UPPER(description) LIKE '%SUBSTANDARD%' OR UPPER(description) LIKE '%REFUSE%' OR UPPER(description) LIKE '%LANDSCAPE MAINT%' OR UPPER(description) LIKE '%TRASH%' OR UPPER(description) LIKE '%ILLEGAL DUMPING%' OR UPPER(description) LIKE '%UNPERMITTED%' OR UPPER(description) LIKE '%BUILDING PERMIT REQUIRED%' OR (UPPER(description) LIKE 'QUALITY RENTAL HOUSING%' AND UPPER(description) NOT LIKE '%MOTEL%'))",
+     "order": "objectid",
+     "page": 2000,
+     "addr_strip": "[\\s,]+Anaheim,?\\s*Ca\\b.*$",
+     "tag_fmt": "dash332",
+     "addr_only": true,
+     "map": {
+      "tag": "parcel",
+      "addr": "address",
+      "case": "casenumber",
+      "kind": "description",
+      "status": "casestatus",
+      "opened": "opendate"
+     }
+    },
+    {
+     "name": "complaint_311",
+     "source": "irvine_complaints_12mo",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "addr_only": true,
+     "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+     "url": "https://gis.cityofirvine.org/arcgis/rest/services/Code_Enforcement_Cases/FeatureServer/0",
+     "where": "USER_Date_opened >= CURRENT_DATE - 365 AND USER_Topic IN ('Property Maintenance & Public Nuisance','Building & Safety')",
+     "page": 2000,
+     "map": {
+      "tag": null,
+      "addr": "USER_FULL_ADDRESS",
+      "case": "USER_Case_",
+      "kind": "USER_Topic",
+      "status": "USER_Status",
+      "opened": "USER_Date_opened"
+     }
     }
    ],
    "derived": [],
