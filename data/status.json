@@ -1,0 +1,529 @@
+{
+ "markets": {
+  "atlanta_ga": {
+   "count": 45944,
+   "failed_sources": [],
+   "hot": 0,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:03:38Z"
+  },
+  "austin_tx": {
+   "count": 55969,
+   "failed_sources": [],
+   "hot": 326,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:17Z"
+  },
+  "baltimor_md": {
+   "count": 119216,
+   "failed_sources": [],
+   "hot": 7963,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:35Z"
+  },
+  "birmingh_al": {
+   "count": 70275,
+   "failed_sources": [],
+   "hot": 1095,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:20Z"
+  },
+  "boston_ma": {
+   "count": 19030,
+   "failed_sources": [
+    "signal:Suffolk County:abandoned",
+    "signal:Suffolk County:housing_complaint",
+    "signal:Suffolk County:unsafe"
+   ],
+   "hot": 58,
+   "stale_reason": "source guard tripped: signal:Suffolk County:abandoned: error: {'code': 404, 'details': [], 'message': 'Service not found'}; signal:Suffolk County:unsafe: error: {'code': 404, 'details': [], 'message': 'Service not found'}; signal:Suffolk County:housing_complaint: error: {'code': 404, 'details': [], ",
+   "stale_since": "2026-12-11T05:08:36Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:08:36Z"
+  },
+  "buffalo_ny": {
+   "count": 24244,
+   "failed_sources": [
+    "parcels:Erie County"
+   ],
+   "hot": 3300,
+   "stale_reason": "source guard tripped: parcels:Erie County: 1204 rows, down more than 50% from 23579",
+   "stale_since": "2026-12-11T05:03:33Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:03:33Z"
+  },
+  "cincinna_oh": {
+   "count": 29741,
+   "failed_sources": [
+    "parcels:Hamilton County",
+    "signal:Hamilton County:condemned",
+    "signal:Hamilton County:demolish",
+    "signal:Hamilton County:foreclosure_filed",
+    "signal:Hamilton County:tax_delinquent",
+    "signal:Hamilton County:vacant_foreclosed",
+    "signal:Hamilton County:vacant_license",
+    "signal:Hamilton County:vacant_order"
+   ],
+   "hot": 3167,
+   "stale_reason": "source guard tripped: signal:Hamilton County:tax_delinquent: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>; signal:Hamilton County:foreclosure_filed: error: <urlopen erro",
+   "stale_since": "2026-12-10T02:04:05Z",
+   "status": "stale",
+   "updated": "2026-12-10T02:04:05Z"
+  },
+  "clevelan_oh": {
+   "count": 45826,
+   "failed_sources": [
+    "parcels:Cuyahoga County"
+   ],
+   "hot": 11590,
+   "stale_reason": "source guard tripped: parcels:Cuyahoga County: error: {'code': 499, 'details': [], 'message': 'Token Required'}",
+   "stale_since": "2026-12-11T05:05:07Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:05:07Z"
+  },
+  "clt": {
+   "count": 57982,
+   "failed_sources": [],
+   "hot": 1643,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:07Z"
+  },
+  "columbus_oh": {
+   "count": 51341,
+   "failed_sources": [
+    "signal:Franklin County:vacant"
+   ],
+   "hot": 6198,
+   "stale_reason": "source guard tripped: signal:Franklin County:vacant: 1124 rows, down more than 50% from 2395",
+   "stale_since": "2026-12-11T05:05:28Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:05:28Z"
+  },
+  "dallas_tx": {
+   "count": 72237,
+   "failed_sources": [],
+   "hot": 2532,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:02Z"
+  },
+  "denver_co": {
+   "count": 37363,
+   "failed_sources": [
+    "parcels:Denver County"
+   ],
+   "hot": 6738,
+   "stale_reason": "source guard tripped: parcels:Denver County: 33394 rows, down more than 50% from 134974",
+   "stale_since": "2026-12-11T05:16:38Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:16:38Z"
+  },
+  "detroit_mi": {
+   "count": 60104,
+   "failed_sources": [
+    "signal:Wayne County:blight"
+   ],
+   "hot": 3100,
+   "stale_reason": "source guard tripped: signal:Wayne County:blight: 286 rows, down more than 50% from 659",
+   "stale_since": "2026-12-11T05:16:02Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:16:02Z"
+  },
+  "fresno_ca": {
+   "count": 55399,
+   "failed_sources": [],
+   "hot": 517,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:59Z"
+  },
+  "grandrap_mi": {
+   "count": 19895,
+   "failed_sources": [],
+   "hot": 140,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:03:44Z"
+  },
+  "greenvil_sc": {
+   "count": 26171,
+   "failed_sources": [],
+   "hot": 405,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:03:44Z"
+  },
+  "hartford_ct": {
+   "count": 30082,
+   "failed_sources": [],
+   "hot": 1230,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:45Z"
+  },
+  "houston_tx": {
+   "count": 252006,
+   "failed_sources": [],
+   "hot": 41939,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:12:03Z"
+  },
+  "indianap_in": {
+   "count": 74233,
+   "failed_sources": [],
+   "hot": 7972,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:13:07Z"
+  },
+  "jacksonv_fl": {
+   "count": 74618,
+   "failed_sources": [],
+   "hot": 2818,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:09Z"
+  },
+  "kansasci_mo": {
+   "count": 41240,
+   "failed_sources": [],
+   "hot": 4216,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:03:46Z"
+  },
+  "lasvegas_nv": {
+   "count": 157841,
+   "failed_sources": [],
+   "hot": 334,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:11:17Z"
+  },
+  "louisvil_ky": {
+   "count": 48692,
+   "failed_sources": [],
+   "hot": 3329,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:36Z"
+  },
+  "memphis_tn": {
+   "count": 78223,
+   "failed_sources": [],
+   "hot": 496,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:53Z"
+  },
+  "miami_fl": {
+   "count": 93159,
+   "failed_sources": [],
+   "hot": 11277,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:11:56Z"
+  },
+  "milwauke_wi": {
+   "count": 50801,
+   "failed_sources": [],
+   "hot": 1705,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:32Z"
+  },
+  "minneapo_mn": {
+   "count": 40781,
+   "failed_sources": [],
+   "hot": 10043,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:01Z"
+  },
+  "neworlea_la": {
+   "count": 41374,
+   "failed_sources": [],
+   "hot": 592,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:08:48Z"
+  },
+  "newyork_ny": {
+   "count": 20644,
+   "failed_sources": [
+    "parcels:Suffolk County",
+    "parcels:Westchester County"
+   ],
+   "hot": 4348,
+   "stale_reason": "source guard tripped: parcels:Suffolk County: error: Remote end closed connection without response; parcels:Westchester County: error: Remote end closed connection without response",
+   "stale_since": "2026-12-11T05:07:31Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:07:31Z"
+  },
+  "oklahoma_ok": {
+   "count": 83867,
+   "failed_sources": [],
+   "hot": 10066,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:44Z"
+  },
+  "omaha_ne": {
+   "count": 49465,
+   "failed_sources": [
+    "signal:Douglas County:demolish",
+    "signal:Douglas County:housing_case"
+   ],
+   "hot": 3363,
+   "stale_reason": "source guard tripped: signal:Douglas County:demolish: 7 rows, down more than 50% from 114; signal:Douglas County:housing_case: 175 rows, down more than 50% from 1000",
+   "stale_since": "2026-12-11T05:06:27Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:06:27Z"
+  },
+  "orangeco_ca": {
+   "count": 69841,
+   "failed_sources": [],
+   "hot": 280,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:44Z"
+  },
+  "orlando_fl": {
+   "count": 73160,
+   "failed_sources": [],
+   "hot": 547,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:37Z"
+  },
+  "philadel_pa": {
+   "count": 149812,
+   "failed_sources": [],
+   "hot": 22716,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:08:17Z"
+  },
+  "phx": {
+   "count": 273146,
+   "failed_sources": [],
+   "hot": 21567,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:08:30Z"
+  },
+  "pittsbur_pa": {
+   "count": 34588,
+   "failed_sources": [],
+   "hot": 6136,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:23Z"
+  },
+  "portland_or": {
+   "count": 34001,
+   "failed_sources": [],
+   "hot": 739,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:14Z"
+  },
+  "providen_ri": {
+   "count": 9588,
+   "failed_sources": [],
+   "hot": 1148,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:40Z"
+  },
+  "raleigh_nc": {
+   "count": 67788,
+   "failed_sources": [],
+   "hot": 1196,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:08Z"
+  },
+  "riversid_ca": {
+   "count": 4870,
+   "failed_sources": [
+    "parcels:Riverside County",
+    "signal:Riverside County:taxsale"
+   ],
+   "hot": 0,
+   "stale_reason": "source guard tripped: signal:Riverside County:taxsale: error: HTTP Error 403: Forbidden; signal:Riverside County:taxsale: error: HTTP Error 403: Forbidden; parcels:Riverside County: error: HTTP Error 403: Forbidden",
+   "stale_since": "2026-12-11T05:05:04Z",
+   "status": "stale",
+   "updated": "2026-12-11T05:05:04Z"
+  },
+  "rocheste_ny": {
+   "count": 22967,
+   "failed_sources": [],
+   "hot": 6105,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:31Z"
+  },
+  "sacramen_ca": {
+   "count": 82488,
+   "failed_sources": [
+    "parcels:Sacramento County"
+   ],
+   "hot": 9306,
+   "stale_reason": "source guard tripped: parcels:Sacramento County: error: {'code': 400, 'extendedCode': -2147220222, 'message': 'Requested operation is not supported by this service.', 'details': ['The requested capability is not supported.']}",
+   "stale_since": "2026-12-01T15:05:37Z",
+   "status": "stale",
+   "updated": "2026-12-01T15:05:37Z"
+  },
+  "saltlake_ut": {
+   "count": 28592,
+   "failed_sources": [],
+   "hot": 35,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:04:19Z"
+  },
+  "sananton_tx": {
+   "count": 128638,
+   "failed_sources": [],
+   "hot": 1943,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:08:30Z"
+  },
+  "sandiego_ca": {
+   "count": 6853,
+   "failed_sources": [],
+   "hot": 6835,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:03Z"
+  },
+  "sanfranc_ca": {
+   "count": 11351,
+   "failed_sources": [],
+   "hot": 252,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:40Z"
+  },
+  "sanjose_ca": {
+   "count": 3541,
+   "failed_sources": [],
+   "hot": 3386,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:03:26Z"
+  },
+  "seattle_wa": {
+   "count": 125046,
+   "failed_sources": [],
+   "hot": 744,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:05Z"
+  },
+  "sf": {
+   "count": 12377,
+   "failed_sources": [],
+   "hot": 1878,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:30Z"
+  },
+  "stl": {
+   "count": 128347,
+   "failed_sources": [],
+   "hot": 2358,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:05:41Z"
+  },
+  "tpa": {
+   "count": 127826,
+   "failed_sources": [],
+   "hot": 5308,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:07:00Z"
+  },
+  "tucson_az": {
+   "count": 63906,
+   "failed_sources": [
+    "parcels:Pima County",
+    "signal:Pima County:housing_case",
+    "signal:Pima County:nuisance_case",
+    "signal:Pima County:vacant_case"
+   ],
+   "hot": 3629,
+   "stale_reason": "source guard tripped: signal:Pima County:vacant_case: error: HTTP Error 307: Temporary Redirect; signal:Pima County:housing_case: error: HTTP Error 307: Temporary Redirect; signal:Pima County:nuisance_case: error: HTTP Error 307: Temporary Redirect; parcels:Pima County: error: HTTP Error 307: Tempor",
+   "stale_since": "2026-12-10T13:47:02Z",
+   "status": "stale",
+   "updated": "2026-12-10T13:47:02Z"
+  },
+  "virginia_va": {
+   "count": 23376,
+   "failed_sources": [],
+   "hot": 5397,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:09:55Z"
+  },
+  "washingt_va": {
+   "count": 13953,
+   "failed_sources": [],
+   "hot": 1883,
+   "stale_reason": null,
+   "stale_since": null,
+   "status": "ok",
+   "updated": "2026-12-11T10:06:23Z"
+  }
+ }
+}
