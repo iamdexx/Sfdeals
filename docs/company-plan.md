@@ -65,7 +65,7 @@ GitHub Actions (public repo, free, unlimited)      -> pulls + scoring per metro,
   writes data/<metro>/leads.json + signals          -> committed to repo (history = audit trail)
 Cloudflare Pages (free, commercial OK)              -> app + SEO site, static + edge functions
 Cloudflare R2 (10 GB free)                           -> leads.json per metro served to the app (moves off git when > 1 GB)
-Supabase free (Postgres 500 MB, Auth, Realtime)      -> users, subscriptions, notes, held lists, buyers, call logs
+Supabase free (Postgres 500 MB, Realtime)      -> users, subscriptions, notes, held lists, buyers, call logs
 Stripe (no fixed fee)                                -> billing, metered skip trace credits
 Resend (3k emails/mo free), Web Push (free)          -> alerts
 Tracerfy API (user-funded credits)                   -> skip trace
@@ -165,7 +165,7 @@ Month 0 to 6: founder (sales, content, product calls) plus Devin for engineering
 
 ## 9. Roadmap
 
-**Phase 1, weeks 1 to 3: sellable v1.** Name and domain. Supabase auth with magic links. Notes, statuses, held lists and buyers saved to the cloud per user, synced across devices. Stripe checkout, trial, metering for skip trace. Landing page. Cloudflare Pages deploy. Terms, privacy, DNC handling. Sioux Falls and St. Louis live.
+**Phase 1, weeks 1 to 3: sellable v1.** Name and domain. Notes, statuses, held lists and buyers saved to the cloud per user, synced across devices. Stripe checkout, trial, metering for skip trace. Landing page. Cloudflare Pages deploy. Terms, privacy, DNC handling. Sioux Falls and St. Louis live.
 
 **Phase 2, weeks 4 to 8: metros and SEO.** ArcGIS and Beacon parcel adapters as config. Fidlar and Landmark recorder adapters. Accela and Socrata code enforcement adapters. 10 metros live (TX, FL, GA, AZ, IN, OH first). SEO site generated from data, 80+ pages. Metro request queue.
 
