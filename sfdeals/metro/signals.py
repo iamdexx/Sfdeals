@@ -91,6 +91,15 @@ def keep(r, s):
     return bool(r["tag"] or (s.get("addr_only") and r["addr"] and r["addr"][:1].isdigit()))
 
 
+def csv_urls(s):
+    """A CSV url may carry {year}: this calendar year and the previous `years`-1 (default 2)."""
+    u = s["url"]
+    if "{year}" not in u:
+        return [u]
+    y = dt.date.today().year
+    return [u.replace("{year}", str(y - k)) for k in range(s.get("years", 2))]
+
+
 def source_rows(s):
     """Rows from one signal source: an ArcGIS layer (default), a CSV download, or a parsed official notice."""
     kind = s.get("kind", "arcgis")
@@ -114,17 +123,38 @@ def source_rows(s):
                 if a is not None:
                     yield a
     elif kind == "csv":
-        import csv, io
+        import csv, io, re
         from ..util import fetch_text
-        rd = csv.DictReader(io.StringIO(fetch_text(s["url"], timeout=180).lstrip("\ufeff")))
-        need = {c for c in s.get("join", {}).get("addr", [])} | set(s.get("filter", {}))
-        if not need.issubset(rd.fieldnames or []):
-            raise RuntimeError(f"CSV schema changed; missing {sorted(need - set(rd.fieldnames or []))}")
-        for a in rd:
-            if all(str(a.get(k) or "").strip() in v for k, v in s.get("filter", {}).items()):
+        urls = csv_urls(s)
+        rx = {k: re.compile(v, re.I) for k, v in s.get("filter_re", {}).items()}
+        today = dt.date.today().isoformat()
+        got = 0
+        for i, url in enumerate(urls):
+            try:
+                text = fetch_text(url, timeout=180)
+            except Exception:  # noqa: BLE001  a calendar-year file that is not posted yet (404) is skipped; the first must exist
+                if i == 0 and len(urls) == 1:
+                    raise
+                continue
+            got += 1
+            rd = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+            need = {c for c in s.get("join", {}).get("addr", [])} | set(s.get("filter", {})) | set(rx) | set(s.get("empty", [])) | set(s.get("before_today", []))
+            if not need.issubset(rd.fieldnames or []):
+                raise RuntimeError(f"CSV schema changed; missing {sorted(need - set(rd.fieldnames or []))}")
+            for a in rd:
+                if not all(str(a.get(k) or "").strip() in v for k, v in s.get("filter", {}).items()):
+                    continue
+                if not all(r.search(a.get(k) or "") for k, r in rx.items()):
+                    continue
+                if any(str(a.get(k) or "").strip() for k in s.get("empty", [])):
+                    continue  # e.g. an approval with a close date is finished, not abandoned
+                if not all(re.fullmatch(r"\d{4}-\d\d-\d\d", str(a.get(k) or "")[:10]) and str(a[k])[:10] < today for k in s.get("before_today", [])):
+                    continue
                 if s.get("join"):
                     a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
                 yield a
+        if not got:
+            raise RuntimeError("CSV: no file could be fetched")
     elif kind == "socrata":  # anonymous SODA reads (no app token), e.g. LADBS code cases on data.lacity.org
         from .socrata import socrata
         cols = list(dict.fromkeys([v for k, v in s["map"].items() if v and v != "_addr"] + s.get("join", {}).get("addr", [])))

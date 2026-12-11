@@ -62,6 +62,113 @@
       "opened": "date_requested",
       "case": "service_request_id"
      }
+    },
+    {
+     "name": "fire_damage",
+     "source": "sd_dsd_approvals_fire",
+     "weight": 25,
+     "optional": true,
+     "label": "fire-damage repair permit, last 2 years (City of San Diego DSD)",
+     "kind": "csv",
+     "url": "https://seshat.datasd.org/development_permits/approvals_created_{year}_datasd.csv",
+     "years": 2,
+     "addr_strip": ",.*$",
+     "filter": {
+      "APPROVAL_TYPE": [
+       "Combination Building Permit",
+       "Building Permit"
+      ],
+      "APPROVAL_STATUS": [
+       "Issued",
+       "Closed",
+       "Opened",
+       "Inspection Followup",
+       "Recheck Required",
+       "Approved Upon Final Payment",
+       "Final Closed"
+      ]
+     },
+     "filter_re": {
+      "APPROVAL_SCOPE": "fire[- ]damage|damaged by (a |the )?fire|fire restoration|fire repair|after (a |the )?fire|due to (a |the )?fire"
+     },
+     "map": {
+      "tag": "GIS_APN",
+      "addr": "GIS_ADDRESS",
+      "permit": "APPROVAL_ID",
+      "status": "APPROVAL_STATUS",
+      "opened": "APPROVAL_CREATE_DATE",
+      "what": "APPROVAL_SCOPE"
+     }
+    },
+    {
+     "name": "demolition",
+     "source": "sd_dsd_approvals_demo",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "label": "demolition permit filed, last 2 years (City of San Diego DSD)",
+     "kind": "csv",
+     "url": "https://seshat.datasd.org/development_permits/approvals_created_{year}_datasd.csv",
+     "years": 2,
+     "addr_strip": ",.*$",
+     "filter": {
+      "APPROVAL_TYPE": [
+       "Approval - Construction - Demolition Pmt"
+      ],
+      "APPROVAL_STATUS": [
+       "Issued",
+       "Closed",
+       "Opened",
+       "Inspection Followup",
+       "Recheck Required",
+       "Approved Upon Final Payment",
+       "Final Closed"
+      ]
+     },
+     "map": {
+      "tag": "GIS_APN",
+      "addr": "GIS_ADDRESS",
+      "permit": "APPROVAL_ID",
+      "status": "APPROVAL_STATUS",
+      "opened": "APPROVAL_CREATE_DATE"
+     }
+    },
+    {
+     "name": "permit_expired",
+     "source": "sd_dsd_approvals_expired",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "label": "building permit past its expiry date with no final (abandoned project, City of San Diego DSD)",
+     "kind": "csv",
+     "url": "https://seshat.datasd.org/development_permits/approvals_created_{year}_datasd.csv",
+     "years": 2,
+     "addr_strip": ",.*$",
+     "filter": {
+      "APPROVAL_TYPE": [
+       "Combination Building Permit",
+       "Building Permit"
+      ],
+      "APPROVAL_STATUS": [
+       "Issued",
+       "Inspection Followup",
+       "Recheck Required"
+      ]
+     },
+     "empty": [
+      "APPROVAL_CLOSE_DATE"
+     ],
+     "before_today": [
+      "APPROVAL_EXPIRE_DATE"
+     ],
+     "map": {
+      "tag": "GIS_APN",
+      "addr": "GIS_ADDRESS",
+      "permit": "APPROVAL_ID",
+      "status": "APPROVAL_STATUS",
+      "opened": "APPROVAL_CREATE_DATE",
+      "expired": "APPROVAL_EXPIRE_DATE"
+     }
     }
    ],
    "derived": [
