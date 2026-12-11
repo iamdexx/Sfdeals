@@ -1,6 +1,6 @@
 """Config-driven metros: one JSON file per metro in sfdeals/metro/configs/<key>.json.
 
-Each file: {"name","short","state","min_value","counties":[{"name","parcels":{url,where,page,map,extra?,occ_field?,addr_strip?},
+Each file: {"name","short","state","min_value","hot_cap"?(int|null, default 2500),"hot_keep"?[signal names always published],"counties":[{"name","parcels":{url,where,page,map,extra?,occ_field?,addr_strip?},
 "signals":[{name,weight,label,url,where?,map,addr_strip?}],"derived":[{name,weight,label,field,in|contains,since_field?,since_days?}],"lookup"}],
 "ui":{name,st,q,sigs,lookup,title_cos,title_call,law,groups,prefc,sos,buyers_h,buyers_note,buyers_empty,repairs,sources,contracts}}
 `map` goes from our schema to the layer's field names; `addr` may be a list of fields joined with spaces.

@@ -2,6 +2,7 @@
 Hot = a real house (street number, living space or build year) with at least one distress signal
 (not just absentee) and a value at or above the metro's floor; lots and slivers never make the call list."""
 import datetime as dt
+import os
 import re
 import time
 from collections import defaultdict
@@ -10,6 +11,15 @@ from . import metros
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
 KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
+HOT_CAP = 2500   # default number of hot leads published per metro (leads.json is downloaded by the app, ~1 KB a lead)
+
+
+def hot_cap(cfg):
+    """Config "hot_cap": an int, or null for no cap. Env SFDEALS_HOT_CAP overrides every metro (0 = no cap)."""
+    env = os.environ.get("SFDEALS_HOT_CAP")
+    if env not in (None, ""):
+        return int(env) or None
+    return cfg.get("hot_cap", HOT_CAP)
 BUILDER = re.compile(r"\b(HOMES? (OF|INC|LLC|CORP)|BUILDERS?|CONSTRUCTION|DEVELOPMENT|DEVELOPERS?|COMMUNITIES|LENNAR|PULTE|HORTON|MERITAGE|RYAN HOMES|TOLL BROTHERS|NVR|MATTAMY|TAYLOR MORRISON|KB HOME|ASHTON WOODS|TRUE HOMES|DREAM FINDERS)\b", re.I)
 
 
@@ -77,9 +87,11 @@ def run(key):
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
     leads.sort(key=lambda x: (-x["score"], x["addr"]))
     hot = [l for l in leads if l.pop("hot")]
-    top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]
+    cap, keep = hot_cap(cfg), tuple(cfg.get("hot_keep", KEEP))
+    top = hot if cap is None else hot[:cap] + [l for l in hot[cap:] if any(k in l["signals"] for k in keep)]
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
-                        "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
+                        "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot),
+                        "published": len(top), "hot_cap": cap})
     save("buyers.json", cash_buyers(parcels))
     return len(hot), len(leads)
 

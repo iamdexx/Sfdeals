@@ -96,3 +96,15 @@ def test_landtax_classify():
     assert landtax.classify('<a href="/x/list.pdf">', [("u", "Parcel list", 12)])[0] == "ok"
     assert landtax.classify('<a href="/x/list.pdf">', [("u", "The list is not available yet", 0)])[0] == "empty"
     assert landtax.classify("<html>redesigned</html>", [])[0] == "failed"
+
+
+def test_hot_cap(monkeypatch):
+    from sfdeals.metro import score
+    monkeypatch.delenv("SFDEALS_HOT_CAP", raising=False)
+    assert score.hot_cap({}) == 2500
+    assert score.hot_cap({"hot_cap": 6000}) == 6000
+    assert score.hot_cap({"hot_cap": None}) is None
+    monkeypatch.setenv("SFDEALS_HOT_CAP", "0")
+    assert score.hot_cap({"hot_cap": 6000}) is None
+    from sfdeals.metro import metros
+    assert metros.METROS["phx"]["hot_cap"] == 6000
