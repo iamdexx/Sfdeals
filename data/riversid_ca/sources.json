@@ -2,16 +2,25 @@
  "parcels:Riverside County": {
   "allow_empty": false,
   "error": "HTTP Error 403: Forbidden",
-  "fetched_at": "2026-12-11T11:12:56Z",
+  "fetched_at": "2026-12-11T12:17:36Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
   "status": "failed"
  },
+ "signal:Riverside County:irs_auto_revocation": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T12:17:23Z",
+  "last_nonzero_at": "2026-12-11T12:17:23Z",
+  "last_nonzero_rows": 6591,
+  "rows": 6591,
+  "status": "ok"
+ },
  "signal:Riverside County:taxsale": {
   "allow_empty": false,
   "error": "HTTP Error 403: Forbidden",
-  "fetched_at": "2026-12-11T11:12:41Z",
+  "fetched_at": "2026-12-11T12:17:08Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
@@ -19,11 +28,11 @@
  },
  "signal:Riverside County:taxsale#2": {
   "allow_empty": false,
-  "error": null,
-  "fetched_at": "2026-12-11T11:12:44Z",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched_at": "2026-12-11T12:17:21Z",
   "last_nonzero_at": "2026-12-11T11:12:44Z",
   "last_nonzero_rows": 586,
-  "rows": 586,
-  "status": "ok"
+  "rows": 0,
+  "status": "failed"
  }
 }
