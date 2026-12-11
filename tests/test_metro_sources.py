@@ -86,3 +86,13 @@ def test_delinquent_candidates_and_stale(tmp_path, monkeypatch):
         return b"%PDF-" + url.encode() if url in ("u25", "c2") else (_ for _ in ()).throw(OSError("404"))
     assert delinquent.run(dt.date(2027, 1, 5), get2) == 2
     assert util.load("health.json")["delinquent"]["status"] == "ok"
+
+
+def test_landtax_classify():
+    from sfdeals.stl import landtax
+    ph = '<a href="/x/Property-list-is-not-available-until-2-weeks-before-the-next-sale.pdf">'
+    assert landtax.classify(ph, [])[0] == "empty"
+    assert landtax.classify('<a href="/x/list.pdf">', [("u", "Parcel list", 0)])[0] == "failed"
+    assert landtax.classify('<a href="/x/list.pdf">', [("u", "Parcel list", 12)])[0] == "ok"
+    assert landtax.classify('<a href="/x/list.pdf">', [("u", "The list is not available yet", 0)])[0] == "empty"
+    assert landtax.classify("<html>redesigned</html>", [])[0] == "failed"
