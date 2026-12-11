@@ -40,8 +40,8 @@ async function dataFirst(req) {
   }
 }
 
-// Pages: while online the browser loads pages itself (no respondWith), so the Vercel login prompt
-// (middleware.js, HTTP Basic) and every new deploy always come straight from the network. Only when
+// Pages: while online the browser loads pages itself (no respondWith), so every new deploy
+// always comes straight from the network. Only when
 // the device is offline do we answer from the cached shell, then the offline page.
 const OFFLINE_HTML = '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
   '<title>Offline</title><body style="margin:0;background:#0f1115;color:#f2f4f8;font:17px system-ui;padding:40px 24px;text-align:center">' +
@@ -55,9 +55,9 @@ async function offlinePage(req) {
     new Response(OFFLINE_HTML, {headers: {'content-type': 'text/html; charset=utf-8'}});
 }
 async function refreshShell() {
-  // Keep the cached shell current after an online page load (ignored if the login gate answers 401).
+  // Keep the cached shell current after an online page load.
   try {
-    const res = await fetch('/', {cache: 'no-cache', credentials: 'same-origin'});
+    const res = await fetch('/', {cache: 'no-cache'});
     if (res.ok && !res.redirected) (await caches.open(SHELL)).put('/', res);
   } catch (e) {}
 }
