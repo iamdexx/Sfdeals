@@ -223,10 +223,50 @@
       "opened": "opendate",
       "what": "violationtype"
      }
+    },
+    {
+     "name": "blight_311",
+     "source": "myla311_2026",
+     "kind": "socrata",
+     "weight": 8,
+     "tag_only": true,
+     "optional": true,
+     "addr_only": true,
+     "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+     "url": "https://data.lacity.org/resource/2cy6-i7zn.json",
+     "where": "type IN ('Private Property Violation','Animal Complaint/Violation') AND createddate > '{since:90}'",
+     "order": "casenumber",
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": null,
+      "addr": "locator_gis_returned_address",
+      "zip": "zipcode__c",
+      "request": "type",
+      "opened": "createddate",
+      "case": "casenumber"
+     }
     }
    ],
    "derived": [],
-   "lookup": "https://portal.assessor.lacounty.gov/"
+   "lookup": "https://portal.assessor.lacounty.gov/",
+   "heatmap": {
+    "kind": "socrata",
+    "source": "MyLA311 Cases 2026 (data.lacity.org 2cy6-i7zn)",
+    "url": "https://data.lacity.org/resource/2cy6-i7zn.json",
+    "date": "createddate",
+    "zip": "zipcode__c",
+    "type": "type",
+    "days": 90,
+    "types": [
+     "Illegal Dumping Item Pickup",
+     "Graffiti Removal",
+     "Homeless Encampment",
+     "Private Property Violation",
+     "Animal Complaint/Violation",
+     "Weed Abatement for Pvt Parcels",
+     "Tree Obstruction"
+    ]
+   }
   }
  ],
  "ui": {
