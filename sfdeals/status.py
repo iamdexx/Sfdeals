@@ -3,9 +3,11 @@
 {markets: {market: {updated, stale_since, stale_reason, hot, count, status, failed_sources:[...]}}}
 status is "ok", "stale" (last pull tripped a guard; previous leads kept) or "missing" (no leads.json).
 Stdlib only, so the heartbeat commit job can run it without installing anything."""
+import datetime as dt
 import json
 from pathlib import Path
 
+LAG_HOURS = 6
 DATA = Path(__file__).resolve().parent.parent / "data"
 
 
@@ -31,7 +33,20 @@ def build(data=DATA):
                        "stale_reason": leads.get("stale_reason"), "hot": leads.get("hot"), "count": leads.get("count"),
                        "status": "stale" if stale else ("ok" if leads.get("updated") or leads.get("as_of") else "missing"),
                        "failed_sources": failed}
-    return {"markets": out}  # no wall-clock stamp: an unchanged pull must not create a data commit
+    # age check without a wall clock (an unchanged pull must not create a data commit): a market whose last good
+    # pull is more than LAG_HOURS behind the freshest market is stale even if no guard stamped it
+    def ts(v):
+        try:
+            return dt.datetime.strptime(v, "%Y-%m-%dT%H:%M:%SZ")
+        except (TypeError, ValueError):
+            return None
+    newest = max((t for t in (ts(v["updated"]) for v in out.values()) if t), default=None)
+    for v in out.values():
+        t = ts(v["updated"])
+        if newest and v["status"] == "ok" and (t is None or (newest - t).total_seconds() > LAG_HOURS * 3600):
+            v["status"] = "stale"
+            v["stale_reason"] = v["stale_reason"] or f"last good pull {v['updated']} is over {LAG_HOURS} h behind the newest market"
+    return {"markets": out}
 
 
 def main():
