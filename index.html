@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1115"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1115"><meta name="color-scheme" content="dark"><meta name="apple-mobile-web-app-title" content="SF Deals"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icon-192.png">
 <title>Deals</title>
 <style>
 :root{--bg:#0f1115;--card:#1a1d24;--mut:#8b93a3;--fg:#f2f4f8;--acc:#3ddc84;--warn:#ffb020;--bad:#ff5a5f;--line:#2a2f3a}
@@ -28,6 +28,56 @@ details{margin:6px 0}summary{cursor:pointer;color:var(--acc)}pre{white-space:pre
 .log{border-top:1px solid var(--line);padding:6px 0;font-size:14px}
 .calc td{padding:6px 4px}.calc input{margin:0}.big{font-size:26px;font-weight:700;color:var(--acc)}
 a{color:var(--acc)}
+
+/* mobile-first layer (phase 1): tap targets, safe areas, focus, readable type */
+:root{--mut:#9aa3b2;--focus:#7cc4ff;--navh:60px;color-scheme:dark}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{line-height:1.45;padding-bottom:calc(var(--navh) + 16px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent;overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
+#mkt{min-height:44px;max-width:100%;padding:8px 32px 8px 12px;font-size:16px}
+.sub{font-size:14px;margin-top:2px}
+main{padding:4px max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));max-width:720px;margin:0 auto}
+h2{font-size:22px;line-height:1.25;margin:16px 0 8px}h3{font-size:18px;line-height:1.3;margin:20px 0 8px}
+p{margin:8px 0}.mut{font-size:14px}
+nav{z-index:10;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-shadow:0 -4px 16px rgba(0,0,0,.35)}
+nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:var(--navh);padding:6px 0;font-size:12px;font-weight:500;touch-action:manipulation;position:relative}
+nav button::before{content:"";width:22px;height:22px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+nav button.on{font-weight:700}nav button.on::after{content:"";position:absolute;top:0;left:28%;right:28%;height:3px;border-radius:0 0 3px 3px;background:var(--acc)}
+nav button[data-v=start]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z'/%3E%3C/svg%3E")}
+nav button[data-v=today]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4'/%3E%3C/svg%3E")}
+nav button[data-v=leads]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E")}
+nav button[data-v=calc]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='2' width='14' height='20' rx='2'/%3E%3Cpath d='M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8'/%3E%3C/svg%3E")}
+nav button[data-v=buyers]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='8' r='4'/%3E%3Cpath d='M2 21v-1a6 6 0 0 1 12 0v1M16 4a4 4 0 0 1 0 8M22 21v-1a6 6 0 0 0-4-5.6'/%3E%3C/svg%3E")}
+nav button[data-v=more]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Ccircle cx='5' cy='12' r='2'/%3E%3Ccircle cx='12' cy='12' r='2'/%3E%3Ccircle cx='19' cy='12' r='2'/%3E%3C/svg%3E")}
+.card{border-radius:14px;padding:14px 16px;margin:10px 0;content-visibility:auto;contain-intrinsic-size:auto 120px}
+.card[onclick]{cursor:pointer;transition:background .12s,transform .12s;touch-action:manipulation}
+.card[onclick]:active{background:#20242d;transform:scale(.99)}
+.card .row{align-items:flex-start}.addr{font-size:17px;line-height:1.3;min-width:0}
+.score{font-size:18px;flex:none}
+.tag{font-size:13px;padding:3px 8px;line-height:1.35}
+.status{font-size:13px;padding:3px 8px;display:inline-block;margin-top:4px}
+input,select,textarea{min-height:48px;font-size:16px;padding:12px;border-radius:10px;-webkit-appearance:none;appearance:none}
+textarea{min-height:96px;line-height:1.4}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239aa3b2' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:18px;padding-right:36px}
+input[type=date]{min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--focus);outline:none;box-shadow:0 0 0 3px rgba(124,196,255,.35)}
+button.b,a.b{min-height:44px;min-width:44px;padding:11px 16px;font-size:15px;border-radius:10px;touch-action:manipulation;line-height:1.2}
+button.b.bad{background:#e5484d;color:#fff;font-weight:700}
+button.b[style*="padding:4px"]{padding:10px 12px!important}
+button.b:active{filter:brightness(.9)}
+.row>.mut{flex:1 1 140px}.row:has(>button.b){flex-wrap:wrap;align-items:center}
+main a:not(.b),.card a:not(.b){display:inline-block;padding:12px 2px;margin:-12px 0;text-underline-offset:3px}
+summary{min-height:44px;display:flex;align-items:center;list-style-position:inside}
+.calc{border-collapse:collapse}.calc td{padding:6px 4px;vertical-align:middle}.calc td:first-child{font-size:15px;color:var(--fg)}
+.calc td:last-child{width:46%}
+.coach{border-radius:14px;padding:14px 16px}.coach li{margin:6px 0}
+pre{overflow-x:auto}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.card[onclick]:focus-visible{outline-offset:0}
+nav button:focus-visible{outline-offset:-3px}
+@media (min-width:600px){.card{padding:16px 18px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+header:has(>.card){position:relative}header>.card{margin:0 0 8px}
 </style></head><body>
 <header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div></header>
 <main id="main"></main>
