@@ -1,6 +1,5 @@
-"""Load and validate billing/config.json."""
+"""Load and validate billing/config.json. validate() is the boot check (spec criterion 15)."""
 import json
-import math
 import os
 from pathlib import Path
 
@@ -19,47 +18,32 @@ def load_config(path=None):
     return cfg
 
 
-def cost_per_credit_cents(cfg, provider):
-    """Highest provider cost per credit across trace modes (the cost the markup must cover)."""
-    st = cfg["skip_trace"]
-    prov = st["providers"][provider]
-    worst = 0.0
-    for mode, m in st["modes"].items():
-        cost = prov[f"{mode}_cost_cents"]
-        worst = max(worst, cost / m["credits"])
-    return worst
-
-
-def overage_cents_per_credit(cfg, provider=None):
-    """Price we charge per overage credit: the published price, raised if needed so it is never below
-    markup x provider cost (Deaven's rule: 2x provider cost or more)."""
-    st = cfg["skip_trace"]
-    provider = provider or st["default_provider"]
-    floor = math.ceil(max(st["markup"], st["min_markup"]) * cost_per_credit_cents(cfg, provider) - 1e-9)
-    return max(int(st["published_overage_cents"]), floor)
-
-
 def validate(cfg):
-    plans = cfg.get("plans") or {}
-    for need in ("free", "trial", "pro"):
-        if need not in plans:
-            raise ConfigError(f"missing plan {need}")
-    st = cfg["skip_trace"]
-    if st["markup"] < st["min_markup"]:
-        raise ConfigError("markup below min_markup")
-    if st["default_provider"] not in st["providers"]:
-        raise ConfigError("default_provider not in providers")
-    for name, prov in st["providers"].items():
-        for mode in st["modes"]:
-            if f"{mode}_cost_cents" not in prov:
-                raise ConfigError(f"provider {name} missing {mode}_cost_cents")
-    for key, f in cfg["features"].items():
-        if key.startswith("_"):
-            continue
-        for plan in ("free", "trial", "pro"):
-            if plan not in f:
-                raise ConfigError(f"feature {key} missing plan {plan}")
-    t = cfg["trial"]
-    if t["days"] < 0 or t["plan_during_trial"] not in plans or t["plan_after_trial"] not in plans:
-        raise ConfigError("bad trial config")
+    t = cfg["trace"]
+    if t["overage_cents"] < t["min_markup"] * t["provider_cost_cents_loaded"]:
+        raise ConfigError(f"OVERAGE_CENTS {t['overage_cents']} < MIN_MARKUP {t['min_markup']} x "
+                          f"PROVIDER_COST_CENTS_LOADED {t['provider_cost_cents_loaded']}; refusing to boot")
+    if t["min_markup"] < 2.0:
+        raise ConfigError("MIN_MARKUP below Deaven's 2x rule")
+    if t.get("overage_billing") != "monthly_invoice":
+        raise ConfigError("overage must be billed on the monthly invoice")
+    if t["default_mode"] not in ("byo_key", "resell"):
+        raise ConfigError("bad default_mode")
+    if t["resell_provider"] not in t["providers"]:
+        raise ConfigError("resell_provider not configured")
+    for name, p in t["providers"].items():
+        if not isinstance(p.get("resale_permitted"), bool):
+            raise ConfigError(f"{name}.resale_permitted must be true/false")
+    for plan in ("free", "trial", "pro"):
+        if plan not in cfg["plans"]:
+            raise ConfigError(f"missing plan {plan}")
+    if not 0 <= t["overage_cap_cents_default"] <= t["overage_cap_cents_max"]:
+        raise ConfigError("bad overage cap")
     return True
+
+
+def resell_authorized(cfg):
+    """TRACE_RESELL_AUTHORIZED: env can only turn it OFF; config must also say the provider permits resale."""
+    if os.environ.get("TRACE_RESELL_AUTHORIZED", "").lower() == "false":
+        return False
+    return bool(cfg["trace"]["providers"][cfg["trace"]["resell_provider"]]["resale_permitted"])
