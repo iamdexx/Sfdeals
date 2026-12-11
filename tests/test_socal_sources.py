@@ -72,3 +72,39 @@ def test_tag_only_signal_ranks_but_never_makes_hot_and_units_cap(tmp_path, monke
     # 40-unit building and blank/zero Units1 dropped by the 1-4 units filter; the tag alone never makes a lead hot
     assert out["count"] == 2 and out["hot"] == 1
     assert [l["tag"] for l in out["leads"]] == ["3"] and "units_raw" not in out["leads"][0]
+
+
+def test_calendar_year_dataset_rolls_over_with_a_catalog_lookup(monkeypatch):
+    s = {"url": "https://data.lacity.org/resource/5nzp-isg9.json",
+         "catalog": {"domain": "data.lacity.org", "name": "LAHD Property Look-Up for {year} Registered Foreclosure Properties"}}
+    year = dt.date.today().year
+    sets = {f"LAHD Property Look-Up for {y} Registered Foreclosure Properties": f"id{y}" for y in (year - 1, year)}
+    seen = []
+
+    def fake(url, **kw):
+        import urllib.parse
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)["q"][0]
+        seen.append(q)
+        return {"results": [{"resource": {"type": "dataset", "id": sets[q], "name": q}}] if q in sets else []}
+    monkeypatch.setattr(signals, "fetch_json", fake)
+    assert signals.resolve_url(s).endswith(f"/id{year}.json")
+    del sets[f"LAHD Property Look-Up for {year} Registered Foreclosure Properties"]  # new year's set not published yet
+    assert signals.resolve_url(s).endswith(f"/id{year - 1}.json")
+    sets.clear()
+    assert signals.resolve_url(s) == s["url"]  # nothing found: the configured url
+    monkeypatch.setattr(signals, "fetch_json", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("catalog down")))
+    assert signals.resolve_url(s) == s["url"]
+    assert signals.resolve_url({"url": "u"}) == "u"
+
+
+def test_foreclosure_registry_config_is_parcel_level_and_phone_free():
+    la = json.loads((CFG / "losangel_ca.json").read_text())
+    fr = next(s for s in la["counties"][0]["signals"] if s["name"] == "foreclosure_registry")
+    assert fr["weight"] == 30 and fr["optional"] and fr["units_max"] == 4 and not fr.get("tag_only")
+    assert "{year}" in fr["catalog"]["name"] and "2026" not in fr["label"]
+    assert not {"lendercontactphone", "propertymgmtcontactphone", "propertymanagement", "lendercontact"} & set(fr["map"].values())
+    r = signals.row({"apn": "2010007002", "propertyaddress": "8730 N FARRALONE AVE", "propertyzip": "91304", "registered_date": "2026-01-27T00:00:00.000",
+                     "property_type": "Single Family", "lender": "Select Portfolio Servicing"}, fr)
+    assert r["tag"] == "2010007002" and r["addr"] == "8730 N FARRALONE AVE" and r["lender"] == "Select Portfolio Servicing"
+    import re
+    assert not any(re.search(r"\d{3}-\d{3}-\d{4}", str(v)) for v in r.values())

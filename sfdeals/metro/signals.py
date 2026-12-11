@@ -2,7 +2,7 @@
 import datetime as dt
 import re
 from collections import Counter, defaultdict
-from ..util import save, norm_addr, source_check
+from ..util import save, norm_addr, source_check, fetch_json
 from .. import util
 from ..stl import arcgis
 from . import metros
@@ -11,6 +11,31 @@ from . import metros
 def since(text):
     """'{since:365}' in a where clause -> the ISO date 365 days ago, so date windows roll instead of going stale."""
     return re.sub(r"\{since:(\d+)\}", lambda m: (dt.date.today() - dt.timedelta(days=int(m.group(1)))).isoformat(), text or "")
+
+
+CATALOG = "https://api.us.socrata.com/api/catalog/v1"
+
+
+def resolve_url(s):
+    """Calendar-year Socrata datasets (LAHD foreclosure registry: one dataset per year, new id each January) name
+    a "catalog": {"domain","name":"... {year} ..."}; the current year's dataset id is looked up in the public Socrata
+    catalog, falling back to last year's (a new year's set appears weeks late) and then to the configured url."""
+    cat = s.get("catalog")
+    if not cat:
+        return s["url"]
+    import urllib.parse
+    year = dt.date.today().year
+    for y in (year, year - 1):
+        name = cat["name"].format(year=y)
+        try:
+            d = fetch_json(CATALOG + "?" + urllib.parse.urlencode({"domains": cat["domain"], "q": name, "limit": 20}), timeout=60)
+        except Exception:  # noqa: BLE001  catalog down: the configured url still works until the year rolls
+            return s["url"]
+        for r in d.get("results", []):
+            x = r.get("resource", {})
+            if x.get("type") == "dataset" and x.get("name") == name:
+                return "https://%s/resource/%s.json" % (cat["domain"], x["id"])
+    return s["url"]
 
 
 def slot_rows(a, slots):
@@ -96,7 +121,7 @@ def source_rows(s):
     elif kind == "socrata":  # anonymous SODA reads (no app token), e.g. LADBS code cases on data.lacity.org
         from .socrata import socrata
         cols = list(dict.fromkeys([v for k, v in s["map"].items() if v and v != "_addr"] + s.get("join", {}).get("addr", [])))
-        for a in socrata(s["url"], since(s.get("where", "")), ",".join(cols), page=s.get("page", 5000), order=s.get("order", ":id")):
+        for a in socrata(resolve_url(s), since(s.get("where", "")), ",".join(cols), page=s.get("page", 5000), order=s.get("order", ":id")):
             if s.get("join"):
                 a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
             yield a

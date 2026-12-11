@@ -317,6 +317,31 @@
       "notice_type": "notice_type"
      },
      "units_min": 1
+    },
+    {
+     "name": "foreclosure_registry",
+     "source": "lahd_foreclosure_registry",
+     "kind": "socrata",
+     "weight": 30,
+     "optional": true,
+     "units_max": 4,
+     "units_min": 0,
+     "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+     "url": "https://data.lacity.org/resource/5nzp-isg9.json",
+     "catalog": {
+      "domain": "data.lacity.org",
+      "name": "LAHD Property Look-Up for {year} Registered Foreclosure Properties"
+     },
+     "where": "property_type IN ('Single Family','Multi-Family','Vacant Residential')",
+     "order": "apn",
+     "map": {
+      "tag": "apn",
+      "addr": "propertyaddress",
+      "zip": "propertyzip",
+      "since": "registered_date",
+      "kind": "property_type",
+      "lender": "lender"
+     }
     }
    ],
    "derived": [],
