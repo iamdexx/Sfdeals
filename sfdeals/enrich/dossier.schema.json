@@ -35,9 +35,10 @@
   "score": {"type": "object", "required": ["total", "breakdown"], "properties": {"total": {"type": ["number", "null"]},
    "breakdown": {"type": "array", "items": {"type": "object", "required": ["label", "points"], "properties": {
     "label": {"type": "string"}, "points": {"type": "number"}, "signal": {"type": "string"}, "unattributed": {"type": "boolean"}}}}}},
-  "possible_deceased_owner": {"type": ["object", "null"], "description": "slot for feat/obituary-signal; null until it ships",
-   "properties": {"published": {"type": "string"}, "source": {"type": "string"}, "source_url": {"type": "string"},
-    "match_basis": {"type": "string"}, "confidence": {"enum": ["low", "medium", "high"]}}},
+  "possible_deceased_owner": {"type": ["object", "null"], "description": "from data/<market>/obit_matches.json (feat/obituary-signal); null when no match",
+   "properties": {"obit_name": {"type": "string"}, "obit_city": {"type": "string"}, "died": {"type": "string"}, "seen": {"type": "string"},
+    "age": {"type": "number"}, "source": {"type": "string"}, "source_url": {"type": "string"}, "match_basis": {"type": "string"},
+    "confidence": {"enum": ["medium", "high"]}, "score": {"type": "number"}, "published": {"type": "string"}}},
   "narrative": {"type": "object", "required": ["why_this_lead", "why_now", "opener", "provider", "version", "guard"], "properties": {
    "why_this_lead": {"type": "string"}, "why_now": {"type": "string"}, "opener": {"type": "string"},
    "provider": {"enum": ["template", "llm"]}, "version": {"type": "string"}, "guard": {"const": "pass"}}}

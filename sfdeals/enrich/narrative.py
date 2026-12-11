@@ -98,7 +98,10 @@ def template(d):
         why_now += " Public claims are %s of %s assessed value (assessed, not market)." % (_money(eq["public_claims"]), _money(eq["assessed_value"]))
     pdo = d.get("possible_deceased_owner")
     if pdo:
-        why_now += " Possible estate: an unconfirmed obituary match%s. Verify before any contact." % (" published " + pdo["published"] if pdo.get("published") else "")
+        bits = [b for b in (("for " + pdo["obit_name"]) if pdo.get("obit_name") else "", ("in " + pdo["obit_city"]) if pdo.get("obit_city") else "",
+                            ("died " + pdo["died"]) if pdo.get("died") else ("published " + pdo["published"]) if pdo.get("published") else "") if b]
+        why_now += " Possible estate: an unconfirmed %s-confidence obituary match%s. Verify before any contact." % (
+            pdo.get("confidence") or "possible", (" (" + ", ".join(bits) + ")") if bits else "")
     if not why_now.strip():
         why_now = "No dated filing in the record; timing unknown. Verify current status with the county before outreach."
     else:

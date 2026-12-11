@@ -17,9 +17,15 @@ Nothing here calls a paid API, opens an account, or adds any login, token or gat
   (last recorded sale, or the long-held tag), equity proxy (assessed value, last sale price, largest public claim,
   claims-to-value; assessed, not market), score breakdown (parts always sum to the published score; anything the
   scorer added that we cannot attribute is shown as `unattributed`, never invented), `possible_deceased_owner`, narrative.
-- `possible_deceased_owner`: optional slot for feat/obituary-signal. When that branch writes
-  `data/<market>/obituary_matches.json` as `{tag: {published, source, source_url, match_basis, confidence}}`, the
-  dossier picks it up. The narrative then calls it an unconfirmed possible estate, and the opener switches to mail first with no call.
+- `possible_deceased_owner`: optional slot filled from `data/<market>/obit_matches.json`, the canonical file written by the
+  obituary signal's score step (`sfdeals.metro.score.deceased_signals`, see `docs/obituary-signal.md`). That file is
+  `{updated, obits_updated, stats, matches: [{tag, addr, confidence, score, owner, obit_name, died, seen, age, obit_city, url,
+  source, evidence: [..]}]}`. `dossier.deceased_slots()` maps each high or medium match to
+  `{obit_name, obit_city, died, seen, age, source, source_url, match_basis (the evidence joined with "; "), confidence, score}`
+  and the dossier for that lead gets it (all other leads: `null`). A missing file means no slot. The narrative calls it an
+  unconfirmed possible estate (with the obituary name, city and death date), and the opener switches to a letter-only,
+  mail-first text with no call. Fixture: `tests/fixtures/obit_matches_ventura_sample.json` (real records).
+  The old name `obituary_matches.json` was never written by anything and is not read.
 
 ## 2. Narratives: `sfdeals/enrich/narrative.py` + `guard.py`
 - Three fields per lead: `why_this_lead`, `why_now`, `opener`. Default provider is a deterministic template (free, CI-safe).

@@ -171,7 +171,7 @@ def build(lead, market, today=None, tag_weights=None, state=None, deceased=None)
         "hold": hold,
         "equity": equity,
         "score": {"total": lead.get("score"), "breakdown": breakdown(lead, market, tag_weights)},
-        # optional slot filled by feat/obituary-signal; null until that branch ships. Shape in docs/ai-enrichment.md.
+        # optional slot filled from data/<market>/obit_matches.json (sfdeals/obits); null when no match. Shape in docs/ai-enrichment.md.
         "possible_deceased_owner": deceased,
     }
 
@@ -221,6 +221,27 @@ def write(market, dossiers, leads_updated, provider_name):
     return root
 
 
+DECEASED_FILE = "obit_matches.json"  # canonical name, written by sfdeals.metro.score (feat/obituary-signal)
+
+
+def deceased_slots(doc):
+    """data/<market>/obit_matches.json ({updated, obits_updated, stats, matches: [{tag, addr, confidence, score, owner,
+    obit_name, died, seen, age, obit_city, url, source, evidence: [..]}]}) -> {tag: possible_deceased_owner slot}.
+    High and medium confidence are both kept (the producer never writes lower). Missing or malformed input -> {}."""
+    out = {}
+    for m in (doc.get("matches") or []) if isinstance(doc, dict) else []:
+        if not isinstance(m, dict) or not m.get("tag") or m.get("confidence") not in ("high", "medium"):
+            continue
+        slot = {"obit_name": m.get("obit_name"), "obit_city": m.get("obit_city"), "died": m.get("died"), "seen": m.get("seen"),
+                "age": m.get("age"), "source": m.get("source"), "source_url": m.get("url"),
+                "match_basis": "; ".join(str(e) for e in (m.get("evidence") or [])) or None,
+                "confidence": m["confidence"], "score": m.get("score")}
+        slot = {k: v for k, v in slot.items() if v not in (None, "")}
+        if slot.get("obit_name"):
+            out[str(m["tag"])] = slot
+    return out
+
+
 def run(market):
     """Pipeline step: data/<market>/leads.json -> data/<market>/dossiers/ (with narratives). Returns a string,
     not a row count, so the source guard never counts it; it is listed as optional in markets.py."""
@@ -231,7 +252,7 @@ def run(market):
         raise RuntimeError(f"{market} dossiers: no leads.json")
     tw, state = tag_weights_for(market)
     state = state or {"sf": "SD", "stl": "MO"}.get(market)
-    obits = load("obituary_matches.json", {}) or {}  # written by feat/obituary-signal when it ships; absent today
+    obits = deceased_slots(load(DECEASED_FILE, {}) or {})  # obit_matches.json: written by the score step (sfdeals/obits); {} if absent
     prov = narrative.provider()
     out = {}
     for lead in d.get("leads", []):
