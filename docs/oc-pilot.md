@@ -54,7 +54,7 @@ The remaining sections describe supporting parcel/code research and other counti
 
 Open `/pilot/` (redirects to `/?pilot=oc`). The original homepage, markets, data and CRM keys are unchanged.
 Pilot notes, buyers, follow-ups, inbox/webhook settings and backups use an `ocpilot_` browser-storage namespace.
-They are browser-local, not a shared multi-user CRM. There is no authentication or paid service in this pilot.
+They are browser-local, not a shared multi-user CRM. There is no paid service in this pilot.
 
 ## Scope and current coverage
 
@@ -101,7 +101,7 @@ list disconnected sources and last successful retrievals. No sample/fake propert
   no-exemption=absentee, or old-deed=hot shortcuts. Current code, recorder and residential tax signals remain pending.
 
 Official source links and limitations are also shipped in each county's coverage JSON. Source discovery date:
-2026-12-02. No CAPTCHA bypass, private data, authenticated scraping, paid data subscriptions or site-block workarounds.
+2026-12-02. No CAPTCHA bypass, private data, logged-in scraping, paid data subscriptions or site-block workarounds.
 Stop and review a source if it changes its access terms or stops permitting automation. Public API capability is not
 an unrestricted redistribution license.
 
@@ -123,8 +123,7 @@ Before merge it also runs on `pilot/oc-regional` for validation. Its write job c
 triggering branch. It does not alter other markets or deploy to Cloudflare. Standard Vercel Git integration serves
 these static files. A PR is not production rollout; merge is required for the main site's `/pilot/` route.
 
-Collectors use only Python's standard library plus existing utility/number parsing. No additional dependencies or
-credentials are required. Sandbox egress cannot reach county servers, so live bulk runs must be verified in Actions
+Collectors use only Python's standard library plus existing utility/number parsing. No additional dependencies are required. Sandbox egress cannot reach county servers, so live bulk runs must be verified in Actions
 or another ordinary-network environment, not misrepresented by mocked tests.
 
 Runtime checks validate mapped fields, source counts, server page limits, stable order, empty/repeated pages and
@@ -155,4 +154,4 @@ Use local counsel for foreclosure/assignment requirements and verify outreach co
 - Add current Orange County code/tax/default lifecycle feeds before claiming actionable OC distress coverage.
 - Audit city jurisdictions in all five counties, with one registry entry per validated feed.
 - Implement San Bernardino's downloadable-roll importer using the published file layouts.
-- If users need shared notes or private datasets, add authenticated shared storage as a separate approved change.
+- If users need shared notes or private datasets, add shared storage as a separate approved change.
