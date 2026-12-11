@@ -81,6 +81,8 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
+          # data/status.json: per-market last good pull, stale flag and failed sources, for the app and humans
+          python3 -m sfdeals.status
           git add data
           if git diff --cached --quiet; then
             echo "::warning title=heartbeat::no data changed in this run"
