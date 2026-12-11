@@ -387,3 +387,13 @@ def test_seller_spokes_similarity_bound():
 def test_legacy_site_still_builds_and_links_to_sell(out):
     assert (out / "index.html").exists() and (out / "metros" / "index.html").exists()
     assert "/metros/" in parse(out / "index.html").links and "/sell/" in parse(out / "index.html").links
+
+
+def test_no_addresses_on_any_page_of_the_five_metros(out):
+    slugs = [METROS[k]["slug"] for k in config.SEO_METROS]
+    for f in (out / "metros").rglob("index.html"):
+        if f.relative_to(out / "metros").parts[0] in slugs:
+            assert not gate.ADDRESS_RE.search(gate.visible_text(f.read_text())), f
+    root = ET.parse(out / "sitemap.xml").getroot()
+    for u in root.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc"):
+        assert (out / u.text.replace(BASE, "").strip("/") / "index.html").exists() or u.text == BASE + "/", u.text

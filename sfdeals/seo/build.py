@@ -7,6 +7,7 @@ Used by sfdeals/site.py after the legacy pages are written. {SITE} tokens are re
 import csv
 import html
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -465,6 +466,22 @@ def write(out, pages, legacy_urls=(), today=None, log=None):
     (out / "assets").mkdir(exist_ok=True)
     for a in ASSETS.iterdir():
         (out / "assets" / a.name).write_text(a.read_text())
+    # Legacy per-signal pages in the five SEO metros that this generator did not rebuild (sheriff, estate, trustee sale...)
+    # still come from the old template; any that show a street address are removed so no address is ever published there.
+    built = {p["path"] for p in pages}
+    removed = []
+    if config.PUBLISH_INVESTOR_PAGES:
+        for k in config.SEO_METROS:
+            mdir = out / "metros" / METROS[k]["slug"]
+            for d in sorted(mdir.glob("*/")) if mdir.exists() else []:
+                url = f"/metros/{METROS[k]['slug']}/{d.name}/"
+                f = d / "index.html"
+                if url not in built and f.exists() and gate.ADDRESS_RE.search(gate.visible_text(f.read_text())):
+                    shutil.rmtree(d)
+                    removed.append(url)
+    legacy_urls = [u for u in legacy_urls if u not in removed]
+    for u in removed:
+        print("SEO: removed legacy page with street addresses:", u, file=sys.stderr)
     mine = [p for p in pages if not p.get("noindex")]
     lm = {p["path"]: p["lastmod"] for p in mine}
     urls = list(dict.fromkeys(list(legacy_urls) + [p["path"] for p in mine]))
