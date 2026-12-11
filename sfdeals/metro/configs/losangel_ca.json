@@ -204,6 +204,25 @@
       "owed": "_amt",
       "roll": "PARCEL_YEAR_SEQUENCE"
      }
+    },
+    {
+     "name": "housing_complaint",
+     "source": "lahd_violations",
+     "kind": "socrata",
+     "weight": 15,
+     "tag_only": true,
+     "optional": true,
+     "label": "open LA Housing Dept complaint case with uncleared violations (City of LA)",
+     "url": "https://data.lacity.org/resource/cr8f-uc4j.json",
+     "where": "casetype IN ('Complaint','Task Force') AND violations_cleared='0' AND opendate > '{since:365}'",
+     "order": ":id",
+     "map": {
+      "tag": "apn",
+      "case": "criscase",
+      "case_type": "casetype",
+      "opened": "opendate",
+      "what": "violationtype"
+     }
     }
    ],
    "derived": [],
