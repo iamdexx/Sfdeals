@@ -80,6 +80,30 @@
       "as_of": "date",
       "link": "link"
      }
+    },
+    {
+     "name": "permit_expired",
+     "source": "anaheim_permits",
+     "weight": 20,
+     "tag_only": true,
+     "optional": true,
+     "label": "building permit expired (work abandoned; City of Anaheim)",
+     "url": "https://services3.arcgis.com/hPs600I3X0RTaaaq/arcgis/rest/services/Accela_Building_Permits/FeatureServer/0",
+     "where": "casestatus='Expired' AND comres IN ('Residential - Single Family','Residential - Multi-Family') AND applicationreceived >= CURRENT_DATE - 1095 AND typeofwork NOT IN ('Photovoltaic System','Phototvoltaic with Micro-Inverters','Photovoltaic with Micro-Inverters','EV Charger Level 2','Tract Housing','New Residential Construction')",
+     "order": "OBJECTID",
+     "page": 2000,
+     "addr_strip": "[\\s,]+Anaheim,?\\s*Ca\\b.*$",
+     "tag_fmt": "dash332",
+     "addr_only": true,
+     "map": {
+      "tag": "parcel",
+      "addr": "address",
+      "case": "casenumber",
+      "kind": "typeofwork",
+      "status": "casestatus",
+      "since": "applicationreceived",
+      "what": "description"
+     }
     }
    ],
    "derived": [],
@@ -108,7 +132,7 @@
   "buyers_note": "The county parcel layer has no owner names or sale prices, so there is no automatic buyer list for Orange County yet. Build yours from recorded grant deeds, local investor meetings and the LLC owners you find on the assessor lookup.",
   "buyers_empty": "No sale data in the Orange County parcel layer, so no buyer list yet.",
   "repairs": "Repairs, Orange County rough numbers per house: cosmetic 25-40k, kitchen+baths 45-80k, roof 18-30k, HVAC 12-20k, full gut 120-200k.",
-  "sources": "Orange County Public Works legal-lot parcel attributes (situs, mailing address, assessed values), Orange County Treasurer-Tax Collector notice of impending power to sell (June 2026), City of Anaheim and City of Irvine open code enforcement cases",
+  "sources": "Orange County Public Works legal-lot parcel attributes (situs, mailing address, assessed values), Orange County Treasurer-Tax Collector notice of impending power to sell (June 2026), City of Anaheim and City of Irvine open code enforcement cases, City of Anaheim Accela building permits (CC BY, attribution City of Anaheim)",
   "contracts": "mo"
  }
 }

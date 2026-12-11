@@ -1,0 +1,65 @@
+"""Second wave of SoCal public-index sources: Anaheim permits, OC complaints, EPIC-LA permits, OC tax-map flag.
+Every one is a medium tag (tag_only) and optional; none may make a lead hot on its own or break a run."""
+import json
+import re
+from pathlib import Path
+from sfdeals.metro import signals
+
+CFG = Path(__file__).resolve().parent.parent / "sfdeals" / "metro" / "configs"
+
+
+def sigs(metro):
+    return json.loads((CFG / f"{metro}.json").read_text())["counties"][0]["signals"]
+
+
+def by_source(metro, source):
+    return next(s for s in sigs(metro) if s.get("source") == source)
+
+
+def medium(s):
+    assert s["tag_only"] and s["optional"], s["source"]  # never hot alone, never blocks a run
+    assert "2025-" not in s.get("where", "") and "2026-" not in s.get("where", "")  # windows are relative
+
+
+def score_leads(tmp_path, monkeypatch, parcels, sigs_, cfg):
+    from sfdeals import util
+    from sfdeals.metro import score, metros
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    monkeypatch.setattr(util, "MARKET", "t_ca")
+    monkeypatch.setitem(metros.METROS, "t_ca", cfg)
+    util.save("parcels.json.gz", parcels)
+    util.save("signals.json.gz", sigs_)
+    score.run("t_ca")
+    return util.load("leads.json")
+
+
+BASE = {"cid": "", "zip": "90001", "county": "C", "muni": "", "owner": "", "careof": "", "mail": "", "mail_city": "", "mail_state": "",
+        "mail_zip": "", "occ": "Y", "landuse": "", "sqft": None, "res_sqft": 1200, "year": 1950, "value": 300000, "tax_bal": 0,
+        "vac_year": 0, "sale_date": "", "sale_price": None, "home_state": "CA", "x": {}, "units": 1, "units_raw": 1}
+
+
+def cfg_for(*names, **kw):
+    return {"name": "T", "state": "CA", "min_value": 0, "no_owner": True, "counties": [{"name": "C", "parcels": {"map": {"res_sqft": "x"}},
+            "signals": [{"name": n, **({"tag_only": True} if t else {})} for n, t in names], "derived": []}], **kw}
+
+
+def test_anaheim_permit_expired_entry_and_row():
+    s = by_source("orangeco_ca", "anaheim_permits")
+    medium(s)
+    assert s["name"] == "permit_expired" and s["weight"] == 20 and "CURRENT_DATE - 1095" in s["where"]
+    assert not {"contractorsname", "contractorsphone"} & set(s["map"].values())  # no contractor names or phone numbers
+    r = signals.row({"parcel": "25320301", "address": "1102 S Torry Pl Anaheim, Ca 92806", "casenumber": "BLD2026-03232", "typeofwork": "Trade Only",
+                     "casestatus": "Expired", "applicationreceived": 1783987200000, "description": "Electrical: 200 Amp Main Panel Upgrade Ref:inv2025-00407"}, s)
+    assert r["tag"] == "253-203-01" and r["addr"] == "1102 S TORRY PL" and r["tag_only"] and signals.keep(r, s)
+    assert not signals.keep(signals.row({"parcel": None, "address": "Anaheim, Ca"}, s), s)  # no parcel and no street number: dropped
+    code = by_source("orangeco_ca", "anaheim_code")
+    assert code["weight"] == 25 and not code.get("tag_only") and "Expired" not in code["where"]  # open-case signal untouched
+
+
+def test_permit_tag_adds_score_but_never_hot(tmp_path, monkeypatch):
+    parcels = [{**BASE, "tag": "1", "addr": "1 A ST"}, {**BASE, "tag": "2", "addr": "2 A ST"}]
+    sg = [{"sig": "permit_expired", "weight": 20, "label": "x", "tag": "1", "addr": "", "tag_only": True},
+          {"sig": "code", "weight": 25, "label": "y", "tag": "2", "addr": ""}, {"sig": "permit_expired", "weight": 20, "label": "x", "tag": "2", "addr": "", "tag_only": True}]
+    out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("permit_expired", True), ("code", False)))
+    assert out["count"] == 2 and out["hot"] == 1 and [l["tag"] for l in out["leads"]] == ["2"]
+    assert out["leads"][0]["score"] == 45 and "permit_expired" in out["leads"][0]["tags"]
