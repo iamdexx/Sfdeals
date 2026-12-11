@@ -24,7 +24,7 @@ test('pilot loads only five pilot markets and defaults to Orange despite main ma
  assert.equal(vm.runInContext('Object.keys(MARKETS).length',a.context),5);
  assert.ok(a.requests.every(x=>x.startsWith('data/pilot/')));
  assert.match(a.elements.get('#main').innerHTML,/Tax-default notice leads/);
- vm.runInContext("go('start')",a.context);assert.match(a.elements.get('#main').innerHTML,/Five-county coverage/);
+ vm.runInContext("go('start')",a.context);assert.match(a.elements.get('#main').innerHTML,/Southern California coverage/);
  assert.ok(a.values.ocpilot_orange);
  assert.equal(JSON.parse(a.values.sfdeals_stl).crm.main.notes,'untouched');
  vm.runInContext("STORAGE.webhook_url='https://example.invalid';",a.context);
