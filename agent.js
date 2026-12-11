@@ -1,0 +1,204 @@
+/* SF Deals agent panel (browser only). Spec: docs/agent-handoff-spec.md sections 3 to 6.
+ * One conversation thread spans every lead the user opens. The panel is mounted on <body>, outside <main>, so route changes
+ * never destroy it; the URL (#lead:<tag>?t=<thread>&agent=1) says which lead, which thread, and whether the panel is open.
+ * Client-side only: threads live in localStorage (through the app's STORAGE), no accounts, nothing is sent anywhere. */
+(function () {
+  'use strict';
+  var R = window.SFDRoute, N = window.SFDNav, TH = window.SFDThread;
+  if (!R || !N || !TH) return;
+  var esc = R.esc;
+  var storage = {getItem: function (k) { var v = STORAGE[k]; return v == null ? null : v; }, setItem: function (k, v) { STORAGE[k] = v; }};
+  var store = TH.createStore({storage: storage});
+  var st = {open: false, scope: 'lead', lead: null, thread: null, busy: false, draft: ''};
+  var els = {};
+  var api = {answerer: null};
+
+  function market() { return mk; }
+  function leadRow(tag) { for (var i = 0; i < leads.length; i++) if (leads[i].tag === tag) return leads[i]; return null; }
+  function known(tag) { return !!leadRow(tag); }
+  function threadObj() { return st.thread ? store.get(st.thread) : null; }
+  function labelOf(tag, fallback) { var l = leadRow(tag); return l ? l.addr : (fallback || tag); }
+  function threadLeads() { return st.thread ? store.leadsIn(st.thread) : []; }
+
+  // ---- scope -------------------------------------------------------------------------------------------------------
+  function effectiveScope() {
+    if (st.scope === 'lead' && !st.lead) return 'dataset';
+    if (st.scope === 'thread' && threadLeads().length < 2) return st.lead ? 'lead' : 'dataset';
+    return st.scope;
+  }
+
+  // ---- DOM ---------------------------------------------------------------------------------------------------------
+  function build() {
+    var a = document.createElement('aside');
+    a.id = 'sfd-agent'; a.className = 'sfd-agent'; a.setAttribute('aria-label', 'Lead agent'); a.setAttribute('data-open', '0');
+    a.innerHTML =
+      '<button type="button" class="sfd-dock" aria-label="Open the agent"></button>' +
+      '<section class="sfd-sheet" tabindex="-1" hidden>' +
+      '<header class="sfd-head"><b>Agent</b><select class="sfd-threads" aria-label="Conversation"></select>' +
+      '<button type="button" class="sfd-x" aria-label="Close the agent">\u00d7</button></header>' +
+      '<div class="sfd-ctx"></div>' +
+      '<div class="sfd-banner" hidden></div>' +
+      '<div class="sfd-log" role="log" aria-live="polite"></div>' +
+      '<form class="sfd-composer" autocomplete="off">' +
+      '<div class="sfd-scope" role="group" aria-label="What to ask about"></div>' +
+      '<div class="sfd-canned" role="group" aria-label="Suggested questions"></div>' +
+      '<textarea class="sfd-input" rows="2" aria-label="Ask the agent" placeholder="Ask about this lead"></textarea>' +
+      '<div class="sfd-send-row"><div class="sfd-meter" aria-live="polite"></div><button type="submit" class="b sfd-send">Send</button></div>' +
+      '</form></section>';
+    document.body.appendChild(a);
+    els.root = a; els.dock = a.querySelector('.sfd-dock'); els.sheet = a.querySelector('.sfd-sheet'); els.threads = a.querySelector('.sfd-threads');
+    els.ctx = a.querySelector('.sfd-ctx'); els.banner = a.querySelector('.sfd-banner'); els.log = a.querySelector('.sfd-log');
+    els.scope = a.querySelector('.sfd-scope'); els.canned = a.querySelector('.sfd-canned'); els.input = a.querySelector('.sfd-input');
+    els.meter = a.querySelector('.sfd-meter'); els.send = a.querySelector('.sfd-send'); els.form = a.querySelector('.sfd-composer');
+    els.dock.onclick = function () { api.open(); };
+    a.querySelector('.sfd-x').onclick = function () { api.close(); };
+    els.threads.onchange = function () { switchThread(this.value); };
+    els.input.oninput = function () { st.draft = this.value; renderMeter(); };
+    els.form.onsubmit = function (e) { e.preventDefault(); send(els.input.value.trim()); };
+    els.input.onkeydown = function (e) { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); send(els.input.value.trim()); } };
+    a.addEventListener('keydown', function (e) { if (e.key === 'Escape' && st.open) api.close(); });
+    els.scope.onclick = function (e) { var b = e.target.closest('button[data-scope]'); if (b && !b.disabled) { st.scope = b.getAttribute('data-scope'); renderComposer(); } };
+    els.canned.onclick = function (e) { var b = e.target.closest('button[data-q]'); if (b) send(b.getAttribute('data-label'), {qid: b.getAttribute('data-q')}); };
+    function hdr() { var h = document.querySelector('header'); if (h) document.documentElement.style.setProperty('--hdrh', h.offsetHeight + 'px'); }
+    hdr(); window.addEventListener('resize', hdr);
+  }
+
+  function renderThreads() {
+    var cur = st.thread, list = store.list(market()), h = '<option value="__new">+ New conversation</option>';
+    if (cur && !list.some(function (t) { return t.id === cur; })) h = '<option value="' + esc(cur) + '" selected>This conversation</option>' + h;
+    list.forEach(function (t) { h += '<option value="' + esc(t.id) + '"' + (t.id === cur ? ' selected' : '') + '>' + esc(t.title || 'Conversation') + ' (' + t.turns.length + ')</option>'; });
+    els.threads.innerHTML = h;
+    if (!cur) els.threads.value = '__new';
+  }
+
+  function chip(tag, label, cls) {
+    return '<a class="sfd-chip sfd-link ' + (cls || '') + '" data-tag="' + esc(tag) + '" href="' + esc(R.leadHash(tag, {thread: st.thread, agent: true})) + '">' + esc(label) + '</a>';
+  }
+
+  function renderCtx() {
+    var h = '';
+    if (st.lead) h += '<span class="mut">Asking about</span> ' + chip(st.lead.tag, st.lead.addr, 'on');
+    else h += '<span class="mut">No lead open: questions are about the whole market.</span>';
+    var rec = threadLeads().filter(function (x) { return !st.lead || x.tag !== st.lead.tag; }).slice(0, 4);
+    if (rec.length) h += '<div class="sfd-recent"><span class="mut">Also in this conversation</span> ' + rec.map(function (x) { return chip(x.tag, labelOf(x.tag, x.label)); }).join(' ') + '</div>';
+    els.ctx.innerHTML = h;
+  }
+
+  function turnHtml(x, prevLead) {
+    var h = '';
+    var subject = x.scope === 'lead' ? x.lead : null;
+    if (x.role === 'user' && (subject || null) !== (prevLead.v || null)) {
+      h += '<div class="sfd-divider">' + (subject ? 'Now asking about ' + esc(labelOf(subject, x.label)) : 'Now asking about the whole market') + '</div>';
+      prevLead.v = subject;
+    }
+    var body = x.role === 'agent' ? R.markersToLinks(x.text, {thread: st.thread, known: known}) : esc(x.text).replace(/\n/g, '<br>');
+    h += '<div class="sfd-turn ' + x.role + '"><div class="sfd-bubble">' + body + '</div>';
+    if (x.role === 'agent') h += '<div class="sfd-meta">' + metaLine(x) + '</div>';
+    else if (subject) h += '<div class="sfd-meta">About ' + chip(subject, labelOf(subject, x.label)) + '</div>';
+    else if (x.scope === 'thread') h += '<div class="sfd-meta">About ' + (x.leads || []).map(function (t) { return chip(t, labelOf(t)); }).join(' ') + '</div>';
+    else h += '<div class="sfd-meta">About the whole market</div>';
+    return h + '</div>';
+  }
+  function metaLine(x) { return esc(x.kind === 'llm' ? 'AI answer' : 'Template answer'); }
+
+  function renderLog() {
+    var t = threadObj(), h = '', prev = {v: undefined};
+    if (!t || !t.turns.length) {
+      h = '<p class="mut sfd-empty">Ask about this lead or the whole market. Open another lead any time: the conversation stays.</p>';
+      if (t && t.fromLink) h += '<p class="mut sfd-empty">This link started a new conversation here. Earlier messages live in the browser that wrote them.</p>';
+    } else t.turns.forEach(function (x) { h += turnHtml(x, prev); });
+    els.log.innerHTML = h;
+    els.log.scrollTop = els.log.scrollHeight;
+  }
+
+  function scopeCost(scope) { return ''; }   // filled in by the credit meter (next commit)
+  function renderComposer() {
+    var sc = effectiveScope(), btn = function (id, label, disabled) {
+      return '<button type="button" class="sfd-sc" data-scope="' + id + '" aria-pressed="' + (sc === id) + '"' + (disabled ? ' disabled' : '') + '>' + label + scopeCost(id) + '</button>';
+    };
+    els.scope.innerHTML = btn('lead', 'This lead', !st.lead) + (threadLeads().length > 1 ? btn('thread', 'This conversation\u2019s leads', false) : '') + btn('dataset', 'Whole market', false);
+    els.input.placeholder = sc === 'lead' ? 'Ask about ' + (st.lead ? st.lead.addr : 'this lead') : sc === 'thread' ? 'Compare the leads in this conversation' : 'Ask about the whole market';
+    renderMeter();
+  }
+  function renderMeter() { els.send.textContent = 'Send'; els.meter.textContent = ''; }
+
+  function renderDock() {
+    var t = threadObj(), n = t ? t.turns.length : 0;
+    els.dock.textContent = st.lead ? 'Ask the agent about ' + st.lead.addr + (n ? ' \u00b7 ' + n + ' messages' : '') : 'Agent \u00b7 ' + n + ' messages';
+    els.dock.hidden = st.open || (!st.lead && !n);
+  }
+
+  function renderAll() {
+    renderThreads(); renderCtx(); renderLog(); renderComposer(); renderDock();
+    els.root.setAttribute('data-open', st.open ? '1' : '0');
+    els.sheet.hidden = !st.open;
+    document.body.classList.toggle('sfd-agent-open', st.open);
+  }
+
+  // ---- thread handling -----------------------------------------------------------------------------------------------
+  function adoptCurrent() {
+    if (st.thread) return;
+    var c = store.current(market());
+    if (c) { st.thread = c.id; N.setThread(c.id); }
+  }
+  function ensureThread() {
+    if (!st.thread) { st.thread = store.create(market()).id; N.setThread(st.thread); }
+    return st.thread;
+  }
+  function switchThread(id) {
+    if (id === '__new') { st.thread = null; var t = store.create(market()); st.thread = t.id; N.setThread(t.id); }
+    else if (store.get(id)) { st.thread = id; store.setCurrent(market(), id); N.setThread(id); }
+    renderAll();
+  }
+
+  // ---- sending -----------------------------------------------------------------------------------------------------
+  function send(text, opts) {
+    opts = opts || {};
+    if (!text || st.busy) return;
+    var scope = effectiveScope(), lead = st.lead, tid = ensureThread();
+    var base = {scope: scope, viewing: lead ? lead.tag : null};
+    if (scope === 'lead') { base.lead = lead.tag; base.label = lead.addr; }
+    if (scope === 'thread') { base.leads = threadLeads().slice(0, 5).map(function (x) { return x.tag; }); }
+    store.addTurn(tid, Object.assign({role: 'user', text: text}, base));
+    els.input.value = ''; st.draft = '';
+    st.busy = true; renderAll();
+    var history = (threadObj().turns || []).slice(-7, -1).map(function (x) { return {role: x.role, text: x.text, lead: x.lead || null}; });
+    var req = {text: text, qid: opts.qid || null, scope: scope, lead: lead ? lead.tag : null, leads: base.leads || [], market: market(), thread: tid, history: history};
+    Promise.resolve().then(function () { return api.answerer ? api.answerer(req) : {text: 'No answer source is registered yet.', kind: 'template', cost: 0}; })
+      .catch(function (e) { return {text: 'That did not work (' + String(e && e.message || e) + '). Nothing was charged.', kind: 'template', cost: 0}; })
+      .then(function (ans) {
+        store.addTurn(tid, Object.assign({role: 'agent', text: ans.text, kind: ans.kind || 'template', cost: ans.cost || 0}, base));
+        st.busy = false; renderAll();
+      });
+  }
+
+  // ---- open / close / route ----------------------------------------------------------------------------------------
+  api.open = function () {
+    st.open = true; adoptCurrent(); N.setAgentOpen(true); renderAll();
+    setTimeout(function () { els.sheet.focus(); }, 0);
+  };
+  api.close = function () { st.open = false; N.setAgentOpen(false); renderAll(); var b = document.querySelector('.sfd-ask'); if (b) b.focus(); };
+  api.copyLink = function () {
+    var url = N.absoluteUrl(market()), done = function () { toast('Link copied'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
+    else window.prompt('Copy this link', url);
+  };
+  function toast(msg) {
+    var t = document.createElement('div'); t.className = 'sfd-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    document.body.appendChild(t); setTimeout(function () { t.remove(); }, 1800);
+  }
+  api.state = function () { return {open: st.open, thread: st.thread, lead: st.lead && st.lead.tag, scope: effectiveScope()}; };
+  api.store = store;
+
+  function onRoute(r) {
+    st.lead = r.view === 'lead' ? leadRow(r.arg) : null;
+    if (r.params.t) { var t = store.ensure(market(), r.params.t); st.thread = t.id; }
+    st.open = r.params.agent === '1';
+    if (st.open) adoptCurrent();
+    renderAll();
+  }
+
+  build();
+  window.SFDAgent = api;
+  N.on(onRoute);
+})();

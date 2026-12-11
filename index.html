@@ -80,7 +80,7 @@ nav button:focus-visible{outline-offset:-3px}
 header:has(>.card){position:relative}header>.card{margin:0 0 8px}
 </style>
 <!-- sfd:billing-script: feat/billing loads its script here (it fills #sfd-paywall-banner and #sfd-plan-screen). -->
-<link rel="stylesheet" href="/agent.css"><script src="/lib/agent-route.js"></script><script src="/nav.js"></script>
+<link rel="stylesheet" href="/agent.css"><script src="/lib/agent-route.js"></script><script src="/lib/agent-thread.js"></script><script src="/nav.js"></script>
 </head><body>
 <header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div></header>
 <!-- HOOK: paywall banner slot. Empty and hidden until the billing feature (branch feat/billing) fills it. Layout only, no logic here. -->
@@ -209,7 +209,7 @@ function leadsView(){
 function lead(tag){
   const l=leads.find(x=>x.tag===tag);if(!l){if(window.SFDNav)SFDNav.notice('That lead is not in the current pull (it may have cleared, or the link is for another market). Showing the list.');return go('leads',{replace:true})}const c=crm(tag);if(!l.stale){const {stale,...snap}=l;c.lead=snap;save()}
   const fc=(l.signals.foreclosure||[])[0];
-  M.innerHTML=`<button class="b alt" onclick="window.SFDNav?SFDNav.backToList():history.back()">\u2190 List</button>
+  M.innerHTML=`<div class="sfd-actions"><button class="b alt" onclick="window.SFDNav?SFDNav.backToList():history.back()">\u2190 List</button><button class="b sfd-ask" onclick="window.SFDAgent&&SFDAgent.open()">Ask the agent</button><button class="b alt" onclick="window.SFDAgent&&SFDAgent.copyLink()">Copy link</button></div>
   <div class="card"><div class="row"><div class="addr">${esc(l.addr)}</div><div class="score">${l.score}${PILOT?'<div class="mut">priority</div>':''}</div></div>
   ${l.stale?`<div class="mut" style="color:#fc6">Dropped from the latest pull (signals may have cleared). Kept because you worked it. Data from ${l.as_of}.</div>`:''}
   <div class="mut">Parcel ${l.tag} · ${esc(l.county)}${l.muni?' · '+esc(l.muni):''}${PILOT&&!l.units?' · units unknown':' · '+(l.units||1)+' unit'}${l.sqft?' · '+Math.round(l.sqft/43560*100)/100+' ac lot':''}${l.year?' · built '+l.year:''}${PILOT&&l.bedrooms?' · '+l.bedrooms+' bedrooms':''}${l.value?' · assessed '+fmt(l.value):''}</div><div>${tags(l)}</div>
@@ -342,4 +342,4 @@ function pilotStart(){
 function pilotMore(){M.innerHTML=`<div class="card"><b>Southern California workspace</b><p>Notes, buyers, follow-ups, backups and webhook settings are kept separately for each county in this browser. They are not shared with other people or the main app. Back up regularly.</p><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore backup</button></div><div class="card"><b>Send records to another CRM</b><p>Export CSV from Leads. Optional webhook posts records when you change status or log contact.</p><input placeholder="Webhook URL" value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div><div class="card"><b>California safeguards</b><p>${MK.law} Assessed values are not market valuations. The offer calculator is a scenario tool, not a valuation.</p><a href="docs/oc-pilot.md">Operations and source notes</a> · <a href="#start">Coverage</a></div>`}
 loadMarkets().then(load).catch(e=>{M.textContent='Could not load Southern California markets: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
-</script><script src="/app.js" defer></script></body></html>
+</script><script src="/app.js" defer></script><script src="/agent.js" defer></script></body></html>
