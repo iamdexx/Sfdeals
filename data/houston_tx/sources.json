@@ -1,18 +1,18 @@
 {
  "parcels:Harris County": {
   "allow_empty": false,
-  "error": "{'code': 500, 'message': 'Error performing query operation', 'details': []}",
-  "fetched_at": "2026-12-11T10:42:30Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-11T11:15:32Z",
+  "last_nonzero_at": "2026-12-11T11:15:32Z",
+  "last_nonzero_rows": 255302,
+  "rows": 255302,
+  "status": "ok"
  },
  "signal:Harris County:building_case": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:49Z",
-  "last_nonzero_at": "2026-12-11T10:39:49Z",
+  "fetched_at": "2026-12-11T11:09:55Z",
+  "last_nonzero_at": "2026-12-11T11:09:55Z",
   "last_nonzero_rows": 321,
   "rows": 321,
   "status": "ok"
@@ -20,8 +20,8 @@
  "signal:Harris County:dangerous": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:48Z",
-  "last_nonzero_at": "2026-12-11T10:39:48Z",
+  "fetched_at": "2026-12-11T11:09:55Z",
+  "last_nonzero_at": "2026-12-11T11:09:55Z",
   "last_nonzero_rows": 1156,
   "rows": 1156,
   "status": "ok"
@@ -29,8 +29,8 @@
  "signal:Harris County:nuisance_case": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:57Z",
-  "last_nonzero_at": "2026-12-11T10:39:57Z",
+  "fetched_at": "2026-12-11T11:10:01Z",
+  "last_nonzero_at": "2026-12-11T11:10:01Z",
   "last_nonzero_rows": 19466,
   "rows": 19466,
   "status": "ok"
@@ -38,8 +38,8 @@
  "signal:Harris County:tax_delinquent": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:47Z",
-  "last_nonzero_at": "2026-12-11T10:39:47Z",
+  "fetched_at": "2026-12-11T11:09:54Z",
+  "last_nonzero_at": "2026-12-11T11:09:54Z",
   "last_nonzero_rows": 36653,
   "rows": 36653,
   "status": "ok"
@@ -47,17 +47,35 @@
  "signal:Harris County:tax_suit": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:36Z",
-  "last_nonzero_at": "2026-12-11T10:39:36Z",
+  "fetched_at": "2026-12-11T11:09:47Z",
+  "last_nonzero_at": "2026-12-11T11:09:47Z",
   "last_nonzero_rows": 5724,
   "rows": 5724,
+  "status": "ok"
+ },
+ "step:parcels": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T11:15:39Z",
+  "last_nonzero_at": "2026-12-11T11:15:39Z",
+  "last_nonzero_rows": 255302,
+  "rows": 255302,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T11:15:51Z",
+  "last_nonzero_at": "2026-12-11T11:15:51Z",
+  "last_nonzero_rows": 293969,
+  "rows": 293969,
   "status": "ok"
  },
  "step:signals": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:39:58Z",
-  "last_nonzero_at": "2026-12-11T10:39:58Z",
+  "fetched_at": "2026-12-11T11:10:02Z",
+  "last_nonzero_at": "2026-12-11T11:10:02Z",
   "last_nonzero_rows": 63320,
   "rows": 63320,
   "status": "ok"
