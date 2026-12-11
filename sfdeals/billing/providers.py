@@ -1,98 +1,116 @@
-"""Provider-agnostic skip tracing.
+"""TraceProvider interface (spec section 7) and implementations.
 
-Every provider implements SkipTraceProvider.trace(); the meter only ever sees a TraceResult, so swapping
-Tracerfy for Skip Sherpa (or anything else) is a config change plus one adapter class."""
+mode 'byo_key': the customer's own provider key; we resell nothing and bill nothing for the trace.
+mode 'resell' : our provider account; metered against included traces and overage. Only constructible
+               when the provider's resale_permitted is true in config (W2: written consent + attorney)."""
 import hashlib
 import json
 import os
 from abc import ABC, abstractmethod
-from dataclasses import dataclass, field
+
+from .config import resell_authorized
+
+DNC_WARNING = "On a Do Not Call list. Do not call or text unless you have a legal basis."
 
 
-@dataclass
-class TraceRequest:
-    address: str
-    city: str
-    state: str
-    zip: str = ""
-    owner_name: str = ""
-    mode: str = "standard"  # standard | instant (see config skip_trace.modes)
-
-
-@dataclass
-class TraceResult:
-    hit: bool
-    phones: list = field(default_factory=list)  # [{"number", "type", "dnc"}]
-    emails: list = field(default_factory=list)
-    name: str = ""
-    provider: str = ""
-    provider_ref: str = ""
-    raw_cost_cents: float = 0.0  # what the provider charged us for this call (0 on a miss)
+class ProviderError(RuntimeError):
+    """Outage, timeout or bad response: no charge, no increment (criterion 23)."""
 
 
 class ProviderNotConfigured(RuntimeError):
     pass
 
 
-class SkipTraceProvider(ABC):
+class ResaleNotPermitted(PermissionError):
+    pass
+
+
+class TraceProvider(ABC):
     name = "base"
+    mode = "resell"
 
     def __init__(self, cfg):
         self.cfg = cfg
-        self.costs = cfg["skip_trace"]["providers"][self.name]
-
-    def cost_cents(self, mode, hit):
-        """Providers on our shortlist bill per hit; misses cost 0."""
-        return float(self.costs[f"{mode}_cost_cents"]) if hit else 0.0
+        self.pcfg = cfg["trace"]["providers"].get(self.name, {})
 
     @abstractmethod
-    def trace(self, req: TraceRequest) -> TraceResult: ...
+    def lookup(self, address, city, state, zip="", owner=None):
+        """-> {hit, phones:[{number,type}], emails, cost_cents, ref}. Raise ProviderError on failure."""
+
+    def dnc_scrub(self, phones):
+        """-> phones with dnc bool. Default: mock list (numbers ending in 13 are flagged)."""
+        return [dict(p, dnc=bool(p.get("dnc")) or p["number"].endswith("13")) for p in phones]
 
 
-class MockProvider(SkipTraceProvider):
-    """Deterministic test double: same input, same answer. Addresses whose hash ends in 0-2 (about 30%)
-    miss, to exercise the misses-are-free path. Never makes a network call."""
+class MockTraceProvider(TraceProvider):
+    """Deterministic, no network. Set fail=True to simulate an outage. calls counts lookups."""
     name = "mock"
 
-    def trace(self, req):
-        h = hashlib.sha256(f"{req.address}|{req.city}|{req.state}".upper().encode()).hexdigest()
-        hit = int(h[-1], 16) % 10 > 2
-        phones = [{"number": "555-01%02d" % (int(h[:2], 16) % 100), "type": "mobile", "dnc": False}] if hit else []
-        return TraceResult(hit=hit, phones=phones, emails=[], name=req.owner_name or ("OWNER " + h[:4].upper() if hit else ""),
-                           provider=self.name, provider_ref="mock-" + h[:12], raw_cost_cents=self.cost_cents(req.mode, hit))
+    def __init__(self, cfg, mode="resell", fail=False, always_hit=None):
+        super().__init__(cfg)
+        self.mode, self.fail, self.always_hit, self.calls = mode, fail, always_hit, 0
+
+    def lookup(self, address, city, state, zip="", owner=None):
+        self.calls += 1
+        if self.fail:
+            raise ProviderError("mock outage")
+        h = hashlib.sha256(f"{address}|{city}|{state}".upper().encode()).hexdigest()
+        hit = self.always_hit if self.always_hit is not None else int(h[-1], 16) % 10 > 2
+        phones = [{"number": "555-01%02d" % (int(h[:2], 16) % 100), "type": "mobile"}] if hit else []
+        return {"hit": hit, "phones": phones, "emails": [], "cost_cents": self.pcfg.get("cost_cents", 10) if hit else 0,
+                "ref": "mock-" + h[:10]}
 
 
-class TracerfyProvider(SkipTraceProvider):
-    """Adapter over the existing Tracerfy client (sfdeals/stl/skiptrace.py). Needs TRACERFY_API_KEY, which
-    requires a Tracerfy account and credits: a human-only wall (Deaven). Without the key it refuses."""
+class TracerfyProvider(TraceProvider):
+    """Our Tracerfy account (resell). Refuses unless resale is authorized and TRACERFY_API_KEY is set."""
     name = "tracerfy"
+    mode = "resell"
 
-    def trace(self, req):
-        key = os.environ.get("TRACERFY_API_KEY")
-        if not key:
-            raise ProviderNotConfigured("TRACERFY_API_KEY not set (Tracerfy account is a Deaven-only wall)")
-        # TODO(tracerfy): standard mode should use the batch Advanced trace (2 credits, async + webhook).
-        # Until that's wired, both modes use the instant lookup and are costed as instant.
-        r = self._lookup(key, req)
-        hit = bool(r.get("hit"))
-        return TraceResult(hit=hit, phones=r.get("phones", []), emails=r.get("emails", []), name=r.get("name", ""),
-                           provider=self.name, raw_cost_cents=self.cost_cents("instant", hit))
+    def __init__(self, cfg):
+        super().__init__(cfg)
+        if not resell_authorized(cfg):
+            raise ResaleNotPermitted("tracerfy resale_permitted=false: get Tracerfy's written consent + attorney review (W2)")
+        self.key = os.environ.get("TRACERFY_API_KEY")
+        if not self.key:
+            raise ProviderNotConfigured("TRACERFY_API_KEY not set (Deaven funds the account, W3)")
 
-    def _lookup(self, key, req):
-        from ..stl import skiptrace as tf
-        from ..util import fetch
-        body = {"address": req.address.title(), "city": req.city, "state": req.state, "zip": req.zip[:5], "find_owner": True}
+    def lookup(self, address, city, state, zip="", owner=None):
+        return _tracerfy_lookup(self.key, address, city, state, zip, self.pcfg.get("cost_cents", 10))
+
+
+class ByoKeyProvider(TraceProvider):
+    """The customer's own Tracerfy key (sent per request, never stored in the repo or logged)."""
+    name = "tracerfy"
+    mode = "byo_key"
+
+    def __init__(self, cfg, customer_key):
+        super().__init__(cfg)
+        if not customer_key:
+            raise ProviderNotConfigured("BYO mode: add your own skip-trace provider key in Plan settings")
+        self.key = customer_key
+
+    def lookup(self, address, city, state, zip="", owner=None):
+        r = _tracerfy_lookup(self.key, address, city, state, zip, 0)
+        r["cost_cents"] = 0  # the customer pays their provider directly
+        return r
+
+
+def _tracerfy_lookup(key, address, city, state, zip, cost):
+    from ..stl import skiptrace as tf
+    from ..util import fetch
+    body = {"address": address.title(), "city": city, "state": state, "zip": str(zip)[:5], "find_owner": True}
+    try:
         raw = fetch(tf.BASE + "/v1/api/trace/lookup/", data=json.dumps(body).encode(),
                     headers={"Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "sfdeals/1.0"},
-                    timeout=60, retries=1)
-        return tf.parse(json.loads(raw))
+                    timeout=30, retries=1)
+        r = tf.parse(json.loads(raw))
+    except Exception as e:  # noqa: BLE001
+        raise ProviderError(str(e)[:120]) from None
+    return {"hit": r["hit"], "phones": r["phones"], "emails": r["emails"], "cost_cents": cost if r["hit"] else 0, "ref": ""}
 
 
-REGISTRY = {"mock": MockProvider, "tracerfy": TracerfyProvider}
-
-
-def get_provider(cfg, name=None):
-    name = name or cfg["skip_trace"]["default_provider"]
-    if name not in REGISTRY:
-        raise ProviderNotConfigured(f"no adapter for provider {name}")
-    return REGISTRY[name](cfg)
+def provider_for(cfg, entitlement, customer_key=None):
+    """Pick the provider for a user: resell only if authorized AND the user is on resell mode."""
+    if entitlement["trace_mode"] == "resell" and resell_authorized(cfg):
+        return TracerfyProvider(cfg)
+    return ByoKeyProvider(cfg, customer_key)
