@@ -72,7 +72,7 @@ def test_unordered_name_is_not_guessed():
 
 
 def test_deceased_slot_is_mail_first_and_unconfirmed():
-    d = dossier.build(OC, "orangeco_ca", state="CA", deceased={"published": "2026-11-30", "source": "test", "match_basis": "last name + ZIP", "confidence": "low"})
+    d = dossier.build(OC, "orangeco_ca", state="CA", deceased={"obit_name": "Thomas R Field", "obit_city": "Anaheim", "died": "2026-11-30", "source": "test", "match_basis": "surname FIELD", "confidence": "medium"})
     n = narrative.generate(d)
     assert n["opener"].startswith("Mail first") and "unconfirmed" in n["why_now"]
 
@@ -129,3 +129,41 @@ def test_real_market_dossiers_validate_and_pass_guard(market):
         x["narrative"] = narrative.generate(x)  # raises if the template ever fails the guard
         validate(dossier.compact(x), SCHEMA)
         assert sum(p["points"] for p in x["score"]["breakdown"]) == lead["score"]
+
+
+OBIT_FIXTURE = ROOT / "tests/fixtures/obit_matches_ventura_sample.json"  # two real records (high + medium) from sfdeals.metro.score output
+
+
+def test_obit_matches_fixture_maps_onto_dossier_slot():
+    doc = json.loads(OBIT_FIXTURE.read_text())
+    slots = dossier.deceased_slots(doc)
+    assert set(slots) == {m["tag"] for m in doc["matches"]} and {s["confidence"] for s in slots.values()} == {"high", "medium"}
+    hi = slots["090010109"]
+    assert hi["obit_name"] == "Joaquin Gonzales Castor" and hi["obit_city"] == "Ventura" and hi["died"] == "2026-11-04"
+    assert hi["source_url"].startswith("https://www.echovita.com/") and "surname CASTOR" in hi["match_basis"] and hi["score"] == 115
+    assert dossier.deceased_slots({}) == {} and dossier.deceased_slots(None) == {}
+    assert dossier.deceased_slots({"matches": [{"tag": "t", "confidence": "low", "obit_name": "X"}]}) == {}
+
+
+@pytest.mark.parametrize("tag,conf", [("090010109", "high"), ("070005221", "medium")])
+def test_dossier_from_real_obit_matches_file(tmp_path, monkeypatch, tag, conf):
+    """data/<market>/obit_matches.json (the obituary branch's format) -> dossier slot -> unconfirmed, letter-only narrative."""
+    from sfdeals import util
+    monkeypatch.setattr(util, "DATA", tmp_path)
+    (tmp_path / "ventura_ca").mkdir()
+    (tmp_path / "ventura_ca/obit_matches.json").write_text(OBIT_FIXTURE.read_text())
+    lead = {**OC, "tag": tag, "cid": tag, "owner": "CASTOR JOAQUIN G-MARIA ET AL", "county": "Ventura County", "muni": "Ventura"}
+    other = {**OC, "tag": "no-match", "cid": "no-match"}
+    (tmp_path / "ventura_ca/leads.json").write_text(json.dumps({"as_of": "2026-12-11", "updated": "2026-12-11T00:00:00Z", "leads": [lead, other]}))
+    assert dossier.run("ventura_ca") == "2 dossiers"
+    shards = {}
+    for t in (tag, "no-match"):
+        shards.update(json.loads((tmp_path / "ventura_ca/dossiers" / (dossier.shard(t) + ".json")).read_text()))
+    d = shards[tag]
+    validate(d, SCHEMA)
+    pdo = d["possible_deceased_owner"]
+    assert pdo["confidence"] == conf and pdo["died"] and pdo["obit_name"] and pdo["source_url"] and pdo["match_basis"]
+    n = d["narrative"]
+    assert n["guard"] == "pass" and "unconfirmed" in n["why_now"] and pdo["obit_name"] in n["why_now"] and pdo["died"] in n["why_now"]
+    assert n["opener"].startswith("Mail first, no call") and "unconfirmed" in n["why_now"]
+    assert shards["no-match"]["possible_deceased_owner"] is None and not shards["no-match"]["narrative"]["opener"].startswith("Mail first")
