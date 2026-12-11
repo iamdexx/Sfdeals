@@ -11,7 +11,7 @@ from .markets import MARKETS
 from .util import ROOT
 
 OUT = ROOT / "site"
-APP = "https://sfdeals.pages.dev"
+APP = "https://sfdeals.vercel.app"
 BRAND = "Deals"
 SIGNAL_COPY = {
     "pre-foreclosure": ("Pre-foreclosure", "The lender has recorded a successor trustee or a notice of sale. The newspaper notice and auction usually follow in 3 to 8 weeks. The owner can still sell."),
@@ -156,7 +156,7 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     urls.insert(1, "/metros/")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{{SITE}}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls) + "</urlset>")
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    # Cloudflare Pages serves 404.html with a real 404 status for unknown paths (no soft-404 homepage)
+    # 404.html is served with a real 404 status for unknown paths on static hosts (no soft-404 homepage)
     (OUT / "404.html").write_text(page(f"{BRAND}: page not found", "Page not found.", NOT_FOUND, "/404", "{SITE}/").replace("<head>", '<head><meta name="robots" content="noindex">', 1))
     return len(urls)
 
