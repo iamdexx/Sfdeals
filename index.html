@@ -277,4 +277,7 @@ function pilotStart(){
 function pilotMore(){M.innerHTML=`<div class="card"><b>Separate pilot workspace</b><p>Notes, buyers, follow-ups, backups and webhook settings are kept separately for each pilot county in this browser. They are not shared with other people or the main app. Back up regularly.</p><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore pilot backup</button></div><div class="card"><b>Send records to another CRM</b><p>Export CSV from Leads. Optional webhook posts records when you change status or log contact.</p><input placeholder="Webhook URL" value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div><div class="card"><b>California pilot safeguards</b><p>${MK.law} Assessed values are not market valuations. The offer calculator is a scenario tool, not a valuation.</p><a href="docs/oc-pilot.md">Pilot operations and source notes</a> · <a href="#start">Coverage</a></div>`}
 loadMarkets().then(load).catch(e=>{M.textContent='Could not load pilot configuration: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
-</script></body></html>
+</script>
+<!-- billing (feat/billing): paywall/trial/meter; fills #sfb-banner and #sfb-plan when the PWA adds them -->
+<link rel="stylesheet" href="/billing/billing.css"><script src="/billing/meter.js" defer></script><script src="/billing/checkout.js" defer></script><script src="/billing/paywall.js" defer></script>
+</body></html>

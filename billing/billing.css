@@ -1,0 +1,8 @@
+/* Paywall banner + plan screen. Uses the app's CSS variables when present. */
+.sfb-banner{background:var(--card,#1a1d24);border:1px solid var(--warn,#ffb020);color:var(--fg,#f2f4f8);border-radius:10px;padding:10px 12px;margin:8px 12px;font-size:14px}
+.sfb-banner a{color:var(--acc,#3ddc84);font-weight:600}
+.sfb-plan h2{font-size:18px;margin:12px 0}
+.sfb-matrix{width:100%;border-collapse:collapse;font-size:14px}
+.sfb-matrix th,.sfb-matrix td{padding:8px 6px;border-bottom:1px solid var(--line,#2a2f3a);text-align:left}
+.sfb-matrix td+td,.sfb-matrix th+th{text-align:center;width:22%}
+.sfb-cta{display:block;text-align:center;background:var(--acc,#3ddc84);color:#0f1115;font-weight:700;border-radius:12px;padding:14px;text-decoration:none;min-height:48px}
