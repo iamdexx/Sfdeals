@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1115"><meta name="color-scheme" content="dark"><meta name="apple-mobile-web-app-title" content="SF Deals"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0f1115"><meta name="color-scheme" content="dark light"><meta name="apple-mobile-web-app-title" content="SF Deals"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icon-192.png">
 <title>Deals</title>
+<script>/* theme: dark by default, light toggle remembered on this device */(function(){try{var t=localStorage.getItem("sfd_theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch(e){document.documentElement.dataset.theme="dark"}})();</script>
 <style>
 :root{--bg:#0f1115;--card:#1a1d24;--mut:#8b93a3;--fg:#f2f4f8;--acc:#3ddc84;--warn:#ffb020;--bad:#ff5a5f;--line:#2a2f3a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 -apple-system,system-ui,sans-serif;padding-bottom:70px}
@@ -78,27 +79,11 @@ nav button:focus-visible{outline-offset:-3px}
 @media (min-width:600px){.card{padding:16px 18px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 header:has(>.card){position:relative}header>.card{margin:0 0 8px}
-.mt-hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}.mt-hero h2{margin:0 0 8px}
-.mt-kpis{display:flex;gap:12px}.mt-kpis>div{flex:1;background:#0f1115;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.mt-kpis b{display:block;font-size:26px}.mt-kpis span{color:var(--mut);font-size:13px}.mt-kpis .hot b{color:var(--bad)}
-.mt-filters{position:sticky;top:var(--hdrh,64px);z-index:4;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--line)}
-.mt-frow{display:flex;gap:8px;align-items:center}.mt-frow input{margin:0;flex:1;min-width:0}
-.mt-seg{display:flex;flex:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}.mt-seg button{min-height:40px;min-width:60px;border:0;border-radius:8px;background:none;color:var(--mut);font-weight:700;font-size:14px}.mt-seg button[aria-pressed=true]{background:#262b36;color:var(--fg)}
-.mt-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}.mt-chip{flex:none;min-height:38px;padding:6px 12px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:14px;white-space:nowrap}.mt-chip b{color:var(--mut);margin-left:4px}.mt-chip[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
-.mt-frow2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.mt-frow2 .mut{flex:1}.mt-frow2 .b{margin:4px 0;min-height:40px;padding:8px 12px;font-size:14px}
-.mt-table{width:100%;border-collapse:separate;border-spacing:0 8px}.mt-table th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;padding:0 10px}
-.mt-row td{background:var(--card);padding:10px;vertical-align:top;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.mt-row td:first-child{border-left:1px solid var(--line);border-radius:12px 0 0 12px}.mt-row td:last-child{border-right:1px solid var(--line);border-radius:0 12px 12px 0}.mt-row{cursor:pointer}.mt-row:focus-visible td{outline:2px solid var(--focus)}
-.mt-row td.score{font-size:20px;font-weight:800;text-align:right}
-@media (max-width:700px){.mt-table thead{display:none}.mt-table,.mt-table tbody,.mt-row,.mt-row td{display:block}.mt-row{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;position:relative;padding:10px 64px 10px 12px}.mt-row td{border:0!important;border-radius:0!important;padding:2px 0;background:none}.mt-row td.score{position:absolute;top:10px;right:12px}}
-.tag.sev-hot{background:#3a1518;color:#ff6b6f;font-weight:700}.tag.sev-strong{background:#3a2112;color:#ff9a4d;font-weight:600}.tag.sev-med{background:#3a2f10;color:#ffc233}.tag.sev-tag{background:#262b36;color:#cfd5e1}
-.mt-map{height:calc(100vh - 360px);min-height:320px;border-radius:14px;border:1px solid var(--line);overflow:hidden;margin:10px 0}
-.mt-zip{display:flex!important;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:13px;border:2px solid rgba(255,255,255,.85);box-shadow:0 2px 8px rgba(0,0,0,.4)}.mt-zip.sev-hot{background:#e5484d}.mt-zip.sev-strong{background:#f76b15}.mt-zip.sev-med{background:#d4a017;color:#1a1300}.mt-zip.sev-tag{background:#6b7280}
-.mt-signals h3{margin:14px 0 6px}.mt-sigs{margin:0;padding-left:18px}.mt-sigs li{margin:6px 0}
-@media (min-width:1000px){main{max-width:1100px}}
 </style>
 <!-- sfd:billing-script: feat/billing loads its script here (it fills #sfd-paywall-banner and #sfd-plan-screen). -->
-<script src="/metro-template.js"></script>
+<link rel="stylesheet" href="/ui.css"><script src="/metro-template.js"></script>
 </head><body>
-<header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div></header>
+<header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div><button type="button" id="sfd-theme" class="sfd-theme" onclick="toggleTheme()" aria-label="Switch to light mode" title="Light / dark">☀︎</button></header>
 <!-- HOOK: paywall banner slot. Empty and hidden until the billing feature (branch feat/billing) fills it. Layout only, no logic here. -->
 <div id="sfd-paywall-banner" class="slot" role="region" aria-label="Plan notice" hidden></div>
 <main id="main"></main>
@@ -119,6 +104,8 @@ if(new URLSearchParams(location.search).get('pilot')){location.replace('/?m=oran
 const STORAGE=localStorage;
 const DATA_ROOT='data';
 const $=s=>document.querySelector(s), M=$('#main');
+function toggleTheme(){const r=document.documentElement,t=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=t;try{localStorage.setItem('sfd_theme',t)}catch(e){}syncTheme();if(view==='leads')leadsView()}
+function syncTheme(){const l=document.documentElement.dataset.theme==='light',b=$('#sfd-theme');if(b){b.textContent=l?'\u263e\ufe0e':'\u2600\ufe0e';b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode')}const m=document.querySelector('meta[name=theme-color]');if(m)m.content=l?'#f4f6fa':'#0b0d12'}
 let leads=[],buyers=[],meta={},view='today',filter='',sig='all';
 const MARKETS={
  sf:{name:'Sioux Falls',st:'SD',key:'sfdeals',q:' Sioux Falls SD',sigs:['all','sheriff','tax','citation','absentee','out of state'],
@@ -172,9 +159,8 @@ async function load(){
 function go(v){view=v;location.hash=v;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));({start,today:todayView,leads:leadsView,calc,buyers:buyersView,more,lead})[v.split(':')[0]](v.split(':')[1]);window.scrollTo(0,0)}
 function fresh(m){if(!m.updated)return `data ${m.as_of}`;const h=(Date.now()-Date.parse(m.updated))/36e5;const t=h<1?`${Math.max(1,Math.round(h*60))} min ago`:h<48?`${Math.round(h)} h ago`:`${Math.round(h/24)} days ago`;return h>8?`<span style="color:#f66">updated ${t}, pull may be stuck</span>`:`updated ${t}`}
 function fmtPhone(n){n=String(n).replace(/\D/g,'');return n.length===10?`(${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`:n}
-function tags(l){return l.why.map(w=>`<span class="tag ${/sheriff|bank|condemned|land tax|trustee|tax sale|pre-foreclosure/.test(w)?'fc':/tax|citation|violation|vacant|secure/.test(w)?'hot':''}">${esc(w)}</span>`).join('')}
-function card(l){const c=crm(l.tag);return `<div class="card" onclick="go('lead:${l.tag}')"><div class="row"><div class="addr">${esc(l.addr)}</div><div class="score">${l.score}</div></div>
-<div class="mut">${esc(l.owner||'')} ${l.mail&&l.mail!==l.addr?'· mails to '+esc(l.mail_city||l.mail):''}</div><div>${tags(l)} <span class="status st-${c.status}">${c.status}</span>${c.next?` <span class="mut">next ${c.next}</span>`:''}</div></div>`}
+function tags(l){return SFDMetro.chips(l)}
+function card(l){const c=crm(l.tag);return SFDMetro.cardHtml(l,c.status,c.next).replace('<div class="card mt-row"','<div class="card mt-row" onclick="go(\'lead:'+l.tag+'\')"')}
 function todayView(){
   const d=today(),due=leads.filter(l=>{const c=S.crm[l.tag];return c&&c.next&&c.next<=d&&c.status!=='dead'});
   const held=heldTags(),fresh=leads.filter(l=>held.has(l.tag)&&!touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>b.score-a.score).slice(0,25);
@@ -200,7 +186,9 @@ function lead(tag){
   const l=leads.find(x=>x.tag===tag);if(!l)return go('leads');const c=crm(tag);if(!l.stale){const {stale,...snap}=l;c.lead=snap;save()}
   const fc=(l.signals.foreclosure||[])[0];
   M.innerHTML=`<button class="b alt" onclick="history.back()">Back</button>
-  <div class="card"><div class="row"><div class="addr">${esc(l.addr)}</div><div class="score">${l.score}</div></div>
+  <div class="mt-detail-write">${SFDMetro.heroHtml(l)}</div>
+  <div class="mt-stats"><div><b>${l.score}</b><span>Score · ${SFDMetro.WORD[SFDMetro.topSeverity(l)]}</span></div><div><b>${l.value?fmt(l.value):'n/a'}</b><span>Assessed (not market)</span></div><div><b>${(l.units||1)}</b><span>Unit${(l.units||1)>1?'s':''}</span></div></div>
+  <div class="card"><div class="mt-head"><div class="addr">${esc(l.addr)}</div>${SFDMetro.badge(l)}</div>
   ${l.stale?`<div class="mut" style="color:#fc6">Dropped from the latest pull (signals may have cleared). Kept because you worked it. Data from ${l.as_of}.</div>`:''}
   <div class="mut">Parcel ${l.tag} · ${esc(l.county)}${l.muni?' · '+esc(l.muni):''}${' · '+(l.units||1)+' unit'}${l.sqft?' · '+Math.round(l.sqft/43560*100)/100+' ac lot':''}${l.year?' · built '+l.year:''}${l.value?' · assessed '+fmt(l.value):''}</div><div>${tags(l)}</div>
   ${(l.phones||[]).length?`<p><b>Phone${l.phones.length>1?'s':''}</b>${l.contact?' ('+esc(l.contact)+')':''}<br>${l.phones.map(x=>`<a href="tel:${esc(x.number)}" style="font-size:19px">${fmtPhone(x.number)}</a> <span class="mut">${esc(x.type||'')}${x.dnc?' · on Do Not Call list':''}</span>`).join('<br>')}${(l.emails||[]).length?`<br><a href="mailto:${esc(l.emails[0])}">${esc(l.emails[0])}</a>`:''}</p>`:''}
@@ -315,6 +303,6 @@ async function pushWebhook(tag){const u=STORAGE.webhook_url;if(!u)return;const l
 function exportState(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([STORAGE[MK.key]||'{}'],{type:'application/json'}));a.download=`${MK.key}-${today()}.json`;a.click()}
 function importState(i){const r=new FileReader();r.onload=()=>{STORAGE[MK.key]=r.result;location.reload()};r.readAsText(i.files[0])}
 window.onhashchange=()=>{const v=location.hash.slice(1);if(v&&v!==view)go(v)};
-loadMarkets().then(load).catch(e=>{M.textContent='Could not load Southern California markets: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
+syncTheme();loadMarkets().then(load).catch(e=>{M.textContent='Could not load Southern California markets: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
 </script><script src="/app.js" defer></script></body></html>
