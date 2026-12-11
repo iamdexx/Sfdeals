@@ -92,6 +92,118 @@
       "opened": "adddttm",
       "zip": "zip"
      }
+    },
+    {
+     "name": "abatement_lien",
+     "source": "ttc_direct_assessment_abatement",
+     "weight": 30,
+     "label": "abatement or code-enforcement charge placed on the property tax bill (LA County secured roll)",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Liens%20Secured%20Tax%20Roll/FeatureServer/0",
+     "where": "PARCEL_YEAR_SEQUENCE >= '25000'",
+     "order": "OBJECTID",
+     "slots": {
+      "n": 25,
+      "name": "F%d_AGENCY_NAME",
+      "amt": "F%d_LIEN_AMT",
+      "match": [
+       "LA CO HAZ ABATE 62",
+       "CO FIRE ABMT ENF62",
+       "BLDG CODE ENFOR 62",
+       "LKWOOD ABATEMENT56",
+       "CLB VACANT BLDGS56",
+       "LA CTY B&S NUIS 21",
+       "WEED ABATEMENT  56",
+       "BRUSH REMOVAL   21",
+       "PUB NUI ABATE-LM56",
+       "PUB NUI ABATE-GF56",
+       "HAWTHORNE WEEDS 31",
+       "CLB DEM SEC BLDG88",
+       "MPK ABATEMENT   62",
+       "CLB WEED-DEB ABT56",
+       "SM CODE ENFRCMNT62"
+      ],
+      "labels": {
+       "LA CO HAZ ABATE 62": "County weed/brush hazard abatement",
+       "CO FIRE ABMT ENF62": "County Fire abatement enforcement",
+       "BLDG CODE ENFOR 62": "County building code enforcement",
+       "LKWOOD ABATEMENT56": "Lakewood nuisance abatement",
+       "CLB VACANT BLDGS56": "Long Beach vacant building",
+       "LA CTY B&S NUIS 21": "City of LA Building & Safety nuisance abatement",
+       "WEED ABATEMENT  56": "weed abatement",
+       "BRUSH REMOVAL   21": "brush removal",
+       "PUB NUI ABATE-LM56": "public nuisance abatement",
+       "PUB NUI ABATE-GF56": "public nuisance abatement",
+       "HAWTHORNE WEEDS 31": "Hawthorne weed abatement",
+       "CLB DEM SEC BLDG88": "Long Beach demolish/secure building",
+       "MPK ABATEMENT   62": "Monterey Park abatement",
+       "CLB WEED-DEB ABT56": "Long Beach weed/debris abatement",
+       "SM CODE ENFRCMNT62": "Santa Monica code enforcement"
+      },
+      "min_amt": 150
+     },
+     "map": {
+      "tag": "PARCEL_NUMBER",
+      "agency": "_agency",
+      "owed": "_amt",
+      "roll": "PARCEL_YEAR_SEQUENCE"
+     }
+    },
+    {
+     "name": "weed_declared",
+     "source": "ttc_direct_assessment_weed_fee",
+     "weight": 8,
+     "tag_only": true,
+     "optional": true,
+     "label": "on the weed/brush hazard list (inspection fee on the tax bill)",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Liens%20Secured%20Tax%20Roll/FeatureServer/0",
+     "where": "PARCEL_YEAR_SEQUENCE >= '25000'",
+     "order": "OBJECTID",
+     "slots": {
+      "n": 25,
+      "name": "F%d_AGENCY_NAME",
+      "amt": "F%d_LIEN_AMT",
+      "match": [
+       "LA CO HAZ ABATE 62",
+       "CO FIRE ABMT ENF62",
+       "BLDG CODE ENFOR 62",
+       "LKWOOD ABATEMENT56",
+       "CLB VACANT BLDGS56",
+       "LA CTY B&S NUIS 21",
+       "WEED ABATEMENT  56",
+       "BRUSH REMOVAL   21",
+       "PUB NUI ABATE-LM56",
+       "PUB NUI ABATE-GF56",
+       "HAWTHORNE WEEDS 31",
+       "CLB DEM SEC BLDG88",
+       "MPK ABATEMENT   62",
+       "CLB WEED-DEB ABT56",
+       "SM CODE ENFRCMNT62"
+      ],
+      "labels": {
+       "LA CO HAZ ABATE 62": "County weed/brush hazard abatement",
+       "CO FIRE ABMT ENF62": "County Fire abatement enforcement",
+       "BLDG CODE ENFOR 62": "County building code enforcement",
+       "LKWOOD ABATEMENT56": "Lakewood nuisance abatement",
+       "CLB VACANT BLDGS56": "Long Beach vacant building",
+       "LA CTY B&S NUIS 21": "City of LA Building & Safety nuisance abatement",
+       "WEED ABATEMENT  56": "weed abatement",
+       "BRUSH REMOVAL   21": "brush removal",
+       "PUB NUI ABATE-LM56": "public nuisance abatement",
+       "PUB NUI ABATE-GF56": "public nuisance abatement",
+       "HAWTHORNE WEEDS 31": "Hawthorne weed abatement",
+       "CLB DEM SEC BLDG88": "Long Beach demolish/secure building",
+       "MPK ABATEMENT   62": "Monterey Park abatement",
+       "CLB WEED-DEB ABT56": "Long Beach weed/debris abatement",
+       "SM CODE ENFRCMNT62": "Santa Monica code enforcement"
+      },
+      "max_amt": 150
+     },
+     "map": {
+      "tag": "PARCEL_NUMBER",
+      "agency": "_agency",
+      "owed": "_amt",
+      "roll": "PARCEL_YEAR_SEQUENCE"
+     }
     }
    ],
    "derived": [],
