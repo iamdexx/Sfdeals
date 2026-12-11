@@ -1,9 +1,11 @@
 name: heartbeat
 on:
   schedule:
-    # every 2 hours, 6am to 10pm Central (UTC-6; an hour earlier in summer)
-    - cron: "0 12,14,16,18,20,22 * * *"
-    - cron: "0 0,2,4 * * *"
+    # every 2 hours, 6am to 10pm Central (UTC-6; an hour earlier in summer). Minute 17, not :00: GitHub delays
+    # and drops top-of-hour schedules, which is why only ~2 of 9 daily runs happened. The Cloudflare Worker in
+    # cloudflare/heartbeat-trigger/ also dispatches this workflow every 2 hours as a reliable backup trigger.
+    - cron: "17 12,14,16,18,20,22 * * *"
+    - cron: "17 0,2,4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       markets: ${{ steps.m.outputs.markets }}
+      nonblocking: ${{ steps.m.outputs.nonblocking }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,10 +26,18 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest -q tests
       - id: m
-        run: echo "markets=$(python -c 'import json; from sfdeals.markets import MARKETS; print(json.dumps(list(MARKETS)))')" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "markets=$(python -c 'import json; from sfdeals.markets import MARKETS; print(json.dumps(list(MARKETS)))')" >> "$GITHUB_OUTPUT"
+          echo "nonblocking=$(python -c 'import json; from sfdeals.markets import NONBLOCKING; print(json.dumps(list(NONBLOCKING)))')" >> "$GITHUB_OUTPUT"
+          python -c 'from sfdeals.markets import NONBLOCKING
+          print("### Non-blocking markets (known broken sources, failures do not fail the run)")
+          [print(f"- **{k}**: {v}") for k, v in NONBLOCKING.items()]' >> "$GITHUB_STEP_SUMMARY"
   pull:
     needs: plan
     runs-on: ubuntu-latest
+    # INTENTIONAL: only markets listed as "nonblocking" in their config may fail without failing the run.
+    # Every other market failing (error, 0 rows, >50% drop) fails the job and the workflow.
+    continue-on-error: ${{ contains(fromJson(needs.plan.outputs.nonblocking), matrix.market) }}
     strategy:
       fail-fast: false
       matrix:
@@ -41,6 +52,8 @@ jobs:
         env:
           TRACERFY_API_KEY: ${{ secrets.TRACERFY_API_KEY }}
       - name: keep data
+        # INTENTIONAL always(): a failed pull still uploads sources.json (the guard record) and the previous,
+        # stale-stamped leads.json. Score never overwrites leads.json when a source guard trips.
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -50,10 +63,12 @@ jobs:
             data/${{ matrix.market }}
             !data/${{ matrix.market }}/*parcels*.json.gz
             !data/${{ matrix.market }}/signals.json*
-          if-no-files-found: ignore
+          if-no-files-found: warn
           retention-days: 2
   commit:
-    # one commit for the whole run instead of every matrix job racing to push main
+    # one commit for the whole run instead of every matrix job racing to push main.
+    # INTENTIONAL always(): healthy markets still publish when another market fails; failed markets only carry
+    # their previous leads.json (stamped stale_since) plus sources.json.
     needs: pull
     if: always()
     runs-on: ubuntu-latest
@@ -66,19 +81,26 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
+          # data/status.json: per-market last good pull, stale flag and failed sources, for the app and humans
+          python3 -m sfdeals.status
           git add data
-          git diff --cached --quiet && exit 0
+          if git diff --cached --quiet; then
+            echo "::warning title=heartbeat::no data changed in this run"
+            exit 0
+          fi
           git commit -m "data: heartbeat $(date -u +%FT%H:%MZ)"
           for i in 1 2 3 4 5; do
             git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && exit 0
             sleep 10
           done
+          echo "::error title=heartbeat::could not push data to main after 5 tries"
           exit 1
   site:
     needs: commit
     if: always()
     runs-on: ubuntu-latest
     env:
+      # Required repo secret. Account id and project are not secret and live here.
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: fa38e4e6ce251caba23555f398017263
     steps:
@@ -87,7 +109,16 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+      # site build fails on an empty site or if any lead street address appears in public output (privacy guard)
       - run: python -m sfdeals.site https://deals-site.pages.dev
+      - name: require deploy token
+        # This used to be a silent `if: env.CLOUDFLARE_API_TOKEN != ''` skip: the job stayed green while the live
+        # site froze on 2026-11-30. A missing token now fails the run.
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error title=deploy::CLOUDFLARE_API_TOKEN repo secret is missing; the public site was NOT deployed"
+            echo "### Site NOT deployed: CLOUDFLARE_API_TOKEN secret missing" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
       - name: deploy to Cloudflare Pages
-        if: env.CLOUDFLARE_API_TOKEN != ''
         run: cd site && npx -y wrangler@3 pages deploy . --project-name=deals-site --branch=main --commit-dirty=true
