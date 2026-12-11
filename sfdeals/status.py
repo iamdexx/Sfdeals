@@ -1,6 +1,7 @@
 """python -m sfdeals.status: write data/status.json, one line per market the app or anyone can read.
 
 {markets: {market: {updated, stale_since, stale_reason, hot, count, status, failed_sources:[...]}}}
+Also writes data/<market>/coverage.json (that market's record plus its key).
 status is "ok", "stale" (last pull tripped a guard; previous leads kept) or "missing" (no leads.json).
 Stdlib only, so the heartbeat commit job can run it without installing anything."""
 import datetime as dt
@@ -18,7 +19,8 @@ def _read(p):
         return None
 
 
-def build(data=DATA):
+def build(data=None):
+    data = data or DATA
     out = {}
     for d in sorted(x for x in data.iterdir() if x.is_dir() and x.name != "pilot"):
         leads = _read(d / "leads.json")
@@ -52,6 +54,10 @@ def build(data=DATA):
 def main():
     s = build()
     (DATA / "status.json").write_text(json.dumps(s, indent=1, sort_keys=True) + "\n")
+    # data/<market>/coverage.json: the same record next to the market's leads, so a page can read freshness
+    # without knowing the registry (a page must still render when the file is absent)
+    for k, v in s["markets"].items():
+        (DATA / k / "coverage.json").write_text(json.dumps({"market": k, **v}, indent=1, sort_keys=True) + "\n")
     bad = {k: v for k, v in s["markets"].items() if v["status"] != "ok"}
     for k, v in bad.items():
         print(f"::warning title={k} not fresh::{v['status']} since {v['stale_since'] or '?'}: {(v['stale_reason'] or '')[:200]}")
