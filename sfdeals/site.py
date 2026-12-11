@@ -31,6 +31,32 @@ SIGNAL_COPY = {
     "absentee": ("Absentee owner", "The tax bill goes somewhere other than the house."),
     "out of state": ("Out of state owner", "The owner's mailing address is in another state."),
 }
+# Central label map (Python twin of SFDMetro.human() in metro-template.js): every status or internal key printed on a public page
+# goes through human(). Known keys get a plain label ("" hides it); unknown snake_case keys become Title-cased words, never the raw key.
+LABELS = {"not_run": "Not checked yet", "ok": "Up to date", "stale": "Out of date", "unavailable": "Unavailable", "partial": "Partly updated",
+          "failed": "Update failed", "tag_only": "", "optional": "", "unverified": "Not verified", "research_only": ""}
+INTERNAL_SENTENCE = re.compile(r"parked|docs/|\.md\b|\bTODO\b|\bFIXME\b|_[a-z]{2}\b", re.I)
+
+
+def human(s):
+    s = str(s if s is not None else "").strip()
+    if not s or s in ("None", "undefined", "null", "NaN"):
+        return ""
+    if s in LABELS:
+        return LABELS[s]
+    if "_" in s and " " not in s:
+        t = s.replace("_", " ").strip()
+        return t[:1].upper() + t[1:]
+    return s
+
+
+def clean_sources(txt):
+    """The 'where the data comes from' text is written for engineers (market config). Public pages drop sentences that point at
+    internal docs or say a layer is parked; what remains is the list of sources actually used."""
+    parts = re.split(r"(?<=[.;])\s+", str(txt or "").strip())
+    return " ".join(p for p in parts if p and not INTERNAL_SENTENCE.search(p)).strip()
+
+
 STATE = {"sf": ("Sioux Falls", "SD"), "stl": ("St. Louis", "MO"), "phx": ("Phoenix", "AZ"), "tpa": ("Tampa", "FL")}
 
 
@@ -82,16 +108,25 @@ def build():
         mdir.mkdir(parents=True, exist_ok=True)
         updated = d.get("updated", "")[:16].replace("T", " ") + " UTC"
         rows = "".join(f'<tr><td><a href="/metros/{mslug}/{slug(k)}/">{html.escape(SIGNAL_COPY[k][0])}</a></td><td>{v:,}</td></tr>' for k, v in counts.most_common())
+        empty = not d.get("hot", 0) and not counts   # nothing to show yet: a short, honest page instead of "0 houses" and an empty table
+        stat = (f"""<div class="card"><div class="big">{d.get('hot', 0):,}</div><div>houses with a real distress signal right now<br><span class="mut">updated {updated}, refreshed every 2 hours from public records</span></div></div>"""
+                if not empty else f"""<div class="card"><div>We're still adding public distress records for {city}. Check back soon, or open the app to see what's available now.</div></div>""")
+        by_sig = f"<h2>By signal</h2><table>{rows}</table>" if rows else ""
         body = f"""<p class="mut">{city}, {st}</p><h1>Distressed property leads in {city}, {st}</h1>
-<div class="card"><div class="big">{d.get('hot', 0):,}</div><div>houses with a real distress signal right now<br><span class="mut">updated {updated}, refreshed every 2 hours from public records</span></div></div>
+{stat}
 <a class="cta" href="{APP}/?m={key}">Open the {city} list</a>
-<h2>By signal</h2><table>{rows}</table>
-<h2>Where the data comes from</h2><p class="mut">{html.escape((m.get('ui') or m).get('sources', ''))}</p>
+{by_sig}
+<h2>Where the data comes from</h2><p class="mut">{html.escape(clean_sources((m.get('ui') or m).get('sources', '')))}</p>
 <h2>How wholesalers use it</h2><p>Call the owners most likely to sell, agree on a price in writing, assign the contract to a cash buyer. The app holds your call list steady, logs every call, and gives you the follow-up date. Phone numbers are added on demand with prepaid skip trace credits.</p>"""
-        title = f"{city} {st} distressed property leads: {d.get('hot', 0):,} houses, updated every 2 hours"
-        desc = f"Pre-foreclosure, tax sale, vacant and absentee owner leads in {city}, {st} from public records, refreshed every 2 hours. {d.get('hot', 0):,} houses with a distress signal today."
-        (mdir / "index.html").write_text(page(title, desc, body, f"/metros/{mslug}/", f"{{SITE}}/metros/{mslug}/"))
-        urls.append(f"/metros/{mslug}/")
+        title = f"{city} {st} distressed property leads: {d.get('hot', 0):,} houses, updated every 2 hours" if not empty else f"{city} {st} distressed property leads"
+        desc = (f"Pre-foreclosure, tax sale, vacant and absentee owner leads in {city}, {st} from public records, refreshed every 2 hours. {d.get('hot', 0):,} houses with a distress signal today." if not empty
+                else f"Distressed property leads in {city}, {st} from public records. Records are being added.")
+        html_page = page(title, desc, body, f"/metros/{mslug}/", f"{{SITE}}/metros/{mslug}/")
+        if empty:
+            html_page = html_page.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
+        (mdir / "index.html").write_text(html_page)
+        if not empty:
+            urls.append(f"/metros/{mslug}/")
         metro_rows.append((city, st, mslug, d.get("hot", 0)))
         for k, v in counts.items():
             name, blurb = SIGNAL_COPY[k]
@@ -142,7 +177,7 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     fn = Path(__file__).parent / "pages_functions"
     if fn.exists():
         shutil.copytree(fn, OUT / "functions", dirs_exist_ok=True)
-    metro_list = "".join(f'<div class="card"><a href="/metros/{s}/"><b>{c}, {st}</b></a> · {h:,} distressed houses</div>' for c, st, s, h in metro_rows)
+    metro_list = "".join(f'<div class="card"><a href="/metros/{s}/"><b>{c}, {st}</b></a> · {(f"{h:,} distressed houses" if h else "records being added")}</div>' for c, st, s, h in metro_rows)
     (OUT / "metros" / "index.html").write_text(page(f"{BRAND}: metros", "Every metro we cover, with live counts.", f"<h1>Metros</h1>{metro_list}<p class='mut'>Want your metro? Request it in the app.</p>", "/metros/", "{SITE}/metros/"))
     total = sum(h for *_, h in metro_rows)
     home = f"""<h1>Today's distressed owners, before anyone else calls them</h1>
