@@ -1,0 +1,25 @@
+# Cloudflare Pages config for the billing API (D1). INACTIVE TEMPLATE: not at the repo root on purpose.
+# A wrangler.toml with pages_build_output_dir makes Wrangler the source of truth for ALL bindings and drops the ones set in the
+# dashboard (the existing INBOUND KV namespace), and the deploy step runs from site/. So either:
+#   (a) no-risk path, Deaven or an engineer in the Cloudflare dashboard: Workers & Pages > deals-site > Settings > Bindings >
+#       add D1 database, variable name DB, then run migrations/0001_billing.sql in the D1 console; or
+#   (b) copy this file to site/wrangler.toml in the deploy job AFTER adding the INBOUND KV id below.
+# Creating the D1 database is a Cloudflare account action (free tier, $0) and needs the Cloudflare login: not done here.
+name = "deals-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sfdeals-billing"
+database_id = "TODO-run-wrangler-d1-create-sfdeals-billing"
+migrations_dir = "migrations"
+
+# Keep the existing seller-form KV binding when switching to path (b):
+# [[kv_namespaces]]
+# binding = "INBOUND"
+# id = "TODO-existing-deals-inbound-namespace-id"
+
+[vars]
+TRACE_RESELL_AUTHORIZED = "false"   # stays false until Tracerfy's written resale consent exists (W2)
+# Secrets (never in this file): TRACERFY_API_KEY (only for resell mode), later STRIPE_SECRET_KEY / STRIPE_WEBHOOK_SECRET.
