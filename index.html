@@ -141,11 +141,13 @@ async function loadMarkets(){
     document.querySelector('[data-v="start"]').textContent='Coverage';
     const banner=document.createElement('div');banner.className='card';banner.innerHTML='<b>Southern California</b><div class="mut">Orange · Los Angeles · Riverside · San Bernardino · San Diego<br>Owners and scores come from cited public records; verify current title and property use. Notes are kept separately from other markets.</div>';document.querySelector('header').prepend(banner);
   }
+  // Southern California / Orange County entry in the main market picker until it ships in data/markets.json.
+  if(!PILOT&&!MARKETS.orange){const o=document.createElement('option');o.value='socal';o.textContent='Orange County & Southern California, CA';$('#mkt').prepend(o)}
   const qm=new URLSearchParams(location.search).get('m');if(MARKETS[qm])STORAGE.sfdeals_market=qm;
   mk=MARKETS[STORAGE.sfdeals_market]?STORAGE.sfdeals_market:(PILOT?'orange':'sf');MK=MARKETS[mk];
   document.title=MK.name+' Deals';$('#mkt').value=mk;
   S=JSON.parse(STORAGE[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');}
-function setMarket(m){STORAGE.sfdeals_market=m;location.hash='';location.reload()}
+function setMarket(m){if(m==='socal'){location.href='/?pilot=oc';return}STORAGE.sfdeals_market=m;location.hash='';location.reload()}
 const T=s=>s.replace(/Sioux Falls/g,MK.name);
 let S=JSON.parse(STORAGE[MK.key]||'{"crm":{},"buyers":[],"calc":{}}');
 const save=()=>STORAGE[MK.key]=JSON.stringify(S);
