@@ -8,6 +8,7 @@ import shutil
 from collections import Counter
 from pathlib import Path
 from .markets import MARKETS
+from .seo import build as seo_build, config as seo_config, profiles as seo_profiles
 from .util import ROOT
 
 OUT = ROOT / "site"
@@ -46,7 +47,7 @@ def page(title, desc, body, path, canonical):
 h1{{font-size:30px;line-height:1.2;margin:8px 0}}h2{{font-size:22px;margin:28px 0 8px}}.big{{font-size:44px;font-weight:700;color:#3ddc84}}.mut{{color:#8b93a3}}
 .card{{background:#1a1d24;border:1px solid #2a2f3a;border-radius:12px;padding:14px 16px;margin:10px 0}}.cta{{display:inline-block;background:#3ddc84;color:#000;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none;margin:10px 0}}
 table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:8px 4px;border-bottom:1px solid #2a2f3a}}nav a{{margin-right:14px}}</style></head>
-<body><main><nav><a href="/">Home</a><a href="/metros/">Metros</a><a href="{APP}">Open the app</a></nav>{body}
+<body><main><nav><a href="/">Home</a><a href="/metros/">Metros</a><a href="/sell/">Sell a house</a><a href="{APP}">Open the app</a></nav>{body}
 <p class="mut" style="margin-top:40px">Public records only. Not a consumer report, not for credit, tenant or employment screening. Call rules: honor Do Not Call requests.</p></main></body></html>"""
 
 
@@ -143,26 +144,28 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     if fn.exists():
         shutil.copytree(fn, OUT / "functions", dirs_exist_ok=True)
     metro_list = "".join(f'<div class="card"><a href="/metros/{s}/"><b>{c}, {st}</b></a> · {h:,} distressed houses</div>' for c, st, s, h in metro_rows)
-    (OUT / "metros" / "index.html").write_text(page(f"{BRAND}: metros", "Every metro we cover, with live counts.", f"<h1>Metros</h1>{metro_list}<p class='mut'>Want your metro? Request it in the app.</p>", "/metros/", "{SITE}/metros/"))
+    (OUT / "metros" / "index.html").write_text(page(f"{BRAND}: metros", "Every metro we cover, with live counts.", f"<h1>Metros</h1>{metro_list}<p class='mut'>Want your metro? Request it in the app. Own a house in one of these cities and thinking of selling? <a href='/sell/'>Start here</a>.</p>", "/metros/", "{SITE}/metros/"))
+    sell_links = ", ".join(f'<a href="/sell/{m["slug"]}/">{m["city"]}</a>' for m in (seo_profiles.METROS[k] for k in seo_config.SEO_METROS))
     total = sum(h for *_, h in metro_rows)
     home = f"""<h1>Today's distressed owners, before anyone else calls them</h1>
 <p>Public records in each metro, pulled every 2 hours: pre-foreclosure filings, tax liens, condemnations, vacant buildings, estate transfers. Ranked, with a phone-first call list that never reshuffles under you.</p>
 <div class="card"><div class="big">{total:,}</div><div>houses with a distress signal across {len(metro_rows)} metros right now</div></div>
 <a class="cta" href="{APP}">Open the app, free</a>
 <h2>Metros</h2>{metro_list}
+<h2>Thinking of selling a house?</h2><p>Read about common situations, compare your options and decide at your own pace: {sell_links}.</p>
 <h2>Why it beats a monthly list</h2><p>PropStream and the national list sellers refresh weekly or monthly from aggregators. We read the county's own records every 2 hours, so a successor trustee filed this morning is on your list this afternoon, weeks before the newspaper notice.</p>"""
     (OUT / "index.html").write_text(page(f"{BRAND}: distressed property leads updated every 2 hours", f"{total:,} distressed houses across {len(metro_rows)} metros, from public records, refreshed every 2 hours. Phone-first CRM for wholesalers.", home, "/", "{SITE}/"))
     urls.insert(0, "/")
     urls.insert(1, "/metros/")
-    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{{SITE}}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls) + "</urlset>")
-    (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    # Cloudflare Pages serves 404.html with a real 404 status for unknown paths (no soft-404 homepage)
-    (OUT / "404.html").write_text(page(f"{BRAND}: page not found", "Page not found.", NOT_FOUND, "/404", "{SITE}/").replace("<head>", '<head><meta name="robots" content="noindex">', 1))
+    # SEO pages (sfdeals/seo): seller hubs and situation pages, investor metro pages, 404.html, assets,
+    # sitemap.xml and robots.txt (these replace the legacy sitemap/robots/404 written here before)
+    urls = seo_build.build(OUT, urls, today, legacy_metros=metro_rows)
     return len(urls)
 
 
 def finalize(site_url):
     """Replace the {SITE} placeholder once the deploy URL is known."""
+    site_url = seo_config.canonical_base(site_url)   # a real DOMAIN in sfdeals/seo/config.py overrides the deploy URL
     for f in OUT.rglob("*"):
         if f.is_file() and f.suffix in (".html", ".xml", ".txt"):
             f.write_text(f.read_text().replace("{SITE}", site_url.rstrip("/")))
