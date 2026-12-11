@@ -89,3 +89,15 @@ def test_two_complaint_layers_share_one_signal_name_without_double_counting(tmp_
     out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("complaint_311", True), ("code", False)))
     assert out["hot"] == 1 and out["count"] == 2
     assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 35
+
+
+def test_epicla_expired_permits_unincorporated_only_and_ain_join():
+    s = by_source("losangel_ca", "epicla_permits")
+    medium(s)
+    assert s["name"] == "permit_expired" and "{since:1095}" in s["where"] and "Unincorporated%" in s["where"]
+    assert s["map"]["tag"] == "MAIN_AIN" and s["units_max"] == 4
+    r = signals.row({"MAIN_AIN": "5827019033", "MAIN_ADDRESS": " 243 W Woodbury Road, Altadena CA 91001", "CASENUMBER": "UNC-BLDR230424003686",
+                     "WORKCLASS_NAME": "Addition/Alteration", "STATUS": "Expired", "APPLY_DATE": 1682323200000, "PERMIT_VALUATION": 18000, "DESCRIPTION": "x"}, s)
+    assert r["tag"] == "5827019033" and len(r["tag"]) == 10 and r["addr"] == "243 W WOODBURY RD"
+    ladbs = by_source("losangel_ca", "ladbs_permits_expired")  # City of LA expired permits: still its own entry, unchanged
+    assert ladbs["name"] == "permit_expired" and ladbs["weight"] == 10 and ladbs["tag_only"]

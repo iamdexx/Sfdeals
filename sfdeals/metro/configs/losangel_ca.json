@@ -342,6 +342,31 @@
       "kind": "property_type",
       "lender": "lender"
      }
+    },
+    {
+     "name": "permit_expired",
+     "source": "epicla_permits",
+     "weight": 20,
+     "tag_only": true,
+     "optional": true,
+     "units_max": 4,
+     "units_min": 0,
+     "label": "building permit expired before final (work abandoned; unincorporated LA County)",
+     "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/EPIC-LA_Case_History_view/FeatureServer/0",
+     "where": "MODULENAME = 'PermitManagement' AND STATUS = 'Expired' AND APPLY_DATE >= '{since:1095}' AND COUNTYWIDE_STAT_AREA LIKE 'Unincorporated%' AND WORKCLASS_NAME IN ('Addition/Alteration','Repair/Replacement','New','Rebuild Project','Demolition','Complex')",
+     "order": "OBJECTID",
+     "page": 2000,
+     "addr_strip": ",.*$",
+     "map": {
+      "tag": "MAIN_AIN",
+      "addr": "MAIN_ADDRESS",
+      "case": "CASENUMBER",
+      "kind": "WORKCLASS_NAME",
+      "status": "STATUS",
+      "since": "APPLY_DATE",
+      "valuation": "PERMIT_VALUATION",
+      "what": "DESCRIPTION"
+     }
     }
    ],
    "derived": [],
@@ -388,7 +413,7 @@
   "buyers_note": "LA County's public parcel layer has no owner names or sale prices, so no automatic buyer list yet.",
   "buyers_empty": "No cash buyer list yet.",
   "repairs": "Repairs, LA rough numbers per house: cosmetic 30-50k, kitchen+baths 55-90k, roof 20-35k, HVAC 12-20k, full gut 130-220k.",
-  "sources": "LA County Treasurer-Tax Collector secured defaulted tax roll; LA County 2026A and 2026C tax-defaulted parcel auction layers; LA County Assessor parcel layer (situs, use, improvement value, homeowner's exemption); City of LA LADBS code enforcement cases (data.lacity.org)",
+  "sources": "LA County Treasurer-Tax Collector secured defaulted tax roll; LA County 2026A and 2026C tax-defaulted parcel auction layers; LA County Assessor parcel layer (situs, use, improvement value, homeowner's exemption); City of LA LADBS code enforcement cases (data.lacity.org); LA County Public Works EPIC-LA permit history (unincorporated areas)",
   "contracts": "mo"
  }
 }
