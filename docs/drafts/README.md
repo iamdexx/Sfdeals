@@ -22,6 +22,12 @@ Draft specs only (plain Markdown, no executable code). Written 2026-12-11 by Pro
 | probate-oc.md | OC probate portal | HTML form | orangeco_ca | **BLOCKED**: terms forbid bots | same |
 | probate-ca-other-counties.md | SD, Riverside, SB, Sacramento probate | HTML forms | as above | **BLOCKED** | same |
 | civil-judgments-oc-la-recorder.md | OC RecorderWorks; LA Registrar-Recorder | HTML (OC); in-person only (LA) | orangeco_ca, losangel_ca | OC **NOT USABLE YET** (terms unknown, name-keyed); LA **BLOCKED** (no internet access); Code Engineer: thumbs down for build | name-to-parcel owner roll + new HTML adapter |
+| 311-la-county.md | MyLA311 Cases 2026 `2cy6-i7zn` + Mar-Dec 2025 `73a2-6ar5` (data.lacity.org) | Socrata JSON | losangel_ca (City of LA only) | awaiting Code Engineer review (CI agent) | none for v1; tag-only needs scorer change |
+| 311-orange-county.md | Anaheim + Irvine code-complaint layers (no public OC 311 feed found) | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent) | none for v1; tag-only needs scorer change |
+| permits-la-county.md | LADBS permits `pi9x-tg5x`; LA County EPIC-LA case history | Socrata + ArcGIS | losangel_ca | awaiting Code Engineer review (CI agent) | none |
+| permits-orange-county.md | Anaheim Accela building permits | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent) | none |
+| liens-la-county.md | LAHD 2026 foreclosure registry `5nzp-isg9`; recorder index walled | Socrata | losangel_ca | awaiting Code Engineer review (CI agent) | none |
+| liens-orange-county.md | OC TTC `TTC_Final` `Delinquent` flag (13,210 parcels); recorder bulk walled | ArcGIS | orangeco_ca | awaiting Code Engineer review (CI agent); currency gate | none |
 
 ## Key cross-cutting findings
 
@@ -33,3 +39,53 @@ Draft specs only (plain Markdown, no executable code). Written 2026-12-11 by Pro
 
 - Thumbs up with required changes: `eviction-notices-la-county.md`, `metro-config-losangel_ca.md`. Applied where the engine allows; gaps are written into both files.
 - Thumbs down for build, kept as a record of what's blocked (paid or legal decision for Deaven): the seven court-docket, probate and civil-judgment drafts. Each carries that header.
+
+## 311, building permits and liens (Competitive Intelligence agent)
+
+Added 2026-12-11 by the Competitive Intelligence agent (f766619f-5555-45be-8852-b05373c058e4). Product Scout's sections above are unchanged.
+
+### Status
+
+| # | Signal | County | File | Author | Status |
+|---|---|---|---|---|---|
+| 1 | 311 service requests / complaint heat | Los Angeles County (City of LA data) | [311-la-county.md](311-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 1 | 311 service requests / complaint heat | Orange County | [311-orange-county.md](311-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 2 | Building permits (expired / revoked) | Los Angeles County | [permits-la-county.md](permits-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 2 | Building permits (expired) | Orange County | [permits-orange-county.md](permits-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 3 | Municipal / government liens | Los Angeles County | [liens-la-county.md](liens-la-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+| 3 | Municipal / government liens | Orange County | [liens-orange-county.md](liens-orange-county.md) | Competitive Intelligence agent | awaiting Code Engineer review |
+
+Drafts 4 (court dockets) and 5 (probate) are assigned to Product Scout; their status is in Product Scout's index above.
+
+### Owner names (Code Engineer / Product Scout: read this)
+
+- **No free countywide owner-name source was found for LA or OC.** OC `TTC_Final` has a `Name` field, but it holds lot labels (`'48'`, `'A'`), not owners (checked live). LA County Recorder has no online index; the LA parcel layer has no owner field.
+- **Partial, free owner names for Anaheim (OC):** the Anaheim code-enforcement layer already in `orangeco_ca` (`services3.arcgis.com/hPs600I3X0RTaaaq/.../CodeEnforcementCasesPublic/FeatureServer/0`) has an `ownername` field, populated on **173,266 cases covering 36,116 distinct APNs** (8,820 cases opened in the last 365 days), keyed by `parcel` (APN). It is the owner as recorded on the case at case time, not verified current title. The OC pilot already uses it; the `orangeco_ca` metro does not map it. It could feed `owner` for Anaheim parcels (and give Product Scout's name-keyed drafts a join for Anaheim only). Code Engineer's call; licence for that item is unverified.
+- The OC power-to-sell notice (already live) names assessees for its ~56 usable parcels.
+
+### Alignment with Code Engineer's LAHD-eviction review patterns
+
+| Draft | Carries APN/AIN? | Relative window | Units 1-4 filter | Hot alone or tag-only |
+|---|---|---|---|---|
+| 311-la-county | **No** (address join) | **Yes, in config**: SoQL `date_diff_d(to_floating_timestamp(get_utc_date(),'UTC'), createddate) <= 365` works because `createddate` is a calendar_date (verified 10,647 rows) | Recommended once the engine supports it | **Tag-only recommended** (needs scorer change) |
+| 311-orange-county | Anaheim yes, Irvine no | Yes (`CURRENT_DATE - 365`) | n/a (no units field in OC parcels) | **Tag-only recommended** |
+| permits-la-county | Yes (`apn`, `MAIN_AIN`) | Yes (SoQL on `status_date`, 3,078 rows; ArcGIS `CURRENT_DATE - 1095`) | Recommended | Hot alone |
+| permits-orange-county | Yes (`parcel`) | Yes (`CURRENT_DATE - 1095`) | n/a | Hot alone |
+| liens-la-county | Yes (`apn`) | n/a (calendar-year dataset) | Recommended (Multi-Family includes 5+) | Hot alone |
+| liens-orange-county | Yes (`AssessmentNo`) | n/a (current flag) | n/a | Hot alone only after the 10-APN currency check |
+
+### How a metro config actually works
+
+- **There is no per-metro entry in `metros.py`.** `sfdeals/metro/metros.py` (22 lines) is a loader: `METROS = {f.stem: json.load(f) for f in sorted(CONFIGS.glob("*.json"))}` over `sfdeals/metro/configs/<key>.json`. Its docstring: "Adding a metro = adding a file; no shared file changes." `sfdeals/markets.py` then registers every key as a market with steps `signals`, `parcels`, `score`, `markets` (run with `python -m sfdeals.run <key> signals parcels score`).
+- A metro file is `{name, short, state, min_value, no_owner?, counties:[{name, parcels:{url, where, page, map, res_where?, occ_field?, addr_field?, mail_tail?}, signals:[...], derived:[...], lookup}], ui:{name, st, q, sigs, lookup, title_cos, title_call, law, groups, prefc, sos, buyers_h, buyers_note, buyers_empty, repairs, sources, contracts}}`.
+- A signal entry: `{name, weight, label, url, where?, order?, page?, kind? ("arcgis" default | "socrata" | "csv" | "oc_tax_notice"), source? (unique name for the source guard), map:{tag, addr, ...extra fields copied onto the row}, addr_only?, addr_strip?, tag_fmt? ("dash332"), join?, allow_empty?}` (see `sfdeals/metro/signals.py`).
+- Scoring (`sfdeals/metro/score.py`): each signal **name** counts once per parcel (first row's weight); different names stack; absentee +20, out of state +10, entity owner −15. "Hot" needs at least one signal (not just absentee) on a real house at or above `min_value`. `ui.sigs` entries are substring filters on the `why` labels (`index.html` line 197), so every new `ui.sigs` value must appear inside the new label.
+- Per-metro source notes are `docs/sources-<key>.md`, but **`losangel_ca` and `orangeco_ca` have none**; their history is in commit messages (`bfe5774`, `6621e7c`, `ee12454`) and `docs/oc-pilot.md`. The separate OC *pilot* pipeline (`sfdeals/pilot/`, `data/pilot/orange/`) is not touched by these drafts.
+
+### Cross-cutting notes for Code Engineer
+
+1. All six drafts are **config-only** for v1 (new `signals[]` entries). Optional engine changes are flagged where relevant: a relative-date token for Socrata `where` is NOT needed for these two LA Socrata sources (their date columns are typed, so `get_utc_date()` works), but is still needed for text-dated sets like LAHD evictions, a `heat` aggregation step for the 311 map overlay, and a suppression rule type (negative signals currently still set `hot`).
+2. Source health observed this run: LA County EPIC-LA permit layer returned intermittent HTTP 400 on every filtered query from ~11:17 UTC (unfiltered `1=1` still worked; the same filters worked ~10 min earlier, and the full proposed filter worked again at 11:21 UTC with 664 rows). The source guard should catch a recurrence.
+3. Terms: City of LA 311 data is CC0 and LADBS permits are CC BY 4.0, but Tyler/Socrata's web terms ban bots on "the Services", and the LAHD foreclosure set and OC TTC layer publish no license. Flagged as attorney/Deaven questions, not conclusions.
+4. Walls (Deaven only): LA County Recorder has no online index (in person or paid LexisNexis copies); OC Recorder bulk access unverified; Socrata app token would need an account. No keys or accounts were requested.
+5. Never extract contractor, lender, property-manager or reporter contact fields that some of these layers publish.
