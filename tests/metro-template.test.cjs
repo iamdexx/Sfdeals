@@ -39,8 +39,20 @@ test('UI v2: dark default + light toggle, severity chips, score badge, write-up 
   assert.ok(c.indexOf('sev-hot">on the 2026A')<c.indexOf('sev-tag">absentee'),'strongest chip first');
   assert.equal(T.topSeverity({why:['absentee'],signals:{}}),'tag');
   const src=fs.readFileSync(path.join(root,'metro-template.js'),'utf8');assert.match(src,/id="mt-sort"/);assert.match(src,/>List<\/button>/);
-  assert.match(fs.readFileSync(path.join(root,'sw.js'),'utf8'),/VERSION = 'v5-ui-redesign-1'/);
+  assert.match(fs.readFileSync(path.join(root,'sw.js'),'utf8'),/VERSION = 'v5-ui-redesign-\d+'/);
 });
 test('no auth, tokens or credentials introduced by the redesign',()=>{
   for(const f of ['index.html','metro-template.js','ui.css'])assert.ok(!/password|login|api[_-]?key|bearer|authorization/i.test(fs.readFileSync(path.join(root,f),'utf8')),f);
+});
+
+test('pages declare an icon so browsers never request /favicon.ico (404 in the console)', () => {
+  const fs = require('fs'), path = require('path');
+  for (const f of ['index.html', 'offline.html']) {
+    assert.match(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), /<link rel="icon"[^>]+icon-192\.png/, f);
+  }
+});
+
+test('map is its own stacking context so Leaflet panes never cover the sticky header or bottom nav', () => {
+  const css = require('fs').readFileSync(require('path').join(__dirname, '..', 'ui.css'), 'utf8');
+  assert.match(css, /\.mt-map\{[^}]*isolation:isolate/);
 });
