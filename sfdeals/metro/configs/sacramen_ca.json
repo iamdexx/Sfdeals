@@ -31,7 +31,51 @@
      "JURISDICTION"
     ]
    },
-   "signals": [],
+   "signals": [
+    {
+     "name": "housing_case",
+     "weight": 25,
+     "label": "open city housing code complaint",
+     "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/SalesForce311_View/FeatureServer/0",
+     "where": "CategoryLevel1 = 'Code Enforcement' AND PublicStatus IN ('NEW','IN PROGRESS') AND CategoryName IN ('Code Enforcement Housing - Complaint','Code Enforcement Combo')",
+     "map": {
+      "tag": "ReferenceNumber",
+      "addr": "Address",
+      "case": "ReferenceNumber",
+      "kind": "CategoryName",
+      "date": "DateCreated"
+     },
+     "addr_strip": ",?\\s*SACRAMENTO.*$"
+    },
+    {
+     "name": "boardup",
+     "weight": 30,
+     "label": "city ordered the house boarded",
+     "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/SalesForce311_View/FeatureServer/0",
+     "where": "CategoryLevel1 = 'Code Enforcement' AND PublicStatus IN ('NEW','IN PROGRESS') AND CategoryName = 'Code Enforcement Housing - Boardup'",
+     "map": {
+      "tag": "ReferenceNumber",
+      "addr": "Address",
+      "case": "ReferenceNumber",
+      "date": "DateCreated"
+     },
+     "addr_strip": ",?\\s*SACRAMENTO.*$"
+    },
+    {
+     "name": "junk",
+     "weight": 15,
+     "label": "open junk and debris case",
+     "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/SalesForce311_View/FeatureServer/0",
+     "where": "CategoryLevel1 = 'Code Enforcement' AND PublicStatus IN ('NEW','IN PROGRESS') AND CategoryName = 'Code Enforcement Junk & Debris'",
+     "map": {
+      "tag": "ReferenceNumber",
+      "addr": "Address",
+      "case": "ReferenceNumber",
+      "date": "DateCreated"
+     },
+     "addr_strip": ",?\\s*SACRAMENTO.*$"
+    }
+   ],
    "derived": [
     {
      "name": "estate",
@@ -129,5 +173,5 @@
   "sources": "Sacramento County GIS parcel base (situs, mailing address, land use, last recorded document type and date, estate status)",
   "contracts": "mo"
  },
- "nonblocking": "Sacramento County PARCELS MapServer/8 answers 'Requested operation is not supported' (400) and 403 on metadata since early Dec 2026; needs a new public parcel layer."
+ "nonblocking": "Sacramento County parcel layer PARCELS/MapServer/8 refuses every query (400 'Requested operation is not supported'; 403 from some networks) since about 2026-12-01, and the county publishes no other public layer with owner/mailing fields (services1.arcgis.com/5NARefyPVtAeuJPU Parcels has APN/situs/land use only). Previous leads are kept and marked stale until the county restores query access."
 }
