@@ -1,18 +1,45 @@
 {
+ "derived:condition": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_rows": 255,
+  "rows": 255,
+  "status": "ok"
+ },
+ "derived:condition_fair": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_rows": 2727,
+  "rows": 2727,
+  "status": "ok"
+ },
  "parcels:Erie County": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:04:27Z",
-  "last_nonzero_at": "2026-12-11T10:04:26Z",
+  "fetched_at": "2026-12-11T10:15:55Z",
+  "last_nonzero_at": "2026-12-11T10:15:55Z",
   "last_nonzero_rows": 23579,
+  "rows": 23579,
+  "status": "ok"
+ },
+ "parcels:Erie County#2": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T10:15:56Z",
+  "last_nonzero_at": "2026-12-11T10:15:56Z",
+  "last_nonzero_rows": 1204,
   "rows": 1204,
-  "status": "failed"
+  "status": "ok"
  },
  "signal:Erie County:estate": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:04:12Z",
-  "last_nonzero_at": "2026-12-11T10:04:12Z",
+  "fetched_at": "2026-12-11T10:15:40Z",
+  "last_nonzero_at": "2026-12-11T10:15:40Z",
   "last_nonzero_rows": 240,
   "rows": 240,
   "status": "ok"
@@ -20,8 +47,8 @@
  "signal:Erie County:foreclosure_deed": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:04:13Z",
-  "last_nonzero_at": "2026-12-11T10:04:13Z",
+  "fetched_at": "2026-12-11T10:15:41Z",
+  "last_nonzero_at": "2026-12-11T10:15:41Z",
   "last_nonzero_rows": 150,
   "rows": 150,
   "status": "ok"
@@ -29,17 +56,35 @@
  "signal:Erie County:quitclaim": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:04:13Z",
-  "last_nonzero_at": "2026-12-11T10:04:13Z",
+  "fetched_at": "2026-12-11T10:15:41Z",
+  "last_nonzero_at": "2026-12-11T10:15:41Z",
   "last_nonzero_rows": 446,
   "rows": 446,
+  "status": "ok"
+ },
+ "step:parcels": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_rows": 24783,
+  "rows": 24783,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_at": "2026-12-11T10:15:57Z",
+  "last_nonzero_rows": 27544,
+  "rows": 27544,
   "status": "ok"
  },
  "step:signals": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-11T10:04:13Z",
-  "last_nonzero_at": "2026-12-11T10:04:13Z",
+  "fetched_at": "2026-12-11T10:15:41Z",
+  "last_nonzero_at": "2026-12-11T10:15:41Z",
   "last_nonzero_rows": 836,
   "rows": 836,
   "status": "ok"
