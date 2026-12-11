@@ -129,6 +129,16 @@ def run(key):
                     seen.add(r["tag"]); out.append(r)
             missing = sorted(t for t in want if t not in seen)
             idf = spec["map"]["tag"]
+            flt = spec.get("id_filter")
+            if flt:  # keep only ids another free layer says are houses (e.g. San Bernardino: assessor use code by APN)
+                ok = set()
+                for i in range(0, len(missing), 200):
+                    ids = ",".join("'%s'" % t.replace("'", "") for t in missing[i:i + 200])
+                    ok |= {str(a[flt["id"]]).strip() for a in arcgis(flt["url"], "%s IN (%s) AND (%s)" % (flt["id"], ids, flt["where"]), flt["id"], page=2000, order=flt.get("order", "OBJECTID"))}
+                print(f"{key} id_filter: {len(ok)} of {len(missing)} signal parcels pass", flush=True)
+                if not ok:
+                    raise RuntimeError("id_filter returned nothing; refusing to publish an unfiltered list")
+                missing = [t for t in missing if t in ok]
             for i in range(0, len(missing), 200):
                 ids = ",".join("'%s'" % t.replace("'", "") for t in missing[i:i + 200])
                 w = "%s IN (%s)" % (idf, ids)

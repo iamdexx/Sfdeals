@@ -22,6 +22,12 @@
      ],
      "zip": "SITUS_ZIP",
      "muni": "SITUS_CITY"
+    },
+    "id_filter": {
+     "url": "https://services.arcgis.com/aA3snZwJfFkVyDuP/arcgis/rest/services/SBC_Parcels_07_28_2025/FeatureServer/0",
+     "id": "APN",
+     "where": "TYPEUSE IN (510,511,514,520)",
+     "order": "FID"
     }
    },
    "signals": [
@@ -88,13 +94,13 @@
   "title_call": "First American Title or Fidelity National Title",
   "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",
   "groups": "\"SoCal Real Estate Investors\", \"California REIA\"",
-  "prefc": "<b>Abatement notice</b>: San Bernardino County Fire inspected the parcel in 2026 and mailed the owner a hazard abatement notice (weeds, brush or debris) with a deadline to clear it; repeat or complaint-driven notices often mean a neglected or vacant property. The county withholds owner names (CA Gov Code 7928.205) and its address layer has no use code or value, so check the parcel before you call.",
+  "prefc": "<b>Abatement notice</b>: San Bernardino County Fire inspected the parcel in 2026 and mailed the owner a hazard abatement notice (weeds, brush or debris) with a deadline to clear it; repeat or complaint-driven notices often mean a neglected or vacant property. The county withholds owner names (CA Gov Code 7928.205) and the list is limited to single-family and small residential parcels by the county assessor's use code (510, 511, 514, 520).",
   "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
   "buyers_h": "Active cash buyers",
   "buyers_note": "San Bernardino County withholds owner names, so no automatic buyer list yet.",
   "buyers_empty": "No cash buyer list yet.",
   "repairs": "Repairs, Inland Empire rough numbers per house: cosmetic 20-35k, kitchen+baths 35-60k, roof 15-25k, HVAC 10-16k, full gut 90-150k.",
-  "sources": "San Bernardino County Fire hazard abatement inspections (spring, fall and mountain 2026); San Bernardino County parcel situs address layer",
+  "sources": "San Bernardino County Fire hazard abatement inspections (spring, fall and mountain 2026); San Bernardino County parcel situs address layer; San Bernardino County assessor use codes (SBC parcels layer)",
   "contracts": "mo"
  }
 }
