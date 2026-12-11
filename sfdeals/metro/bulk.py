@@ -1,4 +1,4 @@
-"""Plain bulk-file downloads for area/owner-level sources (IRS revocation list, CDE school enrollment): stream to a
+"""Plain bulk-file downloads for area/owner-level sources (IRS revocation list): stream to a
 temp file, honour If-Modified-Since, never follow a bot-challenge page. No account, key or cookie jar."""
 import datetime as dt
 import http.client

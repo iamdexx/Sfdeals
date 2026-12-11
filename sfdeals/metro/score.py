@@ -119,7 +119,7 @@ def run(key):
         absentee = p["occ"] == "N" or (p["mail"] and p["addr"] and p["mail"] != p["addr"])
         if not s and not absentee and not tags:
             continue
-        for z in zip_sigs.get(p.get("zip") or "", []):  # area-level tags (school enrollment): only ever added to parcels that are leads anyway
+        for z in zip_sigs.get(p.get("zip") or "", []):  # area-level tags: only ever added to parcels that are leads anyway
             tags.setdefault(z["sig"], [z])
         # a nonprofit that lost its IRS exemption is matched by exact name, so churches/schools/foundations stay (GOVBANK drops them otherwise)
         exempt = any(i[0].get("govbank_exempt") for i in (*s.values(), *tags.values()))
