@@ -298,6 +298,25 @@
       "permit_type": "permit_type",
       "expired": "status_date"
      }
+    },
+    {
+     "name": "eviction_notice",
+     "source": "lahd_eviction_notices",
+     "kind": "socrata",
+     "weight": 15,
+     "tag_only": true,
+     "optional": true,
+     "units_max": 4,
+     "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
+     "url": "https://data.lacity.org/resource/2u8b-eyuu.json",
+     "where": "eviction_category='At-Fault' AND notice_date > '{since:365}'",
+     "order": ":id",
+     "map": {
+      "tag": "apn",
+      "notice_date": "notice_date",
+      "notice_type": "notice_type"
+     },
+     "units_min": 1
     }
    ],
    "derived": [],
