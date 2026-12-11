@@ -2,98 +2,72 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f1115">
-<!-- TODO(brand): replace "Deals" once Deaven picks the name and domain. -->
-<title>Pricing · Deals</title>
-<meta name="description" content="Pro is $200 a month: every metro, the full phone-first CRM, distress signals refreshed every 2 hours, and 500 skip traces included. 7-day free trial, no card.">
+<!-- Copy from monetization-spec.md 3.1, verbatim. DRAFT - ATTORNEY REVIEW before launch (W4). TODO(brand/domain). -->
+<title>Pricing · SF Deals</title>
+<meta name="description" content="Distressed owners, before the newspaper does. Pro is $200 a month with 200 skip traces included.">
 <link rel="stylesheet" href="/billing/billing.css">
 <style>
 :root{--bg:#0f1115;--card:#1a1d24;--mut:#8b93a3;--fg:#f2f4f8;--acc:#3ddc84;--warn:#ffb020;--line:#2a2f3a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
-a{color:var(--acc)}h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:28px 0 8px}
-.lead{color:var(--mut);margin:0 0 16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
-.price{font-size:40px;font-weight:800}.price small{font-size:16px;font-weight:500;color:var(--mut)}
-ul.ticks{list-style:none;padding:0;margin:12px 0}ul.ticks li{padding:6px 0 6px 26px;position:relative}
-ul.ticks li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
-.btn{display:block;width:100%;text-align:center;background:var(--acc);color:#0f1115;font-weight:700;font-size:17px;border:0;border-radius:12px;padding:15px;min-height:52px;text-decoration:none;cursor:pointer}
-.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line);margin-top:10px}
-.mut{color:var(--mut);font-size:14px}.note{font-size:14px;color:var(--mut);margin-top:10px}
-#msg{margin-top:10px;font-size:14px;color:var(--warn);min-height:1em}
-details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer;min-height:28px}
-details p{color:#cfd5e1;margin:8px 0 0}
+main{max-width:760px;margin:0 auto;padding:16px 14px 48px}a{color:var(--acc)}
+h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:20px;margin:28px 0 8px}
+.lead{color:var(--mut);margin:0 0 16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.price{font-size:34px;font-weight:800}.btn{display:block;width:100%;text-align:center;background:var(--acc);color:#0f1115;font-weight:700;font-size:17px;border:0;border-radius:12px;padding:15px;min-height:52px;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.mut{color:var(--mut);font-size:14px}input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#11141a;color:var(--fg);font-size:16px;margin:8px 0}
+#msg{min-height:1em;font-size:14px;color:var(--warn)}details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:600;cursor:pointer}
+.trust{font-size:14px;color:#cfd5e1}
 @media(min-width:720px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .card{margin:0}}
-</style>
-</head><body><main>
+</style></head><body><main>
 <p><a href="/">← Back to the app</a></p>
-<h1>One plan for working distressed leads from your phone</h1>
-<p class="lead">Public distress signals for 1–4 unit homes, scored and refreshed every 2 hours, with a CRM built for calling.</p>
+<h1>Distressed owners, before the newspaper does.</h1>
+<p class="lead">Public county records, pulled every 2 hours from 6 am to 10 pm Central, scored for 1 to 4 unit homes, in a phone-first CRM. <span data-n>53</span> metros.</p>
+<p class="mut" id="updated"></p>
 
 <div class="grid">
-<section class="card" aria-labelledby="pro">
-  <h2 id="pro" style="margin-top:0">Pro</h2>
-  <div class="price"><span data-cfg="pro_price">$200</span><small>/month</small></div>
-  <ul class="ticks">
-    <li>Every metro we cover, all leads ranked</li>
-    <li>Full CRM: notes, statuses, follow-ups, held call list</li>
-    <li>Owner name and mailing address on every lead</li>
-    <li><b><span data-cfg="included">500</span> skip traces included</b> each month</li>
-    <li>Then <span data-cfg="overage">$0.10</span> per extra trace. You pay only when a trace finds contact info</li>
-    <li>Every signal with its public source record</li>
-    <li>Seller inbound leads in your inbox</li>
-    <li>Refreshed every 2 hours</li>
-  </ul>
-  <button class="btn" id="trial">Start <span data-cfg="trial_days">7</span>-day free trial</button>
-  <button class="btn alt" id="upgrade">Go Pro now</button>
-  <div id="msg" role="status"></div>
-  <p class="note">No card needed for the trial. The trial includes <span data-cfg="trial_traces">10</span> skip traces. Cancel anytime.</p>
-</section>
-<section class="card" aria-labelledby="free">
-  <h2 id="free" style="margin-top:0">Free</h2>
-  <div class="price">$0</div>
-  <ul class="ticks">
-    <li>1 metro</li>
-    <li>Top <span data-cfg="free_leads">25</span> ranked leads</li>
-    <li>Signal types and scores</li>
-  </ul>
-  <p class="mut">No owner contact data, CRM or skip tracing.</p>
-  <a class="btn alt" href="/">Use Free</a>
-</section>
+<section class="card" id="card-free"><h2 style="margin-top:0">Free</h2><div class="price">$0</div>
+<p>One metro. Top 25 leads by score. Your notes and call log stay on your phone.</p>
+<a class="btn alt" href="/">Start free</a></section>
+<section class="card" id="card-pro"><h2 style="margin-top:0">Pro: $200 / month</h2>
+<p>All <span data-n>53</span> metros. A 300 lead call list. <b>200 skip traces included every month.</b> CSV export. Live sync to your CRM. Seller form leads.</p>
+<p class="mut" id="under-pro">Skip traces beyond 200 are $0.30 each. You only pay for traces that return a phone or email. You set a monthly cap, default $60. Unused traces do not roll over.</p>
+<div id="founding" hidden><label for="email" class="mut">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<button class="btn" id="cta" data-default="Start 7 day trial">Start 7 day trial</button>
+<div id="msg" role="status"></div></section>
 </div>
 
 <h2>Compare plans</h2>
-<div id="sfb-plan" class="card"><p class="mut">Loading the feature list…</p></div>
+<div class="card" id="sfb-plan"><table class="sfb-matrix" id="matrix"><thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead><tbody>
+<tr><td>Metros</td><td>1</td><td>All</td></tr><tr><td>Lead list size</td><td>25</td><td>300</td></tr>
+<tr><td>Skip traces included</td><td>—</td><td>200</td></tr><tr><td>Overage price</td><td>—</td><td>$0.30 per hit</td></tr>
+<tr><td>Export</td><td>—</td><td>✓</td></tr><tr><td>CRM webhook</td><td>—</td><td>✓</td></tr><tr><td>Seller inbound</td><td>—</td><td>✓</td></tr>
+<tr><td>Call script and contract drafts</td><td>✓</td><td>✓</td></tr><tr><td>Support</td><td>Help docs</td><td>Email</td></tr></tbody></table></div>
+
+<div class="card trust" id="trust">Public records only. Not a consumer report. Not for credit, tenant, employment or insurance decisions. You are responsible for following Do Not Call and TCPA rules before you dial or text. Contract drafts are starting points reviewed by your own local attorney. SF Deals gives no legal advice.</div>
 
 <h2>Questions</h2>
-<details><summary>What is a skip trace?</summary><p>It looks up phone numbers and emails for a property's owner, so you can reach them from the lead card. We use third-party data providers.</p></details>
-<details><summary>What counts against my traces?</summary><p>Only traces that return contact information. If nothing comes back, it's free. A standard trace (results in a few minutes) uses 1 trace. An instant trace (results on screen right away) uses 2.</p></details>
-<details><summary>What happens after my included traces run out?</summary><p>On Pro, each extra trace costs <span data-cfg="overage">$0.10</span> and is added to your next bill. The app shows the cost before you confirm. During the trial, tracing stops at <span data-cfg="trial_traces">10</span>.</p></details>
-<details><summary>Do unused traces roll over?</summary><p>No. Your included traces reset at the start of each billing month.</p></details>
-<details><summary>What happens when the trial ends?</summary><p>You move to Free unless you choose Pro. Your notes stay on your phone. We don't charge you automatically, because the trial doesn't ask for a card.</p></details>
-<details><summary>Can I cancel?</summary><p>Yes, anytime. Pro stays on until the end of the month you've paid for.</p></details>
-<details><summary>Will I find a deal?</summary><p>We can't promise that. Leads come from public records, which can be incomplete, out of date or wrong, and contact data from providers isn't always current. Results depend on your market and your work.</p></details>
-<details><summary>Is this legal or financial advice?</summary><p>No. Deals is a data and CRM tool. Talk to a licensed attorney in your state about contracts, wholesaling rules and outreach.</p></details>
-<details><summary>What are the rules for calling and texting owners?</summary><p>You're responsible for following Do Not Call, TCPA and state rules when you contact owners. Numbers may carry DNC flags; respect them. Trace data can't be used for credit, employment, tenant screening or insurance decisions.</p></details>
+<div id="faq">
+<details><summary>What counts as a trace?</summary><p>One lookup that returns a phone or email. Misses are free and do not count.</p></details>
+<details><summary>Do I get the same list as a free account?</summary><p>Free shows the top 25 for one metro. Pro shows your full held list.</p></details>
+<details><summary>What if I run out of traces?</summary><p>We charge $0.30 per extra hit up to your cap, then stop. Nothing is charged without your cap.</p></details>
+<details><summary>Refunds?</summary><p>[POLICY TEXT TBD, Deaven wall W4]</p></details>
+<details><summary>Is this legal advice or a guarantee of deals?</summary><p>No.</p></details>
+</div>
 </main>
-<script src="/billing/meter.js"></script>
-<script src="/billing/checkout.js"></script>
-<script src="/billing/paywall.js"></script>
+<script src="/billing/meter.js"></script><script src="/billing/checkout.js"></script>
 <script>
 (function(){
-  const money=c=>'$'+(c%100?(c/100).toFixed(2):String(c/100));
-  const set=(k,v)=>document.querySelectorAll('[data-cfg="'+k+'"]').forEach(e=>e.textContent=v);
-  const msg=t=>{document.getElementById('msg').textContent=t};
-  (window.SFBilling.ready||Promise.reject()).then(B=>{
-    const c=B.cfg;
-    set('pro_price',money(c.plans.pro.price_cents));set('included',c.plans.pro.included_traces);
-    set('overage',money(B.meter.overageCentsPerCredit(c)));set('trial_days',c.trial.days);
-    set('trial_traces',c.plans.trial.included_traces);set('free_leads',c.features.leads_per_metro.free);
-    const p=B.plan();
-    if(p==='pro'){document.getElementById('trial').style.display='none';document.getElementById('upgrade').textContent='You are on Pro';}
-    else if(B.account().trial_started){document.getElementById('trial').style.display='none';}
-    document.getElementById('trial').onclick=()=>{if(B.startTrial()){location.href='/?trial=started'}else{msg('You have already used your free trial on this device.')}};
-    document.getElementById('upgrade').onclick=async()=>{const r=await B.upgrade();if(!r.ok)msg(r.message)};
-  }).catch(()=>msg('Pricing details could not load. Refresh to try again.'));
+  const $=s=>document.querySelector(s), msg=t=>{$('#msg').textContent=t};
+  fetch('/billing/config.json',{cache:'no-cache'}).then(r=>r.json()).then(cfg=>{
+    const C=window.SFBilling.checkout, cta=$('#cta');
+    cta.textContent=C.ctaLabel(cfg,null);
+    if(!C.checkoutReachable(cfg)){$('#founding').hidden=false;
+      cta.onclick=async()=>{const e=$('#email').value.trim();if(!/.+@.+\..+/.test(e))return msg('Enter your email to join the founding list.');
+        const r=await C.joinFoundingList(e);msg(r.ok?"You're on the founding list. No payment taken.":'Could not save that right now. Try again later.')};}
+    else cta.onclick=async()=>{const t=localStorage.getItem('sfdeals_session');const r=await C.startCheckout(cfg,t);if(!r.ok)msg('Checkout is unavailable right now.')};
+  }).catch(()=>msg('Could not load plan details. Refresh to try again.'));
+  // {N} = Object.keys(MARKETS).length: the app's built-in sf + stl plus the registry.
+  fetch('/data/markets.json').then(r=>r.json()).then(d=>{const n=new Set(['sf','stl',...Object.keys(d)]).size;document.querySelectorAll('[data-n]').forEach(e=>e.textContent=n)}).catch(()=>{});
+  setTimeout(()=>fetch('/data/sf/leads.json').then(r=>r.ok?r.json():null).then(m=>{if(m&&m.updated)$('#updated').textContent='Data updated '+new Date(m.updated).toLocaleString('en-US',{timeZone:'America/Chicago'})+' Central'}).catch(()=>{}),1500);
 })();
-</script>
-</body></html>
+</script></body></html>
