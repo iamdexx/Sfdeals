@@ -147,6 +147,25 @@
       "status": "USER_Status",
       "opened": "USER_Date_opened"
      }
+    },
+    {
+     "name": "tax_delinquent",
+     "source": "oc_ttc_delinquent_flag",
+     "weight": 30,
+     "tag_only": true,
+     "optional": true,
+     "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+     "url": "https://ocgis.com/arcpub/rest/services/Treasurer_Tax_Collector/TTC_Final/FeatureServer/0",
+     "where": "Delinquent = 1",
+     "order": "OBJECTID",
+     "page": 1000,
+     "map": {
+      "tag": "AssessmentNo",
+      "addr": "SiteAddress",
+      "tax_amount": "ta",
+      "landuse_code": "UseDqLanduse",
+      "link": "ViewPayBill"
+     }
     }
    ],
    "derived": [],
@@ -175,7 +194,7 @@
   "buyers_note": "The county parcel layer has no owner names or sale prices, so there is no automatic buyer list for Orange County yet. Build yours from recorded grant deeds, local investor meetings and the LLC owners you find on the assessor lookup.",
   "buyers_empty": "No sale data in the Orange County parcel layer, so no buyer list yet.",
   "repairs": "Repairs, Orange County rough numbers per house: cosmetic 25-40k, kitchen+baths 45-80k, roof 18-30k, HVAC 12-20k, full gut 120-200k.",
-  "sources": "Orange County Public Works legal-lot parcel attributes (situs, mailing address, assessed values), Orange County Treasurer-Tax Collector notice of impending power to sell (June 2026), City of Anaheim and City of Irvine open code enforcement cases, City of Anaheim Accela building permits (CC BY, attribution City of Anaheim)",
+  "sources": "Orange County Public Works legal-lot parcel attributes (situs, mailing address, assessed values), Orange County Treasurer-Tax Collector notice of impending power to sell (June 2026), City of Anaheim and City of Irvine open code enforcement cases, City of Anaheim Accela building permits (CC BY, attribution City of Anaheim); Orange County Treasurer-Tax Collector tax map delinquent flag",
   "contracts": "mo"
  }
 }

@@ -101,3 +101,25 @@ def test_epicla_expired_permits_unincorporated_only_and_ain_join():
     assert r["tag"] == "5827019033" and len(r["tag"]) == 10 and r["addr"] == "243 W WOODBURY RD"
     ladbs = by_source("losangel_ca", "ladbs_permits_expired")  # City of LA expired permits: still its own entry, unchanged
     assert ladbs["name"] == "permit_expired" and ladbs["weight"] == 10 and ladbs["tag_only"]
+
+
+def test_oc_tax_map_delinquent_flag_is_tag_only_and_never_automates_the_bill_site():
+    s = by_source("orangeco_ca", "oc_ttc_delinquent_flag")
+    medium(s)
+    assert s["name"] == "tax_delinquent" and s["where"] == "Delinquent = 1" and s["page"] == 1000
+    assert "taxbill.octreasurer.gov" not in s["url"] and "octreasurer" not in s["url"]
+    r = signals.row({"AssessmentNo": "071-255-15", "SiteAddress": "1180 N VENTURA ST", "ta": 14196.9, "UseDqLanduse": "163",
+                     "ViewPayBill": "https://taxbill.octreasurer.gov/secured/apn?apn=07125515"}, s)
+    assert r["tag"] == "071-255-15" and r["tax_amount"] == 14196.9 and r["tag_only"]
+    pkg = Path(__file__).resolve().parent.parent / "sfdeals"
+    for f in pkg.rglob("*.py"):  # nothing in the code base fetches the CAPTCHA-gated bill site (the link is only stored for a person to open)
+        assert not re.search(r"(fetch|urlopen|requests\.get|arcgis)\w*\([^)]*taxbill\.octreasurer", f.read_text()), f
+
+
+def test_tax_flag_alongside_the_power_to_sell_notice_does_not_make_new_hot_leads(tmp_path, monkeypatch):
+    parcels = [{**BASE, "tag": str(i), "addr": f"{i} A ST"} for i in (1, 2)]
+    sg = [{"sig": "tax_delinquent", "weight": 30, "label": "t", "tag": "1", "addr": "", "tag_only": True},
+          {"sig": "taxsale", "weight": 45, "label": "n", "tag": "2", "addr": ""}, {"sig": "tax_delinquent", "weight": 30, "label": "t", "tag": "2", "addr": "", "tag_only": True}]
+    out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("tax_delinquent", True), ("taxsale", False)))
+    assert out["count"] == 2 and out["hot"] == 1  # the flag alone is a lead, never hot; a notice parcel keeps its hot status and scores 75
+    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 75
