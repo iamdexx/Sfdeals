@@ -32,13 +32,13 @@ def num(v):
 
 
 def sale_date(v):
-    """'03/01/2013', '2013-03-01' or an ArcGIS ms epoch -> 'YYYY-MM-DD'."""
+    """'03/01/2013', '03-01-2013', '2013-03-01' or an ArcGIS ms epoch -> 'YYYY-MM-DD'."""
     if not v:
         return ""
     if isinstance(v, (int, float)):
         return ms_date(v)
     v = str(v).strip()
-    m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
+    m = re.match(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})", v)  # 03/01/2013 or 03-01-2013 (Tulsa)
     if m:
         return "%s-%02d-%02d" % (m.group(3), int(m.group(1)), int(m.group(2)))
     return v[:10] if re.match(r"\d{4}-\d{2}-\d{2}", v) else ""
