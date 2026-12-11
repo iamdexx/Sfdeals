@@ -50,6 +50,27 @@
       "kind": "CLASS_CODE",
       "as_of": "AS_OF_DATE"
      }
+    },
+    {
+     "name": "exempt_revoked",
+     "source": "irs_auto_revocation",
+     "kind": "irs_revocations",
+     "weight": 15,
+     "tag_only": true,
+     "optional": true,
+     "owner_match": true,
+     "govbank_exempt": true,
+     "state": "CA",
+     "months": 24,
+     "label": "nonprofit/church owner lost its federal tax exemption (IRS auto-revocation, last 2 years)",
+     "map": {
+      "tag": null,
+      "name": "name",
+      "city": "city",
+      "zip": "zip",
+      "street": "street",
+      "revoked": "revoked"
+     }
     }
    ],
    "lookup": "https://rivcoview.rivcoacr.org/#/Property-Search/search/mv_Location:PIN/{tag}"
@@ -64,7 +85,7 @@
    "tax defaulted",
    "absentee"
   ],
-  "lookup": "PIN {tag}: <a href=\"https://rivcoview.rivcoacr.org/#/Property-Search/search/mv_Location:PIN/{tag}\" target=\"_blank\">Assessor (RivCoView)</a> · <a href=\"https://ca-riverside-ttc.publicaccessnow.com/PropertySearch.aspx\" target=\"_blank\">Tax Collector</a>",
+  "lookup": "PIN {tag}: <a href=\"https://rivcoview.rivcoacr.org/#/Property-Search/search/mv_Location:PIN/{tag}\" target=\"_blank\">Assessor (RivCoView)</a> \u00b7 <a href=\"https://ca-riverside-ttc.publicaccessnow.com/PropertySearch.aspx\" target=\"_blank\">Tax Collector</a>",
   "title_cos": "First American Title, Fidelity National Title, Lawyers Title, all with Riverside offices",
   "title_call": "First American Title or Fidelity National Title",
   "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",

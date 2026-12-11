@@ -41,6 +41,27 @@
       "owner": "Assessee",
       "payplan": "Defaulted_Pay_Plan"
      }
+    },
+    {
+     "name": "exempt_revoked",
+     "source": "irs_auto_revocation",
+     "kind": "irs_revocations",
+     "weight": 15,
+     "tag_only": true,
+     "optional": true,
+     "owner_match": true,
+     "govbank_exempt": true,
+     "state": "CA",
+     "months": 24,
+     "label": "nonprofit/church owner lost its federal tax exemption (IRS auto-revocation, last 2 years)",
+     "map": {
+      "tag": null,
+      "name": "name",
+      "city": "city",
+      "zip": "zip",
+      "street": "street",
+      "revoked": "revoked"
+     }
     }
    ],
    "derived": [],
