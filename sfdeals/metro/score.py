@@ -51,16 +51,18 @@ def run(key):
     today = dt.date.today().isoformat()
     today_ms = time.time() * 1000
     rules = [r for c in cfg["counties"] for r in c.get("derived", [])]
+    tag_rules = {r["name"] for r in rules if r.get("tag_only")}  # descriptive tags (e.g. long-held owner): ranked and shown, never hot
     has_bld = {c["name"]: any(k in c["parcels"]["map"] for k in ("res_sqft", "year")) for c in cfg["counties"]}
     leads = []
     for p in parcels:
         s = dict(sig.get(p["tag"]) or {})
         s.update(derived(p, rules, today_ms))
+        tags = {n: s.pop(n) for n in list(s) if n in tag_rules}
         p.pop("x", None)
         if not p["owner"]:  # owner-less parcel layers: take the assessee named on an official notice, if any
             p["owner"] = next((str(i.get("owner")).strip() for items in s.values() for i in items if i.get("owner")), "")
         absentee = p["occ"] == "N" or (p["mail"] and p["addr"] and p["mail"] != p["addr"])
-        if not s and not absentee:
+        if not s and not absentee and not tags:
             continue
         # metros whose public parcel layer withholds owner names (CA counties) set "no_owner": true
         if GOVBANK.search(p["owner"]) or (not p["owner"] and not cfg.get("no_owner")):
@@ -72,6 +74,8 @@ def run(key):
                 score += W["out_of_state"]; why.append("out of state")
         for name, items in s.items():
             score += items[0]["weight"]; why.append(items[0]["label"]); signals[name] = items
+        for name, items in tags.items():
+            score += items[0]["weight"]; why.append(items[0]["label"])
         if ENTITY.search(p["owner"]):
             score += W["entity"]; why.append("investor owned")
         if score <= 0:
@@ -79,13 +83,13 @@ def run(key):
         cheap = (p.get("value") or 0) < cfg.get("min_value", 25000)
         house = p["addr"][:1] not in ("", "0") and (p.get("res_sqft") or p.get("year") or not has_bld.get(p["county"], True))
         ph = phones.get(p["tag"])
-        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "hot": bool(s and house and not cheap),
+        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "tags": sorted(tags), "hot": bool(s and house and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
     # derived signals (fields on the parcel record, e.g. Tampa's condition/deed type) get the same row guard as layers
     from ..util import source_check
     dhits = {r["name"]: 0 for c in cfg["counties"] for r in c.get("derived", [])}
     for l in leads:
-        for n in l["signals"]:
+        for n in list(l["signals"]) + l["tags"]:
             if n in dhits:
                 dhits[n] += 1
     bad = [n for n, v in dhits.items() if source_check(f"derived:{n}", v, allow_empty=any(r.get("allow_empty") for c in cfg["counties"] for r in c.get("derived", []) if r["name"] == n))]

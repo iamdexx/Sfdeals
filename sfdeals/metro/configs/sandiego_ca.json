@@ -36,15 +36,17 @@
    "derived": [
     {
      "name": "held_pre1990",
-     "weight": 30,
-     "label": "same owner since before 1990, not owner occupied",
-     "field": "DOCDATE"
+     "weight": 5,
+     "label": "long-held owner (last deed before 1990), not owner occupied",
+     "field": "DOCDATE",
+     "tag_only": true
     },
     {
      "name": "held_1990s",
-     "weight": 20,
-     "label": "same owner since the 1990s, not owner occupied",
-     "field": "DOCNMBR"
+     "weight": 3,
+     "label": "long-held owner (last deed in the 1990s), not owner occupied",
+     "field": "DOCNMBR",
+     "tag_only": true
     }
    ],
    "lookup": "https://arcc.sdcounty.ca.gov/Pages/Assessors-Roll-Tax.aspx"
@@ -88,8 +90,6 @@
   "q": " San Diego CA",
   "sigs": [
    "all",
-   "before 1990",
-   "1990s",
    "absentee"
   ],
   "lookup": "Parcel number (APN) {tag}: <a href=\"https://arcc.sdcounty.ca.gov/Pages/Assessors-Roll-Tax.aspx\" target=\"_blank\">County Assessor</a> \u00b7 <a href=\"https://www.sdttc.com/content/ttc/en/tax-collection/secured-property-taxes.html\" target=\"_blank\">Tax Collector</a>",
@@ -97,7 +97,7 @@
   "title_call": "Chicago Title or First American Title",
   "law": "California lets you assign a purchase contract; say in the contract that you may assign it, and market only your contract, never the house. Foreclosure here is non-judicial (trustee sale). Once a notice of default is recorded on a house the owner lives in, the Home Equity Sales Contract Act applies: a specific contract form and a 5 business day right to cancel.",
   "groups": "\"San Diego Creative Investors Association (SDCIA)\", \"North San Diego Real Estate Investors (NSDREI)\", \"San Diego Wholesale Deals\"",
-  "prefc": "<b>Long-time owner, no homeowner exemption</b>: California owners claim a homeowner's exemption on the house they live in. Every lead here is a single family house with no exemption on file and no deed recorded since before 2000, so a long-held rental, a second home or an inherited house with a lot of equity. The value shown is the Prop 13 assessed value, far below market. The county does not publish owner names online, so the owner field is left blank. Look the owner up by address or APN before you call.",
+  "prefc": "<b>Absentee, long-held owner</b>: California owners claim a homeowner's exemption on the house they live in. These single family houses have no exemption on file and no deed recorded since before 2000, so they are tagged <i>long-held owner</i>. That is a description, not distress, so none of them count as hot until a real distress signal (tax default, code case, notice of default) is found for San Diego. The value shown is the Prop 13 assessed value. The county does not publish owner names online, so the owner field is left blank; look the owner up by address or APN.",
   "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
   "buyers_h": "Active cash buyers",
   "buyers_note": "San Diego County does not publish owner names or sale prices in its public parcel data, so there is no buyer list here yet.",
