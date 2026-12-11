@@ -1,7 +1,7 @@
 // SF Deals service worker.
 // Bump VERSION on any change to this file or to the precached shell; the
 // activate step deletes every older cache, so users can't be pinned to an old build.
-const VERSION = 'v5-ui-redesign-1';
+const VERSION = 'v5-ui-redesign-2';
 const SHELL = 'sfdeals-shell-' + VERSION;
 const DATA = 'sfdeals-data-' + VERSION;
 // vercel.json has cleanUrls, so /index.html and /offline.html redirect; cache the clean URLs.
