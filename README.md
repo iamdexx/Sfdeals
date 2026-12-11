@@ -32,10 +32,10 @@ Phoenix (`phx`, Maricopa County: assessor parcels, delinquent tax and state held
 
 Seller pages live at `/sell/<metro>/` on the site. The form posts to a Pages Function (`sfdeals/pages_functions/api/inbound.js`) backed by the `deals-inbound` KV namespace; the app's More tab pulls new sellers with the inbox key (`INBOUND_TOKEN` on the Pages project) and files them as leads.
 
-## Orange County regional pilot
+## Southern California markets
 
-Open `/pilot/` for a separate Orange, Los Angeles, Riverside, San Bernardino and San Diego workspace.
-Existing markets and notes are preserved. OC defaults to documented tax-default notice candidates with parcel/building/individual-assessee screening.
-Current unpaid taxes remain unverified; code-only research is separate. Coverage is partial and disclosed in-app; notes remain browser-local.
-See [pilot operation and sources](docs/oc-pilot.md). To enable scheduled refreshes, install
-[the supplied workflow](docs/workflows/oc-pilot.yml) as `.github/workflows/oc-pilot.yml`.
+Southern California markets (Orange, Ventura, Imperial, San Diego and the rest of the region as sources allow) are regular metros in `sfdeals/metro/configs/` and refresh with the heartbeat like every other market.
+The older regional workspace at `/pilot/` (internal path) still opens the Orange, Los Angeles, Riverside, San Bernardino and San Diego collectors; its notes stay browser-local.
+OC tax-default candidates come from the Treasurer-Tax Collector's published notices; current unpaid taxes are not verified, and coverage gaps are disclosed in-app.
+Operation and sources: [docs/oc-pilot.md](docs/oc-pilot.md). Scheduled refreshes for that workspace use
+[the supplied workflow](docs/workflows/oc-pilot.yml), installed as `.github/workflows/oc-pilot.yml`.
