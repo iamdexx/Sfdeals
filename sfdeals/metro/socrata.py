@@ -10,7 +10,7 @@ import time, urllib.parse
 from ..util import fetch_json
 from ..stl import arcgis
 
-PAUSE = 0.5   # seconds between pages: anonymous SODA requests share a throttled pool
+PAUSE = 1.0   # seconds between pages: anonymous SODA pool, and data.lacity.org robots.txt asks Crawl-delay: 1
 
 
 def is_socrata(spec):
