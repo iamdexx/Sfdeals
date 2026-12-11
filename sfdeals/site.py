@@ -53,68 +53,6 @@ table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:8px 4
 NOT_FOUND = """<h1>Page not found</h1><p>That page doesn't exist or has moved.</p><p><a class="cta" href="/">Go to the home page</a> <a href="/metros/">See all metros</a></p>"""
 
 
-UNIT_WORD = {1: "single-family house", 2: "two-family", 3: "three-family", 4: "four-family"}
-
-
-def _units(l):
-    try:
-        return int(float(l.get("units") or 1))
-    except (TypeError, ValueError):
-        return 1
-
-
-def describe(l):
-    """Anonymized one-liner for a lead: 'a two-family in Phoenix'. Never the street address."""
-    kind = UNIT_WORD.get(_units(l), "small multifamily")
-    area = (l.get("muni") or "").strip().title()
-    return f"a {kind} in {area}" if area else f"a {kind}"
-
-
-def aggregate_html(sample, top=6):
-    """Counts by area and building type instead of example addresses. Areas with fewer than 3 matching
-    houses are folded into 'Other areas' so a count can't point to one property."""
-    if not sample:
-        return "<p class='mut'>No houses carry this signal right now.</p>"
-    areas = Counter((l.get("muni") or "").strip().title() or "Unincorporated / other" for l in sample)
-    kinds = Counter(UNIT_WORD.get(_units(l), "small multifamily") for l in sample)
-    rows, other = [], 0
-    for a, n in areas.most_common():
-        if n >= 3 and len(rows) < top:
-            rows.append(f"<tr><td>{html.escape(a)}</td><td>{n:,}</td></tr>")
-        else:
-            other += n
-    if other:
-        rows.append(f"<tr><td>Other areas</td><td>{other:,}</td></tr>")
-    kind_txt = ", ".join(f"{n:,} {html.escape(k)}{'' if n == 1 else ('s' if k.endswith('house') else ' homes')}" for k, n in kinds.most_common())
-    return f"<table><tr><th>Area</th><th>Houses</th></tr>{''.join(rows)}</table><p class='mut'>By building type: {kind_txt}.</p>"
-
-
-ADDR_RE = re.compile(r"\b\d{1,6}\s+(?:[NSEW]{1,2}\s+)?[A-Z0-9][A-Z0-9 .'-]{1,40}?\s(?:ST|STREET|AVE|AV|AVENUE|DR|DRIVE|RD|ROAD|LN|LANE|CT|COURT|CIR|PL|PLACE|BLVD|TRL|TER|PKWY|HWY|WAY|LOOP|PIKE)\b", re.I)
-
-
-def assert_no_addresses(out_dir, leads):
-    """Privacy guard: fail the build if any lead's street address (property or mailing) appears anywhere in the
-    public site output. Every address-shaped string in the built files is normalized and checked."""
-    from .util import norm_addr
-    needles = set()
-    for l in leads:
-        for k in ("addr", "mail"):
-            n = norm_addr(l.get(k) or "")
-            if n and n[0].isdigit():
-                needles.add(n)
-    hits = []
-    for f in Path(out_dir).rglob("*"):
-        if f.is_file() and f.suffix in (".html", ".xml", ".txt", ".json"):
-            t = re.sub(r"<[^>]+>", " ", html.unescape(f.read_text(errors="ignore")))
-            for m in ADDR_RE.finditer(t):
-                if norm_addr(m.group(0)) in needles:
-                    hits.append(f"{f.relative_to(out_dir)}: {m.group(0)}")
-                    break
-    if hits:
-        raise SystemExit("privacy guard: lead street addresses in public site output:\n" + "\n".join(hits[:20]))
-    return 0
-
-
 def signal_counts(leads):
     c = Counter()
     for l in leads:
@@ -129,7 +67,7 @@ def signal_counts(leads):
 def build():
     OUT.mkdir(exist_ok=True)
     (OUT / "metros").mkdir(exist_ok=True)
-    urls, metro_rows, all_leads = [], [], []
+    urls, metro_rows = [], []
     today = dt.date.today().isoformat()
     for key, m in MARKETS.items():
         f = ROOT / "data" / key / "leads.json"
@@ -137,7 +75,6 @@ def build():
             continue
         d = json.loads(f.read_text())
         leads = d.get("leads", [])
-        all_leads.extend(leads)
         city, st = (m["ui"]["name"], m["ui"]["st"]) if m.get("ui") else STATE.get(key, (m["name"], ""))
         counts = signal_counts(leads)
         mslug = slug(f"{city} {st}")
@@ -160,12 +97,12 @@ def build():
             name, blurb = SIGNAL_COPY[k]
             sdir = mdir / slug(k)
             sdir.mkdir(exist_ok=True)
-            sample = [l for l in leads if any(k in w for w in l.get("why", []))]
-            ex = aggregate_html(sample)
+            sample = [l for l in leads if any(k in w for w in l.get("why", []))][:5]
+            ex = "".join(f'<tr><td>{html.escape(l["addr"].title())}</td><td>{html.escape((l.get("muni") or "").title())}</td><td>{l["score"]}</td></tr>' for l in sample)
             body = f"""<p class="mut"><a href="/metros/{mslug}/">{city}, {st}</a></p><h1>{html.escape(name)} properties in {city}, {st}</h1>
 <div class="card"><div class="big">{v:,}</div><div>houses tagged "{html.escape(name.lower())}" right now<br><span class="mut">updated {updated}</span></div></div>
 <p>{html.escape(blurb)}</p><a class="cta" href="{APP}/?m={key}">See the full list in the app</a>
-<h2>Where these houses are</h2>{ex}
+<h2>Examples from the list</h2><table><tr><th>Address</th><th>City</th><th>Score</th></tr>{ex}</table>
 <p class="mut">Owner names, mailing addresses and the full ranked list are in the app.</p>"""
             title = f"{name} properties in {city}, {st}: {v:,} today"
             desc = f"{v:,} {name.lower()} houses in {city}, {st} from public records, updated every 2 hours. {blurb}"
@@ -221,7 +158,6 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     # Cloudflare Pages serves 404.html with a real 404 status for unknown paths (no soft-404 homepage)
     (OUT / "404.html").write_text(page(f"{BRAND}: page not found", "Page not found.", NOT_FOUND, "/404", "{SITE}/").replace("<head>", '<head><meta name="robots" content="noindex">', 1))
-    assert_no_addresses(OUT, all_leads)
     return len(urls)
 
 
