@@ -1,11 +1,9 @@
-"""BillingProvider interface (spec section 7). Payment provider is TBD (W1).
+"""BillingProvider interface. Payment provider is TBD (W1). The only supported flow keeps identity on the
+PAYMENT PROVIDER's side: a hosted checkout / Payment Link. This app never sees who paid, never stores a
+customer, never verifies a webhook (that needs a secret) and never issues a session.
 
-NullProvider (default): no payment taken; checkout returns the founding-list flow; invoice items are
-recorded locally for a human to invoice manually. StripeProvider: stub only, raises until configured."""
-import hashlib
-import json
-import os
-import uuid
+NullProvider (default): no payment; callers show "Join the founding list".
+PaymentLinkProvider: returns the hosted Payment Link URL from billing/config.json (public by design)."""
 from abc import ABC, abstractmethod
 
 
@@ -17,74 +15,36 @@ class BillingProvider(ABC):
     name = "base"
 
     @abstractmethod
-    def checkout_url(self, user, plan, trial): ...
-
-    @abstractmethod
-    def portal_url(self, user): ...
-
-    @abstractmethod
-    def add_invoice_item(self, user, cents, label, period_start): ...
-
-    @abstractmethod
-    def parse_webhook(self, headers, body): ...
+    def checkout_url(self, plan="pro"):
+        """-> hosted checkout URL, or None while no checkout is reachable."""
 
 
 class NullProvider(BillingProvider):
     name = "null"
 
-    def __init__(self):
-        self.invoice_items = []
-
-    def checkout_url(self, user, plan, trial):
-        return None  # caller shows "Join the founding list"
-
-    def portal_url(self, user):
+    def checkout_url(self, plan="pro"):
         return None
 
-    def add_invoice_item(self, user, cents, label, period_start):
-        ref = "manual-" + uuid.uuid4().hex[:10]
-        self.invoice_items.append({"user": user, "cents": cents, "label": label, "period_start": period_start, "ref": ref})
-        return ref
 
-    def parse_webhook(self, headers, body):
-        """Test/manual events only: {"id","type","user_id",...} JSON. No signature (no provider)."""
-        d = json.loads(body)
-        return {"id": d["id"], "type": d["type"], "data": d, "payload_hash": hashlib.sha256(body.encode()).hexdigest()}
-
-
-class StripeProvider(BillingProvider):
-    """TODO(stripe), only after Deaven opens the account (W1):
-    1. Product 'SF Deals Pro', $200/mo price; ids into billing/config.json billing_provider.stripe.
-    2. STRIPE_SECRET_KEY + STRIPE_WEBHOOK_SECRET as Cloudflare env vars. Never in the repo.
-    3. checkout_url: stripe.checkout.Session.create(mode='subscription', line_items=[{price, quantity:1}],
-       client_reference_id=user, subscription_data={'trial_period_days': 7} if trial).
-    4. add_invoice_item: stripe.InvoiceItem.create(customer, amount=cents, currency='usd', description=label)
-       at period close, so overage lands on the next monthly invoice as one line.
-    5. parse_webhook: stripe.Webhook.construct_event(body, sig_header, STRIPE_WEBHOOK_SECRET)."""
-    name = "stripe"
+class PaymentLinkProvider(BillingProvider):
+    """A Stripe Payment Link (or any hosted checkout page). Created by hand in the provider's dashboard
+    after Deaven opens the account (W1) and attorney review (W4); paste the URL into config. No API key needed."""
+    name = "payment_link"
 
     def __init__(self, cfg):
-        self.cfg = cfg["billing_provider"]["stripe"]
-        if not os.environ.get("STRIPE_SECRET_KEY") or not self.cfg.get("price_id_pro_monthly"):
-            raise BillingNotConfigured("Stripe not set up (Deaven-only wall W1)")
+        self.url = cfg["billing_provider"].get("payment_link_url", "")
+        if not self.url.startswith("https://"):
+            raise BillingNotConfigured("billing_provider.payment_link_url is empty (needs Deaven: payment account + legal sign-off)")
+        self.legal = bool(cfg.get("legal_approved"))
 
-    def checkout_url(self, user, plan, trial):
-        raise NotImplementedError("TODO(stripe)")
-
-    def portal_url(self, user):
-        raise NotImplementedError("TODO(stripe)")
-
-    def add_invoice_item(self, user, cents, label, period_start):
-        raise NotImplementedError("TODO(stripe)")
-
-    def parse_webhook(self, headers, body):
-        raise NotImplementedError("TODO(stripe)")
+    def checkout_url(self, plan="pro"):
+        return self.url if self.legal and plan == "pro" else None
 
 
 def get_billing_provider(cfg):
     name = cfg["billing_provider"]["name"]
     if name == "null":
         return NullProvider()
-    if name == "stripe":
-        return StripeProvider(cfg)
+    if name == "payment_link":
+        return PaymentLinkProvider(cfg)
     raise BillingNotConfigured(f"unknown billing provider {name}")

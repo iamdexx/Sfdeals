@@ -5,7 +5,6 @@ mode 'resell' : our provider account; metered against included traces and overag
                when the provider's resale_permitted is true in config (W2: written consent + attorney)."""
 import hashlib
 import json
-import os
 from abc import ABC, abstractmethod
 
 from .config import resell_authorized
@@ -62,24 +61,25 @@ class MockTraceProvider(TraceProvider):
 
 
 class TracerfyProvider(TraceProvider):
-    """Our Tracerfy account (resell). Refuses unless resale is authorized and TRACERFY_API_KEY is set."""
+    """Our Tracerfy account (resell). Refuses unless resale is authorized and a key is injected by the caller.
+    The key is a constructor argument: this module reads no environment variable and no credential file."""
     name = "tracerfy"
     mode = "resell"
 
-    def __init__(self, cfg):
+    def __init__(self, cfg, api_key=None):
         super().__init__(cfg)
         if not resell_authorized(cfg):
             raise ResaleNotPermitted("tracerfy resale_permitted=false: get Tracerfy's written consent + attorney review (W2)")
-        self.key = os.environ.get("TRACERFY_API_KEY")
+        self.key = api_key
         if not self.key:
-            raise ProviderNotConfigured("TRACERFY_API_KEY not set (Deaven funds the account, W3)")
+            raise ProviderNotConfigured("no provider key supplied (resell stays off until Deaven decides how a paid provider account is held; the zero-auth rule forbids server-held keys)")
 
     def lookup(self, address, city, state, zip="", owner=None):
         return _tracerfy_lookup(self.key, address, city, state, zip, self.pcfg.get("cost_cents", 10))
 
 
 class ByoKeyProvider(TraceProvider):
-    """The customer's own Tracerfy key (sent per request, never stored in the repo or logged)."""
+    """The customer's own Tracerfy key, passed in by the caller for one lookup (never stored in the repo or logged)."""
     name = "tracerfy"
     mode = "byo_key"
 
@@ -109,8 +109,8 @@ def _tracerfy_lookup(key, address, city, state, zip, cost):
     return {"hit": r["hit"], "phones": r["phones"], "emails": r["emails"], "cost_cents": cost if r["hit"] else 0, "ref": ""}
 
 
-def provider_for(cfg, entitlement, customer_key=None):
-    """Pick the provider for a user: resell only if authorized AND the user is on resell mode."""
-    if entitlement["trace_mode"] == "resell" and resell_authorized(cfg):
-        return TracerfyProvider(cfg)
+def provider_for(cfg, trace_mode, customer_key=None, resell_key=None):
+    """Resell only if authorized AND the mode is 'resell'; otherwise the customer's own key (BYO, the default)."""
+    if trace_mode == "resell" and resell_authorized(cfg):
+        return TracerfyProvider(cfg, resell_key)
     return ByoKeyProvider(cfg, customer_key)
