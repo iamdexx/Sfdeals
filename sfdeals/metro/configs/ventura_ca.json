@@ -1,0 +1,67 @@
+{
+ "name": "Ventura County, CA",
+ "short": "Ventura",
+ "state": "CA",
+ "min_value": 0,
+ "counties": [
+  {
+   "name": "Ventura County",
+   "parcels": {
+    "url": "https://maps.venturacounty.gov/arcgis/rest/services/SDs/MyZoning/MapServer/1",
+    "page": 1000,
+    "where": "SITE_USE LIKE '1%' AND SITUS IS NOT NULL AND MAIL_ADDR <> SITUS AND I_V <> '0'",
+    "res_where": "SITE_USE LIKE '1%'",
+    "mail_tail": true,
+    "map": {
+     "tag": "APN",
+     "addr": "SITUS",
+     "owner": "NAME_1",
+     "mail": "MAIL_ADDR",
+     "mail_city": "CTY_STA",
+     "mail_zip": "ZIP",
+     "landuse": "SITE_USE",
+     "value": "I_V",
+     "year": "YR_BLT",
+     "sale_date": "DT_SALE"
+    },
+    "extra": [
+     "STRUC_FAIL"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "condition",
+     "weight": 25,
+     "label": "assessor flags structural failure",
+     "field": "STRUC_FAIL"
+    }
+   ],
+   "lookup": "https://assessor.venturacounty.gov/"
+  }
+ ],
+ "ui": {
+  "name": "Ventura",
+  "st": "CA",
+  "q": "  Ventura County CA",
+  "sigs": [
+   "all",
+   "structural",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "APN {tag}: <a href=\"https://assessor.venturacounty.gov/\" target=\"_blank\">Ventura County Assessor</a> \u00b7 <a href=\"https://www.ventura.org/ttc/\" target=\"_blank\">Treasurer-Tax Collector</a>",
+  "title_cos": "First American Title, Fidelity National Title, Lawyers Title, all with Riverside offices",
+  "title_call": "First American Title or Fidelity National Title",
+  "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",
+  "groups": "\"SoCal Real Estate Investors\", \"California REIA\"",
+  "prefc": "<b>Structural failure</b>: the Ventura County Assessor's parcel record carries a structural-failure code (1-5), which the assessor uses when a building has a recognized structural problem. <b>Absentee</b>: the tax bill mails somewhere other than the house; <b>out of state</b> when that ZIP is in another state. Values are the assessor's improvement value (Prop 13).",
+  "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Ventura County's layer has no reliable sale prices, so no automatic buyer list yet.",
+  "buyers_empty": "No cash buyer list yet.",
+  "repairs": "Repairs, Ventura rough numbers per house: cosmetic 25-40k, kitchen+baths 45-75k, roof 18-28k, HVAC 12-18k, full gut 110-180k.",
+  "sources": "Ventura County Assessor parcel layer (owner, mailing address, use code, improvement value, year built, structural-failure code)",
+  "contracts": "mo"
+ }
+}
