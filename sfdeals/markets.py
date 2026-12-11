@@ -23,4 +23,10 @@ MARKETS = {
 for _k, _m in metros.METROS.items():
     MARKETS[_k] = {"name": _m["name"], "ui": _m.get("ui"),
                    "steps": {"signals": partial(m_signals.run, _k), "parcels": partial(m_parcels.run, _k), "score": partial(m_score.run, _k), "markets": m_ui.run},
-                   "optional": set()}
+                   "optional": set(), "nonblocking": _m.get("nonblocking"),
+                   # metros with only derived signals (fields on the parcel record, e.g. Tampa) pull 0 signal-layer rows by design
+                   "allow_empty": set() if any(c.get("signals") for c in _m["counties"]) else {"signals"}}
+
+# Markets whose pull job may fail without turning the whole heartbeat red. Each one carries the reason in its
+# config ("nonblocking"), and the heartbeat prints it in the run summary so it is never silently ignored.
+NONBLOCKING = {k: m["nonblocking"] for k, m in MARKETS.items() if m.get("nonblocking")}
