@@ -30,3 +30,17 @@ test('central label map: raw status tokens never reach users',()=>{
   const shown=(html+fs.readFileSync(path.join(root,'metro-template.js'),'utf8')).match(/>[^<>{}]*</g)||[];
   for(const t of shown)assert.ok(!/\b(not_run|tag_only|research_only|TODO)\b/.test(t),t);
 });
+test('UI v2: dark default + light toggle, severity chips, score badge, write-up first, sort, List|Map',()=>{
+  assert.match(html,/dataset\.theme=t==="light"\?"light":"dark"/);assert.match(html,/id="sfd-theme"/);assert.match(html,/href="\/ui\.css"/);
+  const l={score:125,addr:'1 MAIN ST',owner:'A B',why:['absentee','on the 2026A county tax sale list','open LADBS code case'],signals:{taxsale:[{weight:45,label:'on the 2026A county tax sale list',min_bid:14114}],code:[{weight:25,label:'open LADBS code case',case:'9'}]}};
+  const c=T.cardHtml(l,'new','');
+  assert.ok(c.indexOf('mt-write')<c.indexOf('1 MAIN ST'),'write-up comes first');
+  assert.match(c,/mt-score sev-hot/);assert.match(c,/\$14,114 minimum bid/);
+  assert.ok(c.indexOf('sev-hot">on the 2026A')<c.indexOf('sev-tag">absentee'),'strongest chip first');
+  assert.equal(T.topSeverity({why:['absentee'],signals:{}}),'tag');
+  const src=fs.readFileSync(path.join(root,'metro-template.js'),'utf8');assert.match(src,/id="mt-sort"/);assert.match(src,/>List<\/button>/);
+  assert.match(fs.readFileSync(path.join(root,'sw.js'),'utf8'),/VERSION = 'v5-ui-redesign-1'/);
+});
+test('no auth, tokens or credentials introduced by the redesign',()=>{
+  for(const f of ['index.html','metro-template.js','ui.css'])assert.ok(!/password|login|api[_-]?key|bearer|authorization/i.test(fs.readFileSync(path.join(root,f),'utf8')),f);
+});

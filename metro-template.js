@@ -18,7 +18,7 @@
     if (/_/.test(s) && !/\s/.test(s)) { var t = s.replace(/_+/g, ' ').trim(); return t.charAt(0).toUpperCase() + t.slice(1); }
     return s;
   }
-  var st = {mode: 'list', q: '', sig: 'all'}, libP = null, geoP = null, map = null;
+  var st = {mode: 'list', q: '', sig: 'all', sort: 'score'}, libP = null, geoP = null, map = null;
 
   // ---- signal metadata -> human text (labels come from the pipeline's own "label" field) ----
   function entries(l) { var out = []; Object.keys(l.signals || {}).forEach(function (k) { [].concat(l.signals[k]).forEach(function (e) { if (e && typeof e === 'object') out.push(e); }); }); return out; }
@@ -40,7 +40,28 @@
     if (e && typeof e.weight === 'number') return e.weight >= 40 ? 'hot' : e.weight >= 30 ? 'strong' : e.weight >= 15 ? 'med' : 'tag';
     return /sheriff|bank|condemned|land tax|trustee|tax sale|pre-foreclosure|foreclos/i.test(w) ? 'hot' : /tax|vacant|secure|fire/i.test(w) ? 'strong' : /citation|violation|code|abatement|complaint|permit|structural|evict|lien/i.test(w) ? 'med' : 'tag';
   }
-  function chips(l) { return (l.why || []).map(function (w) { var h = human(w); return h ? '<span class="tag sev-' + severity(l, w) + '">' + esc(h) + '</span>' : ''; }).join(''); }
+  function chips(l) { return chipsHtml(l); }
+  // Write-up hero (deterministic template from the lead row only; no LLM, nothing invented): why this owner might sell.
+  var ORDER = {hot: 0, strong: 1, med: 2, tag: 3}, WORD = {hot: 'Hot', strong: 'Strong', med: 'Medium', tag: 'Tag only'};
+  function sevChips(l) { return (l.why || []).map(function (w, i) { return {label: human(w), raw: w, level: severity(l, w), i: i}; }).filter(function (c) { return c.label; }).sort(function (a, b) { return ORDER[a.level] - ORDER[b.level] || a.i - b.i; }); }
+  function topSeverity(l) { var c = sevChips(l); return c.length ? c[0].level : 'tag'; }
+  function writeup(l) {
+    var why = l.why || [], ents = entries(l);
+    var who = why.indexOf('out of state') >= 0 ? 'Absentee owner mailing out of state' + (l.mail_state ? ' (' + l.mail_state + ')' : '') : why.indexOf('absentee') >= 0 ? 'Absentee owner' : 'Owner-occupied or unknown occupancy';
+    var strong = sevChips(l).filter(function (c) { return c.level !== 'tag'; });
+    var parts = strong.slice(0, 3).map(function (c) { var e = ents.filter(function (x) { return x.label === c.raw; })[0], d = e ? detail(e) : ''; return c.label + (d ? ' (' + d + ')' : ''); });
+    return who + '. ' + (parts.length ? strong.length + ' distress signal' + (strong.length > 1 ? 's' : '') + ': ' + parts.join('; ') + '.' : 'No distress filing beyond the ownership pattern.');
+  }
+  function heroHtml(l) { return '<section class="mt-write" aria-label="Write-up"><div class="mt-wl">Write-up <span class="mt-prov">Template</span></div><p>' + esc(writeup(l)) + '</p><div class="mut" style="font-size:12.5px">Public records can be paid or closed after publication; verify current status before outreach.</div></section>'; }
+  function badge(l) { var t = topSeverity(l); return '<div class="mt-score sev-' + t + '" aria-label="Score ' + esc(l.score) + ', ' + WORD[t] + '">' + esc(l.score) + '<small>' + WORD[t] + '</small></div>'; }
+  function chipsHtml(l) { return sevChips(l).map(function (c) { return '<span class="tag sev-' + c.level + '">' + esc(c.label) + '</span>'; }).join(''); }
+  // One lead card: write-up first, then address / owner / score badge and severity chips. Used by the list, the map sheet and Today.
+  function cardHtml(l, status, next) {
+    var own = (l.owner || '') + (l.mail && l.mail !== l.addr ? ' \u00b7 mails to ' + (l.mail_city || l.mail) : '') + (l.zip ? ' \u00b7 ' + l.zip : '');
+    return '<div class="card mt-row" role="link" tabindex="0" data-tag="' + esc(l.tag) + '">' + heroHtml(l).replace('<div class="mut" style="font-size:12.5px">Public records can be paid or closed after publication; verify current status before outreach.</div>', '') +
+      '<div class="mt-body"><div class="mt-head"><div style="min-width:0"><div class="addr">' + esc(l.addr) + '</div><div class="mut">' + esc(own) + '</div></div>' + badge(l) + '</div><div>' + chipsHtml(l) +
+      (status && status !== 'new' ? ' <span class="status st-' + esc(status) + '">' + esc(status) + '</span>' : '') + (next ? ' <span class="mut">next ' + esc(next) + '</span>' : '') + '</div></div></div>';
+  }
   // One Signals section for a lead: every labelled record with its amount / case / date.
   function signalsSection(l) {
     var rows = entries(l).filter(function (e) { return human(e.label); }).map(function (e) {
@@ -86,19 +107,23 @@
     var match = function (l, s) { return s === 'all' || (l.why || []).some(function (w) { return w.indexOf(s) >= 0; }); };
     var qm = c.rows.filter(function (l) { return !q || (l.addr || '').toLowerCase().indexOf(q) >= 0 || (l.owner || '').toLowerCase().indexOf(q) >= 0 || String(l.zip || '').indexOf(q) === 0; });
     var list = qm.filter(function (l) { return match(l, st.sig); });
+    var strongN = function (l) { return sevChips(l).filter(function (c) { return c.level !== 'tag'; }).length; };
+    if (st.sort === 'signals') list = list.slice().sort(function (a, b) { return strongN(b) - strongN(a) || b.score - a.score; });
+    else if (st.sort === 'value') list = list.slice().sort(function (a, b) { return (b.value || 0) - (a.value || 0) || b.score - a.score; });
     var m = c.meta || {}, count = m.count != null ? m.count : c.rows.length, hot = m.hot != null ? m.hot : c.rows.filter(function (l) { return (l.why || []).some(function (w) { return WEAK.indexOf(w) < 0; }); }).length;
     var sigs = (c.sigs || ['all']).map(function (s) { return {s: s, n: qm.filter(function (l) { return match(l, s); }).length}; }).filter(function (x) { return x.n || x.s === 'all' || x.s === st.sig; });
     var focus = document.activeElement && document.activeElement.id === 'mt-q' ? document.activeElement.selectionStart : null;
     c.el.innerHTML =
       '<section class="mt-hero" data-data-path="' + esc(c.dataPath) + '"><h2>' + esc(c.name) + '</h2><div class="mt-kpis"><div><b>' + Number(count).toLocaleString() + '</b><span>leads</span></div><div class="hot"><b>' + Number(hot).toLocaleString() + '</b><span>hot leads</span></div></div>' + (m.as_of ? '<div class="mut">Data as of ' + esc(m.as_of) + '</div>' : '') + '</section>' +
-      '<div class="mt-filters"><div class="mt-frow"><input id="mt-q" type="search" placeholder="Search address, owner, ZIP" aria-label="Search leads" value="' + esc(st.q) + '"><div class="mt-seg" role="group" aria-label="View"><button type="button" data-mode="list" aria-pressed="' + (st.mode === 'list') + '">Table</button><button type="button" data-mode="map" aria-pressed="' + (st.mode === 'map') + '">Map</button></div></div>' +
+      '<div class="mt-filters"><div class="mt-frow"><input id="mt-q" type="search" placeholder="Search address, owner, ZIP" aria-label="Search leads" value="' + esc(st.q) + '"><div class="mt-seg" role="group" aria-label="View"><button type="button" data-mode="list" aria-pressed="' + (st.mode === 'list') + '">List</button><button type="button" data-mode="map" aria-pressed="' + (st.mode === 'map') + '">Map</button></div></div>' +
       '<div class="mt-chips" role="group" aria-label="Signal filter">' + sigs.map(function (x) { return '<button type="button" class="mt-chip" data-sig="' + esc(x.s) + '" aria-pressed="' + (x.s === st.sig) + '">' + esc(x.s === 'all' ? 'All' : human(x.s)) + ' <b>' + x.n.toLocaleString() + '</b></button>'; }).join('') + '</div>' +
-      '<div class="mt-frow2"><span class="mut">' + list.length.toLocaleString() + ' shown</span>' + (c.extra || '') + '</div></div>' +
+      '<div class="mt-frow2"><span class="mut">' + list.length.toLocaleString() + ' shown</span><select id="mt-sort" aria-label="Sort"><option value="score"' + (st.sort === 'score' ? ' selected' : '') + '>Sort: Score</option><option value="signals"' + (st.sort === 'signals' ? ' selected' : '') + '>Sort: Most signals</option>' + (c.rows.some(function (l) { return l.value; }) ? '<option value="value"' + (st.sort === 'value' ? ' selected' : '') + '>Sort: Assessed value</option>' : '') + '</select>' + (c.extra || '') + '</div></div>' +
       (st.mode === 'map'
         ? '<div class="mt-map" id="mt-map" role="region" aria-label="Map of leads"></div><div class="mut" id="mt-mapnote"></div><div id="mt-zip"></div>'
-        : '<table class="mt-table"><thead><tr><th>Address</th><th>Owner</th><th>Signals</th><th>Score</th></tr></thead><tbody>' + list.slice(0, 300).map(row).join('') + '</tbody></table>' + (list.length > 300 ? '<div class="mut">Showing 300. Narrow the search or pick a signal.</div>' : '') + (list.length ? '' : '<div class="card mut">No leads match.</div>'));
-    function row(l) { var s = c.statusOf ? c.statusOf(l.tag) : ''; return '<tr class="mt-row" tabindex="0" data-tag="' + esc(l.tag) + '"><td><b class="addr">' + esc(l.addr) + '</b>' + (l.zip ? '<div class="mut">' + esc(l.zip) + '</div>' : '') + '</td><td>' + esc(l.owner || '') + (s && s !== 'new' ? ' <span class="status st-' + esc(s) + '">' + esc(s) + '</span>' : '') + '</td><td>' + chips(l) + '</td><td class="score">' + esc(l.score) + '</td></tr>'; }
+        : '<div class="mt-grid">' + list.slice(0, 300).map(row).join('') + '</div>' + (list.length > 300 ? '<div class="mut">Showing 300. Narrow the search or pick a signal.</div>' : '') + (list.length ? '' : '<div class="card mut">No leads match.</div>'));
+    function row(l) { return cardHtml(l, c.statusOf ? c.statusOf(l.tag) : '', c.nextOf ? c.nextOf(l.tag) : ''); }
     var el = c.el;
+    el.querySelector('#mt-sort').onchange = function () { st.sort = this.value; render(c); };
     var inp = el.querySelector('#mt-q');
     inp.oninput = function () { st.q = this.value; render(c); };
     if (focus !== null) { inp.focus(); inp.setSelectionRange(focus, focus); }
@@ -108,12 +133,12 @@
     el.onkeydown = function (e) { var r = e.target.closest && e.target.closest('.mt-row'); if (r && e.key === 'Enter') c.open(r.getAttribute('data-tag')); };
     if (st.mode === 'map') drawMap(el.querySelector('#mt-map'), list, {onZip: function (b) {
       var z = el.querySelector('#mt-zip'); if (!z) return;
-      z.innerHTML = '<div class="card"><b>ZIP ' + esc(b.zip) + ' \u00b7 ' + b.leads.length + ' lead' + (b.leads.length > 1 ? 's' : '') + '</b><table class="mt-table"><tbody>' + b.leads.slice(0, 50).map(row).join('') + '</tbody></table></div>';
+      z.innerHTML = '<div class="mt-zipsheet"><b>ZIP ' + esc(b.zip) + ' \u00b7 ' + b.leads.length + ' lead' + (b.leads.length > 1 ? 's' : '') + '</b>' + b.leads.slice(0, 50).map(row).join('') + '</div>';
       z.scrollIntoView({behavior: 'smooth', block: 'start'});
     }});
     if (c.onChange) c.onChange(list);
     return list;
   }
-  function reset() { st = {mode: 'list', q: '', sig: 'all'}; }
-  window.SFDMetro = {human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
+  function reset() { st = {mode: 'list', q: '', sig: 'all', sort: 'score'}; }
+  window.SFDMetro = {cardHtml: cardHtml, heroHtml: heroHtml, badge: badge, writeup: writeup, topSeverity: topSeverity, WORD: WORD, human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
 })();

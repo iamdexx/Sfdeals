@@ -1,11 +1,11 @@
 // SF Deals service worker.
 // Bump VERSION on any change to this file or to the precached shell; the
 // activate step deletes every older cache, so users can't be pinned to an old build.
-const VERSION = 'v4-metro-template-1';
+const VERSION = 'v5-ui-redesign-1';
 const SHELL = 'sfdeals-shell-' + VERSION;
 const DATA = 'sfdeals-data-' + VERSION;
 // vercel.json has cleanUrls, so /index.html and /offline.html redirect; cache the clean URLs.
-const PRECACHE = ['/', '/offline', '/manifest.json', '/icon-192.png', '/icon-512.png', '/metro-template.js'];
+const PRECACHE = ['/', '/offline', '/manifest.json', '/icon-192.png', '/icon-512.png', '/metro-template.js', '/ui.css'];
 
 self.addEventListener('install', e => {
   // Cache shell files one by one so one missing file can't block the update.

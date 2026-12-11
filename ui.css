@@ -1,0 +1,74 @@
+/* SF Deals UI v2 design system. Spec: docs/ui-redesign-v2-spec.md.
+ * Dark by default (Goliath dark UI), light toggle (DealMachine / PropertyRadar / REsimpli light apps). Loaded after the inline
+ * styles, so it re-skins them through tokens without touching their selectors. */
+:root,[data-theme=dark]{--bg:#0b0d12;--card:#151922;--raise:#1d2230;--chip:#232a38;--fg:#f2f4f8;--mut:#9aa3b2;--line:#283041;--acc:#3ddc84;--acc-ink:#04130a;--accbg:#10261a;--accline:#1f4a30;
+  --hot:#ff5a5f;--hotbg:#3a1518;--strong:#ff8a3d;--strongbg:#3a2112;--med:#ffc233;--medbg:#3a2f10;--tagc:#c9d0dc;--tagbg:#252b37;
+  --hero1:#16243a;--hero2:#1a1630;--heroline:#2c3b5c;--shadow:0 8px 24px rgba(0,0,0,.35);--tilefilter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9);color-scheme:dark}
+[data-theme=light]{--bg:#f4f6fa;--card:#ffffff;--raise:#eef1f6;--chip:#e9edf3;--fg:#111827;--mut:#5b6474;--line:#dde2ea;--acc:#0f9d58;--acc-ink:#fff;--accbg:#e6f6ee;--accline:#b7e3cb;
+  --hot:#d92d20;--hotbg:#fde8e7;--strong:#c4410c;--strongbg:#ffeedd;--med:#946200;--medbg:#fff4d6;--tagc:#374151;--tagbg:#eef0f4;
+  --hero1:#eaf1ff;--hero2:#f3edff;--heroline:#cdd9f5;--shadow:0 6px 18px rgba(17,24,39,.08);--tilefilter:none;color-scheme:light}
+body{background:var(--bg);color:var(--fg)}
+header{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;gap:10px}
+header>div:first-child{flex:1;min-width:0}
+#mkt{background-color:var(--raise);color:var(--fg);border-color:var(--line);font-weight:700}
+.sfd-theme{flex:none;width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--raise);color:var(--fg);font-size:20px;line-height:1;cursor:pointer}
+input,select,textarea{background-color:var(--raise);color:var(--fg);border-color:var(--line)}
+.card{background:var(--card);border-color:var(--line);box-shadow:var(--shadow)}
+.card[onclick]:active{background:var(--raise)}
+button.b.alt{background:var(--chip);color:var(--fg)}
+button.b{color:var(--acc-ink)}
+pre{background:var(--raise)}
+/* bottom nav: Goliath pill active state on the DealMachine / REsimpli icon + label bar */
+nav{background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top-color:var(--line)}
+nav button.on{color:var(--acc)}
+nav button.on::after{display:none}
+nav button.on::before{background:var(--acc);box-shadow:0 0 0 9px var(--accbg);border-radius:4px}
+nav button::before{position:relative;z-index:0}
+/* severity chips (spec 2.5): red hot, orange strong, amber medium, neutral tag-only */
+.tag{background:var(--tagbg);color:var(--tagc);border:1px solid transparent;font-weight:500}
+.tag.sev-hot{background:var(--hotbg);color:var(--hot);border-color:color-mix(in srgb,var(--hot) 35%,transparent);font-weight:700}
+.tag.sev-strong{background:var(--strongbg);color:var(--strong);border-color:color-mix(in srgb,var(--strong) 30%,transparent);font-weight:600}
+.tag.sev-med{background:var(--medbg);color:var(--med);border-color:color-mix(in srgb,var(--med) 25%,transparent)}
+.tag.sev-tag{background:var(--tagbg);color:var(--tagc)}
+/* score badge (PropertyRadar Distress Score, larger) */
+.mt-score{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:58px;height:58px;border-radius:16px;border:2px solid var(--line);background:var(--raise);font-weight:800;font-size:22px;line-height:1}
+.mt-score small{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-top:3px;color:var(--mut)}
+.mt-score.sev-hot{border-color:var(--hot);color:var(--hot)}.mt-score.sev-strong{border-color:var(--strong);color:var(--strong)}.mt-score.sev-med{border-color:var(--med);color:var(--med)}
+.mt-score.sev-hot small,.mt-score.sev-strong small,.mt-score.sev-med small{color:inherit}
+/* lead card: write-up first (REsimpli AI Summary line, DealMachine card) */
+.mt-row{padding:0;overflow:hidden;cursor:pointer;margin:10px 0}
+.mt-write{position:relative;background:linear-gradient(135deg,var(--hero1),var(--hero2));border-bottom:1px solid var(--heroline);padding:12px 16px}
+.mt-wl{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.mt-wl::before{content:"\2726";color:var(--acc);font-size:14px}
+.mt-prov{font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;background:var(--chip);color:var(--mut);letter-spacing:0;text-transform:none}
+.mt-write p{margin:4px 0;font-size:15.5px;line-height:1.5}
+.mt-row .mt-write p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mt-body{padding:12px 16px 14px}.mt-head{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:6px}.mt-head .addr{font-size:18px;font-weight:700}
+.mt-detail-write{border:1px solid var(--heroline);border-radius:16px;margin:10px 0}
+.mt-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:10px 0}
+.mt-stats>div{background:var(--card);padding:10px 12px}.mt-stats b{display:block;font-size:19px}.mt-stats span{font-size:12px;color:var(--mut)}
+/* hero + sticky filter bar (PropertyRadar My Lists counts, DealMachine chips) */
+.mt-hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));border:1px solid var(--heroline);border-radius:16px;padding:14px 16px;margin:10px 0}.mt-hero h2{margin:0 0 8px}
+.mt-kpis{display:flex;gap:12px}.mt-kpis>div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.mt-kpis b{display:block;font-size:26px}.mt-kpis span{color:var(--mut);font-size:13px}.mt-kpis .hot b{color:var(--hot)}
+.mt-filters{position:sticky;top:var(--hdrh,64px);z-index:4;background:var(--bg);padding:8px 0 6px;border-bottom:1px solid var(--line)}
+.mt-frow{display:flex;gap:8px;align-items:center}.mt-frow input{margin:0;flex:1;min-width:0}
+.mt-seg{display:flex;flex:none;background:var(--raise);border:1px solid var(--line);border-radius:12px;padding:3px}
+.mt-seg button{min-height:40px;min-width:56px;border:0;border-radius:9px;background:none;color:var(--mut);font-weight:700;font-size:14px}
+.mt-seg button[aria-pressed=true]{background:var(--card);color:var(--fg);box-shadow:var(--shadow)}
+.mt-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mt-chip{flex:none;min-height:38px;padding:6px 12px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:14px;white-space:nowrap}
+.mt-chip b{margin-left:6px;color:var(--mut);font-weight:700}
+.mt-chip[aria-pressed=true]{background:var(--accbg);border-color:var(--acc);color:var(--acc)}.mt-chip[aria-pressed=true] b{color:var(--acc)}
+.mt-frow2{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:6px}.mt-frow2 .mut{flex:1 1 100px}
+.mt-frow2 select{width:auto;margin:0;min-height:40px;padding:6px 32px 6px 10px;font-size:14px}
+.mt-frow2 .b{margin:0;min-height:40px;padding:8px 12px;font-size:14px}
+/* map */
+.mt-map{height:calc(100vh - 340px);min-height:320px;border-radius:16px;border:1px solid var(--line);overflow:hidden;margin:10px 0;background:var(--raise)}
+.mt-map .leaflet-tile-pane{filter:var(--tilefilter)}
+.mt-zip{display:flex!important;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:13px;border:2px solid rgba(255,255,255,.85);box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.mt-zip.sev-hot{background:#e5484d}.mt-zip.sev-strong{background:#f76b15}.mt-zip.sev-med{background:#d4a017;color:#1a1300}.mt-zip.sev-tag{background:#6b7280}
+.mt-zipsheet{background:var(--card);border:1px solid var(--line);border-radius:18px 18px 0 0;padding:10px 12px 12px;box-shadow:var(--shadow)}
+.leaflet-container{font:inherit;background:var(--raise)}.leaflet-control-attribution{font-size:11px}
+.mt-signals h3{margin:14px 0 6px}.mt-sigs{margin:0;padding-left:18px}.mt-sigs li{margin:6px 0}
+.coach{background:var(--accbg);border-color:var(--accline)}
+@media (min-width:1000px){main{max-width:1120px}.mt-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}}
