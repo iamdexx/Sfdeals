@@ -22,7 +22,6 @@
      ],
      "zip": "SITUS_ZIP",
      "muni": "SITUS_COMMUNITY",
-     "owner": "APN",
      "landuse": "ASR_LANDUSE",
      "units": "UNITQTY",
      "res_sqft": "TOTAL_LVG_AREA",
@@ -68,7 +67,6 @@
      ],
      "zip": "SITUS_ZIP",
      "muni": "SITUS_COMMUNITY",
-     "owner": "APN",
      "landuse": "ASR_LANDUSE",
      "units": "UNITQTY",
      "res_sqft": "TOTAL_LVG_AREA",
@@ -99,7 +97,7 @@
   "title_call": "Chicago Title or First American Title",
   "law": "California lets you assign a purchase contract; say in the contract that you may assign it, and market only your contract, never the house. Foreclosure here is non-judicial (trustee sale). Once a notice of default is recorded on a house the owner lives in, the Home Equity Sales Contract Act applies: a specific contract form and a 5 business day right to cancel.",
   "groups": "\"San Diego Creative Investors Association (SDCIA)\", \"North San Diego Real Estate Investors (NSDREI)\", \"San Diego Wholesale Deals\"",
-  "prefc": "<b>Long-time owner, no homeowner exemption</b>: California owners claim a homeowner's exemption on the house they live in. Every lead here is a single family house with no exemption on file and no deed recorded since before 2000, so a long-held rental, a second home or an inherited house with a lot of equity. The value shown is the Prop 13 assessed value, far below market. The county does not publish owner names online, so the card shows the parcel number (APN) where the owner would be. Look the owner up by address or APN before you call.",
+  "prefc": "<b>Long-time owner, no homeowner exemption</b>: California owners claim a homeowner's exemption on the house they live in. Every lead here is a single family house with no exemption on file and no deed recorded since before 2000, so a long-held rental, a second home or an inherited house with a lot of equity. The value shown is the Prop 13 assessed value, far below market. The county does not publish owner names online, so the owner field is left blank. Look the owner up by address or APN before you call.",
   "sos": "<a href=\"https://bizfileonline.sos.ca.gov/search/business\" target=\"_blank\">CA Secretary of State search</a>",
   "buyers_h": "Active cash buyers",
   "buyers_note": "San Diego County does not publish owner names or sale prices in its public parcel data, so there is no buyer list here yet.",
@@ -107,5 +105,6 @@
   "repairs": "Repairs, San Diego rough numbers per house: cosmetic 25-40k, kitchen+baths 45-75k, roof 15-30k, HVAC 10-18k, sewer line 8-20k, full gut 100-180k.",
   "sources": "SanGIS parcel layer from the San Diego County Assessor, served by the City of San Diego (situs address, homeowner exemption flag, last recorded deed date, land use, living area, assessed value). No owner names, mailing addresses or sale prices are published.",
   "contracts": "mo"
- }
+ },
+ "no_owner": true
 }
