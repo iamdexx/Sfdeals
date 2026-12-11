@@ -2,7 +2,8 @@
 filter, plus every parcel that carries a signal (fetched by id so the filter never hides them)."""
 import re
 from ..util import save, load, norm_addr
-from ..stl import arcgis, ms_date
+from ..stl import arcgis, ms_date  # noqa: F401  arcgis kept for callers/tests
+from .socrata import rows as pull
 from . import metros
 
 NUM = re.compile(r"[^0-9.]")
@@ -89,7 +90,7 @@ def run(key):
         spec = c["parcels"]
         kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID"), "paging": spec.get("paging", "offset")}
         try:
-            for a in arcgis(spec["url"], spec["where"], fields(spec), **kw):
+            for a in pull(spec, spec["where"], fields(spec), **kw):
                 r = row(a, spec, c["name"], cfg["state"])
                 if r["tag"] not in seen:
                     seen.add(r["tag"]); out.append(r)
@@ -100,7 +101,7 @@ def run(key):
                 w = "%s IN (%s)" % (idf, ids)
                 if spec.get("res_where"):  # keep the land-use filter on the by-id backfill so a code case on a strip mall does not make the call list
                     w = "(%s) AND (%s)" % (w, spec["res_where"])
-                for a in arcgis(spec["url"], w, fields(spec), **kw):
+                for a in pull(spec, w, fields(spec), **kw):
                     r = row(a, spec, c["name"], cfg["state"])
                     if r["tag"] not in seen:
                         seen.add(r["tag"]); out.append(r)

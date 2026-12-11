@@ -124,3 +124,19 @@ def test_stl_buyers(tmp_path, monkeypatch):
     score.run()
     b = util.load("buyers.json")
     assert len(b) == 1 and b[0]["name"] == "REXUS REALTY LLC" and b[0]["buys"] == 3
+
+
+def test_socrata_paging(monkeypatch):
+    from sfdeals.metro import socrata
+    calls = []
+
+    def fake(url, **k):
+        calls.append(url)
+        off = int(url.split("%24offset=")[1].split("&")[0])
+        return [{"pin": str(i)} for i in range(off, min(off + 2, 5))]
+    monkeypatch.setattr(socrata, "fetch_json", fake)
+    monkeypatch.setattr(socrata, "PAUSE", 0)
+    rows = list(socrata.socrata("https://x/resource/abcd-1234.json", "year='2025'", "pin", page=2))
+    assert [r["pin"] for r in rows] == ["0", "1", "2", "3", "4"] and len(calls) == 3
+    assert "%24where=year%3D%272025%27" in calls[0] and "%24select=pin" in calls[0]
+    assert socrata.is_socrata({"url": "https://x/resource/abcd-1234.json"}) and not socrata.is_socrata({"url": "https://x/FeatureServer/0"})

@@ -1,7 +1,8 @@
 """Pull every signal layer named in the metro config into one list: {sig, weight, label, tag, addr, ...}."""
 import re
 from ..util import save, norm_addr
-from ..stl import arcgis
+from ..stl import arcgis  # noqa: F401
+from .socrata import rows as pull
 from . import metros
 
 
@@ -25,7 +26,7 @@ def run(key):
         for s in c.get("signals", []):
             flds = ",".join(dict.fromkeys(s["map"].values()))
             try:
-                rows = arcgis(s["url"], s.get("where", "1=1"), flds, page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
+                rows = pull(s, s.get("where", "1=1"), flds, page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
                 out += [r for r in (row(a, s) for a in rows) if r["tag"]]
             except Exception as e:  # noqa: BLE001  a flaky city layer must not blank the metro's other signals
                 print(f"{key} signals: {c['name']} {s['name']} failed: {str(e)[:200]}")

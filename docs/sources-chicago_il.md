@@ -1,6 +1,11 @@
 # Chicago (Cook County) sources
 
-Status: blocked on the framework, not on the data. Cook County publishes everything we need, but the owner name and mailing
+Status (2026-12-11): the framework blocker is fixed on branch feat/metro-sources: `sfdeals/metro/socrata.py` lets a config's parcels or signals
+spec read a Socrata `.../resource/<id>.json` endpoint (SoQL `where`, column names in `map`). Live-tested against `3723-97qp` (absentee
+filter) and `22u3-xenr` (open violations). A `chicago_il.json` config still has to be written and test-run (owner table has no land use or
+value, so class/value need a join or a derived filter). Original note follows.
+
+Was: blocked on the framework, not on the data. Cook County publishes everything we need, but the owner name and mailing
 address are only on the county's Socrata open data portal, and Chicago's code enforcement is Socrata too. The config-driven
 metro code (`sfdeals/metro/`) only reads ArcGIS layers, so Chicago cannot ship as a `configs/<key>.json` file alone. No config
 was added, because a config that cannot pull would register a broken market in `markets.py` and fail the heartbeat.
