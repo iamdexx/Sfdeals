@@ -57,6 +57,8 @@ def run(key):
         s = dict(sig.get(p["tag"]) or {})
         s.update(derived(p, rules, today_ms))
         p.pop("x", None)
+        if not p["owner"]:  # owner-less parcel layers: take the assessee named on an official notice, if any
+            p["owner"] = next((str(i.get("owner")).strip() for items in s.values() for i in items if i.get("owner")), "")
         absentee = p["occ"] == "N" or (p["mail"] and p["addr"] and p["mail"] != p["addr"])
         if not s and not absentee:
             continue

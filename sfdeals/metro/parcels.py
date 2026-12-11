@@ -15,6 +15,28 @@ STATES = {n: a for a, n in (x.split(":") for x in (
     "WI:WISCONSIN WY:WYOMING DC:DISTRICT_OF_COLUMBIA PR:PUERTO_RICO").split())}
 
 
+# ZIP3 ranges -> state, for layers whose mailing line has a ZIP but no state (USPS prefix allocation)
+_ZIP3 = [(5, 5, "NY"), (6, 9, "PR"), (10, 27, "MA"), (28, 29, "RI"), (30, 38, "NH"), (39, 49, "ME"), (50, 59, "VT"),
+         (60, 69, "CT"), (70, 89, "NJ"), (90, 99, "AE"), (100, 149, "NY"), (150, 196, "PA"), (197, 199, "DE"),
+         (200, 205, "DC"), (206, 219, "MD"), (220, 246, "VA"), (247, 268, "WV"), (270, 289, "NC"), (290, 299, "SC"),
+         (300, 319, "GA"), (320, 349, "FL"), (350, 369, "AL"), (370, 385, "TN"), (386, 397, "MS"), (398, 399, "GA"),
+         (400, 427, "KY"), (430, 459, "OH"), (460, 479, "IN"), (480, 499, "MI"), (500, 528, "IA"), (530, 549, "WI"),
+         (550, 567, "MN"), (569, 569, "DC"), (570, 577, "SD"), (580, 588, "ND"), (590, 599, "MT"), (600, 629, "IL"),
+         (630, 658, "MO"), (660, 679, "KS"), (680, 693, "NE"), (700, 714, "LA"), (716, 729, "AR"), (730, 732, "OK"),
+         (733, 733, "TX"), (734, 749, "OK"), (750, 799, "TX"), (800, 816, "CO"), (820, 831, "WY"), (832, 838, "ID"),
+         (840, 847, "UT"), (850, 865, "AZ"), (870, 884, "NM"), (885, 885, "TX"), (889, 898, "NV"), (900, 961, "CA"),
+         (962, 966, "AP"), (967, 968, "HI"), (969, 969, "GU"), (970, 979, "OR"), (980, 994, "WA"), (995, 999, "AK")]
+
+
+def zip_state(z):
+    """'92801' -> 'CA'; '' or unknown prefix -> ''."""
+    z = str(z or "").strip()
+    if not re.fullmatch(r"\d{5}", z):
+        return ""
+    n = int(z[:3])
+    return next((st for lo, hi, st in _ZIP3 if lo <= n <= hi), "")
+
+
 def st_abbr(v):
     """'TX', 'Texas' or 'TEXAS' -> 'TX'; unknown names keep their first two letters."""
     v = (v or "").strip().upper()
@@ -67,11 +89,14 @@ def row(a, spec, county, state):
         mail_zip = mail_zip or (mz.group(1) if mz else "")
         if addr and norm_addr(mail).startswith(norm_addr(addr) + " "):
             mail = addr
+        elif mz:  # drop the trailing ZIP so the mailing street/city line reads cleanly
+            mail = mail[:mz.start()].strip()
+    mail_state = st_abbr(g("mail_state")) or (zip_state(mail_zip) if spec.get("mail_tail") else "")
     return {
         "tag": str(g("tag")).strip(), "cid": str(g("tag")).strip(), "addr": norm_addr(addr),
         "zip": str(g("zip") or "")[:5], "county": county, "muni": (g("muni") or "").strip().title(),
         "owner": (g("owner") or "").strip(), "careof": "", "mail": norm_addr(mail),
-        "mail_city": (g("mail_city") or "").strip().title(), "mail_state": st_abbr(g("mail_state")),
+        "mail_city": (g("mail_city") or "").strip().title(), "mail_state": mail_state,
         "mail_zip": mail_zip, "occ": occ, "landuse": g("landuse"),
         "units": int(num(g("units")) or 1), "sqft": None, "res_sqft": int(num(g("res_sqft")) or 0) or None,
         "year": int(year) if year else None, "value": int(value) if value else None, "tax_bal": 0, "vac_year": 0,
@@ -90,7 +115,7 @@ def fields(spec):
 
 def run(key):
     cfg = metros.METROS[key]
-    want = {s["tag"] for s in load("signals.json.gz", []) or []}
+    want = {s["tag"] for s in load("signals.json.gz", []) or [] if s["tag"]}
     out, seen = [], set()
     failed = []
     for c in cfg["counties"]:
