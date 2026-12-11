@@ -69,19 +69,16 @@ def source_rows(s):
         if not sl:
             yield from arcgis(s["url"], since(s.get("where", "1=1")), ",".join(dict.fromkeys(flds)), **kw)
             return
-        # one small indexed query per slot (an OR across all 25 slots makes the server rescan per page: ~25 s a page)
-        flds += [f % i for i in range(1, sl["n"] + 1) for f in (sl["name"], sl["amt"])] + ["OBJECTID"]
+        # one narrow query per slot: asking for all 50 slot columns (or OR-ing the 25 slots) makes the server take
+        # ~10-25 s a page; one slot's two columns take ~2 s for the whole slot. A row with two matching slots yields twice.
         inn = ",".join("'%s'" % x.replace("'", "''") for x in sl["match"])
-        seen = set()
         for i in range(1, sl["n"] + 1):
             where = "%s IN (%s)" % (sl["name"] % i, inn)
             if s.get("where"):
                 where = "(%s) AND %s" % (since(s["where"]), where)
-            for a in arcgis(s["url"], where, ",".join(dict.fromkeys(flds)), **kw):
-                if a.get("OBJECTID") in seen:
-                    continue
-                seen.add(a.get("OBJECTID"))
-                a = slot_rows(a, sl)
+            one = {**sl, "n": i}  # only slot i's columns are on the row; lower slots read as empty
+            for a in arcgis(s["url"], where, ",".join(dict.fromkeys(flds + [sl["name"] % i, sl["amt"] % i])), **kw):
+                a = slot_rows(a, one)
                 if a is not None:
                     yield a
     elif kind == "csv":
