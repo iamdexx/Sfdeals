@@ -50,6 +50,9 @@ table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:8px 4
 <p class="mut" style="margin-top:40px">Public records only. Not a consumer report, not for credit, tenant or employment screening. Call rules: honor Do Not Call requests.</p></main></body></html>"""
 
 
+NOT_FOUND = """<h1>Page not found</h1><p>That page doesn't exist or has moved.</p><p><a class="cta" href="/">Go to the home page</a> <a href="/metros/">See all metros</a></p>"""
+
+
 def signal_counts(leads):
     c = Counter()
     for l in leads:
@@ -153,6 +156,8 @@ const r=await fetch('/api/inbound',{{method:'POST',headers:{{'content-type':'app
     urls.insert(1, "/metros/")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{{SITE}}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls) + "</urlset>")
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    # Cloudflare Pages serves 404.html with a real 404 status for unknown paths (no soft-404 homepage)
+    (OUT / "404.html").write_text(page(f"{BRAND}: page not found", "Page not found.", NOT_FOUND, "/404", "{SITE}/").replace("<head>", '<head><meta name="robots" content="noindex">', 1))
     return len(urls)
 
 
