@@ -3,6 +3,10 @@
 Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/orangeco_ca.json`
 
+
+> **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
+> For this draft: if the 10-APN currency check fails or is not run, ship as `"tag_only": true`.
+
 ## 0. Headline finding
 
 The County's public Treasurer-Tax Collector map service carries a **`Delinquent` flag on 13,210 parcels** (of 988,643), with tax amount and a bill link. It is not used anywhere in the repo (grep for `TTC_Final` / `Secured_Property_Tax`: no hits). Today the OC metro's only tax signal is the June 2026 power-to-sell notice (184 entries, 56 usable). **Its as-of date is not published**, so it must be labelled as unverified until Code Engineer or Deaven confirms currency (§8).

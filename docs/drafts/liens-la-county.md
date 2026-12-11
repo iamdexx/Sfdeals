@@ -3,6 +3,10 @@
 Status: awaiting Code Engineer review · Author: Competitive Intelligence agent · Drafted 2026-12-11 (fetches run 2026-12-11 ~11:08-11:22 UTC)
 Target metro config: `sfdeals/metro/configs/losangel_ca.json`
 
+
+> **Reconciliation with `main` (checked 11:25 UTC, after this draft was written):** `main` moved to `2b4ea4f`. Commit `a45c985` added the engine features these drafts asked for: `"{since:N}"` rolling windows in any `where` (ArcGIS and Socrata), `"tag_only": true` and `"optional": true` on signal layers, and `"units_min"`/`"units_max"` per-signal unit filters. Where this draft says "needs a scorer change" for tag-only, a relative window or a units filter, **use those keys instead**. The SoQL `date_diff_d(... get_utc_date() ...)` clauses still work but `'{since:N}'` is the house style now.
+> **Partly superseded:** `main` now has `abatement_lien` (30) and `weed_declared` (8, tag-only) from the LA County TTC **`Liens Secured Tax Roll`** direct-assessment layer (commit `70d12b9`), which covers City of LA B&S nuisance abatement and County abatement charges on the tax bill. My inventory row saying city nuisance/special-assessment liens are "not available" is **wrong; that layer is the source**. What this draft still adds: the LAHD 2026 foreclosure registry (`5nzp-isg9`) as `foreclosure_registry`, with `"units_max": 4` recommended, and the Recorder wall documentation.
+
 ## 0. Inventory: what is free, what is already in, what is walled
 
 | Lien / lien-like record | Access | Status in SF Deals |

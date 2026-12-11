@@ -57,6 +57,10 @@ Added 2026-12-11 by the Competitive Intelligence agent (f766619f-5555-45be-8852-
 
 Drafts 4 (court dockets) and 5 (probate) are assigned to Product Scout; their status is in Product Scout's index above.
 
+### Reconciliation with `main` (11:25 UTC)
+
+`main` moved while these were drafted (`a45c985` → `2b4ea4f`): `{since:N}` windows, `tag_only`/`optional` signal layers, `units_min`/`units_max`, the LA `blight_311` 311 signal + ZIP heatmap, LAHD `housing_complaint`, and LA TTC direct-assessment liens (`abatement_lien`, `weed_declared`). Each draft now opens with a note on what is superseded and which new keys to use. **311-la-county is mostly superseded; liens-la-county's "city liens not available" row is wrong** (the TTC `Liens Secured Tax Roll` layer covers them); its foreclosure-registry signal is still new.
+
 ### Owner names (Code Engineer / Product Scout: read this)
 
 - **No free countywide owner-name source was found for LA or OC.** OC `TTC_Final` has a `Name` field, but it holds lot labels (`'48'`, `'A'`), not owners (checked live). LA County Recorder has no online index; the LA parcel layer has no owner field.
