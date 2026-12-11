@@ -1,7 +1,7 @@
 """Generic ArcGIS parcel pull for a config-driven metro: absentee residential parcels by server-side
 filter, plus every parcel that carries a signal (fetched by id so the filter never hides them)."""
 import re
-from ..util import save, load, norm_addr
+from ..util import save, load, norm_addr, source_check
 from ..stl import arcgis, ms_date
 from . import metros
 
@@ -88,6 +88,7 @@ def run(key):
     for c in cfg["counties"]:
         spec = c["parcels"]
         kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID"), "paging": spec.get("paging", "offset")}
+        before = len(out)
         try:
             for a in arcgis(spec["url"], spec["where"], fields(spec), **kw):
                 r = row(a, spec, c["name"], cfg["state"])
@@ -104,10 +105,15 @@ def run(key):
                     r = row(a, spec, c["name"], cfg["state"])
                     if r["tag"] not in seen:
                         seen.add(r["tag"]); out.append(r)
-        except Exception as e:  # noqa: BLE001  one county's server being down must not blank the metro
-            print(f"{key} parcels: {c['name']} failed: {str(e)[:200]}")
+            print(f"{key} parcels: {c['name']} {len(out) - before} rows", flush=True)
+            if source_check(f"parcels:{c['name']}", len(out) - before):
+                failed.append(c["name"])
+        except Exception as e:  # noqa: BLE001  keep the other counties, but the guard trips the market (no silent partial)
+            source_check(f"parcels:{c['name']}", 0, error=e)
             failed.append(c["name"])
     if failed and not out:
         raise RuntimeError(f"{key}: every parcel source failed: {failed}")
     save("parcels.json.gz", out)
+    if failed:
+        raise RuntimeError(f"{key}: parcel sources failed the row guard: {failed} (previous leads.json is kept)")
     return len(out)
