@@ -78,9 +78,15 @@ nav button:focus-visible{outline-offset:-3px}
 @media (min-width:600px){.card{padding:16px 18px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 header:has(>.card){position:relative}header>.card{margin:0 0 8px}
-</style></head><body>
+</style>
+<!-- sfd:billing-script: feat/billing loads its script here (it fills #sfd-paywall-banner and #sfd-plan-screen). -->
+</head><body>
 <header><div><select id="mkt" onchange="setMarket(this.value)"><option value="sf">Sioux Falls, SD</option><option value="stl">St. Louis, MO</option></select><div class="sub" id="sub">loading</div></div></header>
+<!-- HOOK: paywall banner slot. Empty and hidden until the billing feature (branch feat/billing) fills it. Layout only, no logic here. -->
+<div id="sfd-paywall-banner" class="slot" role="region" aria-label="Plan notice" hidden></div>
 <main id="main"></main>
+<!-- HOOK: plan / pricing screen slot for feat/billing. Keep empty here; billing renders into it and unhides it. -->
+<section id="sfd-plan-screen" class="slot" aria-label="Plans" hidden></section>
 <nav>
 <button data-v="start" onclick="go('start')">Start</button>
 <button data-v="today" onclick="go('today')">Today</button>
@@ -327,4 +333,4 @@ function pilotStart(){
 function pilotMore(){M.innerHTML=`<div class="card"><b>Separate pilot workspace</b><p>Notes, buyers, follow-ups, backups and webhook settings are kept separately for each pilot county in this browser. They are not shared with other people or the main app. Back up regularly.</p><button class="b alt" onclick="exportState()">Backup</button><button class="b alt" onclick="$('#imp').click()">Restore pilot backup</button></div><div class="card"><b>Send records to another CRM</b><p>Export CSV from Leads. Optional webhook posts records when you change status or log contact.</p><input placeholder="Webhook URL" value="${esc(STORAGE.webhook_url||'')}" onchange="STORAGE.webhook_url=this.value.trim()"></div><div class="card"><b>California pilot safeguards</b><p>${MK.law} Assessed values are not market valuations. The offer calculator is a scenario tool, not a valuation.</p><a href="docs/oc-pilot.md">Pilot operations and source notes</a> · <a href="#start">Coverage</a></div>`}
 loadMarkets().then(load).catch(e=>{M.textContent='Could not load pilot configuration: '+String(e);$('#sub').textContent='Unavailable; no fallback to another market';});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
-</script></body></html>
+</script><script src="/app.js" defer></script></body></html>
