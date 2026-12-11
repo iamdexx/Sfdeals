@@ -44,6 +44,13 @@ def source_rows(s):
                 if s.get("join"):
                     a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
                 yield a
+    elif kind == "socrata":  # anonymous SODA reads (no app token), e.g. LADBS code cases on data.lacity.org
+        from .socrata import socrata
+        cols = list(dict.fromkeys([v for k, v in s["map"].items() if v and v != "_addr"] + s.get("join", {}).get("addr", [])))
+        for a in socrata(s["url"], s.get("where", ""), ",".join(cols), page=s.get("page", 5000), order=s.get("order", ":id")):
+            if s.get("join"):
+                a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
+            yield a
     elif kind == "oc_tax_notice":
         from ..util import fetch
         from ..pilot import tax

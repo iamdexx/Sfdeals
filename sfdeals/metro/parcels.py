@@ -138,6 +138,18 @@ def run(key):
                     r = row(a, spec, c["name"], cfg["state"])
                     if r["tag"] not in seen:
                         seen.add(r["tag"]); out.append(r)
+            if spec.get("addr_field"):  # address-only signals (no parcel id): fetch their parcels by situs address
+                have = {r["addr"] for r in out}
+                addrs = sorted({s["addr"] for s in load("signals.json.gz", []) or [] if not s["tag"] and s["addr"] and s["addr"] not in have})
+                for i in range(0, len(addrs), 100):
+                    w = "%s IN (%s)" % (spec["addr_field"], ",".join("'%s'" % x.replace("'", "''") for x in addrs[i:i + 100]))
+                    for extra in (spec.get("addr_where"), spec.get("res_where")):
+                        if extra:
+                            w = "(%s) AND (%s)" % (w, extra)
+                    for a in arcgis(spec["url"], w, fields(spec), **kw):
+                        r = row(a, spec, c["name"], cfg["state"])
+                        if r["tag"] not in seen:
+                            seen.add(r["tag"]); out.append(r)
             print(f"{key} parcels: {c['name']} {len(out) - before} rows", flush=True)
             if source_check(f"parcels:{c['name']}", len(out) - before):
                 failed.append(c["name"])
