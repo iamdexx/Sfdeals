@@ -140,7 +140,10 @@ def run(key):
                         seen.add(r["tag"]); out.append(r)
             if spec.get("addr_field"):  # address-only signals (no parcel id): fetch their parcels by situs address
                 have = {r["addr"] for r in out}
-                addrs = sorted({s["addr"] for s in load("signals.json.gz", []) or [] if not s["tag"] and s["addr"] and s["addr"] not in have})
+                from .score import akey
+                want_a = {s["addr"] for s in load("signals.json.gz", []) or [] if not s["tag"] and s["addr"]}
+                # ask for the address as written and without its directional (LA County situs drops it on most streets)
+                addrs = sorted({x for a in want_a for x in (a, akey(a, True)) if x and x not in have})
                 for i in range(0, len(addrs), 100):
                     w = "%s IN (%s)" % (spec["addr_field"], ",".join("'%s'" % x.replace("'", "''") for x in addrs[i:i + 100]))
                     for extra in (spec.get("addr_where"), spec.get("res_where")):

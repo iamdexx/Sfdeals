@@ -22,3 +22,17 @@ def test_dash332_tag_and_addr_only():
     assert signals.row({"parcel": "03504205", "address": ""}, s)["tag"] == "035-042-05"
     r = signals.row({"parcel": None, "address": "2142 Michelson Dr"}, {**s, "map": {"tag": None, "addr": "address"}})
     assert r["tag"] == "" and signals.keep(r, s)
+
+
+def test_address_matcher_loosens_directionals_units_and_zeros():
+    from sfdeals.metro.score import akey, addr_matcher
+    assert akey("0123 W SUNSET BOULEVARD UNIT 4") == akey("123 W SUNSET BLVD")
+    assert akey("2861 W SUNSET BLVD", True) == akey("2861 SUNSET BLVD", True) == "2861 SUNSET BLVD"
+    parcels = [{"addr": "2861 SUNSET BLVD", "tag": "A", "zip": "90026"}, {"addr": "1200 W 48TH ST", "tag": "B", "zip": "90037"},
+               {"addr": "1200 E 48TH ST", "tag": "C", "zip": "90011"}, {"addr": "9 OAK ST", "tag": "D", "zip": "90001"}]
+    m = addr_matcher(parcels)
+    assert m({"addr": "2861 W SUNSET BLVD", "zip": "90026-"}) == "A"       # directional-free fallback
+    assert m({"addr": "2861 W SUNSET BLVD", "zip": "91111"}) is None        # ZIP disagrees
+    assert m({"addr": "1200 W 48TH ST"}) == "B"                              # exact wins
+    assert m({"addr": "1200 N 48TH ST"}) is None                             # ambiguous fallback is refused
+    assert m({"addr": "09 OAK ST"}) == "D"

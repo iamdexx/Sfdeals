@@ -5,7 +5,7 @@ import datetime as dt
 import re
 import time
 from collections import defaultdict
-from ..util import load, save, GOVBANK, ENTITY, tripped, keep_previous_leads
+from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads
 from . import metros
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
@@ -30,6 +30,41 @@ def derived(p, rules, today_ms):
     return out
 
 
+def akey(a, nodir=False):
+    """Match key for a street address: unit and ZIP+4 noise gone, leading zeros off the house number, suffix and
+    directional spellings unified; nodir also drops the directional after the house number (LA County situs omits
+    it on most streets that LADBS spells '2861 W SUNSET BLVD')."""
+    a = norm_addr(a or "")
+    a = re.sub(r"\s+(?:UNIT|APT|STE|SUITE|SPC|SPACE|BLDG|FL|#)\s*\S*$", "", a)
+    p = a.split()
+    if not p:
+        return ""
+    p[0] = p[0].lstrip("0") or "0"
+    if nodir and len(p) > 2 and p[1] in ("N", "S", "E", "W"):
+        del p[1]
+    return " ".join(p)
+
+
+def addr_matcher(parcels):
+    """match(signal) -> parcel tag for address-keyed signals: exact key first, then the directional-free key when it
+    is unambiguous; a signal ZIP, when it has one, must agree with the parcel's."""
+    exact, loose = defaultdict(list), defaultdict(list)
+    for p in parcels:
+        if p["addr"]:
+            exact[akey(p["addr"])].append(p)
+            loose[akey(p["addr"], True)].append(p)
+
+    def match(s):
+        z = str(s.get("zip") or "")[:5]
+        ok = lambda c: [p for p in c if not (z.isdigit() and p.get("zip") and p["zip"] != z)]  # noqa: E731
+        c = ok(exact.get(akey(s["addr"]), []))
+        if c:
+            return c[0]["tag"]
+        c = ok(loose.get(akey(s["addr"], True), []))
+        return c[0]["tag"] if len({p["tag"] for p in c}) == 1 else None
+    return match
+
+
 def run(key):
     cfg = metros.METROS[key]
     parcels = load("parcels.json.gz", []) or []
@@ -42,10 +77,10 @@ def run(key):
         keep_previous_leads("signals.json.gz missing")
     phones = load("phones.json", {}) or {}
     sig = defaultdict(lambda: defaultdict(list))
-    by_addr = {p["addr"]: p["tag"] for p in parcels if p["addr"]}
     tags = {p["tag"] for p in parcels}
+    match = addr_matcher(parcels)
     for s in load("signals.json.gz", []) or []:
-        t = s["tag"] if s["tag"] in tags else by_addr.get(s["addr"])
+        t = s["tag"] if s["tag"] in tags else match(s)
         if t:
             sig[t][s["sig"]].append(s)
     today = dt.date.today().isoformat()
