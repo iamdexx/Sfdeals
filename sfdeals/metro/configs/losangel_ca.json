@@ -245,6 +245,59 @@
       "opened": "createddate",
       "case": "casenumber"
      }
+    },
+    {
+     "name": "fire_damage",
+     "source": "ladbs_permits_fire",
+     "kind": "socrata",
+     "weight": 25,
+     "label": "fire-damage repair permit, last 2 years (LADBS)",
+     "url": "https://data.lacity.org/resource/pi9x-tg5x.json",
+     "where": "(upper(work_desc) LIKE '%FIRE DAMAGE%' OR upper(work_desc) LIKE '%FIRE-DAMAGE%') AND submitted_date > '{since:730}' AND permit_sub_type IN ('1 or 2 Family Dwelling','Apartment')",
+     "order": "permit_nbr",
+     "map": {
+      "tag": "apn",
+      "permit": "permit_nbr",
+      "status": "status_desc",
+      "opened": "submitted_date",
+      "what": "work_desc"
+     }
+    },
+    {
+     "name": "demolition",
+     "source": "ladbs_permits_demo",
+     "kind": "socrata",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "label": "house demolition permit filed, last 12 months (LADBS)",
+     "url": "https://data.lacity.org/resource/pi9x-tg5x.json",
+     "where": "permit_type='Bldg-Demolition' AND permit_sub_type='1 or 2 Family Dwelling' AND submitted_date > '{since:365}'",
+     "order": "permit_nbr",
+     "map": {
+      "tag": "apn",
+      "permit": "permit_nbr",
+      "status": "status_desc",
+      "opened": "submitted_date"
+     }
+    },
+    {
+     "name": "permit_expired",
+     "source": "ladbs_permits_expired",
+     "kind": "socrata",
+     "weight": 10,
+     "tag_only": true,
+     "optional": true,
+     "label": "house permit expired before final (abandoned project, LADBS)",
+     "url": "https://data.lacity.org/resource/pi9x-tg5x.json",
+     "where": "status_desc='Permit Expired' AND permit_sub_type='1 or 2 Family Dwelling' AND status_date > '{since:730}'",
+     "order": "permit_nbr",
+     "map": {
+      "tag": "apn",
+      "permit": "permit_nbr",
+      "permit_type": "permit_type",
+      "expired": "status_date"
+     }
     }
    ],
    "derived": [],
