@@ -18,7 +18,7 @@ Either endpoint works. The ArcGIS mirror is the same org (`fLeGjb7u4uXqeF9q`) th
 
 ## 2. Format and pagination
 - **ArcGIS (recommended for the pipeline):** `query?where=...&outFields=...&orderByFields=objectid&resultOffset=N&resultRecordCount=1000&f=json` (existing `page` / `order` config keys).
-- **Carto:** JSON (`format=csv` also works). Paginate with SQL `ORDER BY cartodb_id LIMIT 5000 OFFSET N`. One query returns everything needed for this filter (2,816 rows).
+- **Carto:** JSON (`format=csv` also works). Paginate with SQL `ORDER BY cartodb_id LIMIT 5000 OFFSET N`. One query returns everything needed for this filter (1,400 rows).
 - Proposed filter:
   ```sql
   licensetype = 'Rental'
@@ -27,12 +27,12 @@ Either endpoint works. The ArcGIS mirror is the same org (`fLeGjb7u4uXqeF9q`) th
   AND expirationdate <  now() - interval '30 days'   -- 30-day grace so routine renewals don't flag
   AND owneroccupied = 'No'
   ```
-  (Without the grace/owner filters: 2,816 Expired/Revoked rental licenses with expiry since 2025-01-01.)
+  With this exact filter today: **1,400 rows** (Expired 1,344 · Revoked 56). Without the grace/owner filters: 2,816 Expired/Revoked rental licenses with expiry since 2025-01-01.
 
 ## 3. Field mapping to parcel / APN
 | License field | Lead field | Notes |
 |---|---|---|
-| `opa_account_num` | `tag` | **Direct join** to `OPA_Properties_Public.parcel_number` (the `philadel_pa` parcel tag). Both are 9-digit strings; keep as string, left-pad to 9 with zeros if a numeric cast drops a leading 0. Skip rows where it is null. |
+| `opa_account_num` | `tag` | **Direct join** (verified: `531252600` → OPA `parcel_number 531252600`, `6026 AGUSTA ST`) to `OPA_Properties_Public.parcel_number` (the `philadel_pa` parcel tag). Both are 9-digit strings; keep as string, left-pad to 9 with zeros if a numeric cast drops a leading 0. Skip rows where it is null. |
 | `address` | `addr` | fallback join via `addr_matcher` when `opa_account_num` is null |
 | `zip` | `zip` | ZIP+4 (`19149-3228`); take first 5 |
 | `licensenum` | `case` | |
