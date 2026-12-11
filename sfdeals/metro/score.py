@@ -7,6 +7,7 @@ import time
 from collections import defaultdict
 from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads
 from . import metros
+from .irs import norm_name
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
 KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
@@ -79,12 +80,26 @@ def run(key):
     sig = defaultdict(lambda: defaultdict(list))
     tags = {p["tag"] for p in parcels}
     match = addr_matcher(parcels)
+    owner_sigs, zip_sigs = [], defaultdict(list)
     for s in load("signals.json.gz", []) or []:
+        if s.get("owner_match"):
+            owner_sigs.append(s); continue
+        if s.get("zip_level"):
+            zip_sigs[str(s["zip"])].append(s); continue
         t = s["tag"] if s["tag"] in tags else match(s)
         if t:
             sig[t][s["sig"]].append(s)
     # raw unit count (parcels.row turns a blank/zero Units1 into 1 for display; a units-capped signal must not)
     units = {p["tag"]: p.get("units_raw", p.get("units") or 0) or 0 for p in parcels}
+    if owner_sigs:  # IRS-revoked nonprofits: exact normalized owner name AND same ZIP or mailing street (no fuzzy matching)
+        by_org = defaultdict(list)
+        for o in owner_sigs:
+            by_org[norm_name(o["name"])].append(o)
+        for p in parcels:
+            for o in (by_org.get(norm_name(p["owner"])) or []) if p["owner"] else []:
+                if (o["zip"] and o["zip"] in (p.get("zip"), p.get("mail_zip"))) or (o["street"] and p.get("mail") and norm_addr(p["mail"]) == o["street"]):
+                    sig[p["tag"]][o["sig"]].append(o)
+                    break
     today = dt.date.today().isoformat()
     today_ms = time.time() * 1000
     rules = [r for c in cfg["counties"] for r in c.get("derived", [])]
@@ -104,8 +119,12 @@ def run(key):
         absentee = p["occ"] == "N" or (p["mail"] and p["addr"] and p["mail"] != p["addr"])
         if not s and not absentee and not tags:
             continue
+        for z in zip_sigs.get(p.get("zip") or "", []):  # area-level tags (school enrollment): only ever added to parcels that are leads anyway
+            tags.setdefault(z["sig"], [z])
+        # a nonprofit that lost its IRS exemption is matched by exact name, so churches/schools/foundations stay (GOVBANK drops them otherwise)
+        exempt = any(i[0].get("govbank_exempt") for i in (*s.values(), *tags.values()))
         # metros whose public parcel layer withholds owner names (CA counties) set "no_owner": true
-        if GOVBANK.search(p["owner"]) or (not p["owner"] and not cfg.get("no_owner")):
+        if (GOVBANK.search(p["owner"]) and not exempt) or (not p["owner"] and not cfg.get("no_owner")):
             continue
         score, why, signals = 0, [], {}
         if absentee:
@@ -116,7 +135,7 @@ def run(key):
             score += items[0]["weight"]; why.append(items[0]["label"]); signals[name] = items
         for name, items in tags.items():
             score += items[0]["weight"]; why.append(items[0]["label"])
-        if ENTITY.search(p["owner"]):
+        if ENTITY.search(p["owner"]) and not exempt:
             score += W["entity"]; why.append("investor owned")
         if score <= 0:
             continue

@@ -74,6 +74,9 @@ def row(a, s):
             r[k] = a.get(f)
     if s.get("tag_only"):
         r["tag_only"] = True
+    for flag in ("owner_match", "zip_level", "govbank_exempt"):
+        if s.get(flag):
+            r[flag] = True
     if s.get("units_max"):
         r["units_max"], r["units_min"] = s["units_max"], s.get("units_min", 1)
     return r
@@ -81,6 +84,10 @@ def row(a, s):
 
 def keep(r, s):
     """A signal needs a parcel id, or an address when the source publishes none (matched by address in score)."""
+    if s.get("owner_match"):  # joined to parcels by owner name + location in score.run
+        return bool(r.get("name"))
+    if s.get("zip_level"):  # area-level: applies to every parcel in the ZIP
+        return str(r.get("zip") or "").isdigit()
     return bool(r["tag"] or (s.get("addr_only") and r["addr"] and r["addr"][:1].isdigit()))
 
 
@@ -125,6 +132,9 @@ def source_rows(s):
             if s.get("join"):
                 a["_addr"] = " ".join(str(a.get(c) or "").strip() for c in s["join"]["addr"] if str(a.get(c) or "").strip())
             yield a
+    elif kind == "irs_revocations":  # IRS auto-revocation list (owner-name join; see irs.py)
+        from . import irs
+        yield from irs.revocations(s)
     elif kind == "oc_tax_notice":
         from ..util import fetch
         from ..pilot import tax
