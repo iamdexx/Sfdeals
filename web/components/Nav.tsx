@@ -146,7 +146,7 @@ function SideNav({ onNavigate, markets }: { onNavigate?: () => void; markets: M[
             <li key={m.key}><Link href={`/m/${m.key}`} onClick={onNavigate} aria-current={path.startsWith(`/m/${m.key}`) ? "page" : undefined} className={item(path.startsWith(`/m/${m.key}`))}>
               <span className="min-w-0 flex-1 truncate">{m.name}, {m.st}</span><span className="num text-xs text-faint">{m.listed.toLocaleString("en-US")}</span></Link></li>
           ))}
-          <li><Link href="/m" onClick={onNavigate} className={item(path === "/m")}><span className="flex-1">All markets</span><span aria-hidden>→</span></Link></li>
+          <li><Link href="/m" onClick={onNavigate} title={TOOLS[0].desc} className={item(path === "/m")}><span className="flex-1">All markets</span><span aria-hidden>→</span></Link></li>
         </ul>
         <p className={sec}>Tools</p>
         <ul className="space-y-0.5">
@@ -154,8 +154,9 @@ function SideNav({ onNavigate, markets }: { onNavigate?: () => void; markets: M[
             const on = isActive(path, l.href);
             return (
               <li key={l.href}>
-                <Link href={l.href} onClick={onNavigate} aria-current={on ? "page" : undefined} className={item(on)}>
-                  <span aria-hidden className="w-5 text-center text-base">{l.icon}</span>{l.label}
+                <Link href={l.href} onClick={onNavigate} title={l.desc} aria-current={on ? "page" : undefined} className={`${item(on)} items-start py-1.5`}>
+                  <span aria-hidden className="mt-0.5 w-5 shrink-0 text-center text-base">{l.icon}</span>
+                  <span className="min-w-0"><span className="block">{l.label}</span><span className="block text-[11px] font-normal leading-snug text-faint">{l.desc}</span></span>
                 </Link>
               </li>
             );
@@ -164,7 +165,7 @@ function SideNav({ onNavigate, markets }: { onNavigate?: () => void; markets: M[
       </nav>
       <div className="space-y-1 border-t border-line p-3">
         <Link href="/assistant" onClick={onNavigate} className="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-hover">
-          <span className="text-muted">Assistant credits</span><b className="num">{w.balance.toFixed(w.balance < 10 ? 2 : 0)}</b>
+          <span className="text-muted" title="Free credits for the AI assistant. Only Deal Alerts use them today.">Free AI credits</span><b className="num">{w.balance.toFixed(w.balance < 10 ? 2 : 0)}</b>
         </Link>
         <div className="flex items-center justify-between px-1"><span className="px-2 text-xs text-faint">Theme</span><ThemeToggle /></div>
       </div>
