@@ -115,3 +115,10 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 .hk-bob { animation: hk-bob 4s ease-in-out infinite; }
 .hk-ping { animation: hk-ping 2.2s ease-out infinite; }
 .hk-dot { animation: hk-dot 1.6s ease-out infinite; }
+
+/* Chat feedback: a brief glow when results or a tool card appear or change (lib/reveal.ts). */
+@keyframes sfd-flash { 0% { box-shadow: 0 0 0 0 rgb(16 185 129 / 0); } 25% { box-shadow: 0 0 0 4px rgb(16 185 129 / .45), 0 0 32px -6px rgb(16 185 129 / .6); } 100% { box-shadow: 0 0 0 0 rgb(16 185 129 / 0); } }
+.flash { animation: sfd-flash 1.3s ease-out; border-radius: 1.25rem; }
+@keyframes sfd-count { from { opacity: 0; transform: translateY(-6px) scale(.96); } to { opacity: 1; transform: none; } }
+.count-pop { animation: sfd-count .35s ease-out; }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; outline: 2px solid rgb(16 185 129 / .6); outline-offset: 2px; } .count-pop { animation: none; } }
