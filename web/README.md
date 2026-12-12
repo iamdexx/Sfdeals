@@ -8,7 +8,7 @@ root directory `web`, framework Next.js, "include files outside the root directo
   `/classic`) then `next build`.
 - `npm run check`: typecheck, lint, tests (tests need `npm run data` first).
 - Routes: `/` home, `/m` markets, `/m/[market]`, `/m/[market]/[lead]`, `/deals`, `/assistant`, `/tools/offer`,
-  `/tools/buyers`, `/tools/pipeline`, `/tools/call-script`, `/classic` (old app), `/data/...` (raw pipeline files).
+  `/tools/buyers`, `/tools/pipeline`, `/classic` (old app), `/data/...` (raw pipeline files).
 - Theme default: one constant in `lib/theme.ts` (`light`). `?theme=dark|light` overrides.
 - Assistant: a preview chat panel. It calls no model and no server. Plain-English deal searches are parsed by keywords
   in the browser (`lib/assistant.ts`) into removable filter chips applied to our real market lists; other questions get

@@ -77,7 +77,10 @@ fs.cpSync(DATA, path.join(PUBROOT, "data"), { recursive: true });
 fs.mkdirSync(path.join(PUBROOT, "classic"), { recursive: true });
 const CLASSIC = ["app.js", "metro-template.js", "ui.css", "icon-192.png", "icon-512.png", "manifest.json", "offline.html", "vendor", "geo"];
 if (fs.existsSync(path.join(REPO, "index.html"))) {
-  fs.copyFileSync(path.join(REPO, "index.html"), path.join(PUBROOT, "classic", "index.html"));
+  // The call script tool was removed (Deaven, 2026-12-12): drop its links from the /classic copy only.
+  const html = fs.readFileSync(path.join(REPO, "index.html"), "utf8")
+    .replace(/\s*<a href="docs\/call-script\.md">Call script<\/a>( · )?/g, " ");
+  fs.writeFileSync(path.join(PUBROOT, "classic", "index.html"), html);
   for (const f of CLASSIC) if (fs.existsSync(path.join(REPO, f))) fs.cpSync(path.join(REPO, f), path.join(PUBROOT, f), { recursive: true });
 }
 console.log(`prepare-data: ${out.length} markets, ${out.reduce((n, m) => n + m.listed, 0)} leads from ${DATA}`);

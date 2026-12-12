@@ -13,8 +13,11 @@ const config: NextConfig = {
     ];
   },
   async redirects() {
-    // Old app links: /?m=<market> opens that market's page.
-    return [{ source: "/", has: [{ type: "query", key: "m", value: "(?<mk>[a-z_]+)" }], destination: "/m/:mk", permanent: false }];
+    // Old app links: /?m=<market> opens that market's page. The call script tool was removed; old links go to markets.
+    return [
+      { source: "/", has: [{ type: "query", key: "m", value: "(?<mk>[a-z_]+)" }], destination: "/m/:mk", permanent: false },
+      { source: "/tools/call-script", destination: "/m", permanent: false },
+    ];
   },
   async rewrites() {
     return [{ source: "/classic", destination: "/classic/index.html" }];
