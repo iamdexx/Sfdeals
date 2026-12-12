@@ -71,16 +71,20 @@ export function applySpec(rows: Row[], spec: FilterSpec, sigLabels: string[]): R
   return out.slice(0, spec.limit ?? 25);
 }
 
-/** Keyword parser: market name, a number (how many), "hot/hottest", a ZIP and common signal words. */
-export function parseQuery(text: string, markets: MarketRef[]): FilterSpec | null {
+export const SIGNAL_WORDS = ["vacant", "tax sale", "tax defaulted", "foreclosure", "code", "estate", "absentee", "out of state", "condemned", "lien"];
+/** Keyword parser: market name, a number (how many), "hot/hottest", a ZIP and common signal words. With no market named,
+ *  `here` (the market on screen) is used, but only when the words clearly ask for deals or a filter. */
+export function parseQuery(text: string, markets: MarketRef[], here?: string): FilterSpec | null {
   const t = text.toLowerCase();
-  const m = [...markets].sort((a, b) => b.name.length - a.name.length).find((x) => t.includes(x.name.toLowerCase()));
+  const named = [...markets].sort((a, b) => b.name.length - a.name.length).find((x) => t.includes(x.name.toLowerCase()));
+  const dealWords = /\b(deals?|leads?|hot(test)?|propert(y|ies)|houses?|homes?|owe[sd]?|owing|top|best|show|find|value|\d{5})\b/.test(t) || SIGNAL_WORDS.some((s) => t.includes(s));
+  const m = named ?? (here && dealWords ? markets.find((x) => x.key === here) : undefined);
   if (!m) return null;
   const spec: FilterSpec = { market: m.key, sort: /owe|owed|debt|tax bill/.test(t) ? "owed" : /value|expensive/.test(t) ? "value" : "score" };
-  const n = t.match(/\b(\d{1,3})\b/); if (n) spec.limit = Math.min(100, Number(n[1]));
+  const n = t.replace(/\b\d{5}\b/g, "").match(/\b(\d{1,3})\b/); if (n) spec.limit = Math.min(100, Number(n[1]));
   if (/\bhot(test)?\b/.test(t)) spec.severity = "hot";
   const zip = t.match(/\b(\d{5})\b/); if (zip) spec.zip = zip[1];
-  const sigs = ["vacant", "tax sale", "tax defaulted", "foreclosure", "code", "estate", "absentee", "out of state", "condemned", "lien"].filter((s) => t.includes(s));
+  const sigs = SIGNAL_WORDS.filter((s) => t.includes(s));
   if (sigs.length) spec.signals = sigs;
   return spec;
 }
