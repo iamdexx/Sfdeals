@@ -1,9 +1,66 @@
 {
  "as_of": "2026-12-12",
- "updated": "2026-12-12T05:56:42Z",
- "count": 28645,
- "hot": 35,
+ "updated": "2026-12-12T14:54:04Z",
+ "count": 28650,
+ "hot": 36,
  "leads": [
+  {
+   "tag": "15141280050000",
+   "cid": "15141280050000",
+   "addr": "1393 S UTAHNA CIR",
+   "zip": "",
+   "county": "Salt Lake County",
+   "muni": "",
+   "owner": "JON C CLYDE (JT); KATHRYN A CLYDE (JT); CHAPTER 7 BANKRUPTCY ESTATE OF BRYAN ROSS GILLESPIE IN BANKRUPTCY CASE 2602189",
+   "careof": "",
+   "mail": "1439 S UTAHNA DR",
+   "mail_city": "Salt Lake City Ut",
+   "mail_state": "",
+   "mail_zip": "84104",
+   "occ": null,
+   "landuse": "111",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 978,
+   "year": 1953,
+   "value": 323100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "UT",
+   "mkt": 323100,
+   "score": 85,
+   "why": [
+    "absentee",
+    "boarded up building (city list, 2024)",
+    "owner of record is the estate of someone who died"
+   ],
+   "signals": {
+    "boarded": [
+     {
+      "sig": "boarded",
+      "weight": 40,
+      "label": "boarded up building (city list, 2024)",
+      "tag": "15-14-128-005-0000",
+      "addr": "1393 S UTAHNA CIR",
+      "case": "HAZ2021-01101",
+      "status": "Boarded",
+      "opened": "5/27/21 1:33 PM"
+     }
+    ],
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "owner of record is the estate of someone who died",
+      "value": "JON C CLYDE (JT); KATHRYN A CLYDE (JT); CHAPTER 7 BANKRUPTCY ESTATE OF BRYAN ROSS GILLESPIE IN BANKRUPTCY CASE 2602189"
+     }
+    ]
+   },
+   "as_of": "2026-12-12",
+   "tags": []
+  },
   {
    "tag": "16073110200000",
    "cid": "16073110200000",
@@ -46,54 +103,6 @@
       "case": "HAZ2021-03707",
       "status": "Boarded",
       "opened": "10/27/21 12:56 PM"
-     }
-    ]
-   },
-   "as_of": "2026-12-12",
-   "tags": []
-  },
-  {
-   "tag": "15141280050000",
-   "cid": "15141280050000",
-   "addr": "1393 S UTAHNA CIR",
-   "zip": "",
-   "county": "Salt Lake County",
-   "muni": "",
-   "owner": "JON C CLYDE (JT); KATHRYN A CLYDE (JT)",
-   "careof": "",
-   "mail": "5015 S HOGAN ST",
-   "mail_city": "Spokane Wa",
-   "mail_state": "",
-   "mail_zip": "99223",
-   "occ": null,
-   "landuse": "111",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 978,
-   "year": 1953,
-   "value": 323100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "UT",
-   "mkt": 323100,
-   "score": 60,
-   "why": [
-    "absentee",
-    "boarded up building (city list, 2024)"
-   ],
-   "signals": {
-    "boarded": [
-     {
-      "sig": "boarded",
-      "weight": 40,
-      "label": "boarded up building (city list, 2024)",
-      "tag": "15-14-128-005-0000",
-      "addr": "1393 S UTAHNA CIR",
-      "case": "HAZ2021-01101",
-      "status": "Boarded",
-      "opened": "5/27/21 1:33 PM"
      }
     ]
    },
@@ -1519,6 +1528,49 @@
    "tags": []
   },
   {
+   "tag": "15141280170000",
+   "cid": "15141280170000",
+   "addr": "1439 S UTAHNA DR",
+   "zip": "",
+   "county": "Salt Lake County",
+   "muni": "",
+   "owner": "CHAPTER 7 BANKRUPTCY ESTATE OF BRYAN ROSS GILLESPIE BANKRUPTCY CASE 2602189",
+   "careof": "",
+   "mail": "1439 S UTAHNA DR",
+   "mail_city": "Salt Lake City Ut",
+   "mail_state": "",
+   "mail_zip": "84104",
+   "occ": null,
+   "landuse": "111",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1500,
+   "year": 1951,
+   "value": 455500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "UT",
+   "mkt": 455500,
+   "score": 25,
+   "why": [
+    "owner of record is the estate of someone who died"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "owner of record is the estate of someone who died",
+      "value": "CHAPTER 7 BANKRUPTCY ESTATE OF BRYAN ROSS GILLESPIE BANKRUPTCY CASE 2602189"
+     }
+    ]
+   },
+   "as_of": "2026-12-12",
+   "tags": []
+  },
+  {
    "tag": "08351540090000",
    "cid": "08351540090000",
    "addr": "444 N 1300 W",
@@ -1652,5 +1704,5 @@
    "tags": []
   }
  ],
- "absentee_only": 28610
+ "absentee_only": 28614
 }

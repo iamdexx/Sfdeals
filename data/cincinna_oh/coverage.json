@@ -1,11 +1,13 @@
 {
  "count": 29741,
  "failed_sources": [
+  "signal:Hamilton County:foreclosure_filed",
+  "signal:Hamilton County:vacant_foreclosed",
   "signal:Hamilton County:vacant_license"
  ],
  "hot": 3167,
  "market": "cincinna_oh",
- "stale_reason": "source guard tripped: signal:Hamilton County:vacant_license: error: {'code': 400, 'message': 'Failed to execute query.', 'details': []}",
+ "stale_reason": "source guard tripped: signal:Hamilton County:foreclosure_filed: error: {'code': 400, 'message': 'Failed to execute query.', 'details': []}; signal:Hamilton County:vacant_foreclosed: error: {'code': 400, 'message': 'Failed to execute query.', 'details': []}; signal:Hamilton County:vacant_license: err",
  "stale_since": "2026-12-10T02:04:05Z",
  "status": "stale",
  "updated": "2026-12-10T02:04:05Z"
