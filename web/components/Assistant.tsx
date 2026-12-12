@@ -127,6 +127,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
     const ids = msgs.map((m) => m.id), prev = lastId.current; lastId.current = ids.length ? ids[ids.length - 1] : null;
     const sc = scroller.current;
     if (peek || !sc) return;
+    if (prev !== undefined && prev === lastId.current) return; // a message changed in place (chip edit): Results handles it
     if (!isAppend(prev, ids)) { // loaded, restored or switched thread: open at the latest message
       const t0 = window.setTimeout(() => { sc.scrollTop = sc.scrollHeight; setAway(false); }, 30); return () => clearTimeout(t0);
     }
