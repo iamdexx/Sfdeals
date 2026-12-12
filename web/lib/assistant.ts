@@ -88,3 +88,15 @@ export function parseQuery(text: string, markets: MarketRef[], here?: string): F
   if (sigs.length) spec.signals = sigs;
   return spec;
 }
+
+/** A follow-up like "hot only", "top 10" or "just vacant" narrows the previous search instead of starting over.
+ *  Only fields the new words mention change; everything else carries over. */
+export function refineSpec(prev: FilterSpec, next: FilterSpec, text: string): FilterSpec {
+  const t = text.toLowerCase(), out: FilterSpec = { ...prev };
+  if (next.limit) out.limit = next.limit;
+  if (next.severity) out.severity = next.severity;
+  if (next.zip) out.zip = next.zip;
+  if (next.signals) out.signals = [...new Set([...(prev.signals ?? []), ...next.signals])];
+  if (/owe|owed|debt|tax bill|value|expensive/.test(t)) out.sort = next.sort;
+  return out;
+}

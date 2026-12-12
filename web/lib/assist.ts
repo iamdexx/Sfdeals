@@ -28,7 +28,9 @@ export const setSpec = (mk: string, spec: FilterSpec | null) => specs.set((s) =>
 
 export type ToolKind = "offer" | "buyers" | "pipeline" | "deals" | "markets";
 export type AlertItem = { mk: string; place: string; id: string; a: string; z: string; s: number; v: number; chip: string };
-export type Msg = { id: string; role: "user" | "assistant"; text: string; spec?: FilterSpec | null; tool?: { kind: ToolKind; mk?: string; deal?: DealCtx };
+export type Msg = { id: string; role: "user" | "assistant"; text: string; spec?: FilterSpec | null; tool?: { kind: ToolKind; mk?: string; deal?: DealCtx; follow?: boolean };
+  /** Market keys to choose from (ambiguous or unknown market names). */ pick?: string[];
+  /** The market the assistant just switched to (confirmation card). */ switched?: string;
   alert?: { at: number; items: AlertItem[]; cost: number; total: number; left: number } };
 export const chat = localStore<Msg[]>("sfd_chat", []);
 
@@ -44,3 +46,15 @@ const rowsCache = new Map<string, Promise<Row[]>>();
 /** One market's full compact list (real records), fetched once per page load. */
 export const loadRows = (mk: string): Promise<Row[]> =>
   rowsCache.get(mk) ?? rowsCache.set(mk, fetch(`/d/${mk}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => [])).get(mk)!;
+
+/** The active market, in one place: the nav switcher, the assistant, tool cards and the Recent row all read this.
+ *  Market pages (/m/<key>) set it from the URL; the assistant sets it when asked to switch. */
+export const activeMarket = localStore<string>("sfd_market", "");
+export const recentMarkets = localStore<string[]>("sfd_recent_markets", []);
+export const favMarkets = localStore<string[]>("sfd_fav_markets", []);
+export function selectMarket(key: string) {
+  if (!key) return;
+  if (activeMarket.get() !== key) activeMarket.set(key);
+  const r = recentMarkets.get(); if (r[0] !== key) recentMarkets.set([key, ...r.filter((k) => k !== key)].slice(0, 4));
+  const c = context.get(); if (c.mk !== key && !c.deal) context.set({ ...c, mk: key });
+}

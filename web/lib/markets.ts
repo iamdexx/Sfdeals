@@ -1,0 +1,119 @@
+// Market lookup shared by the market picker and the assistant (pure, no React, so tests can run it).
+
+export type MarketLite = { key: string; name: string; st: string; listed?: number };
+
+export const STATE_NAMES: Record<string, string> = {
+  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware",
+  DC: "District of Columbia", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa",
+  KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota",
+  MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico",
+  NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island",
+  SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington",
+  WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+};
+const REGION_OF: Record<string, string> = {};
+const REGIONS: [string, string[]][] = [
+  ["West Coast", ["CA", "OR", "WA", "HI", "AK"]],
+  ["Mountain & Southwest", ["AZ", "NV", "UT", "CO", "NM", "ID", "MT", "WY"]],
+  ["Texas & South Central", ["TX", "OK", "LA", "AR", "KS"]],
+  ["Midwest", ["OH", "MI", "IN", "IL", "WI", "MN", "IA", "MO", "NE", "ND", "SD"]],
+  ["Southeast", ["FL", "GA", "AL", "MS", "TN", "KY", "NC", "SC", "VA", "WV"]],
+  ["Northeast", ["NY", "PA", "MA", "CT", "RI", "NJ", "MD", "DE", "DC", "VT", "NH", "ME"]],
+];
+for (const [r, sts] of REGIONS) for (const s of sts) REGION_OF[s] = r;
+export const regionOf = (st: string) => REGION_OF[st.toUpperCase()] ?? "Other";
+export const REGION_ORDER = REGIONS.map(([r]) => r);
+
+/** Nicknames people type for markets we cover. */
+export const ALIASES: Record<string, string> = {
+  philly: "philadel_pa", nyc: "newyork_ny", "new york city": "newyork_ny", la: "losangel_ca", "l.a.": "losangel_ca", sf: "sanfranc_ca",
+  "san fran": "sanfranc_ca", oc: "orangeco_ca", kc: "kansasci_mo", vegas: "lasvegas_nv", slc: "saltlake_ut", "salt lake": "saltlake_ut",
+  okc: "oklahoma_ok", nola: "neworlea_la", "the bay": "sanfranc_ca", charlotte: "clt", phoenix: "phx", tampa: "tpa", indy: "indianap_in",
+  "dc": "washingt_va", "d.c.": "washingt_va", jax: "jacksonv_fl", "virginia beach": "virginia_va", "inland empire": "sanberna_ca",
+};
+
+export const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9. ]+/g, " ").replace(/\s+/g, " ").trim();
+
+/** Type-ahead: city, state name or abbreviation. Best matches first. */
+export function matchMarkets<M extends MarketLite>(q: string, markets: M[]): M[] {
+  const t = norm(q); if (!t) return [...markets];
+  const scored: [M, number][] = [];
+  for (const m of markets) {
+    const name = norm(m.name), st = m.st.toLowerCase(), stName = norm(STATE_NAMES[m.st.toUpperCase()] ?? "");
+    let s = 0;
+    if (name === t || ALIASES[t] === m.key) s = 100;
+    else if (name.startsWith(t)) s = 80;
+    else if (name.split(" ").some((w) => w.startsWith(t))) s = 70;
+    else if (t.length === 2 && st === t) s = 60;
+    else if (stName && (stName === t || stName.startsWith(t))) s = 50;
+    else if (name.includes(t)) s = 40;
+    else if (norm(`${m.name} ${m.st}`).startsWith(t) || norm(`${m.name} ${stName}`).startsWith(t)) s = 90;
+    if (s) scored.push([m, s + Math.min(9, (m.listed ?? 0) / 300)]);
+  }
+  return scored.sort((a, b) => b[1] - a[1]).map(([m]) => m);
+}
+
+function lev(a: string, b: string): number {
+  const d = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = d[0]; d[0] = i;
+    for (let j = 1; j <= b.length; j++) { const tmp = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = tmp; }
+  }
+  return d[b.length];
+}
+
+export type Resolve<M> = { kind: "one"; m: M } | { kind: "many"; list: M[] } | { kind: "none"; near: M[] };
+/** A spoken market name to one market, a pick list, or the closest suggestions. */
+export function resolveMarket<M extends MarketLite>(raw: string, markets: M[]): Resolve<M> {
+  let t = norm(raw).replace(/^the /, "").replace(/\b(deals?|leads?|market|area|metro|properties|listings?)$/, "").trim();
+  t = t.replace(/,/g, " ").replace(/\s+/g, " ").trim();
+  if (ALIASES[t]) { const m = markets.find((x) => x.key === ALIASES[t]); if (m) return { kind: "one", m }; }
+  // "buffalo ny" / "birmingham alabama": split off a trailing state
+  const parts = t.split(" ");
+  for (let k = 1; k <= 2 && k < parts.length; k++) {
+    const tail = parts.slice(-k).join(" "), head = parts.slice(0, -k).join(" ");
+    const st = tail.length === 2 ? tail.toUpperCase() : Object.keys(STATE_NAMES).find((a) => norm(STATE_NAMES[a]) === tail);
+    if (st) { const hit = markets.filter((m) => m.st.toUpperCase() === st && norm(m.name) === head); if (hit.length === 1) return { kind: "one", m: hit[0] }; }
+  }
+  const exact = markets.filter((m) => norm(m.name) === t);
+  if (exact.length === 1) return { kind: "one", m: exact[0] };
+  if (exact.length > 1) return { kind: "many", list: exact };
+  const pre = markets.filter((m) => norm(m.name).startsWith(t) || norm(m.name).split(" ").some((w) => w === t));
+  if (pre.length === 1 && t.length >= 3) return { kind: "one", m: pre[0] };
+  if (pre.length > 1) return { kind: "many", list: pre.slice(0, 6) };
+  const near = [...markets].map((m) => [m, lev(t, norm(m.name))] as const).sort((a, b) => a[1] - b[1]);
+  if (near[0] && near[0][1] <= Math.max(1, Math.floor(t.length / 4)) && (near[1]?.[1] ?? 99) > near[0][1]) return { kind: "one", m: near[0][0] };
+  return { kind: "none", near: near.slice(0, 3).map(([m]) => m) };
+}
+
+const SWITCH = /^(?:(?:please|can you|could you|now)\s+)*(show me|switch(?: me)? to|change (?:the )?(?:market )?to|go to|take me to|jump to|open|move to|let'?s (?:look at|do))\s+(.+?)[.!?]*$/i;
+/** "show me Buffalo", "switch to Birmingham", "go to Boston deals". Explicit verbs (switch/go/take me/jump/change/move)
+ *  always count as a switch, even with no match; "show me"/"open" only when the rest is a market name, so
+ *  "show me vacant houses in Dallas" stays a deal search. */
+export function parseSwitch<M extends MarketLite>(text: string, markets: M[]): (Resolve<M> & { target: string }) | null {
+  const m = text.trim().match(SWITCH); if (!m) return null;
+  const verb = m[1].toLowerCase(), target = m[2].trim();
+  const r = resolveMarket(target, markets);
+  const soft = verb === "show me" || verb === "open";
+  if (soft && r.kind !== "one" && !(r.kind === "many" && r.list.length > 1 && target.split(/\s+/).length <= 2)) return null;
+  if (soft && r.kind === "one" && norm(target).split(" ").length > norm(r.m.name).split(" ").length + 2) return null;
+  return { ...r, target };
+}
+
+/** Most recent first, no duplicates, capped. */
+export const pushRecent = (list: string[], key: string, max = 4) => [key, ...list.filter((k) => k !== key)].slice(0, max);
+export const toggleFav = (list: string[], key: string) => (list.includes(key) ? list.filter((k) => k !== key) : [...list, key]);
+
+/** Region → state → markets, for the picker's collapsible sections. */
+export function groupMarkets<M extends MarketLite>(markets: M[]): { region: string; states: { st: string; name: string; markets: M[] }[] }[] {
+  const by = new Map<string, Map<string, M[]>>();
+  for (const m of markets) {
+    const r = regionOf(m.st); if (!by.has(r)) by.set(r, new Map());
+    const s = by.get(r)!; s.set(m.st, [...(s.get(m.st) ?? []), m]);
+  }
+  return [...REGION_ORDER, "Other"].filter((r) => by.has(r)).map((region) => ({
+    region,
+    states: [...by.get(region)!.entries()].sort((a, b) => (STATE_NAMES[a[0]] ?? a[0]).localeCompare(STATE_NAMES[b[0]] ?? b[0]))
+      .map(([st, ms]) => ({ st, name: STATE_NAMES[st] ?? st, markets: ms.sort((a, b) => a.name.localeCompare(b.name)) })),
+  }));
+}
