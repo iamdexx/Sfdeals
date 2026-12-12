@@ -17,12 +17,23 @@ const read = (p, dflt) => { try { return JSON.parse(fs.readFileSync(p, "utf8"));
 const markets = read(path.join(DATA, "markets.json"), {});
 const status = read(path.join(DATA, "status.json"), {}).markets || {};
 const out = [], zipIndex = {};
+// Homepage pulse (generated/pulse.json): real counts only, from status.json, sources.json and lead signal dates.
+const NOW = Date.now(), DAY = 86_400_000, recent = [];
+const toMs = (v) => {
+  if (typeof v === "number" && v > 0) return v > 1e11 ? v : v * 1000;
+  if (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v)) { const t = Date.parse(v.slice(0, 10) + "T12:00:00Z"); return Number.isFinite(t) ? t : 0; }
+  if (typeof v === "string" && /^\d{10,13}$/.test(v)) return toMs(Number(v));
+  return 0;
+};
+let feeds = 0, feedsOk = 0, recent7 = 0, recent30 = 0;
 
 for (const [key, m] of Object.entries(markets)) {
   const file = read(path.join(DATA, key, "leads.json"), { leads: [] });
   const leads = Array.isArray(file.leads) ? file.leads : [];
   const sigLabels = (m.sigs || []).filter((s) => s && s !== "all");
-  const ids = new Set(), rows = [], deals = {};
+  const ids = new Set(), rows = [], deals = {}, mkRecent = [];
+  const srcs = read(path.join(DATA, key, "sources.json"), {});
+  for (const s of Object.values(srcs)) { feeds++; if (s && s.status === "ok") feedsOk++; }
   for (const l of leads) {
     let id = slugTag(l.tag ?? l.cid ?? l.addr);
     for (let i = 2; ids.has(id); i++) id = slugTag(l.tag) + "-" + i;
@@ -39,6 +50,10 @@ for (const [key, m] of Object.entries(markets)) {
     if (/^\d{5}$/.test(zip)) zipIndex[zip] ??= key;
     rows.push({ id, a: String(l.addr || "").trim(), z: zip, o: String(l.owner || "").trim(), s: Number(l.score) || 0, v: value, w: Math.round(owed),
       sev, c: chips.slice(0, 3).map((c) => [c.t, c.sev]), f: sigLabels.map((s, i) => (why.some((w) => w.includes(s)) ? i : -1)).filter((i) => i >= 0) });
+    let newest = 0, newestLabel = "";
+    for (const e of ents) { const t = toMs(e.opened ?? e.date ?? e.filed); if (t && t <= NOW + DAY && t > newest) { newest = t; newestLabel = e.label || ""; } }
+    if (newest && NOW - newest < 7 * DAY) recent7++;
+    if (newest && NOW - newest < 30 * DAY) { recent30++; mkRecent.push({ id, at: newest, sig: shortLabel(String(newestLabel)) || chips[0]?.t || "" }); }
     const mailLine = [l.mail, [l.mail_city, l.mail_state].filter(Boolean).join(", "), l.mail_zip].filter((x) => human(x)).join(" ").trim();
     const absentee = why.includes("out of state") ? `Owner mails out of state${l.mail_state ? ` (${l.mail_state})` : ""}` : why.includes("absentee") ? "Owner doesn't live here" : "";
     deals[id] = {
@@ -54,6 +69,11 @@ for (const [key, m] of Object.entries(markets)) {
     };
   }
   rows.sort((a, b) => b.s - a.s);
+  { // the 3 most recent public-record events in this market, highest score first on ties
+    const byId = new Map(rows.map((r) => [r.id, r]));
+    mkRecent.sort((a, b) => b.at - a.at || (byId.get(b.id)?.s ?? 0) - (byId.get(a.id)?.s ?? 0));
+    for (const x of mkRecent.slice(0, 3)) { const r = byId.get(x.id); if (r && x.sig) recent.push({ mk: key, name: human(m.name) || key, st: human(m.st), id: r.id, a: r.a, z: r.z, s: r.s, sev: r.sev, sig: x.sig, at: x.at }); }
+  }
   const st = status[key] || {};
   out.push({
     key, name: human(m.name) || key, st: human(m.st), count: Number(file.count ?? st.count) || 0, hot: Number(file.hot ?? st.hot) || 0, listed: rows.length,
@@ -67,6 +87,17 @@ for (const [key, m] of Object.entries(markets)) {
 }
 out.sort((a, b) => a.name.localeCompare(b.name));
 fs.writeFileSync(path.join(GEN, "markets.json"), JSON.stringify(out));
+const live = out.filter((m) => m.listed > 0);
+const pulse = {
+  built: new Date(NOW).toISOString(),
+  markets: live.length, leads: live.reduce((n, m) => n + m.listed, 0),
+  scanned: out.reduce((n, m) => n + m.count, 0), hot: out.reduce((n, m) => n + m.hot, 0),
+  feeds, feedsOk, recent7, recent30,
+  refreshed24h: out.filter((m) => m.updated && NOW - Date.parse(m.updated) < DAY).length,
+  latest: out.map((m) => m.updated).filter(Boolean).sort().at(-1) || "",
+  feed: recent.sort((a, b) => b.at - a.at).slice(0, 24),
+};
+fs.writeFileSync(path.join(GEN, "pulse.json"), JSON.stringify(pulse));
 fs.writeFileSync(path.join(PUB, "index.json"), JSON.stringify({ zips: zipIndex }));
 // Keep serving the raw pipeline files at /data/... exactly as before (the heartbeat, the classic app and people use
 // them), and the previous static app at /classic (its assets keep their old root paths).

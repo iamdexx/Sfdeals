@@ -17,3 +17,9 @@ export type Deal = {
   signals: { label: string; sev: Sev; facts: Fact[]; note: string; link: string }[];
   links: { label: string; href: string }[];
 };
+/** Build-time homepage stats (generated/pulse.json). Every number is counted from the pipeline output. */
+export type PulseItem = { mk: string; name: string; st: string; id: string; a: string; z: string; s: number; sev: Sev; sig: string; at: number };
+export type Pulse = {
+  built: string; markets: number; leads: number; scanned: number; hot: number; feeds: number; feedsOk: number;
+  recent7: number; recent30: number; refreshed24h: number; latest: string; feed: PulseItem[];
+};

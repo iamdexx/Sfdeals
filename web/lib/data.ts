@@ -1,7 +1,7 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
-import type { Deal, Market, Row } from "./types.ts";
+import type { Deal, Market, Pulse, Row } from "./types.ts";
 
 // Server-side reads of the build-time data (scripts/prepare-data.mjs). Cached per process.
 const GEN = path.join(process.cwd(), "generated");
@@ -24,4 +24,10 @@ export function getDeal(key: string, id: string): Deal | null {
   let d = deals.get(key);
   if (!d) { d = JSON.parse(fs.readFileSync(path.join(GEN, "deals", `${key}.json`), "utf8")) as Record<string, Deal>; deals.set(key, d); }
   return d[id] ?? null;
+}
+
+let pulse: Pulse | null = null;
+/** Homepage pulse: real counts and the most recent public-record events, computed at build time. */
+export function getPulse(): Pulse {
+  return (pulse ??= JSON.parse(fs.readFileSync(path.join(GEN, "pulse.json"), "utf8")));
 }
