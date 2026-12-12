@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AskButton, DealContext } from "@/components/AssistPanel.tsx";
 import { PipelineButton } from "@/components/Pipeline.tsx";
-import { ButtonLink, Card, Chip, ScoreBadge } from "@/components/ui.tsx";
+import { Card, Chip, ScoreBadge } from "@/components/ui.tsx";
 import { getDeal, getMarket, getMarkets, getRows } from "@/lib/data.ts";
 import { SEV_WORD, money, num } from "@/lib/labels.ts";
 
@@ -36,9 +37,12 @@ export default async function DealPage({ params }: P) {
     ["Year built", d.year ? String(d.year) : ""], ["Last sale", d.sale], ["Parcel ID", d.tag], ["County", d.county],
   ] as [string, string][]).filter(([, v]) => v);
   const strong = d.chips.filter((c) => c[1] !== "tag").length;
+  const owed = getRows(m.key).find((r) => r.id === d.id)?.w ?? 0;
+  const ctx = { mk: m.key, id: d.id, addr: d.addr, place: `${m.name}, ${m.st}`, score: d.score, value: d.value, owed, owner: d.owner };
 
   return (
     <article className="mx-auto max-w-3xl">
+      <DealContext deal={ctx} />
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <Link href="/" className="hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href={`/m/${m.key}`} className="hover:text-text">{m.name}</Link> <span aria-hidden>/</span> <span className="text-text">Deal</span>
       </nav>
@@ -54,8 +58,8 @@ export default async function DealPage({ params }: P) {
 
       <div className="mt-5 flex flex-wrap gap-2">
         <PipelineButton mk={m.key} id={d.id} addr={d.addr} place={`${m.name}, ${m.st}`} score={d.score} />
-        <ButtonLink href="/tools/offer" variant="secondary">Offer calculator</ButtonLink>
-        <ButtonLink href="/tools/call-script" variant="secondary">Call script</ButtonLink>
+        <AskButton q="/offer">Run offer calculator</AskButton>
+        <AskButton q="/buyers">Show buyers</AskButton>
       </div>
 
       <Card className="mt-6 p-5">
