@@ -10,6 +10,7 @@ const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en
 /** Active cash buyers per market, from data/<market>/buyers.json (deed records). */
 export function BuyersList({ markets }: { markets: { key: string; name: string; st: string }[] }) {
   const [mk, setMk] = useState("");
+  useEffect(() => { const q = new URLSearchParams(location.search).get("m"); if (q && markets.some((x) => x.key === q)) setTimeout(() => setMk(q), 0); }, [markets]);
   const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
   useEffect(() => {
     if (!mk) return;

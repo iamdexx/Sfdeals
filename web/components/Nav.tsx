@@ -2,11 +2,13 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
+import { AssistPanel, usePanelLayout } from "@/components/AssistPanel.tsx";
 import { CommandBar } from "@/components/CommandBar.tsx";
 import { wallet } from "@/lib/local.ts";
 import { TOOLS } from "@/lib/nav.ts";
 
 export type M = { key: string; name: string; st: string; listed: number };
+export type MS = M & { sigs: string[]; val: boolean };
 
 export function ThemeToggle() {
   const flip = () => {
@@ -125,12 +127,13 @@ function SideNav({ onNavigate }: { onNavigate?: () => void }) {
 
 function openCommand() { window.dispatchEvent(new Event("sfd:command")); }
 
-export function AppShell({ markets, children }: { markets: M[]; children: React.ReactNode }) {
+export function AppShell({ markets, children }: { markets: MS[]; children: React.ReactNode }) {
   const [open, setOpen] = useState(false), path = usePathname();
   const [lastPath, setLastPath] = useState(path);
   if (path !== lastPath) { setLastPath(path); setOpen(false); } // close the drawer after navigation
+  const L = usePanelLayout();
   return (
-    <div className="lg:pl-64">
+    <div className={`lg:pl-64 ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-64 border-r border-line bg-surface lg:block"><SideNav /></aside>
       {open && (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
@@ -151,7 +154,8 @@ export function AppShell({ markets, children }: { markets: M[]; children: React.
         </div>
       </header>
       <CommandBar markets={markets} />
-      <main id="main" className="mx-auto max-w-6xl px-4 pb-20 pt-6">{children}</main>
+      <main id="main" className={`@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? "pb-[50dvh]" : "pb-24"}`}>{children}</main>
+      <AssistPanel markets={markets} />
     </div>
   );
 }

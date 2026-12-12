@@ -1,6 +1,9 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.tsx";
+import { ActiveChips } from "@/components/Assistant.tsx";
+import { setSpec, specs } from "@/lib/assist.ts";
+import { applySpec } from "@/lib/assistant.ts";
 import type { Market, Row } from "@/lib/types.ts";
 
 const PAGE = 24;
@@ -38,16 +41,20 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
   }, [sig, sort, q]);
 
   const all = rows ?? initial, loading = rows === null;
+  const spec = specs.use()[market.key]; // filters the assistant set from plain English; real rows only
   const filtered = useMemo(() => {
     const t = q.trim().toLowerCase();
     const out = all.filter((r) => (sig < 0 || r.f.includes(sig)) && (!t || r.a.toLowerCase().includes(t) || r.o.toLowerCase().includes(t) || r.z.startsWith(t)));
     const by: Record<SortKey, (a: Row, b: Row) => number> = {
       score: (a, b) => b.s - a.s, owed: (a, b) => b.w - a.w || b.s - a.s, value: (a, b) => b.v - a.v || b.s - a.s, addr: (a, b) => a.a.localeCompare(b.a),
     };
-    return out.sort(by[sort]);
-  }, [all, sig, sort, q]);
+    out.sort(by[sort]);
+    if (!spec) return out;
+    const hit = applySpec(out, { ...spec, limit: spec.limit ?? out.length }, market.sigs.map((x) => x.label));
+    return sort === "score" ? hit : hit.sort(by[sort]);
+  }, [all, sig, sort, q, spec, market.sigs]);
   const sorts = SORTS.filter((s) => !s.need || market[s.need]);
-  const busy = loading && (sig >= 0 || q.trim() !== "" || sort !== "score");
+  const busy = loading && (sig >= 0 || q.trim() !== "" || sort !== "score" || !!spec);
 
   return (
     <section aria-label="Deals">
@@ -65,6 +72,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
             </select>
           </label>
         </div>
+        <ActiveChips mk={market.key} markets={[market]} className="mt-2" />
         {q.trim() && (
           <div className="mt-2 flex items-center gap-2 text-sm text-muted">
             Results for <Chip>{q.trim()}</Chip>
@@ -76,10 +84,10 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
         {busy ? "Loading all deals…" : `${filtered.length.toLocaleString("en-US")} ${filtered.length === 1 ? "deal" : "deals"}`}
       </p>
       {busy ? (
-        <div className="mt-3 grid gap-3 md:grid-cols-2">{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-36" />)}</div>
+        <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-36" />)}</div>
       ) : filtered.length ? (
         <>
-          <div className="mt-3 grid gap-3 md:grid-cols-2">{filtered.slice(0, n).map((r) => <LeadCard key={r.id} row={r} market={market.key} />)}</div>
+          <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{filtered.slice(0, n).map((r) => <LeadCard key={r.id} row={r} market={market.key} />)}</div>
           {n < filtered.length && (
             <div className="mt-6 flex justify-center">
               <Button variant="secondary" onClick={() => setN(n + PAGE)}>Show more <span className="text-muted num">({(filtered.length - n).toLocaleString("en-US")} left)</span></Button>
@@ -87,7 +95,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
           )}
         </>
       ) : (
-        <div className="mt-3"><EmptyState title="No deals match" action={<Button variant="secondary" onClick={() => { setSig(-1); setQ(""); }}>Clear filters</Button>}>Try another signal or a shorter search.</EmptyState></div>
+        <div className="mt-3"><EmptyState title="No deals match" action={<Button variant="secondary" onClick={() => { setSig(-1); setQ(""); setSpec(market.key, null); }}>Clear filters</Button>}>Try another signal or a shorter search.</EmptyState></div>
       )}
     </section>
   );
