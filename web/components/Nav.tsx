@@ -5,6 +5,8 @@ import { useEffect, useId, useRef, useState } from "react";
 import { AssistPanel, usePanelLayout } from "@/components/AssistPanel.tsx";
 import { CommandBar } from "@/components/CommandBar.tsx";
 import { wallet } from "@/lib/local.ts";
+import { activeThread, deleteThread, newChat, openThread, threads, useThreadSync } from "@/lib/history.ts";
+import { ageGroup } from "@/lib/threads.ts";
 import { TOOLS } from "@/lib/nav.ts";
 
 export type M = { key: string; name: string; st: string; listed: number };
@@ -93,21 +95,66 @@ export function SearchBox({ markets, big = false }: { markets: M[]; big?: boolea
 
 const isActive = (path: string, href: string) => (href === "/m" ? path === "/m" || (path.startsWith("/m/")) : path.startsWith(href));
 
-function SideNav({ onNavigate }: { onNavigate?: () => void }) {
-  const path = usePathname(), w = wallet.use();
+function History({ onNavigate }: { onNavigate?: () => void }) {
+  const list = threads.use(), active = activeThread.use(), router = useRouter(), path = usePathname();
+  const [now] = useState(() => Date.now());
+  if (!list.length) return <p className="px-3 py-1 text-xs text-faint">Your chats show up here.</p>;
+  const shown = list.slice(0, 20), groups = shown.map((t) => ageGroup(t.at, now));
+  return (
+    <ul className="space-y-0.5">
+      {shown.map((t, i) => {
+        const head = i === 0 || groups[i] !== groups[i - 1] ? groups[i] : "";
+        const on = path === "/" && t.id === active;
+        return (
+          <li key={t.id}>
+            {head && <p className="px-3 pb-1 pt-2 text-[11px] font-semibold text-faint">{head}</p>}
+            <div className={`group flex items-center rounded-xl ${on ? "bg-hover" : "hover:bg-hover"}`}>
+              <button type="button" onClick={() => { openThread(t.id); onNavigate?.(); if (path !== "/") router.push("/"); }}
+                className={`min-h-9 min-w-0 flex-1 truncate px-3 text-left text-sm ${on ? "font-medium text-text" : "text-muted"}`}>{t.title}</button>
+              <button type="button" onClick={() => deleteThread(t.id)} aria-label={`Delete chat ${t.title}`}
+                className="mr-1 grid size-7 shrink-0 place-items-center rounded-lg text-faint opacity-0 hover:text-text focus:opacity-100 group-hover:opacity-100 max-lg:opacity-100">×</button>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function SideNav({ onNavigate, markets }: { onNavigate?: () => void; markets: M[] }) {
+  const path = usePathname(), w = wallet.use(), router = useRouter();
+  const live = [...markets].filter((m) => m.listed > 0).sort((a, b) => b.listed - a.listed).slice(0, 10);
+  const sec = "px-3 pb-1 pt-4 text-[11px] font-semibold uppercase tracking-wide text-faint";
+  const item = (on: boolean) => `flex min-h-9 items-center gap-3 rounded-xl px-3 text-sm transition ${on ? "bg-accent-soft font-medium text-accent" : "text-muted hover:bg-hover hover:text-text"}`;
   return (
     <div className="flex h-full flex-col">
-      <Link href="/" onClick={onNavigate} className="flex h-16 shrink-0 items-center gap-2 px-5 font-bold tracking-tight" aria-label="SF Deals home">
+      <Link href="/" onClick={onNavigate} className="flex h-14 shrink-0 items-center gap-2 px-5 font-bold tracking-tight" aria-label="SF Deals home">
         <span aria-hidden className="grid size-8 place-items-center rounded-xl bg-accent text-sm font-black text-accent-ink">SF</span>SF Deals
       </Link>
-      <nav aria-label="Tools" className="flex-1 overflow-y-auto px-3 py-2">
+      <div className="px-3">
+        <button type="button" onClick={() => { newChat(); onNavigate?.(); if (path !== "/") router.push("/"); }}
+          className="flex h-10 w-full items-center gap-2 rounded-xl border border-line-strong px-3 text-sm font-semibold hover:bg-hover">
+          <span aria-hidden>✎</span>New chat<span aria-hidden className="ml-auto text-accent">✦</span>
+        </button>
+      </div>
+      <nav aria-label="Chats, markets and tools" className="flex-1 overflow-y-auto px-3 pb-2">
+        <p className={sec}>Chats</p>
+        <History onNavigate={onNavigate} />
+        <p className={sec}>Markets</p>
         <ul className="space-y-0.5">
-          {TOOLS.map((l) => {
+          {live.map((m) => (
+            <li key={m.key}><Link href={`/m/${m.key}`} onClick={onNavigate} aria-current={path.startsWith(`/m/${m.key}`) ? "page" : undefined} className={item(path.startsWith(`/m/${m.key}`))}>
+              <span className="min-w-0 flex-1 truncate">{m.name}, {m.st}</span><span className="num text-xs text-faint">{m.listed.toLocaleString("en-US")}</span></Link></li>
+          ))}
+          <li><Link href="/m" onClick={onNavigate} className={item(path === "/m")}><span className="flex-1">All markets</span><span aria-hidden>→</span></Link></li>
+        </ul>
+        <p className={sec}>Tools</p>
+        <ul className="space-y-0.5">
+          {TOOLS.filter((l) => l.href !== "/m").map((l) => {
             const on = isActive(path, l.href);
             return (
               <li key={l.href}>
-                <Link href={l.href} onClick={onNavigate} aria-current={on ? "page" : undefined}
-                  className={`flex min-h-11 items-center gap-3 rounded-xl px-3 text-sm font-medium transition ${on ? "bg-accent-soft text-accent" : "text-muted hover:bg-hover hover:text-text"}`}>
+                <Link href={l.href} onClick={onNavigate} aria-current={on ? "page" : undefined} className={item(on)}>
                   <span aria-hidden className="w-5 text-center text-base">{l.icon}</span>{l.label}
                 </Link>
               </li>
@@ -115,7 +162,7 @@ function SideNav({ onNavigate }: { onNavigate?: () => void }) {
           })}
         </ul>
       </nav>
-      <div className="space-y-2 border-t border-line p-3">
+      <div className="space-y-1 border-t border-line p-3">
         <Link href="/assistant" onClick={onNavigate} className="flex items-center justify-between rounded-xl px-3 py-2 text-sm hover:bg-hover">
           <span className="text-muted">Assistant credits</span><b className="num">{w.balance.toFixed(w.balance < 10 ? 2 : 0)}</b>
         </Link>
@@ -131,16 +178,26 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
   const [open, setOpen] = useState(false), path = usePathname();
   const [lastPath, setLastPath] = useState(path);
   if (path !== lastPath) { setLastPath(path); setOpen(false); } // close the drawer after navigation
-  const L = usePanelLayout();
+  const L = usePanelLayout(), home = path === "/";
+  useThreadSync();
   return (
-    <div className={`lg:pl-64 ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-64 border-r border-line bg-surface lg:block"><SideNav /></aside>
+    <div className={`lg:pl-64 ${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
+      <aside className="fixed inset-y-0 left-0 z-40 hidden w-64 border-r border-line bg-bg lg:block"><SideNav markets={markets} /></aside>
       {open && (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
           <button type="button" aria-label="Close menu" className="absolute inset-0 bg-black/40" onClick={() => setOpen(false)} />
-          <div className="absolute inset-y-0 left-0 w-72 max-w-[85vw] border-r border-line bg-surface shadow-card"><SideNav onNavigate={() => setOpen(false)} /></div>
+          <div className="absolute inset-y-0 left-0 w-72 max-w-[85vw] border-r border-line bg-surface shadow-card"><SideNav markets={markets} onNavigate={() => setOpen(false)} /></div>
         </div>
       )}
+      {home ? (
+        <header className="sticky top-0 z-30 bg-surface/90 backdrop-blur-xl lg:hidden">
+          <div className="flex h-14 items-center gap-2 px-3">
+            <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" className="grid size-10 shrink-0 place-items-center rounded-xl text-lg text-muted hover:bg-hover hover:text-text">☰</button>
+            <span className="font-bold tracking-tight">SF Deals <span className="text-accent">AI</span></span>
+            <button type="button" onClick={newChat} aria-label="New chat" className="ml-auto grid size-10 shrink-0 place-items-center rounded-xl text-lg text-muted hover:bg-hover hover:text-text">✎</button>
+          </div>
+        </header>
+      ) : (
       <header className="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur-xl">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4">
           <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" className="grid size-10 shrink-0 place-items-center rounded-xl text-lg text-muted hover:bg-hover hover:text-text lg:hidden">☰</button>
@@ -153,8 +210,9 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
           </button>
         </div>
       </header>
+      )}
       <CommandBar markets={markets} />
-      <main id="main" className={`@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? "pb-[50dvh]" : "pb-24"}`}>{children}</main>
+      <main id="main" className={home ? "@container mx-auto max-w-5xl px-4 pb-6 lg:pt-4" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? "pb-[50dvh]" : "pb-24"}`}>{children}</main>
       <AssistPanel markets={markets} />
     </div>
   );

@@ -55,3 +55,6 @@ body {
 @media (min-width: 1280px) {
   .ap-docked { --ap: max(320px, min(var(--apw), calc(100vw - 856px))); padding-right: var(--ap); }
 }
+
+/* Chat home (/): ChatGPT-style plain canvas, no glow. */
+body:has(.chat-home) { background: var(--surface); }

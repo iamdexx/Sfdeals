@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { OfferCalc } from "@/components/OfferCalc.tsx";
 import { PipelineButton } from "@/components/Pipeline.tsx";
 import { Button, Chip, LeadCard, Skeleton } from "@/components/ui.tsx";
@@ -81,81 +81,145 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
   return go;
 }
 
-/** The conversation, with tools opening inline. `variant` sets density: the right panel, the phone sheet, or the full page. */
-export function ChatView({ markets, variant, peek = false }: { markets: AMarket[]; variant: "panel" | "sheet" | "page"; peek?: boolean }) {
+export type TopDeal = Row & { mk: string; name: string };
+export type Prompt = { label: string; q: string; sub?: string };
+
+/** The conversation, with tools opening inline. `variant` sets density: the right panel, the phone sheet, the full
+ *  assistant page, or the chat home (`/`), where an empty chat shows a big greeting, prompt cards and `below`. */
+export function ChatView({ markets, variant, peek = false, hero, below, prompts, top }: {
+  markets: AMarket[]; variant: "panel" | "sheet" | "page" | "home"; peek?: boolean;
+  hero?: ReactNode; below?: ReactNode; prompts?: Prompt[]; top?: TopDeal[];
+}) {
   const msgs = chat.use(), path = usePathname(), router = useRouter(), ctx = context.use(), w = wallet.use();
   const [text, setText] = useState("");
   const end = useRef<HTMLDivElement>(null);
-  const page = variant === "page", here = marketOf(path);
+  const home = variant === "home", page = variant === "page" || home, here = marketOf(path);
   const deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
   const hereM = markets.find((x) => x.key === here);
-  useEffect(() => { if (!peek) end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, peek]);
+  useEffect(() => { if (!peek && (msgs.length || !home)) end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, peek, home]);
   const run = (q: string, shown?: string) => { setText(""); const go = runQuery(q, markets, path, ctx, { page, shown }); if (go) router.push(go); };
-  const suggest: [string, string][] = deal
-    ? [["Run offer calculator", "/offer"], ["Add to pipeline", "/add"], ["Show buyers", "/buyers"], ["Open pipeline", "/pipeline"]]
+  const suggest: [string, string][] = home && prompts ? prompts.map((p) => [p.label, p.q])
+    : deal ? [["Run offer calculator", "/offer"], ["Add to pipeline", "/add"], ["Show buyers", "/buyers"], ["Open pipeline", "/pipeline"]]
     : hereM?.listed ? [[`10 hottest deals here`, `10 hottest deals in ${hereM.name}`], ["Most owed", `deals in ${hereM.name} that owe the most`], ["Vacant", `vacant in ${hereM.name}`], ["Show buyers", "/buyers"], ["Offer calculator", "/offer"], ["Pipeline", "/pipeline"]]
     : [["10 hottest deals in Orange County", "Give me the 10 hottest deals in Orange County"], ["Vacant in Philadelphia", "Vacant houses in Philadelphia"], ["Top deals", "/deals"], ["Offer calculator", "/offer"], ["Pipeline", "/pipeline"]];
   const slashOpen = text.startsWith("/") && !text.includes(" ");
   const slashOpts = SLASH.filter((s) => s.cmd.startsWith(text.toLowerCase()));
   const shown = peek ? msgs.slice(-1).filter((m) => m.role === "assistant") : msgs;
+  const empty = !msgs.length;
+
+  const thread = shown.map((m) => m.role === "user" ? (
+    <div key={m.id} className="flex justify-end"><p className={home ? "max-w-[85%] rounded-3xl bg-hover px-4 py-2.5 text-[15px] text-text" : "max-w-[85%] rounded-2xl rounded-br-md bg-accent px-3.5 py-2 text-sm text-accent-ink"}>{m.text}</p></div>
+  ) : (
+    <div key={m.id} className={home ? "flex gap-3" : ""} data-msg="assistant">
+      {home && <span aria-hidden className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-full bg-accent text-sm text-accent-ink">✦</span>}
+      <div className="min-w-0 flex-1 space-y-3">
+        <div className={home ? "text-[15px] leading-relaxed" : "max-w-[95%] rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm"}>
+          <p className="mb-0.5 text-[11px] font-semibold uppercase tracking-wide text-med">{PREVIEW}</p>
+          <p className={peek ? "line-clamp-2" : "whitespace-pre-wrap"}>{m.text}</p>
+        </div>
+        {!peek && m.spec && (page ? <Results spec={m.spec} markets={markets} actions={home} onChange={(s) => chat.set((l) => l.map((x) => (x.id === m.id ? { ...x, spec: s } : x)))} />
+          : <div className="flex flex-wrap gap-1.5">{chipsFor(m.spec, markets).map((c) => <Chip key={c.key}>{c.label}</Chip>)}</div>)}
+        {!peek && m.tool && <ToolCard tool={m.tool} markets={markets} top={top} />}
+        {!peek && m.alert && <AlertCard alert={m.alert} />}
+      </div>
+    </div>
+  ));
+
+  const chipRow = (
+    <div className="-mx-1 mb-2 flex gap-1.5 overflow-x-auto px-1 pb-0.5 [scrollbar-width:none]" aria-label="Suggestions">
+      {suggest.map(([label, q]) => (
+        <button key={label} type="button" onClick={() => run(q, label)} className="shrink-0 rounded-full border border-line-strong bg-surface px-3 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>
+      ))}
+    </div>
+  );
+  const composer = (
+    <form onSubmit={(e) => { e.preventDefault(); run(text); }} className="relative">
+      {slashOpen && slashOpts.length > 0 && (
+        <ul role="listbox" aria-label="Commands" className="absolute inset-x-0 bottom-full z-10 mb-2 overflow-hidden rounded-2xl border border-line-strong bg-raised p-1 shadow-card">
+          {slashOpts.map((s) => (
+            <li key={s.cmd} role="option" aria-selected={false}><button type="button" onClick={() => run(s.cmd, s.label)} className="flex w-full items-baseline gap-3 rounded-xl px-3 py-2 text-left hover:bg-hover">
+              <span className="font-mono text-sm font-semibold text-accent">{s.cmd}</span><span className="truncate text-xs text-muted">{s.help}</span></button></li>
+          ))}
+        </ul>
+      )}
+      <div className={home ? "flex items-end gap-2 rounded-[28px] border border-line-strong bg-surface p-2 pl-3 shadow-[0_8px_30px_-12px_rgb(15_23_42/0.25)] focus-within:border-accent" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
+        <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
+        <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
+          onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
+          placeholder={home ? "Ask SF Deals AI about deals, markets or tools…" : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
+          className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-10"}`} />
+        {home ? (
+          <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-10 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
+        ) : <Button type="submit" disabled={!text.trim()} aria-label="Send" className="min-h-10 px-3">↑</Button>}
+      </div>
+    </form>
+  );
+  const foot = (
+    <div className="mt-1.5 flex items-center justify-between gap-3 px-1 text-[11px] text-faint">
+      <span>{home ? <>{PREVIEW}. Searches run on real public records. </> : null}<span className="num font-semibold text-muted">{Math.round(w.balance)}</span> free credits · only Deal Alerts use them</span>
+      {msgs.length > 0 && !peek && <button type="button" onClick={() => chat.set([])} className="shrink-0 hover:text-text">{home ? "New chat" : "Clear chat"}</button>}
+    </div>
+  );
+  const pinned = "max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:z-30 max-md:border-t max-md:border-line max-md:bg-surface max-md:px-3 max-md:pb-[max(0.75rem,env(safe-area-inset-bottom))] max-md:pt-2";
+
+  if (home) return empty ? (
+    <div className="mx-auto w-full max-w-3xl max-md:pb-40" data-home="empty">
+      <div className="pt-[8vh] text-center md:pt-[14vh]">{hero}</div>
+      <div className={`mt-8 ${pinned}`}>{composer}<div className="md:hidden">{foot}</div></div>
+      <div className="mt-2 hidden md:block">{foot}</div>
+      {!!prompts?.length && (
+        <ul className="mt-5 grid gap-2 sm:grid-cols-2" aria-label="Try asking">
+          {prompts.map((p) => (
+            <li key={p.label}><button type="button" onClick={() => run(p.q, p.label)} className="h-full w-full rounded-2xl border border-line bg-surface px-4 py-3 text-left transition hover:border-line-strong hover:bg-hover">
+              <span className="block text-sm font-semibold">{p.label}</span>{p.sub && <span className="block text-xs text-muted">{p.sub}</span>}</button></li>
+          ))}
+        </ul>
+      )}
+      {below}
+    </div>
+  ) : (
+    <div className="mx-auto flex min-h-[calc(100dvh-5rem)] w-full max-w-3xl flex-col max-md:pb-44" data-home="chat">
+      <div className="flex-1 space-y-6 pt-4" aria-live="polite">{thread}<div ref={end} /></div>
+      <div className={`sticky bottom-0 mt-6 bg-gradient-to-t from-surface via-surface to-transparent pb-4 pt-4 ${pinned}`}>{chipRow}{composer}{foot}</div>
+    </div>
+  );
 
   return (
     <div className={page ? "mx-auto flex min-h-[calc(100dvh-8rem)] max-w-3xl flex-col" : "flex min-h-0 flex-1 flex-col"}>
       <div className={`min-h-0 flex-1 space-y-4 ${page ? "" : peek && !shown.length ? "" : "overflow-y-auto px-4 py-3"}`} aria-live="polite">
-        {!msgs.length && !peek && (
+        {empty && !peek && (
           <div className="rounded-2xl border border-line bg-surface p-5 text-center">
             <div aria-hidden className="mx-auto mb-2 grid size-10 place-items-center rounded-2xl bg-accent-soft text-lg text-accent">✦</div>
             <p className="font-semibold">{deal ? `Working ${deal.addr}?` : hereM ? `Searching ${hereM.name}?` : "What are you looking for?"}</p>
             <p className="mt-1 text-sm text-muted">Type what you want in plain English, <b>/</b> for tools, or open 🔔 Alerts to get new hot leads on a schedule. {PREVIEW}: searches work by keywords on real records. You have {STARTER_CREDITS} free credits for when it launches.</p>
           </div>
         )}
-        {shown.map((m) => m.role === "user" ? (
-          <div key={m.id} className="flex justify-end"><p className="max-w-[85%] rounded-2xl rounded-br-md bg-accent px-3.5 py-2 text-sm text-accent-ink">{m.text}</p></div>
-        ) : (
-          <div key={m.id} className="space-y-2" data-msg="assistant">
-            <div className="max-w-[95%] rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm">
-              <p className="mb-0.5 text-[11px] font-semibold uppercase tracking-wide text-med">{PREVIEW}</p>
-              <p className={peek ? "line-clamp-2" : "whitespace-pre-wrap"}>{m.text}</p>
-            </div>
-            {!peek && m.spec && (page ? <Results spec={m.spec} markets={markets} onChange={(s) => chat.set((l) => l.map((x) => (x.id === m.id ? { ...x, spec: s } : x)))} />
-              : <div className="flex flex-wrap gap-1.5">{chipsFor(m.spec, markets).map((c) => <Chip key={c.key}>{c.label}</Chip>)}</div>)}
-            {!peek && m.tool && <ToolCard tool={m.tool} markets={markets} />}
-            {!peek && m.alert && <AlertCard alert={m.alert} />}
-          </div>
-        ))}
+        {thread}
         <div ref={end} />
       </div>
       <div className={page ? "sticky bottom-0 mt-6 bg-gradient-to-t from-bg via-bg to-transparent pb-4 pt-4" : "border-t border-line px-3 pb-3 pt-2"}>
-        <div className="-mx-1 mb-2 flex gap-1.5 overflow-x-auto px-1 pb-0.5 [scrollbar-width:none]" aria-label="Suggestions">
-          {suggest.map(([label, q]) => (
-            <button key={label} type="button" onClick={() => run(q, label)} className="shrink-0 rounded-full border border-line-strong bg-surface px-3 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>
-          ))}
-        </div>
-        <form onSubmit={(e) => { e.preventDefault(); run(text); }} className="relative">
-          {slashOpen && slashOpts.length > 0 && (
-            <ul role="listbox" aria-label="Commands" className="absolute inset-x-0 bottom-full z-10 mb-2 overflow-hidden rounded-2xl border border-line-strong bg-raised p-1 shadow-card">
-              {slashOpts.map((s) => (
-                <li key={s.cmd} role="option" aria-selected={false}><button type="button" onClick={() => run(s.cmd, s.label)} className="flex w-full items-baseline gap-3 rounded-xl px-3 py-2 text-left hover:bg-hover">
-                  <span className="font-mono text-sm font-semibold text-accent">{s.cmd}</span><span className="truncate text-xs text-muted">{s.help}</span></button></li>
-              ))}
-            </ul>
-          )}
-          <div className="flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent">
-            <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
-            <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
-              onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
-              placeholder={deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
-              className="max-h-32 min-h-10 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none" />
-            <Button type="submit" disabled={!text.trim()} aria-label="Send" className="min-h-10 px-3">↑</Button>
-          </div>
-        </form>
-        <div className="mt-1.5 flex items-center justify-between px-1 text-[11px] text-faint">
-          <span><span className="num font-semibold text-muted">{Math.round(w.balance)}</span> free credits · only Deal Alerts use them</span>
-          {msgs.length > 0 && !peek && <button type="button" onClick={() => chat.set([])} className="hover:text-text">Clear chat</button>}
-        </div>
+        {chipRow}{composer}{foot}
       </div>
     </div>
   );
+}
+
+/** A deal from a chat result, as tool context (offer prefill, pipeline, buyers). */
+function dealCtx(r: Row, m: AMarket): DealCtx {
+  return { mk: m.key, id: r.id, addr: r.a || "Address not listed", place: `${m.name}, ${m.st}`, score: r.s, value: r.v, owed: r.w, owner: r.o };
+}
+/** Opens a tool inline in the chat for one deal card, the same replies runQuery gives on a deal page. */
+export function dealTool(kind: "offer" | "pipeline" | "buyers", r: Row, m: AMarket) {
+  const d = dealCtx(r, m);
+  const label = kind === "offer" ? "Run offer" : kind === "pipeline" ? "Add to pipeline" : "Buyers";
+  let reply: Msg;
+  if (kind === "offer") reply = say(`Here's the offer calculator for ${d.addr}. I filled in the assessed value${d.value ? ` ($${d.value.toLocaleString("en-US")})` : ""} as a starting ARV. That's a tax value, so adjust it to recent nearby sales.`, { tool: { kind: "offer", deal: d } });
+  else if (kind === "pipeline") {
+    if (!pipeline.get().some((x) => x.mk === d.mk && x.id === d.id))
+      pipeline.set((l) => [{ mk: d.mk, id: d.id, addr: d.addr, place: d.place, score: d.score, stage: "New", at: Date.now() }, ...l]);
+    reply = say(`${d.addr} is in your pipeline. Here's where it stands.`, { tool: { kind: "pipeline", deal: d } });
+  } else reply = say(`Here are the most active cash buyers in ${m.name}, from public deed records, for ${d.addr}.`, { tool: { kind: "buyers", mk: m.key, deal: d } });
+  chat.set((l) => [...l, { id: uid(), role: "user" as const, text: `${label} · ${d.addr}` }, reply].slice(-40));
 }
 
 /** Removable chips for the assistant filters applied to a market list. */
@@ -178,7 +242,7 @@ export function ActiveChips({ mk, markets, className = "mb-2" }: { mk: string; m
 }
 
 type Buyer = { name?: string; buys?: number; typical?: number; last?: string };
-function ToolCard({ tool, markets }: { tool: NonNullable<Msg["tool"]>; markets: AMarket[] }) {
+function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]>; markets: AMarket[]; top?: TopDeal[] }) {
   const head = (title: string, href: string) => (
     <div className="mb-2 flex items-center justify-between gap-2"><span className="text-sm font-semibold">{title}</span><Link href={href} className="shrink-0 text-xs font-medium text-accent hover:underline">Open full page →</Link></div>
   );
@@ -186,7 +250,7 @@ function ToolCard({ tool, markets }: { tool: NonNullable<Msg["tool"]>; markets: 
   if (tool.kind === "offer") return <div className={box} data-tool="offer">{head(tool.deal ? `Offer · ${tool.deal.addr}` : "Offer calculator", "/tools/offer")}<OfferCalc compact arv={tool.deal?.value} /></div>;
   if (tool.kind === "buyers") return <div className={box} data-tool="buyers">{head(`Buyers · ${markets.find((m) => m.key === tool.mk)?.name ?? ""}`, `/tools/buyers?m=${tool.mk}`)}<BuyersMini mk={tool.mk!} /></div>;
   if (tool.kind === "pipeline") return <div className={box} data-tool="pipeline">{head("Pipeline", "/tools/pipeline")}<PipeMini deal={tool.deal} /></div>;
-  if (tool.kind === "deals") return <div className={box} data-tool="deals">{head("Top deals", "/deals")}<p className="text-sm text-muted">The highest-scored deals in every market, ranked from public records.</p></div>;
+  if (tool.kind === "deals") return <div className={box} data-tool="deals">{head("Top deals", "/deals")}{top?.length ? <div className="grid gap-3 md:grid-cols-2">{top.slice(0, 4).map((r) => <LeadCard key={r.mk + r.id} row={r} market={r.mk} marketName={r.name} />)}</div> : <p className="text-sm text-muted">The highest-scored deals in every market, ranked from public records.</p>}</div>;
   return <div className={box} data-tool="markets">{head("Markets", "/m")}<div className="flex flex-wrap gap-1.5">{markets.filter((m) => m.listed).slice(0, 14).map((m) => <Link key={m.key} href={`/m/${m.key}`}><Chip>{m.name}</Chip></Link>)}</div></div>;
 }
 
@@ -215,7 +279,7 @@ function PipeMini({ deal }: { deal?: DealCtx }) {
   );
 }
 
-function Results({ spec, markets, onChange }: { spec: FilterSpec; markets: AMarket[]; onChange: (s: FilterSpec) => void }) {
+function Results({ spec, markets, onChange, actions = false }: { spec: FilterSpec; markets: AMarket[]; onChange: (s: FilterSpec) => void; actions?: boolean }) {
   const m = markets.find((x) => x.key === spec.market);
   const [data, setData] = useState<{ mk: string; rows: Row[] } | null>(null);
   useEffect(() => { if (m) loadRows(m.key).then((rows) => setData({ mk: m.key, rows })); }, [m]);
@@ -223,6 +287,13 @@ function Results({ spec, markets, onChange }: { spec: FilterSpec; markets: AMark
   const rows = m && data?.mk === m.key ? applySpec(data.rows, spec, m.sigs) : null;
   return (
     <div className="rounded-2xl border border-line bg-bg/40 p-3">
+      {m && actions && (
+        <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-line bg-surface px-3 py-2 text-sm" data-card="market">
+          <b>{m.name}, {m.st}</b><span className="num text-muted">{m.listed.toLocaleString("en-US")} ranked deals</span>
+          {m.sigs.slice(0, 4).map((s) => <Chip key={s}>{s}</Chip>)}
+          <Link href={`/m/${m.key}`} className="ml-auto text-xs font-medium text-accent hover:underline">Open market →</Link>
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2" aria-label="Filters">
         {chips.map((c) => (
           <button key={c.key} type="button" onClick={() => onChange(removeChip(spec, c.key as ChipKey))} aria-label={`Remove filter ${c.label}`}
@@ -239,7 +310,14 @@ function Results({ spec, markets, onChange }: { spec: FilterSpec; markets: AMark
       ) : !rows ? <div className="mt-3 grid gap-3 md:grid-cols-2"><Skeleton className="h-32" /><Skeleton className="h-32" /></div>
         : !rows.length ? <p className="mt-3 text-sm text-muted">No deals match. Remove a filter to widen the search.</p>
         : (<>
-          <div className="mt-3 grid gap-3 md:grid-cols-2">{rows.map((r) => <LeadCard key={r.id} row={r} market={m.key} />)}</div>
+          <div className="mt-3 grid gap-3 md:grid-cols-2">{rows.map((r) => actions ? (
+            <div key={r.id} className="min-w-0 space-y-1.5" data-card="deal">
+              <LeadCard row={r} market={m.key} />
+              <div className="flex gap-1.5 px-1">{(["offer", "buyers", "pipeline"] as const).map((k) => (
+                <button key={k} type="button" onClick={() => dealTool(k, r, m)} className="rounded-full border border-line-strong px-2.5 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">
+                  {k === "offer" ? "＄ Offer" : k === "buyers" ? "☰ Buyers" : "▤ Pipeline"}</button>))}</div>
+            </div>
+          ) : <LeadCard key={r.id} row={r} market={m.key} />)}</div>
           <Link href={`/m/${m.key}`} className="mt-3 inline-block text-sm font-medium text-accent hover:underline">Open the full {m.name} list →</Link>
         </>)}
     </div>

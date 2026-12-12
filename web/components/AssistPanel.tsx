@@ -17,7 +17,7 @@ const autoOpen = (path: string) => /^\/m\/[^/]+/.test(path);
 /** Shared by the shell (to make room) and the panel. Docked = a right-side column at 1280px and up. */
 export function usePanelLayout() {
   const p = panel.use(), path = usePathname(), wide = useWide();
-  const onPage = path === "/assistant";
+  const onPage = path === "/assistant" || path === "/"; // the chat home is the assistant
   const open = !onPage && (p.open ?? autoOpen(path));
   return { open, docked: open && wide, wide, w: p.w, full: p.full, onPage, mode: p.mode ?? "chat" };
 }
@@ -25,7 +25,7 @@ export function usePanelLayout() {
 const TOOL_CMD: Record<ToolKind, string> = { offer: "/offer", buyers: "/buyers", pipeline: "/pipeline", deals: "/deals", markets: "/markets" };
 
 /** The assistant is always one keystroke away: a resizable right panel on wide screens, a bottom sheet on phones and
- *  small laptops (a slim bar that never covers the list unless expanded). Hidden on /assistant, which is the full page. */
+ *  small laptops (a slim bar that never covers the list unless expanded). Hidden on /assistant and the chat home (/), which are full pages. */
 export function AssistPanel({ markets }: { markets: AMarket[] }) {
   const L = usePanelLayout(), path = usePathname(), router = useRouter();
   const setP = (v: Partial<ReturnType<typeof panel.get>>) => panel.set((p) => ({ ...p, ...v }));
