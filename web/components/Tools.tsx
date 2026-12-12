@@ -1,0 +1,88 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { ButtonLink, Card, EmptyState, Skeleton } from "@/components/ui.tsx";
+import { STAGES, pipeline, type Stage } from "@/lib/local.ts";
+
+type Buyer = { name?: string; buys?: number; typical?: number; last?: string; mail?: string };
+const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en-US") : "");
+
+/** Active cash buyers per market, from data/<market>/buyers.json (deed records). */
+export function BuyersList({ markets }: { markets: { key: string; name: string; st: string }[] }) {
+  const [mk, setMk] = useState("");
+  const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
+  useEffect(() => {
+    if (!mk) return;
+    let live = true;
+    fetch(`/data/${mk}/buyers.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then((j) => live && setData({ mk, list: Array.isArray(j) ? j : [] }));
+    return () => { live = false; };
+  }, [mk]);
+  const m = markets.find((x) => x.key === mk), list = data?.mk === mk ? data.list : null;
+  return (
+    <div className="mx-auto max-w-3xl">
+      <h1 className="text-2xl font-bold tracking-tight">Buyers list</h1>
+      <p className="mt-1 text-muted">Investors who bought the most houses in a market, from public deed records.</p>
+      <label className="mt-6 block max-w-sm"><span className="text-sm font-medium">Market</span>
+        <select value={mk} onChange={(e) => setMk(e.target.value)} className="mt-1.5 h-11 w-full rounded-xl border border-line-strong bg-surface px-3 text-text focus:border-accent focus:outline-none">
+          <option value="">Choose a market</option>{markets.map((x) => <option key={x.key} value={x.key}>{x.name}, {x.st}</option>)}
+        </select>
+      </label>
+      <div className="mt-6">
+        {!mk ? null : !list ? <Skeleton className="h-40" /> : !list.length ? (
+          <EmptyState title={`No buyer list for ${m?.name} yet`}>We list buyers where the county publishes sale records we can read. Try another market.</EmptyState>
+        ) : (
+          <Card className="divide-y divide-line">
+            {list.slice(0, 50).map((b, i) => (
+              <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3">
+                <div className="min-w-0"><div className="font-semibold">{b.name}</div>{b.mail && <div className="text-sm text-muted">{b.mail}</div>}</div>
+                <div className="text-right text-sm num"><b>{b.buys} buys</b>{usd(b.typical) && <span className="text-muted"> · typical {usd(b.typical)}</span>}{b.last && <div className="text-xs text-muted">last {b.last}</div>}</div>
+              </div>
+            ))}
+          </Card>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** Saved deals by stage. Lives in this browser only. */
+export function PipelineBoard() {
+  const items = pipeline.use();
+  const move = (mk: string, id: string, stage: Stage) => pipeline.set((l) => l.map((x) => (x.mk === mk && x.id === id ? { ...x, stage } : x)));
+  const drop = (mk: string, id: string) => pipeline.set((l) => l.filter((x) => !(x.mk === mk && x.id === id)));
+  return (
+    <div>
+      <h1 className="text-2xl font-bold tracking-tight">Pipeline</h1>
+      <p className="mt-1 text-muted">Deals you&apos;re working, saved in this browser.</p>
+      {!items.length ? (
+        <div className="mt-6"><EmptyState title="Your pipeline is empty" action={<ButtonLink href="/deals">Browse deals</ButtonLink>}>Tap “Add to pipeline” on any deal to track it here.</EmptyState></div>
+      ) : (
+        <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+          {STAGES.map((st) => {
+            const col = items.filter((x) => x.stage === st);
+            return (
+              <section key={st} aria-label={st} className="rounded-2xl border border-line bg-bg/40 p-3">
+                <h2 className="mb-3 flex items-center justify-between px-1 text-sm font-semibold">{st}<span className="text-faint num">{col.length}</span></h2>
+                <ul className="space-y-2">
+                  {col.map((x) => (
+                    <li key={x.mk + x.id}><Card className="p-3">
+                      <Link href={`/m/${x.mk}/${x.id}`} className="block truncate font-medium hover:text-accent">{x.addr}</Link>
+                      <div className="text-xs text-muted">{x.place} · score {x.score}</div>
+                      <div className="mt-2 flex items-center gap-2">
+                        <label className="sr-only" htmlFor={`st-${x.mk}-${x.id}`}>Stage</label>
+                        <select id={`st-${x.mk}-${x.id}`} value={x.stage} onChange={(e) => move(x.mk, x.id, e.target.value as Stage)} className="h-9 flex-1 rounded-lg border border-line-strong bg-surface px-2 text-sm">
+                          {STAGES.map((s) => <option key={s}>{s}</option>)}
+                        </select>
+                        <button type="button" onClick={() => drop(x.mk, x.id)} className="h-9 rounded-lg px-2 text-sm text-muted hover:bg-hover hover:text-text">Remove</button>
+                      </div>
+                    </Card></li>
+                  ))}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
