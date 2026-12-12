@@ -29,13 +29,25 @@ const SEV_CLS: Record<Sev, string> = {
   hot: "text-hot bg-hot/12 border-hot/30", strong: "text-strong bg-strong/12 border-strong/30",
   med: "text-med bg-med/12 border-med/30", tag: "text-tag bg-tag/10 border-tag/25",
 };
+/** A small ⓘ that explains a term on hover, tap or keyboard focus. */
+export function Tip({ text }: { text: string }) {
+  return (
+    <span className="group relative inline-flex">
+      <button type="button" aria-label={text} title={text} className="grid size-4 place-items-center rounded-full text-[11px] leading-none text-faint hover:text-accent focus:text-accent">ⓘ</button>
+      <span role="tooltip" className="pointer-events-none absolute bottom-full left-1/2 z-50 mb-2 hidden w-60 -translate-x-1/2 rounded-xl border border-line-strong bg-raised p-2.5 text-left text-xs font-normal normal-case leading-snug tracking-normal text-text shadow-card group-hover:block group-focus-within:block">{text}</span>
+    </span>
+  );
+}
+export const COUNTY_VALUE_TIP = "The county tax assessor's estimate of what the property is worth. It's used for property tax and is often below what it would actually sell for.";
+export const OWES_TIP = "Unpaid property taxes or liens on public record. Owners who owe a lot are often more willing to sell.";
+
 export function Chip({ sev = "tag", children, className }: { sev?: Sev; children: ReactNode; className?: string }) {
   return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border px-2.5 py-1 text-xs font-medium", SEV_CLS[sev], className)}>
     {sev !== "tag" && <span aria-hidden className="size-1.5 shrink-0 rounded-full bg-current" />}<span className="truncate">{children}</span></span>;
 }
 export function ScoreBadge({ score, sev, size = "md" }: { score: number; sev: Sev; size?: "md" | "lg" }) {
   return (
-    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], size === "lg" ? "size-20" : "size-14")}>
+    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], size === "lg" ? "size-20" : "size-14")}>
       <span className={cx("font-bold leading-none", size === "lg" ? "text-3xl" : "text-xl")}>{score}</span>
       <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide opacity-90">{SEV_WORD[sev]}</span>
     </div>
@@ -71,8 +83,8 @@ export function LeadCard({ row, market, marketName }: { row: Row; market: string
         <ScoreBadge score={row.s} sev={row.sev} />
       </div>
       <div className="mt-3 flex items-center gap-4 border-t border-line pt-3 text-sm text-muted num">
-        {row.v > 0 && <span>Assessed <b className="font-semibold text-text">{compactMoney(row.v)}</b></span>}
-        {row.w > 0 && <span>Owed <b className="font-semibold text-text">{compactMoney(row.w)}</b></span>}
+        {row.v > 0 && <span title={COUNTY_VALUE_TIP}>County value <b className="font-semibold text-text">{compactMoney(row.v)}</b></span>}
+        {row.w > 0 && <span title={OWES_TIP}>Owes <b className="font-semibold text-text">{compactMoney(row.w)}</b></span>}
         <span className="relative z-10 ml-auto"><PipelineButton compact mk={market} id={row.id} addr={row.a} place={marketName || [row.z].filter(Boolean).join("")} score={row.s} /></span>
       </div>
     </div>

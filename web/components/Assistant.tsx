@@ -10,6 +10,7 @@ import { chat, context, loadRows, setMode, setSpec, specs, type Ctx, type DealCt
 import { CAP, prefs } from "@/lib/alerts.ts";
 import { SIGNAL_WORDS, applySpec, chipsFor, parseQuery, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
 import { STARTER_CREDITS, pipeline, wallet } from "@/lib/local.ts";
+import { ASK_PLACEHOLDER } from "@/lib/pitch.ts";
 import type { Row } from "@/lib/types.ts";
 
 export type AMarket = { key: string; name: string; st: string; listed: number; sigs: string[]; val: boolean };
@@ -17,9 +18,9 @@ const uid = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? cry
 export const PREVIEW = "Preview: the assistant isn't connected yet";
 
 export const SLASH: { cmd: string; label: string; help: string }[] = [
-  { cmd: "/offer", label: "Offer calculator", help: "Max offer, prefilled from the deal you're on" },
-  { cmd: "/buyers", label: "Buyers list", help: "Cash buyers in this market (or /buyers Phoenix)" },
-  { cmd: "/pipeline", label: "Pipeline", help: "Your saved deals; on a deal page it adds the deal" },
+  { cmd: "/offer", label: "Offer calculator", help: "How much to offer, using the deal you're on" },
+  { cmd: "/buyers", label: "Cash buyers", help: "Investors buying in this city (or /buyers Phoenix)" },
+  { cmd: "/pipeline", label: "Saved deals", help: "Your saved deals; on a deal page it saves the deal" },
   { cmd: "/alerts", label: "Deal Alerts", help: "Set metros, signals and schedule for proactive alerts" },
   { cmd: "/deals", label: "Top deals", help: "The best-scored deals across markets" },
   { cmd: "/markets", label: "Markets", help: "Every market we cover" },
@@ -51,7 +52,7 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
       out.push(say(`Deal Alerts are on: ${names.length ? names.join(", ") : "pick a metro in the Alerts tab"}${p.signals.length ? `, ${p.signals.join(", ")}` : ""}, ${p.freq}. I'll post the best new hot leads here while the app is open, at 1 credit per deal (max ${CAP} per run). Fine-tune it in the Alerts tab.`));
     } else { setMode("alerts"); out.push(say("Set your Deal Alerts preferences in the Alerts tab: metros, signals, price, neighborhoods and how often.")); }
   } else if (tool("offer") || want(/\b(offer|calculat|max(imum)? offer|arv)\b/)) {
-    out.push(say(deal ? `Here's the offer calculator for ${deal.addr}. I filled in the assessed value${deal.value ? ` ($${deal.value.toLocaleString("en-US")})` : ""} as a starting ARV. That's a tax value, so adjust it to recent nearby sales.` : "Here's the offer calculator. Open a deal and I'll prefill it with that property's values.", { tool: { kind: "offer", deal } }));
+    out.push(say(deal ? `Here's the offer calculator for ${deal.addr}. I started from the county's value estimate${deal.value ? ` ($${deal.value.toLocaleString("en-US")})` : ""}, which is usually below market, so treat this as a safe first offer.` : "Here's what you could offer on a typical $250,000 house. Tap “What to offer” on any deal to use that property's numbers.", { tool: { kind: "offer", deal } }));
   } else if (tool("buyers") || want(/\bbuyers?\b/)) {
     out.push(mk ? say(`Here are the most active cash buyers in ${mName}, from public deed records.`, { tool: { kind: "buyers", mk } })
       : say("Which market? Try “buyers in Phoenix”, or open a market and ask again."));
@@ -99,9 +100,9 @@ export function ChatView({ markets, variant, peek = false, hero, below, prompts,
   useEffect(() => { if (!peek && (msgs.length || !home)) end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, peek, home]);
   const run = (q: string, shown?: string) => { setText(""); const go = runQuery(q, markets, path, ctx, { page, shown }); if (go) router.push(go); };
   const suggest: [string, string][] = home && prompts ? prompts.map((p) => [p.label, p.q])
-    : deal ? [["Run offer calculator", "/offer"], ["Add to pipeline", "/add"], ["Show buyers", "/buyers"], ["Open pipeline", "/pipeline"]]
-    : hereM?.listed ? [[`10 hottest deals here`, `10 hottest deals in ${hereM.name}`], ["Most owed", `deals in ${hereM.name} that owe the most`], ["Vacant", `vacant in ${hereM.name}`], ["Show buyers", "/buyers"], ["Offer calculator", "/offer"], ["Pipeline", "/pipeline"]]
-    : [["10 hottest deals in Orange County", "Give me the 10 hottest deals in Orange County"], ["Vacant in Philadelphia", "Vacant houses in Philadelphia"], ["Top deals", "/deals"], ["Offer calculator", "/offer"], ["Pipeline", "/pipeline"]];
+    : deal ? [["What should I offer?", "/offer"], ["Save this deal", "/add"], ["Who buys here?", "/buyers"], ["My saved deals", "/pipeline"]]
+    : hereM?.listed ? [[`10 hottest deals here`, `10 hottest deals in ${hereM.name}`], ["Owe the most", `deals in ${hereM.name} that owe the most`], ["Vacant", `vacant in ${hereM.name}`], ["Who buys here?", "/buyers"], ["What should I offer?", "/offer"], ["My saved deals", "/pipeline"]]
+    : [["10 hottest deals in Orange County", "Give me the 10 hottest deals in Orange County"], ["Vacant in Philadelphia", "Vacant houses in Philadelphia"], ["Top deals", "/deals"], ["What should I offer?", "/offer"], ["My saved deals", "/pipeline"]];
   const slashOpen = text.startsWith("/") && !text.includes(" ");
   const slashOpts = SLASH.filter((s) => s.cmd.startsWith(text.toLowerCase()));
   const shown = peek ? msgs.slice(-1).filter((m) => m.role === "assistant") : msgs;
@@ -146,7 +147,7 @@ export function ChatView({ markets, variant, peek = false, hero, below, prompts,
         <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
-          placeholder={home ? "Ask SF Deals AI about deals, markets or tools…" : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
+          placeholder={home ? ASK_PLACEHOLDER : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
           className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-10"}`} />
         {home ? (
           <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-10 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
@@ -211,9 +212,9 @@ function dealCtx(r: Row, m: AMarket): DealCtx {
 /** Opens a tool inline in the chat for one deal card, the same replies runQuery gives on a deal page. */
 export function dealTool(kind: "offer" | "pipeline" | "buyers", r: Row, m: AMarket) {
   const d = dealCtx(r, m);
-  const label = kind === "offer" ? "Run offer" : kind === "pipeline" ? "Add to pipeline" : "Buyers";
+  const label = kind === "offer" ? "What should I offer" : kind === "pipeline" ? "Save this deal" : "Who buys here";
   let reply: Msg;
-  if (kind === "offer") reply = say(`Here's the offer calculator for ${d.addr}. I filled in the assessed value${d.value ? ` ($${d.value.toLocaleString("en-US")})` : ""} as a starting ARV. That's a tax value, so adjust it to recent nearby sales.`, { tool: { kind: "offer", deal: d } });
+  if (kind === "offer") reply = say(`Here's the offer calculator for ${d.addr}. I started from the county's value estimate${d.value ? ` ($${d.value.toLocaleString("en-US")})` : ""}, which is usually below market, so treat this as a safe first offer.`, { tool: { kind: "offer", deal: d } });
   else if (kind === "pipeline") {
     if (!pipeline.get().some((x) => x.mk === d.mk && x.id === d.id))
       pipeline.set((l) => [{ mk: d.mk, id: d.id, addr: d.addr, place: d.place, score: d.score, stage: "New", at: Date.now() }, ...l]);
@@ -248,8 +249,8 @@ function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]>; mark
   );
   const box = "rounded-2xl border border-accent/25 bg-raised p-3 shadow-card";
   if (tool.kind === "offer") return <div className={box} data-tool="offer">{head(tool.deal ? `Offer · ${tool.deal.addr}` : "Offer calculator", "/tools/offer")}<OfferCalc compact arv={tool.deal?.value} /></div>;
-  if (tool.kind === "buyers") return <div className={box} data-tool="buyers">{head(`Buyers · ${markets.find((m) => m.key === tool.mk)?.name ?? ""}`, `/tools/buyers?m=${tool.mk}`)}<BuyersMini mk={tool.mk!} /></div>;
-  if (tool.kind === "pipeline") return <div className={box} data-tool="pipeline">{head("Pipeline", "/tools/pipeline")}<PipeMini deal={tool.deal} /></div>;
+  if (tool.kind === "buyers") return <div className={box} data-tool="buyers">{head(`Cash buyers · ${markets.find((m) => m.key === tool.mk)?.name ?? ""}`, `/tools/buyers?m=${tool.mk}`)}<BuyersMini mk={tool.mk!} /></div>;
+  if (tool.kind === "pipeline") return <div className={box} data-tool="pipeline">{head("Saved deals", "/tools/pipeline")}<PipeMini deal={tool.deal} /></div>;
   if (tool.kind === "deals") return <div className={box} data-tool="deals">{head("Top deals", "/deals")}{top?.length ? <div className="grid gap-3 md:grid-cols-2">{top.slice(0, 4).map((r) => <LeadCard key={r.mk + r.id} row={r} market={r.mk} marketName={r.name} />)}</div> : <p className="text-sm text-muted">The highest-scored deals in every market, ranked from public records.</p>}</div>;
   return <div className={box} data-tool="markets">{head("Markets", "/m")}<div className="flex flex-wrap gap-1.5">{markets.filter((m) => m.listed).slice(0, 14).map((m) => <Link key={m.key} href={`/m/${m.key}`}><Chip>{m.name}</Chip></Link>)}</div></div>;
 }
@@ -315,7 +316,7 @@ function Results({ spec, markets, onChange, actions = false }: { spec: FilterSpe
               <LeadCard row={r} market={m.key} />
               <div className="flex gap-1.5 px-1">{(["offer", "buyers", "pipeline"] as const).map((k) => (
                 <button key={k} type="button" onClick={() => dealTool(k, r, m)} className="rounded-full border border-line-strong px-2.5 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">
-                  {k === "offer" ? "＄ Offer" : k === "buyers" ? "☰ Buyers" : "▤ Pipeline"}</button>))}</div>
+                  {k === "offer" ? "＄ What to offer" : k === "buyers" ? "☰ Who buys here" : "▤ Save"}</button>))}</div>
             </div>
           ) : <LeadCard key={r.id} row={r} market={m.key} />)}</div>
           <Link href={`/m/${m.key}`} className="mt-3 inline-block text-sm font-medium text-accent hover:underline">Open the full {m.name} list →</Link>
