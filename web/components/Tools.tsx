@@ -3,14 +3,19 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ButtonLink, Card, EmptyState, Skeleton } from "@/components/ui.tsx";
 import { STAGES, pipeline, type Stage } from "@/lib/local.ts";
+import { activeMarket, selectMarket } from "@/lib/assist.ts";
 
 type Buyer = { name?: string; buys?: number; typical?: number; last?: string; mail?: string };
 const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en-US") : "");
 
 /** Active cash buyers per market, from data/<market>/buyers.json (deed records). */
 export function BuyersList({ markets }: { markets: { key: string; name: string; st: string }[] }) {
-  const [mk, setMk] = useState("");
-  useEffect(() => { const q = new URLSearchParams(location.search).get("m"); if (q && markets.some((x) => x.key === q)) setTimeout(() => setMk(q), 0); }, [markets]);
+  // Follows the shared active market (the nav switcher or "switch to …" in the chat); ?m= wins on first load.
+  const act = activeMarket.use();
+  const [pick, setPick] = useState("");
+  useEffect(() => { const q = new URLSearchParams(location.search).get("m"); if (q && markets.some((x) => x.key === q)) setTimeout(() => selectMarket(q), 0); }, [markets]);
+  const mk = pick && pick === act ? pick : markets.some((x) => x.key === act) ? act : pick;
+  const setMk = (k: string) => { setPick(k); if (k) selectMarket(k); };
   const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
   useEffect(() => {
     if (!mk) return;
