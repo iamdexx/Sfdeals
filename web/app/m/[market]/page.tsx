@@ -1,0 +1,56 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { MarketBrowser } from "@/components/MarketBrowser.tsx";
+import { ButtonLink, EmptyState } from "@/components/ui.tsx";
+import { getMarket, getMarkets, getRows } from "@/lib/data.ts";
+import { ago } from "@/lib/labels.ts";
+
+type P = { params: Promise<{ market: string }> };
+export const dynamicParams = false;
+export function generateStaticParams() { return getMarkets().map((m) => ({ market: m.key })); }
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const m = getMarket((await params).market);
+  return m ? { title: `${m.name}, ${m.st} distressed property deals`, description: `${m.listed.toLocaleString("en-US")} ranked motivated-seller leads in ${m.name}, ${m.st} from public records.` } : {};
+}
+
+export default async function MarketPage({ params }: P) {
+  const m = getMarket((await params).market);
+  if (!m) notFound();
+  const nearby = getMarkets().filter((x) => x.st === m.st && x.key !== m.key && x.listed > 0).slice(0, 4);
+  return (
+    <div>
+      <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href="/" className="hover:text-text">Home</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}</span></nav>
+      <header className="mt-3 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{m.name}, {m.st}</h1>
+          <p className="mt-1 text-muted">{m.listed === 0 ? "Coming soon" : m.updated ? `Updated ${ago(m.updated)}` : "Updated from public records"}{!m.fresh && m.listed > 0 ? " · some county records may be a few days old" : ""}</p>
+        </div>
+        {m.listed > 0 && (
+          <dl className="flex gap-3">
+            <Stat label="Ranked deals" value={m.listed} />
+            <Stat label="Strong signals" value={m.hot} accent />
+            <Stat label="Properties checked" value={m.count} className="hidden sm:block" />
+          </dl>
+        )}
+      </header>
+      <div className="mt-6">
+        {m.listed > 0 ? <MarketBrowser market={m} initial={getRows(m.key).slice(0, 24)} /> : (
+          <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`}
+            action={<>{nearby.map((x) => <ButtonLink key={x.key} href={`/m/${x.key}`} variant="secondary">{x.name}</ButtonLink>)}<ButtonLink href="/m" variant="ghost">All markets</ButtonLink></>}>
+            We&apos;re working on getting the county&apos;s public distress records for {m.name}. Deals will appear here as soon as they&apos;re in.{nearby.length ? " In the meantime, nearby markets have deals today." : ""}
+          </EmptyState>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Stat({ label, value, accent, className = "" }: { label: string; value: number; accent?: boolean; className?: string }) {
+  return (
+    <div className={`rounded-2xl border border-line bg-surface px-4 py-2.5 ${className}`}>
+      <dt className="text-xs text-muted">{label}</dt>
+      <dd className={`num text-xl font-bold ${accent ? "text-hot" : ""}`}>{value.toLocaleString("en-US")}</dd>
+    </div>
+  );
+}
