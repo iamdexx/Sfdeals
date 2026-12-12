@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Design tokens. Dark is the default; [data-theme="light"] swaps the same tokens. Surfaces step up in lightness
+   (bg < surface < raised) so cards read as layers, not flat gray. One accent (emerald) for actions and focus. */
+/* Design tokens. Light and dark are equal themes built from the same token names; the default is set in
+   lib/theme.ts. Surfaces are layered (bg < surface < raised) with visible borders so cards read clearly in both. */
+:root, [data-theme="light"] {
+  --bg: #f4f6fa; --bg-glow: #e4ecfb; --surface: #ffffff; --raised: #ffffff; --hover: #eef1f7;
+  --line: rgb(15 23 42 / 0.10); --line-strong: rgb(15 23 42 / 0.18);
+  --text: #0b1222; --muted: #4a5570; --faint: #6b7590;
+  --accent: #047857; --accent-ink: #ffffff; --accent-soft: rgb(4 120 87 / 0.10);
+  --hot: #c81e33; --strong: #c2410c; --med: #a16207; --tag: #5b6476;
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px -16px rgb(15 23 42 / 0.30);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #05070d; --bg-glow: #0c1530; --surface: #0b1020; --raised: #121a30; --hover: #18223d;
+  --line: rgb(148 163 214 / 0.12); --line-strong: rgb(148 163 214 / 0.24);
+  --text: #eef2fb; --muted: #a3acc4; --faint: #77819b;
+  --accent: #2ee6a6; --accent-ink: #03241a; --accent-soft: rgb(46 230 166 / 0.12);
+  --hot: #ff5c6c; --strong: #ff9b42; --med: #f6c344; --tag: #8b93a8;
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 12px 32px -16px rgb(0 0 0 / 0.8);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-raised: var(--raised); --color-hover: var(--hover);
+  --color-line: var(--line); --color-line-strong: var(--line-strong);
+  --color-text: var(--text); --color-muted: var(--muted); --color-faint: var(--faint);
+  --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
+  --color-hot: var(--hot); --color-strong: var(--strong); --color-med: var(--med); --color-tag: var(--tag);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: var(--shadow);
+  /* Type scale (1.2 ratio) */
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.125rem; --text-xl: 1.35rem;
+  --text-2xl: 1.62rem; --text-3xl: 1.95rem; --text-4xl: 2.5rem; --text-5xl: 3.25rem;
+}
+
+html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100dvh; font-feature-settings: "cv11", "ss01";
+  background: radial-gradient(1200px 520px at 50% -180px, var(--bg-glow), transparent 70%) no-repeat, var(--bg);
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 10px; }
+::selection { background: var(--accent-soft); }
+[data-theme="dark"] .when-dark-hide, :root:not([data-theme="dark"]) .when-light-hide { display: none; }
+.num { font-variant-numeric: tabular-nums; }
+.skeleton { background: linear-gradient(90deg, var(--raised), var(--hover), var(--raised)); background-size: 200% 100%; animation: shimmer 1.4s infinite linear; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
