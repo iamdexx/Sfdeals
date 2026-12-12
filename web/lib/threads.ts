@@ -34,3 +34,18 @@ export function ageGroup(at: number, now: number): string {
   if (at >= t0 - 7 * day) return "Previous 7 days";
   return "Older";
 }
+
+/** One sync step from the live chat into history. An empty chat changes nothing (on reload the first render is empty
+ *  before localStorage is read, and that must not drop the active thread); only New chat clears it. */
+export function syncStep<M extends ThreadMsg>(list: Thread<M>[], active: string | null, msgs: M[], now: number, mkId: () => string): { list: Thread<M>[]; active: string | null } {
+  if (!msgs.length) return { list, active };
+  const id = active ?? mkId();
+  return { list: upsertThread(list, id, msgs, now), active: id };
+}
+
+/** Which thread to show on load. ?c=<id> wins when it exists; an unknown id falls back to the latest thread (or none);
+ *  without ?c the last active thread stays. Never invents or sends anything. */
+export function pickThread(list: { id: string }[], urlId: string | null, active: string | null): string | null {
+  if (urlId) return list.some((t) => t.id === urlId) ? urlId : (list[0]?.id ?? null);
+  return active && list.some((t) => t.id === active) ? active : null;
+}

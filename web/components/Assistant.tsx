@@ -97,8 +97,13 @@ export function ChatView({ markets, variant, peek = false, hero, below, prompts,
   const home = variant === "home", page = variant === "page" || home, here = marketOf(path);
   const deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
   const hereM = markets.find((x) => x.key === here);
-  useEffect(() => { if (!peek && (msgs.length || !home)) end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, peek, home]);
-  const run = (q: string, shown?: string) => { setText(""); const go = runQuery(q, markets, path, ctx, { page, shown }); if (go) router.push(go); };
+  // Panels follow the newest message. The home page only scrolls when the person sends something, so a reload keeps
+  // their place (history.ts restores it) instead of jumping.
+  useEffect(() => { if (!peek && !home) end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, peek, home]);
+  const run = (q: string, shown?: string) => {
+    setText(""); const go = runQuery(q, markets, path, ctx, { page, shown }); if (go) router.push(go);
+    if (home) setTimeout(() => end.current?.scrollIntoView({ block: "end", behavior: "smooth" }), 60);
+  };
   const suggest: [string, string][] = home && prompts ? prompts.map((p) => [p.label, p.q])
     : deal ? [["What should I offer?", "/offer"], ["Save this deal", "/add"], ["Who buys here?", "/buyers"], ["My saved deals", "/pipeline"]]
     : hereM?.listed ? [[`10 hottest deals here`, `10 hottest deals in ${hereM.name}`], ["Owe the most", `deals in ${hereM.name} that owe the most`], ["Vacant", `vacant in ${hereM.name}`], ["Who buys here?", "/buyers"], ["What should I offer?", "/offer"], ["My saved deals", "/pipeline"]]
@@ -161,13 +166,13 @@ export function ChatView({ markets, variant, peek = false, hero, below, prompts,
       {msgs.length > 0 && !peek && <button type="button" onClick={() => chat.set([])} className="shrink-0 hover:text-text">{home ? "New chat" : "Clear chat"}</button>}
     </div>
   );
-  const pinned = "max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:z-30 max-md:border-t max-md:border-line max-md:bg-surface max-md:px-3 max-md:pb-[max(0.75rem,env(safe-area-inset-bottom))] max-md:pt-2";
+
 
   if (home) return empty ? (
-    <div className="mx-auto w-full max-w-3xl max-md:pb-40" data-home="empty">
-      <div className="pt-[8vh] text-center md:pt-[14vh]">{hero}</div>
-      <div className={`mt-8 ${pinned}`}>{composer}<div className="md:hidden">{foot}</div></div>
-      <div className="mt-2 hidden md:block">{foot}</div>
+    <div className="mx-auto w-full max-w-3xl" data-home="empty">
+      <div className="text-center">{hero}</div>
+      <div className="mt-7">{composer}</div>
+      <div className="mt-2">{foot}</div>
       {!!prompts?.length && (
         <ul className="mt-5 grid gap-2 sm:grid-cols-2" aria-label="Try asking">
           {prompts.map((p) => (
@@ -179,9 +184,9 @@ export function ChatView({ markets, variant, peek = false, hero, below, prompts,
       {below}
     </div>
   ) : (
-    <div className="mx-auto flex min-h-[calc(100dvh-5rem)] w-full max-w-3xl flex-col max-md:pb-44" data-home="chat">
-      <div className="flex-1 space-y-6 pt-4" aria-live="polite">{thread}<div ref={end} /></div>
-      <div className={`sticky bottom-0 mt-6 bg-gradient-to-t from-surface via-surface to-transparent pb-4 pt-4 ${pinned}`}>{chipRow}{composer}{foot}</div>
+    <div className="mx-auto flex w-full max-w-3xl flex-col" data-home="chat">
+      <div className="flex-1 space-y-6 pt-2" aria-live="polite">{thread}<div ref={end} className="scroll-mb-40" /></div>
+      <div className="sticky bottom-[var(--tabh)] z-20 -mx-2 mt-6 rounded-t-3xl bg-gradient-to-t from-bg via-bg/95 to-transparent px-2 pb-3 pt-6">{chipRow}{composer}{foot}</div>
     </div>
   );
 

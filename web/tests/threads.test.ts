@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ageGroup, removeThread, titleOf, upsertThread, type Thread } from "../lib/threads.ts";
+import { ageGroup, pickThread, removeThread, syncStep, titleOf, upsertThread, type Thread } from "../lib/threads.ts";
 
 const u = (text: string) => ({ role: "user", text }), a = (text: string) => ({ role: "assistant", text });
 
@@ -38,4 +38,38 @@ test("ageGroup buckets by day", () => {
   assert.equal(ageGroup(new Date(2026, 11, 11, 23).getTime(), now), "Yesterday");
   assert.equal(ageGroup(new Date(2026, 11, 8).getTime(), now), "Previous 7 days");
   assert.equal(ageGroup(new Date(2026, 10, 1).getTime(), now), "Older");
+});
+
+test("restore on reload: the active chat survives the empty first render and is not duplicated", () => {
+  // Saved state before the reload: one conversation, active.
+  const msgs = [u("10 hottest deals in Omaha"), a("reply")];
+  let list: Thread[] = upsertThread([], "t1", msgs, 1), active: string | null = "t1";
+  let made = 0; const mk = () => "new" + ++made;
+  // First render after reload sees an empty chat (storage not read yet): nothing changes.
+  ({ list, active } = syncStep(list, active, [], 2, mk));
+  assert.equal(active, "t1"); assert.equal(list.length, 1);
+  // Then the stored messages arrive: same thread, no new one, nothing sent.
+  ({ list, active } = syncStep(list, active, msgs, 3, mk));
+  assert.equal(active, "t1"); assert.equal(list.length, 1); assert.equal(made, 0);
+  assert.equal(list[0].msgs.length, 2);
+  // Without ?c the last active thread is restored.
+  assert.equal(pickThread(list, null, "t1"), "t1");
+});
+
+test("pickThread: ?c= opens that thread, unknown ids fall back to the latest or nothing", () => {
+  const list = [{ id: "b" }, { id: "a" }];
+  assert.equal(pickThread(list, "a", "b"), "a");
+  assert.equal(pickThread(list, "zzz", null), "b");
+  assert.equal(pickThread([], "zzz", null), null);
+  assert.equal(pickThread(list, null, "gone"), null);
+});
+
+test("only New chat starts a new thread", () => {
+  let made = 0; const mk = () => "n" + ++made;
+  const s1 = syncStep([], null, [u("first")], 1, mk);
+  assert.equal(s1.active, "n1");
+  const s2 = syncStep(s1.list, s1.active, [u("first"), a("r"), u("second")], 2, mk);
+  assert.equal(s2.active, "n1"); assert.equal(s2.list.length, 1);
+  const s3 = syncStep(s2.list, null, [u("fresh")], 3, mk); // after New chat (active cleared)
+  assert.equal(s3.active, "n2"); assert.equal(s3.list.length, 2);
 });

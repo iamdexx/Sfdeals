@@ -1,24 +1,54 @@
 "use client";
-import { useEffect } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import { chat, type Msg } from "./assist.ts";
 import { localStore } from "./local.ts";
-import { removeThread, upsertThread, type Thread } from "./threads.ts";
+import { pickThread, removeThread, syncStep, type Thread } from "./threads.ts";
 
-// Chat history in this browser (localStorage): the sidebar lists past conversations, New chat starts a fresh one.
+// Chat history in this browser (localStorage), like the credits. The active conversation survives reloads; only
+// New chat starts a fresh one. On the chat pages the URL carries it as ?c=<id>.
 export const threads = localStore<Thread<Msg>[]>("sfd_threads", []);
 export const activeThread = localStore<string | null>("sfd_thread_id", null);
-const newId = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID() : String(Date.now()));
+const scrolls = localStore<Record<string, number>>("sfd_scroll", {});
+const newId = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID().slice(0, 8) : String(Date.now()));
+const noop = () => () => {};
+/** False during server render and hydration, true after. */
+export const useHydrated = () => useSyncExternalStore(noop, () => true, () => false);
 
-/** Mirrors the live chat into the history list. Mounted once, in the app shell. */
-export function useThreadSync() {
-  const msgs = chat.use();
+/** Mirrors the live chat into history, keeps ?c=<id> in the URL on chat pages, restores scroll. Mounted once. */
+export function useThreadSync(path = "") {
+  const msgs = chat.use(), active = activeThread.use(), hydrated = useHydrated();
+  const chatPage = path === "/" || path === "/assistant";
   useEffect(() => {
-    if (!msgs.length) { if (activeThread.get()) activeThread.set(null); return; }
-    let id = activeThread.get();
-    if (!id) { id = newId(); activeThread.set(id); }
-    const list = threads.get(), next = upsertThread(list, id, msgs, Date.now());
-    if (next !== list) threads.set(next);
-  }, [msgs]);
+    if (!hydrated) return;
+    const cur = activeThread.get(), list = threads.get();
+    const next = syncStep(list, cur, msgs, Date.now(), newId);
+    if (next.active !== cur) activeThread.set(next.active);
+    if (next.list !== list) threads.set(next.list);
+  }, [msgs, hydrated]);
+  // Once per page load: open the thread named in ?c=, then restore where the person was scrolled.
+  const opened = useRef("");
+  useEffect(() => {
+    if (!hydrated || !chatPage || opened.current === path) return;
+    opened.current = path;
+    const url = new URLSearchParams(location.search).get("c");
+    const id = pickThread(threads.get(), url, activeThread.get());
+    if (id && id !== activeThread.get()) openThread(id);
+    const y = id ? scrolls.get()[id] : undefined;
+    if (y && !location.hash) setTimeout(() => window.scrollTo(0, y), 60);
+  }, [hydrated, chatPage, path]);
+  useEffect(() => { // keep the URL in step with the active conversation (no navigation, no re-render)
+    if (!hydrated || !chatPage) return;
+    const u = new URL(location.href);
+    if (active) u.searchParams.set("c", active); else u.searchParams.delete("c");
+    if (u.href !== location.href) history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+  }, [active, hydrated, chatPage]);
+  useEffect(() => { // remember the scroll position per conversation
+    if (!hydrated || !chatPage) return;
+    let t = 0;
+    const on = () => { clearTimeout(t); t = window.setTimeout(() => { const id = activeThread.get(); if (id) scrolls.set((s) => ({ ...s, [id]: Math.round(window.scrollY) })); }, 250); };
+    window.addEventListener("scroll", on, { passive: true });
+    return () => { clearTimeout(t); window.removeEventListener("scroll", on); };
+  }, [hydrated, chatPage]);
 }
 
 export function newChat() { chat.set([]); activeThread.set(null); }
