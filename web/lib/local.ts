@@ -29,11 +29,8 @@ export function localStore<T>(key: string, initial: T) {
 }
 
 export const STARTER_CREDITS = 100;
-export type LedgerEntry = { at: number; credits: number; note: string };
-export const wallet = localStore<{ balance: number; ledger: LedgerEntry[] }>("sfd_credits", { balance: STARTER_CREDITS, ledger: [] });
-export function charge(credits: number, note: string) {
-  wallet.set((w) => ({ balance: Math.max(0, +(w.balance - credits).toFixed(4)), ledger: [{ at: Date.now(), credits, note }, ...w.ledger].slice(0, 200) }));
-}
+// Credits live in this browser only. Nothing deducts them yet: the assistant is a preview and calls no model.
+export const wallet = localStore<{ balance: number }>("sfd_credits", { balance: STARTER_CREDITS });
 
 export type Stage = "New" | "Contacted" | "Offer" | "Under contract";
 export const STAGES: Stage[] = ["New", "Contacted", "Offer", "Under contract"];

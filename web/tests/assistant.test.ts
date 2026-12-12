@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applySpec, chipsFor, costUsd, creditsFor, localParse, removeChip, sanitizeSpec } from "../lib/assistant.ts";
+import { applySpec, chipsFor, parseQuery, removeChip, sanitizeSpec } from "../lib/assistant.ts";
 import type { Row } from "../lib/types.ts";
 
 const M = [{ key: "orangeco_ca", name: "Orange County", st: "CA" }, { key: "losangel_ca", name: "Los Angeles", st: "CA" }];
@@ -24,13 +24,7 @@ test("applySpec filters real rows; removing a chip widens results", () => {
   assert.deepEqual(applySpec(rows, { sort: "owed" }, []).map((r) => r.id), ["c", "b", "a"]);
 });
 
-test("offline parser understands the headline query", () => {
-  assert.deepEqual(localParse("give me the 10 hottest deals in Orange County", M), { market: "orangeco_ca", sort: "score", limit: 10, severity: "hot" });
-  assert.equal(localParse("what's the weather", M), null);
-});
-
-test("credits are the list-price cost in cents", () => {
-  const usd = costUsd("qwen3.5-flash", 2000, 100); // 2000*0.1 + 100*0.4 per million
-  assert.equal(usd, 0.00024);
-  assert.equal(creditsFor(usd), 0.024);
+test("keyword parser understands the headline query", () => {
+  assert.deepEqual(parseQuery("give me the 10 hottest deals in Orange County", M), { market: "orangeco_ca", sort: "score", limit: 10, severity: "hot" });
+  assert.equal(parseQuery("what's the weather", M), null);
 });

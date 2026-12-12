@@ -1,5 +1,5 @@
-// Assistant core shared by the server route and the browser. The model only turns a question into a FilterSpec (or a
-// plain chat answer); deals are always picked from our own data by applySpec(), so the model can't invent a deal.
+// Assistant core (browser only, no model). parseQuery() turns plain words into a FilterSpec by simple keywords; deals
+// are always picked from our own data by applySpec(), so nothing is invented.
 import type { Row } from "./types.ts";
 
 export type Severity = "hot" | "strong" | "med";
@@ -71,8 +71,8 @@ export function applySpec(rows: Row[], spec: FilterSpec, sigLabels: string[]): R
   return out.slice(0, spec.limit ?? 25);
 }
 
-/** Used only when the model is unreachable: understands "10 hottest deals in Orange County" style requests. */
-export function localParse(text: string, markets: MarketRef[]): FilterSpec | null {
+/** Keyword parser: market name, a number (how many), "hot/hottest", a ZIP and common signal words. */
+export function parseQuery(text: string, markets: MarketRef[]): FilterSpec | null {
   const t = text.toLowerCase();
   const m = [...markets].sort((a, b) => b.name.length - a.name.length).find((x) => t.includes(x.name.toLowerCase()));
   if (!m) return null;
@@ -83,29 +83,4 @@ export function localParse(text: string, markets: MarketRef[]): FilterSpec | nul
   const sigs = ["vacant", "tax sale", "tax defaulted", "foreclosure", "code", "estate", "absentee", "out of state", "condemned", "lien"].filter((s) => t.includes(s));
   if (sigs.length) spec.signals = sigs;
   return spec;
-}
-
-// List prices (USD per 1M tokens, International, short prompts). 1 credit = 1 US cent of list price.
-export const MODELS: { id: string; inUsd: number; outUsd: number }[] = [
-  { id: "qwen3.5-flash", inUsd: 0.1, outUsd: 0.4 },
-  { id: "qwen3.8-flash", inUsd: 0.15, outUsd: 0.47 },
-  { id: "qwen-flash", inUsd: 0.05, outUsd: 0.4 },
-];
-export function costUsd(model: string, promptTokens: number, completionTokens: number): number {
-  const p = MODELS.find((m) => m.id === model) ?? MODELS[1];
-  return (promptTokens * p.inUsd + completionTokens * p.outUsd) / 1e6;
-}
-export const creditsFor = (usd: number) => Math.max(0.0001, Math.round(usd * 100 * 10000) / 10000);
-
-export function systemPrompt(markets: MarketRef[], signalWords: string[]): string {
-  return [
-    "You are the assistant inside SF Deals, a site that ranks distressed residential properties from public records.",
-    "Reply with ONE JSON object and nothing else, in one of two shapes:",
-    '1) {"kind":"filter","answer":"<one short sentence>","filter":{"market":"<market key>","signals":["<signal word>"],"severity":"hot|strong|med","sort":"score|owed|value","limit":<1-100>,"zip":"<5 digits>","minScore":<n>,"minOwed":<dollars>,"maxValue":<dollars>}}',
-    "   Use it when the user wants to find, list or rank properties or deals. Omit filter fields the user did not ask for. 'hottest' or 'best' means sort score and severity hot. Never list addresses yourself; the app fills in real deals.",
-    '2) {"kind":"chat","answer":"<helpful plain-English answer, under 120 words>"}',
-    "   Use it for everything else (strategy, how-to, general questions). If you don't know live facts such as today's weather, say so briefly. Never invent specific properties, owners or numbers.",
-    "Markets (key: name): " + markets.map((m) => `${m.key}: ${m.name} ${m.st}`).join("; "),
-    "Signal words you may use: " + signalWords.join(", "),
-  ].join("\n");
 }

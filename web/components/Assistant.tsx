@@ -2,43 +2,30 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Button, Chip, LeadCard, Skeleton } from "@/components/ui.tsx";
-import { applySpec, chipsFor, localParse, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
-import { charge, localStore, wallet, STARTER_CREDITS } from "@/lib/local.ts";
+import { applySpec, chipsFor, parseQuery, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
+import { localStore, wallet, STARTER_CREDITS } from "@/lib/local.ts";
 import type { Row } from "@/lib/types.ts";
 
 export type AMarket = { key: string; name: string; st: string; listed: number; sigs: string[] };
-type Msg = { id: string; role: "user" | "assistant"; text: string; spec?: FilterSpec | null; credits?: number; note?: string; error?: boolean };
+type Msg = { id: string; role: "user" | "assistant"; text: string; spec?: FilterSpec | null };
 const chat = localStore<Msg[]>("sfd_chat", []);
 const rowsCache = new Map<string, Promise<Row[]>>();
 const loadRows = (mk: string) => rowsCache.get(mk) ?? rowsCache.set(mk, fetch(`/d/${mk}.json`).then((r) => r.json()).catch(() => [])).get(mk)!;
-const fmt = (c: number) => (c < 0.01 ? c.toFixed(4) : c.toFixed(2));
-const SUGGEST = ["Give me the 10 hottest deals in Orange County", "Vacant houses in Philadelphia that owe the most", "How do I open a call with a motivated seller?"];
+const SUGGEST = ["Give me the 10 hottest deals in Orange County", "Vacant houses in Philadelphia that owe the most", "Tax sale deals in Los Angeles"];
 
 export function Assistant({ markets }: { markets: AMarket[] }) {
   const msgs = chat.use(), w = wallet.use();
-  const [text, setText] = useState(""), [busy, setBusy] = useState(false);
+  const [text, setText] = useState("");
   const end = useRef<HTMLDivElement>(null), started = useRef(false);
 
-  async function send(q: string) {
-    q = q.trim(); if (!q || busy) return;
-    setText(""); setBusy(true);
-    const history = chat.get().slice(-6).map((m) => ({ role: m.role, content: m.text }));
-    chat.set((l) => [...l, { id: crypto.randomUUID(), role: "user" as const, text: q }].slice(-40));
-    let reply: Msg;
-    try {
-      const res = await fetch("/api/assistant", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: q, history, balance: wallet.get().balance }) });
-      const j = await res.json().catch(() => ({}));
-      if (res.ok) {
-        charge(j.credits, q.slice(0, 60));
-        reply = { id: crypto.randomUUID(), role: "assistant", text: j.answer || (j.filter ? "Here are the matching deals." : "…"), spec: j.filter, credits: j.credits };
-      } else {
-        const spec = j.offline ? localParse(q, markets) : null;
-        reply = spec ? { id: crypto.randomUUID(), role: "assistant", text: "The AI is offline, so I read your request directly. No credits used.", spec, credits: 0 }
-          : { id: crypto.randomUUID(), role: "assistant", text: j.error || "Something went wrong. Try again.", error: true };
-      }
-    } catch { reply = { id: crypto.randomUUID(), role: "assistant", text: "You seem to be offline. Try again when you're connected.", error: true }; }
-    chat.set((l) => [...l, reply].slice(-40));
-    setBusy(false);
+  function send(q: string) {
+    q = q.trim(); if (!q) return;
+    setText("");
+    const spec = parseQuery(q, markets);
+    const reply: Msg = spec
+      ? { id: crypto.randomUUID(), role: "assistant", text: "I turned your words into the filters below. The deals are real listings from our records; remove a chip to widen the search.", spec }
+      : { id: crypto.randomUUID(), role: "assistant", text: "I can't answer questions yet. Try a deal search with a market name, like “10 hottest deals in Orange County” or “vacant houses in Philadelphia”." };
+    chat.set((l) => [...l, { id: crypto.randomUUID(), role: "user" as const, text: q }, reply].slice(-40));
   }
   const sendRef = useRef(send);
   useEffect(() => { sendRef.current = send; });
@@ -47,21 +34,21 @@ export function Assistant({ markets }: { markets: AMarket[] }) {
     const q = new URLSearchParams(location.search).get("q");
     if (q) { history.replaceState(null, "", "/assistant"); setTimeout(() => sendRef.current(q), 0); }
   }, []);
-  useEffect(() => { end.current?.scrollIntoView({ block: "end" }); }, [msgs.length, busy]);
+  useEffect(() => { end.current?.scrollIntoView({ block: "end" }); }, [msgs.length]);
   const setSpec = (id: string, spec: FilterSpec) => chat.set((l) => l.map((m) => (m.id === id ? { ...m, spec } : m)));
 
   return (
     <div className="mx-auto flex min-h-[calc(100dvh-8rem)] max-w-3xl flex-col">
       <div className="mb-4 flex items-center justify-between gap-3">
-        <div><h1 className="text-2xl font-bold tracking-tight">Assistant</h1><p className="text-sm text-muted">Ask in plain English. Deal searches use our real records.</p></div>
-        <div className="text-right text-sm"><div className="num font-semibold">{fmt(w.balance)} credits</div><div className="text-xs text-muted">1 credit = 1¢ of AI cost</div></div>
+        <div><h1 className="text-2xl font-bold tracking-tight">Assistant <span className="ml-1 rounded-full border border-med/40 bg-med/10 px-2 py-0.5 align-middle text-xs font-semibold text-med">Preview</span></h1><p className="text-sm text-muted">Search deals in plain English. Deal results always come from our real records.</p></div>
+        <div className="text-right text-sm"><div className="num font-semibold">{Math.round(w.balance)} credits</div><div className="text-xs text-muted">Free starter balance</div></div>
       </div>
       <div className="flex-1 space-y-5">
         {!msgs.length && (
           <div className="rounded-2xl border border-line bg-surface p-6 text-center shadow-card">
             <div aria-hidden className="mx-auto mb-3 grid size-12 place-items-center rounded-2xl bg-accent-soft text-xl text-accent">✦</div>
             <p className="font-semibold">What are you looking for?</p>
-            <p className="mt-1 text-sm text-muted">You start with {STARTER_CREDITS} free credits. Most questions cost a small fraction of one credit.</p>
+            <p className="mt-1 text-sm text-muted">Preview: the AI assistant isn&apos;t connected yet. Deal searches work by keywords today. You have {STARTER_CREDITS} free credits for when it launches.</p>
             <div className="mt-4 flex flex-wrap justify-center gap-2">{SUGGEST.map((s) => <button key={s} type="button" onClick={() => send(s)} className="rounded-full border border-line-strong bg-surface px-3 py-1.5 text-sm hover:bg-hover">{s}</button>)}</div>
           </div>
         )}
@@ -69,14 +56,13 @@ export function Assistant({ markets }: { markets: AMarket[] }) {
           <div key={m.id} className="flex justify-end"><p className="max-w-[85%] rounded-2xl rounded-br-md bg-accent px-4 py-2.5 text-accent-ink">{m.text}</p></div>
         ) : (
           <div key={m.id} className="space-y-3">
-            <div className={`max-w-[92%] rounded-2xl rounded-bl-md border px-4 py-3 ${m.error ? "border-hot/30 bg-hot/10" : "border-line bg-surface"}`}>
+            <div className="max-w-[92%] rounded-2xl rounded-bl-md border border-line bg-surface px-4 py-3">
+              <p className="mb-1 text-xs font-semibold text-med">Preview: the assistant isn&apos;t connected yet</p>
               <p className="whitespace-pre-wrap">{m.text}</p>
-              {m.credits != null && <p className="mt-1.5 text-xs text-faint num">{m.credits ? `Cost: ${fmt(m.credits)} credits` : "No credits used"}</p>}
             </div>
             {m.spec && <Results spec={m.spec} markets={markets} onChange={(s) => setSpec(m.id, s)} />}
           </div>
         ))}
-        {busy && <div className="flex gap-2 px-2" aria-label="Thinking"><Skeleton className="h-3 w-3 rounded-full" /><Skeleton className="h-3 w-3 rounded-full" /><Skeleton className="h-3 w-3 rounded-full" /></div>}
         <div ref={end} />
       </div>
       <form onSubmit={(e) => { e.preventDefault(); send(text); }} className="sticky bottom-0 mt-6 bg-gradient-to-t from-bg via-bg to-transparent pb-4 pt-4">
@@ -84,9 +70,9 @@ export function Assistant({ markets }: { markets: AMarket[] }) {
           <label htmlFor="ask" className="sr-only">Message the assistant</label>
           <textarea id="ask" rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
             onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(text); } }}
-            placeholder={w.balance > 0 ? "Ask anything, e.g. 10 hottest deals in Orange County" : "You're out of credits"}
+            placeholder="Search deals, e.g. 10 hottest deals in Orange County"
             className="max-h-40 min-h-11 flex-1 resize-none bg-transparent px-2 py-2.5 text-base text-text placeholder:text-faint focus:outline-none" />
-          <Button type="submit" disabled={busy || !text.trim()} aria-label="Send">Send</Button>
+          <Button type="submit" disabled={!text.trim()} aria-label="Send">Send</Button>
         </div>
         {msgs.length > 0 && <button type="button" onClick={() => chat.set([])} className="mt-2 text-xs text-muted hover:text-text">Clear conversation</button>}
       </form>
