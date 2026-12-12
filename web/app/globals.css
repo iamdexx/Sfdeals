@@ -50,3 +50,8 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Assistant panel docked on the right (>=1280px): its width, clamped so the deal list keeps at least ~600px. */
+@media (min-width: 1280px) {
+  .ap-docked { --ap: max(320px, min(var(--apw), calc(100vw - 856px))); padding-right: var(--ap); }
+}

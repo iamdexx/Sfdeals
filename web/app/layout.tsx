@@ -15,7 +15,7 @@ export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme
 
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const markets = getMarkets().map((m) => ({ key: m.key, name: m.name, st: m.st, listed: m.listed }));
+  const markets = getMarkets().map((m) => ({ key: m.key, name: m.name, st: m.st, listed: m.listed, sigs: m.sigs.map((s) => s.label), val: m.hasValue }));
   return (
     <html lang="en" data-theme={DEFAULT_THEME === "dark" ? "dark" : "light"} className={inter.variable} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript() }} /></head>
