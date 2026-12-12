@@ -7,7 +7,7 @@ root directory `web`, framework Next.js, "include files outside the root directo
   `public/d/`, deal records to `generated/`, copies `../data` to `/data/...` unchanged, and the previous static app to
   `/classic`) then `next build`.
 - `npm run check`: typecheck, lint, tests (tests need `npm run data` first).
-- Routes: `/` home, `/m` markets, `/m/[market]`, `/m/[market]/[lead]`, `/deals`, `/assistant`, `/tools/offer`,
+- Routes: `/` chat home (ChatGPT-style, see `docs/specs/chat-home.md`), `/home-classic` (previous homepage), `/m` markets, `/m/[market]`, `/m/[market]/[lead]`, `/deals`, `/assistant`, `/tools/offer`,
   `/tools/buyers`, `/tools/pipeline`, `/classic` (old app), `/data/...` (raw pipeline files).
 - Theme default: one constant in `lib/theme.ts` (`light`). `?theme=dark|light` overrides.
 - Assistant (the centre of the app, preview, no model, no server): a resizable right panel at 1280px+ and a bottom
