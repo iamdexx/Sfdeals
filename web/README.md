@@ -10,9 +10,7 @@ root directory `web`, framework Next.js, "include files outside the root directo
 - Routes: `/` home, `/m` markets, `/m/[market]`, `/m/[market]/[lead]`, `/deals`, `/assistant`, `/tools/offer`,
   `/tools/buyers`, `/tools/pipeline`, `/tools/call-script`, `/classic` (old app), `/data/...` (raw pipeline files).
 - Theme default: one constant in `lib/theme.ts` (`light`). `?theme=dark|light` overrides.
-- Assistant: `app/api/assistant/route.ts` calls Qwen (Alibaba Model Studio, OpenAI-compatible) server-side with
-  `QWEN_API_KEY`. The model only returns a filter spec or a short answer; deals always come from our data
-  (`lib/assistant.ts`). Credits live in the browser (100 free; 1 credit = 1 US cent of model list price).
-  Guards: 350 output tokens, 8 questions/min and 120/day per IP, daily spend cap `ASSISTANT_DAILY_CAP_USD` (default $1),
-  all in instance memory (best effort).
+- Assistant: a preview chat panel. It calls no model and no server. Plain-English deal searches are parsed by keywords
+  in the browser (`lib/assistant.ts`) into removable filter chips applied to our real market lists; other questions get
+  a labelled placeholder reply. Credits are shown from browser storage (100 free) and are not deducted yet.
 - No logins, no secrets in the repo.
