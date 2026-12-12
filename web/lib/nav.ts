@@ -6,5 +6,4 @@ export const TOOLS = [
   { href: "/tools/offer", label: "Offer calculator", icon: "＄" },
   { href: "/tools/buyers", label: "Buyers list", icon: "☰" },
   { href: "/tools/pipeline", label: "Pipeline", icon: "▤" },
-  { href: "/tools/call-script", label: "Call script", icon: "☏" },
 ];
