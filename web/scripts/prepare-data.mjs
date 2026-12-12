@@ -26,6 +26,7 @@ const toMs = (v) => {
   return 0;
 };
 let feeds = 0, feedsOk = 0, recent7 = 0, recent30 = 0;
+const FEED_MIN = 50, FEED_N = 24; // the live feed shows score 50+ events first and only tops up with weaker ones
 
 for (const [key, m] of Object.entries(markets)) {
   const file = read(path.join(DATA, key, "leads.json"), { leads: [] });
@@ -72,7 +73,10 @@ for (const [key, m] of Object.entries(markets)) {
   { // the 3 most recent public-record events in this market, highest score first on ties
     const byId = new Map(rows.map((r) => [r.id, r]));
     mkRecent.sort((a, b) => b.at - a.at || (byId.get(b.id)?.s ?? 0) - (byId.get(a.id)?.s ?? 0));
-    for (const x of mkRecent.slice(0, 3)) { const r = byId.get(x.id); if (r && x.sig) recent.push({ mk: key, name: human(m.name) || key, st: human(m.st), id: r.id, a: r.a, z: r.z, s: r.s, sev: r.sev, sig: x.sig, at: x.at }); }
+    // up to 3 strong (score 50+) and 3 other recent events per market; the feed prefers strong ones
+    const item = (x) => { const r = byId.get(x.id); return r && x.sig ? { mk: key, name: human(m.name) || key, st: human(m.st), id: r.id, a: r.a, z: r.z, s: r.s, sev: r.sev, sig: x.sig, at: x.at } : null; };
+    const its = mkRecent.map(item).filter(Boolean);
+    recent.push(...its.filter((x) => x.s >= FEED_MIN).slice(0, 3), ...its.filter((x) => x.s < FEED_MIN).slice(0, 3));
   }
   const st = status[key] || {};
   out.push({
@@ -95,7 +99,11 @@ const pulse = {
   feeds, feedsOk, recent7, recent30,
   refreshed24h: out.filter((m) => m.updated && NOW - Date.parse(m.updated) < DAY).length,
   latest: out.map((m) => m.updated).filter(Boolean).sort().at(-1) || "",
-  feed: recent.sort((a, b) => b.at - a.at).slice(0, 24),
+  feedMin: FEED_MIN,
+  feed: (() => {
+    const strong = recent.filter((x) => x.s >= FEED_MIN).sort((a, b) => b.at - a.at).slice(0, FEED_N);
+    return strong.length >= 8 ? strong : [...strong, ...recent.filter((x) => x.s < FEED_MIN).sort((a, b) => b.at - a.at).slice(0, FEED_N - strong.length)];
+  })(),
 };
 fs.writeFileSync(path.join(GEN, "pulse.json"), JSON.stringify(pulse));
 fs.writeFileSync(path.join(PUB, "index.json"), JSON.stringify({ zips: zipIndex }));
