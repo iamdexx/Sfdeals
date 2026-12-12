@@ -7,7 +7,7 @@ import type { Market, Row } from "@/lib/types.ts";
 const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(" ");
 
 const BTN = {
-  primary: "bg-accent text-accent-ink hover:brightness-110 shadow-[0_8px_24px_-12px_var(--accent)]",
+  primary: "bg-accent text-accent-ink hover:brightness-110 shadow-glow",
   secondary: "bg-raised text-text border border-line-strong hover:bg-hover",
   ghost: "text-muted hover:text-text hover:bg-hover",
 };
@@ -22,7 +22,7 @@ export function Input({ className, ...p }: ComponentProps<"input">) {
   return <input {...p} className={cx("h-11 w-full rounded-xl border border-line-strong bg-surface px-4 text-base text-text placeholder:text-faint focus:border-accent focus:outline-none", className)} />;
 }
 export function Card({ className, ...p }: ComponentProps<"div">) {
-  return <div {...p} className={cx("rounded-2xl border border-line bg-surface shadow-card", className)} />;
+  return <div {...p} className={cx("rounded-[1.25rem] border border-line bg-surface shadow-card", className)} />;
 }
 
 const SEV_CLS: Record<Sev, string> = {
@@ -47,7 +47,7 @@ export function Chip({ sev = "tag", children, className }: { sev?: Sev; children
 }
 export function ScoreBadge({ score, sev, size = "md" }: { score: number; sev: Sev; size?: "md" | "lg" }) {
   return (
-    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], size === "lg" ? "size-20" : "size-14")}>
+    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], sev === "hot" && "shadow-[0_0_22px_-8px_currentColor]", size === "lg" ? "size-20" : "size-14")}>
       <span className={cx("font-bold leading-none", size === "lg" ? "text-3xl" : "text-xl")}>{score}</span>
       <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide opacity-90">{SEV_WORD[sev]}</span>
     </div>
@@ -71,7 +71,7 @@ export function Skeleton({ className }: { className?: string }) {
 export function LeadCard({ row, market, marketName }: { row: Row; market: string; marketName?: string }) {
   const meta = [row.o, row.z, marketName].filter(Boolean).join(" · ");
   return (
-    <div className="relative min-w-0 rounded-2xl border border-line bg-surface p-4 shadow-card transition hover:border-line-strong">
+    <div className="lift relative min-w-0 rounded-[1.25rem] border border-line bg-surface p-4 shadow-card">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-base font-semibold">
@@ -97,7 +97,7 @@ export function MarketGrid({ markets }: { markets: Market[] }) {
     <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
       {markets.map((m) => (
         <li key={m.key} className="min-w-0">
-          <Link href={`/m/${m.key}`} className="block h-full rounded-2xl border border-line bg-surface p-4 shadow-card transition hover:border-line-strong hover:bg-raised">
+          <Link href={`/m/${m.key}`} className="lift block h-full rounded-[1.25rem] border border-line bg-surface p-4 shadow-card">
             <div className="truncate font-semibold">{m.name}</div><div className="text-sm text-muted">{m.st}</div>
             <div className="mt-3 text-sm num">{m.listed ? <><b className="text-lg text-text">{m.listed.toLocaleString("en-US")}</b> <span className="text-muted">deals</span></> : <span className="text-muted">Records coming soon</span>}</div>
           </Link>

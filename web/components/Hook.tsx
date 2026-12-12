@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useState } from "react";
-import { ask } from "@/lib/assist.ts";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { runQuery } from "@/components/Assistant.tsx";
+import { newChat } from "@/lib/history.ts";
 import { ago } from "@/lib/labels.ts";
 import { CTA, CTA_NOTE, HEADLINE, SUBHEAD, type Stats } from "@/lib/pitch.ts";
 import type { Pulse, PulseItem } from "@/lib/types.ts";
@@ -63,10 +64,14 @@ function Feed({ items, recent7 }: { items: PulseItem[]; recent7: number }) {
   );
 }
 
-export function Hero({ pulse, display }: { pulse: Pulse; display: string }) {
+export function Hero({ pulse, display = "font-display" }: { pulse: Pulse; display?: string }) {
   const stats: Stats = { markets: pulse.markets, leads: pulse.leads, scanned: pulse.scanned, feeds: pulse.feedsOk };
   const h = HEADLINE(stats);
-  const go = (e: React.MouseEvent) => { e.preventDefault(); ask("/deals"); setTimeout(() => document.getElementById("ask")?.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" }), 50); };
+  // Starts a NEW chat (its own /?c=<id>) showing today's top deals, then scrolls to it. Never reuses an old chat.
+  const go = (e: React.MouseEvent) => {
+    e.preventDefault(); newChat(); runQuery("/deals", [], "/", {}, { page: true, shown: CTA });
+    setTimeout(() => document.getElementById("ask")?.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" }), 80);
+  };
   const proof: [number, string][] = [[pulse.markets, "metros covered"], [pulse.leads, "ranked seller leads"], [pulse.scanned, "properties scanned"], [pulse.feedsOk, "public-record feeds"]];
   return (
     <section aria-labelledby="hero-h" data-hero className="relative isolate -mx-4 overflow-hidden bg-[#05140f] text-white sm:mx-0 sm:mt-2 sm:rounded-[32px] sm:shadow-[0_40px_120px_-40px_rgba(4,120,87,.55)]">
@@ -87,7 +92,7 @@ export function Hero({ pulse, display }: { pulse: Pulse; display: string }) {
           <div className="hk-rise min-w-0" style={{ animationDelay: "80ms" }}>
             <p className="max-w-xl text-base leading-relaxed text-white/75 md:text-lg">{SUBHEAD(stats)}</p>
             <div className="mt-7 flex flex-col items-start gap-3">
-              <a href="#today" onClick={go} data-cta className="group inline-flex h-14 items-center gap-3 rounded-2xl bg-emerald-400 px-7 text-base font-bold text-[#032018] shadow-[0_18px_40px_-12px_rgba(52,211,153,.8)] transition hover:-translate-y-0.5 hover:bg-emerald-300 focus-visible:outline-white">
+              <a href="#ask" onClick={go} data-cta className="group inline-flex h-14 items-center gap-3 rounded-2xl bg-emerald-400 px-7 text-base font-bold text-[#032018] shadow-[0_18px_40px_-12px_rgba(52,211,153,.8)] transition hover:-translate-y-0.5 hover:bg-emerald-300 focus-visible:outline-white">
                 {CTA}<span aria-hidden className="transition group-hover:translate-x-1">→</span>
               </a>
               <span className="text-sm text-white/55">{CTA_NOTE}</span>
@@ -103,4 +108,16 @@ export function Hero({ pulse, display }: { pulse: Pulse; display: string }) {
       </div>
     </section>
   );
+}
+
+/** Fades and lifts a section in when it scrolls into view (instant under reduced motion). */
+export function Reveal({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = ref.current; if (!el) return;
+    if (reduced() || !("IntersectionObserver" in window)) { el.classList.add("in"); return; }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { el.classList.add("in"); io.disconnect(); } }, { rootMargin: "0px 0px -10% 0px" });
+    io.observe(el); return () => io.disconnect();
+  }, []);
+  return <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>{children}</div>;
 }
