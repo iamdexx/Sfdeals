@@ -1,10 +1,11 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { ask } from "@/lib/assist.ts";
 import { TOOLS } from "@/lib/nav.ts";
 
 type M = { key: string; name: string; st: string; listed: number };
-type Item = { group: string; label: string; sub?: string; href: string };
+type Item = { group: string; label: string; sub?: string; href: string; run?: () => void };
 
 /** Cmd-K / Ctrl-K: jump to a tool, a market or a ZIP, search the current market, or ask the assistant. */
 export function CommandBar({ markets }: { markets: M[] }) {
@@ -27,13 +28,13 @@ export function CommandBar({ markets }: { markets: M[] }) {
   const cur = typeof location !== "undefined" ? location.pathname.match(/^\/m\/([^/]+)/)?.[1] : undefined;
   const curM = markets.find((m) => m.key === cur);
   const items: Item[] = [
-    ...(t ? [{ group: "Assistant", label: `Ask: “${t}”`, sub: "Plain-English search or any question", href: `/assistant?q=${encodeURIComponent(t)}` }] : []),
+    ...(t ? [{ group: "Assistant", label: `Ask: “${t}”`, sub: "Plain-English search, or / for a tool", href: "#ask", run: () => ask(t) }] : []),
     ...(t && curM ? [{ group: "Search", label: `Find “${t}” in ${curM.name}`, sub: "Address, owner or ZIP", href: `/m/${curM.key}?q=${encodeURIComponent(t)}` }] : []),
     ...TOOLS.filter((x) => !tl || x.label.toLowerCase().includes(tl)).map((x) => ({ group: "Tools", label: x.label, href: x.href })),
     ...markets.filter((m) => tl.length >= 1 && `${m.name} ${m.st}`.toLowerCase().includes(tl)).slice(0, 8)
       .map((m) => ({ group: "Markets", label: `${m.name}, ${m.st}`, sub: m.listed ? `${m.listed.toLocaleString("en-US")} deals` : "Records coming soon", href: `/m/${m.key}` })),
   ];
-  const go = (it?: Item) => { if (!it) return; setOpen(false); setQ(""); router.push(it.href); };
+  const go = (it?: Item) => { if (!it) { if (t) { setOpen(false); setQ(""); ask(t); } return; } setOpen(false); setQ(""); if (it.run) it.run(); else router.push(it.href); };
   return (
     <div className="fixed inset-0 z-[60] flex items-start justify-center bg-black/40 px-4 pt-[12vh]" role="dialog" aria-modal="true" aria-label="Command bar" onMouseDown={() => setOpen(false)}>
       <div className="w-full max-w-xl overflow-hidden rounded-2xl border border-line-strong bg-raised shadow-card" onMouseDown={(e) => e.stopPropagation()}>
