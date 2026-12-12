@@ -58,3 +58,17 @@ body {
 
 /* Chat home (/): ChatGPT-style plain canvas, no glow. */
 body:has(.chat-home) { background: var(--surface); }
+
+/* Homepage hook motion (all of it stops under prefers-reduced-motion via the rule above). */
+@keyframes hk-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes hk-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@keyframes hk-scan { from { transform: translateX(0); } to { transform: translateX(1420px); } }
+@keyframes hk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes hk-ping { 0% { r: 5; opacity: .9; } 100% { r: 18; opacity: 0; } }
+@keyframes hk-dot { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.6); opacity: 0; } }
+.hk-rise { animation: hk-rise .7s cubic-bezier(.2,.7,.2,1) both; }
+.hk-in { animation: hk-in .45s ease-out both; }
+.hk-scan { animation: hk-scan 7s linear infinite; }
+.hk-bob { animation: hk-bob 4s ease-in-out infinite; }
+.hk-ping { animation: hk-ping 2.2s ease-out infinite; }
+.hk-dot { animation: hk-dot 1.6s ease-out infinite; }
