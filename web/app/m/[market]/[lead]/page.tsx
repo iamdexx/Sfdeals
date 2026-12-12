@@ -32,7 +32,7 @@ export default async function DealPage({ params }: P) {
     ...d.links, ...d.signals.filter((s) => s.link).map((s) => ({ label: `Source record: ${cap(s.label).slice(0, 40)}`, href: s.link })),
   ].filter((l, i, a) => a.findIndex((x) => x.href === l.href) === i);
   const facts: [string, string][] = ([
-    ["Owner", d.owner], ["Mailing address", d.mail], ["Occupancy", d.absentee], ["Assessed value", money(d.value)],
+    ["Owner", d.owner], ["Mailing address", d.mail], ["Occupancy", d.absentee], ["County value estimate", money(d.value)],
     ["Property type", d.landuse], ["Units", d.units > 1 ? String(d.units) : ""], ["Living area", d.sqft ? `${num(d.sqft)} sq ft` : ""],
     ["Year built", d.year ? String(d.year) : ""], ["Last sale", d.sale], ["Parcel ID", d.tag], ["County", d.county],
   ] as [string, string][]).filter(([, v]) => v);
@@ -72,7 +72,7 @@ export default async function DealPage({ params }: P) {
 
       {d.signals.length > 0 && (
         <section aria-labelledby="sig-h" className="mt-8">
-          <h2 id="sig-h" className="text-xl font-bold">Signals</h2>
+          <h2 id="sig-h" className="text-xl font-bold">The public records behind the score</h2>
           <ul className="mt-3 space-y-3">
             {d.signals.map((s, i) => (
               <li key={i}><Card className="p-4">

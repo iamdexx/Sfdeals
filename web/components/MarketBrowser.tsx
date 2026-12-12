@@ -9,8 +9,8 @@ import type { Market, Row } from "@/lib/types.ts";
 const PAGE = 24;
 type SortKey = "score" | "owed" | "value" | "addr";
 const SORTS: { k: SortKey; label: string; need?: "hasOwed" | "hasValue" }[] = [
-  { k: "score", label: "Best score" }, { k: "owed", label: "Most owed", need: "hasOwed" },
-  { k: "value", label: "Highest value", need: "hasValue" }, { k: "addr", label: "Address A–Z" },
+  { k: "score", label: "Most likely to sell" }, { k: "owed", label: "Owes the most", need: "hasOwed" },
+  { k: "value", label: "Highest county value", need: "hasValue" }, { k: "addr", label: "Address A–Z" },
 ];
 
 /** Market list: sticky filter bar (signal chips with counts, search, sort), then paged lead cards.

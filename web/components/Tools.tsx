@@ -21,8 +21,8 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
   const m = markets.find((x) => x.key === mk), list = data?.mk === mk ? data.list : null;
   return (
     <div className="mx-auto max-w-3xl">
-      <h1 className="text-2xl font-bold tracking-tight">Buyers list</h1>
-      <p className="mt-1 text-muted">Investors who bought the most houses in a market, from public deed records.</p>
+      <h1 className="text-2xl font-bold tracking-tight">Cash buyers</h1>
+      <p className="mt-1 text-muted">Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.</p>
       <label className="mt-6 block max-w-sm"><span className="text-sm font-medium">Market</span>
         <select value={mk} onChange={(e) => setMk(e.target.value)} className="mt-1.5 h-11 w-full rounded-xl border border-line-strong bg-surface px-3 text-text focus:border-accent focus:outline-none">
           <option value="">Choose a market</option>{markets.map((x) => <option key={x.key} value={x.key}>{x.name}, {x.st}</option>)}
@@ -53,10 +53,10 @@ export function PipelineBoard() {
   const drop = (mk: string, id: string) => pipeline.set((l) => l.filter((x) => !(x.mk === mk && x.id === id)));
   return (
     <div>
-      <h1 className="text-2xl font-bold tracking-tight">Pipeline</h1>
-      <p className="mt-1 text-muted">Deals you&apos;re working, saved in this browser.</p>
+      <h1 className="text-2xl font-bold tracking-tight">Saved deals</h1>
+      <p className="mt-1 text-muted">Properties you saved, sorted by where you are with each one. Kept in this browser.</p>
       {!items.length ? (
-        <div className="mt-6"><EmptyState title="Your pipeline is empty" action={<ButtonLink href="/deals">Browse deals</ButtonLink>}>Tap “Add to pipeline” on any deal to track it here.</EmptyState></div>
+        <div className="mt-6"><EmptyState title="No saved deals yet" action={<ButtonLink href="/deals">Browse deals</ButtonLink>}>Tap “Save deal” on any property to keep it here.</EmptyState></div>
       ) : (
         <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {STAGES.map((st) => {
