@@ -4,24 +4,31 @@
    (bg < surface < raised) so cards read as layers, not flat gray. One accent (emerald) for actions and focus. */
 /* Design tokens. Light and dark are equal themes built from the same token names; the default is set in
    lib/theme.ts. Surfaces are layered (bg < surface < raised) with visible borders so cards read clearly in both. */
+/* Design system: the homepage art is the north star (deep ink green, emerald glow, faint grid, scan line, score
+   pins, Bricolage Grotesque). Light is the default: a pale green-tinted canvas with deep green accents and the same grid
+   texture; dark is the hero panel itself. See docs/specs/design-system.md. */
 :root, [data-theme="light"] {
-  --bg: #f4f6fa; --bg-glow: #e4ecfb; --surface: #ffffff; --raised: #ffffff; --hover: #eef1f7;
-  --line: rgb(15 23 42 / 0.10); --line-strong: rgb(15 23 42 / 0.18);
-  --text: #0b1222; --muted: #4a5570; --faint: #6b7590;
+  --bg: #f2f6f3; --bg-glow: rgb(16 185 129 / 0.16); --surface: #ffffff; --raised: #ffffff; --hover: #e9f2ed;
+  --line: rgb(6 46 34 / 0.10); --line-strong: rgb(6 46 34 / 0.18);
+  --text: #08261c; --muted: #44584f; --faint: #5f7369;
   --accent: #047857; --accent-ink: #ffffff; --accent-soft: rgb(4 120 87 / 0.10);
-  --hot: #c81e33; --strong: #c2410c; --med: #a16207; --tag: #5b6476;
-  --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px -16px rgb(15 23 42 / 0.30);
+  --hot: #c81e33; --strong: #c2410c; --med: #a16207; --tag: #536259;
+  --shadow: 0 1px 2px rgb(5 20 15 / 0.06), 0 14px 32px -18px rgb(5 46 34 / 0.38);
+  --grid: rgb(4 120 87 / 0.07);
   color-scheme: light;
 }
 [data-theme="dark"] {
-  --bg: #05070d; --bg-glow: #0c1530; --surface: #0b1020; --raised: #121a30; --hover: #18223d;
-  --line: rgb(148 163 214 / 0.12); --line-strong: rgb(148 163 214 / 0.24);
-  --text: #eef2fb; --muted: #a3acc4; --faint: #77819b;
-  --accent: #2ee6a6; --accent-ink: #03241a; --accent-soft: rgb(46 230 166 / 0.12);
-  --hot: #ff5c6c; --strong: #ff9b42; --med: #f6c344; --tag: #8b93a8;
-  --shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 12px 32px -16px rgb(0 0 0 / 0.8);
+  --bg: #05140f; --bg-glow: rgb(16 185 129 / 0.22); --surface: #0a1f18; --raised: #0f2a21; --hover: #143428;
+  --line: rgb(167 243 208 / 0.10); --line-strong: rgb(167 243 208 / 0.20);
+  --text: #ecfdf5; --muted: #a7c4b8; --faint: #7f9c90;
+  --accent: #34d399; --accent-ink: #032018; --accent-soft: rgb(52 211 153 / 0.14);
+  --hot: #fb7185; --strong: #fb923c; --med: #fcd34d; --tag: #94a89f;
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 18px 40px -18px rgb(0 0 0 / 0.85);
+  --grid: rgb(167 243 208 / 0.05);
   color-scheme: dark;
 }
+:root { --ink: #05140f; --ink-2: #071d16; --glow: #34d399; --tabh: 0px; --tabh-pad: env(safe-area-inset-bottom); }
+@media (max-width: 767px) { :root { --tabh: calc(3.75rem + env(safe-area-inset-bottom)); --tabh-pad: 0px; } }
 
 @theme inline {
   --color-bg: var(--bg); --color-surface: var(--surface); --color-raised: var(--raised); --color-hover: var(--hover);
@@ -30,6 +37,9 @@
   --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
   --color-hot: var(--hot); --color-strong: var(--strong); --color-med: var(--med); --color-tag: var(--tag);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-face), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-glow: 0 14px 34px -14px rgb(16 185 129 / 0.75);
+  --radius-card: 1.25rem;
   --shadow-card: var(--shadow);
   /* Type scale (1.2 ratio) */
   --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.125rem; --text-xl: 1.35rem;
@@ -39,8 +49,41 @@
 html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
 body {
   min-height: 100dvh; font-feature-settings: "cv11", "ss01";
-  background: radial-gradient(1200px 520px at 50% -180px, var(--bg-glow), transparent 70%) no-repeat, var(--bg);
+  background:
+    radial-gradient(1000px 460px at 12% -120px, var(--bg-glow), transparent 70%) no-repeat,
+    radial-gradient(800px 380px at 100% 0, rgb(45 212 191 / 0.08), transparent 70%) no-repeat,
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 44px 44px,
+    var(--bg);
+  background-attachment: scroll;
 }
+h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
+/* The hero panel as a reusable surface: top bar, tab bar, ink sections. */
+.ink-panel {
+  background:
+    radial-gradient(600px 120px at 10% 0, rgb(16 185 129 / 0.28), transparent 70%),
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(180deg, var(--ink), var(--ink-2));
+  color: #fff;
+}
+.ink-panel select { color: #fff; background-color: rgb(255 255 255 / 0.06); border-color: rgb(255 255 255 / 0.16); }
+.ink-panel select option { color: #08261c; background: #fff; }
+/* Signature scan line: a thin emerald sweep along the bottom edge of ink surfaces. */
+.scan-edge { position: relative; overflow: hidden; }
+.scan-edge::after { content: ""; position: absolute; left: -30%; bottom: 0; height: 1px; width: 30%; background: linear-gradient(90deg, transparent, var(--glow), transparent); animation: edge-scan 6s linear infinite; }
+@keyframes edge-scan { to { left: 100%; } }
+/* Cards lift and pick up the emerald edge on hover, like the hero pins. */
+.lift { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.lift:hover { transform: translateY(-2px); box-shadow: var(--shadow), 0 0 0 1px rgb(16 185 129 / 0.35), 0 18px 40px -22px rgb(16 185 129 / 0.6); }
+/* Scroll reveal (Reveal component). */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+@keyframes hk-drawer { from { transform: translateX(-100%); } to { transform: none; } }
+@keyframes hk-sheet { from { transform: translateY(100%); } to { transform: none; } }
+.hk-drawer { animation: hk-drawer .25s ease-out both; }
+.hk-sheet { animation: hk-sheet .25s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } .lift:hover { transform: none; } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 10px; }
 ::selection { background: var(--accent-soft); }
 [data-theme="dark"] .when-dark-hide, :root:not([data-theme="dark"]) .when-light-hide { display: none; }
@@ -57,7 +100,7 @@ body {
 }
 
 /* Chat home (/): ChatGPT-style plain canvas, no glow. */
-body:has(.chat-home) { background: var(--surface); }
+
 
 /* Homepage hook motion (all of it stops under prefers-reduced-motion via the rule above). */
 @keyframes hk-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
