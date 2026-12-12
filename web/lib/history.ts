@@ -4,8 +4,8 @@ import { chat, type Msg } from "./assist.ts";
 import { localStore } from "./local.ts";
 import { pickThread, removeThread, syncStep, type Thread } from "./threads.ts";
 
-// Chat history in this browser (localStorage), like the credits. The active conversation survives reloads; only
-// New chat starts a fresh one. On the chat pages the URL carries it as ?c=<id>.
+// Chat history in this browser (localStorage), like the credits. Works like ChatGPT: the bare `/` is always a fresh
+// new chat; once a chat starts its URL becomes /?c=<id>, and reloading that URL restores the exact conversation.
 export const threads = localStore<Thread<Msg>[]>("sfd_threads", []);
 export const activeThread = localStore<string | null>("sfd_thread_id", null);
 const scrolls = localStore<Record<string, number>>("sfd_scroll", {});
@@ -30,9 +30,10 @@ export function useThreadSync(path = "") {
   useEffect(() => {
     if (!hydrated || !chatPage || opened.current === path) return;
     opened.current = path;
-    const url = new URLSearchParams(location.search).get("c");
-    const id = pickThread(threads.get(), url, activeThread.get());
+    const url = new URLSearchParams(location.search).get("c"), landing = path === "/";
+    const id = pickThread(threads.get(), url, activeThread.get(), landing);
     if (id && id !== activeThread.get()) openThread(id);
+    else if (!id && landing) newChat(); // the previous chat stays in history, one click away
     const y = id ? scrolls.get()[id] : undefined;
     if (y && !location.hash) setTimeout(() => window.scrollTo(0, y), 60);
   }, [hydrated, chatPage, path]);

@@ -52,15 +52,19 @@ test("restore on reload: the active chat survives the empty first render and is 
   ({ list, active } = syncStep(list, active, msgs, 3, mk));
   assert.equal(active, "t1"); assert.equal(list.length, 1); assert.equal(made, 0);
   assert.equal(list[0].msgs.length, 2);
-  // Without ?c the last active thread is restored.
-  assert.equal(pickThread(list, null, "t1"), "t1");
+  // Refreshing the chat's own URL (?c=t1) restores it exactly.
+  assert.equal(pickThread(list, "t1", null, true), "t1");
+  // The bare landing page is a fresh chat even though history exists; /assistant keeps the active one.
+  assert.equal(pickThread(list, null, "t1", true), null);
+  assert.equal(pickThread(list, null, "t1", false), "t1");
 });
 
-test("pickThread: ?c= opens that thread, unknown ids fall back to the latest or nothing", () => {
+test("pickThread: ?c= opens that thread, unknown ids fall back to the landing", () => {
   const list = [{ id: "b" }, { id: "a" }];
-  assert.equal(pickThread(list, "a", "b"), "a");
-  assert.equal(pickThread(list, "zzz", null), "b");
-  assert.equal(pickThread([], "zzz", null), null);
+  assert.equal(pickThread(list, "a", "b", true), "a");
+  assert.equal(pickThread(list, "zzz", "b", true), null);
+  assert.equal(pickThread([], "zzz", null, true), null);
+  assert.equal(pickThread(list, null, "b", true), null);
   assert.equal(pickThread(list, null, "gone"), null);
 });
 

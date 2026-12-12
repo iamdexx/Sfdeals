@@ -43,9 +43,10 @@ export function syncStep<M extends ThreadMsg>(list: Thread<M>[], active: string 
   return { list: upsertThread(list, id, msgs, now), active: id };
 }
 
-/** Which thread to show on load. ?c=<id> wins when it exists; an unknown id falls back to the latest thread (or none);
- *  without ?c the last active thread stays. Never invents or sends anything. */
-export function pickThread(list: { id: string }[], urlId: string | null, active: string | null): string | null {
-  if (urlId) return list.some((t) => t.id === urlId) ? urlId : (list[0]?.id ?? null);
+/** Which thread to show on load. ?c=<id> opens that thread; an unknown id opens nothing. Without ?c, the landing page
+ *  (`/`) is always a fresh new chat; other chat pages keep the last active thread. Never invents or sends anything. */
+export function pickThread(list: { id: string }[], urlId: string | null, active: string | null, landing = false): string | null {
+  if (urlId) return list.some((t) => t.id === urlId) ? urlId : null;
+  if (landing) return null;
   return active && list.some((t) => t.id === active) ? active : null;
 }

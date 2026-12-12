@@ -108,7 +108,7 @@ function History({ onNavigate }: { onNavigate?: () => void }) {
           <li key={t.id}>
             {head && <p className="px-3 pb-1 pt-2 text-[11px] font-semibold text-faint">{head}</p>}
             <div className={`group flex items-center rounded-xl ${on ? "bg-hover" : "hover:bg-hover"}`}>
-              <button type="button" onClick={() => { openThread(t.id); onNavigate?.(); if (path !== "/") router.push("/"); }}
+              <button type="button" onClick={() => { openThread(t.id); onNavigate?.(); if (path !== "/" && path !== "/assistant") router.push(`/?c=${t.id}`); }}
                 className={`min-h-9 min-w-0 flex-1 truncate px-3 text-left text-sm ${on ? "font-medium text-text" : "text-muted"}`}>{t.title}</button>
               <button type="button" onClick={() => deleteThread(t.id)} aria-label={`Delete chat ${t.title}`}
                 className="mr-1 grid size-7 shrink-0 place-items-center rounded-lg text-faint opacity-0 hover:text-text focus:opacity-100 group-hover:opacity-100 max-lg:opacity-100">×</button>
@@ -135,7 +135,7 @@ function HistoryDrawer({ onClose }: { onClose: () => void }) {
       <div className="hk-drawer absolute inset-y-0 left-0 flex w-80 max-w-[86vw] flex-col border-r border-line bg-surface shadow-[0_30px_80px_-20px_rgba(5,20,15,.6)]">
         <div className="flex h-14 items-center justify-between px-4"><span className="font-display text-lg font-bold">Your chats</span>
           <button type="button" onClick={onClose} aria-label="Close chats" className="grid size-9 place-items-center rounded-xl text-muted hover:bg-hover">×</button></div>
-        <div className="px-3"><button type="button" onClick={() => { newChat(); onClose(); if (!isChat(path)) router.push("/"); }}
+        <div className="px-3"><button type="button" onClick={() => { newChat(); onClose(); if (path !== "/") router.push("/"); }}
           className="flex h-11 w-full items-center gap-2 rounded-xl bg-accent px-3 text-sm font-semibold text-accent-ink shadow-glow hover:brightness-110"><span aria-hidden>✎</span>New chat</button></div>
         <div className="flex-1 overflow-y-auto px-3 py-3"><History onNavigate={onClose} /></div>
         <p className="border-t border-line px-4 py-3 text-xs text-faint">Chats are saved in this browser only.</p>
@@ -221,14 +221,14 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
   const [lastPath, setLastPath] = useState(path);
   if (path !== lastPath) { setLastPath(path); setHist(false); }
   const L = usePanelLayout(), home = path === "/", chatty = isChat(path);
-  useThreadSync();
+  useThreadSync(path);
   const iconBtn = "grid size-9 shrink-0 place-items-center rounded-full text-white/75 hover:bg-white/10 hover:text-white";
   return (
     <div className={`${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
       <header className="ink-panel sticky top-0 z-30 border-b border-white/10 text-white">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-1.5 px-3 md:px-4">
           {chatty && <button type="button" onClick={() => setHist(true)} aria-label="Your chats" title="Your chats and New chat" className={iconBtn}>☰</button>}
-          <Link href="/" className="mr-1 flex shrink-0 items-center gap-2 font-display text-[17px] font-extrabold tracking-tight" aria-label="SF Deals home">
+          <Link href="/" onClick={() => newChat()} className="mr-1 flex shrink-0 items-center gap-2 font-display text-[17px] font-extrabold tracking-tight" aria-label="SF Deals home">
             <span aria-hidden className="grid size-8 place-items-center rounded-xl bg-emerald-400 text-sm font-black text-[#032018] shadow-[0_0_24px_-4px_rgba(52,211,153,.8)]">SF</span><span className="max-sm:hidden">SF Deals</span>
           </Link>
           <div className="hidden md:block"><MarketPicker markets={markets} /></div>
@@ -242,7 +242,7 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
           </nav>
           <div className="ml-auto flex items-center gap-1">
             <button type="button" onClick={openCommand} aria-label="Search or ask (⌘K)" title="Search a city, ZIP or address, or ask the assistant (⌘K)" className={iconBtn}>⌕</button>
-            {chatty && <button type="button" onClick={() => { newChat(); if (path !== "/") history.replaceState(null, "", path); }} aria-label="New chat" title="Start a new chat" className={`${iconBtn} md:hidden`}>✎</button>}
+            {chatty && <button type="button" onClick={() => newChat()} aria-label="New chat" title="Start a new chat" className={`${iconBtn} md:hidden`}>✎</button>}
             <div className="hidden sm:block"><Credits /></div>
             <div className="hidden md:block [&_button]:text-white/75 [&_button:hover]:bg-white/10"><ThemeToggle /></div>
           </div>
