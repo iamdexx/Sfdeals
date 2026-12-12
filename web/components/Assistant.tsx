@@ -313,7 +313,7 @@ function SwitchCard({ mk, markets }: { mk: string; markets: AMarket[] }) {
   );
 }
 
-function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]>; markets: AMarket[]; top?: TopDeal[] }) {
+export function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]>; markets: AMarket[]; top?: TopDeal[] }) {
   const live = activeMarket.use(), bmk = tool.follow && live ? live : tool.mk;
   const head = (title: string, href: string) => (
     <div className="mb-2 flex items-center justify-between gap-2"><span className="text-sm font-semibold">{title}</span><Link href={href} className="shrink-0 text-xs font-medium text-accent hover:underline">Open full page →</Link></div>

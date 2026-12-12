@@ -12,12 +12,14 @@ function useWide() {
     (f) => { const q = matchMedia(WIDE); q.addEventListener("change", f); return () => q.removeEventListener("change", f); },
     () => matchMedia(WIDE).matches, () => true);
 }
+export const isDealPage = (path: string) => /^\/m\/[^/]+\/[^/]+/.test(path);
 const autoOpen = (path: string) => /^\/m\/[^/]+/.test(path);
 
 /** Shared by the shell (to make room) and the panel. Docked = a right-side column at 1280px and up. */
 export function usePanelLayout() {
   const p = panel.use(), path = usePathname(), wide = useWide();
-  const onPage = path === "/assistant" || path === "/"; // the chat home is the assistant
+  // The chat home is the assistant; deal pages have their own deal chat (components/DealChat.tsx).
+  const onPage = path === "/assistant" || path === "/" || isDealPage(path);
   const open = !onPage && (p.open ?? autoOpen(path));
   return { open, docked: open && wide, wide, w: p.w, full: p.full, onPage, mode: p.mode ?? "chat" };
 }
@@ -34,6 +36,7 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
   useEffect(() => { // command bar and deal-page buttons talk to the assistant through window events
     const onAsk = (e: Event) => {
       const q = String((e as CustomEvent).detail || ""), E = env.current;
+      if (isDealPage(E.path)) { window.dispatchEvent(new CustomEvent("sfd:deal-ask", { detail: q === "/offer" ? "What's a fair offer here?" : q === "/buyers" ? "Who else bought nearby?" : q })); return; }
       if (!E.onPage) panel.set((p) => ({ ...p, open: true, full: !E.wide && q.startsWith("/") ? true : p.full }));
       const go = runQuery(q, E.markets, E.path, context.get(), { page: E.onPage, shown: q.startsWith("/") ? undefined : undefined });
       if (go) router.push(go);
