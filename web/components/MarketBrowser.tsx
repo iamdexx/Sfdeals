@@ -1,0 +1,103 @@
+"use client";
+import { useEffect, useMemo, useState } from "react";
+import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.tsx";
+import type { Market, Row } from "@/lib/types.ts";
+
+const PAGE = 24;
+type SortKey = "score" | "owed" | "value" | "addr";
+const SORTS: { k: SortKey; label: string; need?: "hasOwed" | "hasValue" }[] = [
+  { k: "score", label: "Best score" }, { k: "owed", label: "Most owed", need: "hasOwed" },
+  { k: "value", label: "Highest value", need: "hasValue" }, { k: "addr", label: "Address A–Z" },
+];
+
+/** Market list: sticky filter bar (signal chips with counts, search, sort), then paged lead cards.
+ *  The server renders the first page; the full compact list (/d/<market>.json) loads after first paint. */
+export function MarketBrowser({ market, initial }: { market: Market; initial: Row[] }) {
+  const [rows, setRows] = useState<Row[] | null>(null);
+  const [sig, setSig] = useState(-1), [sort, setSort] = useState<SortKey>("score"), [q, setQ] = useState(""), [n, setN] = useState(PAGE);
+
+  useEffect(() => {
+    let live = true;
+    const apply = (list: Row[]) => { // URL state (?sig=&sort=&q=) is applied together with the full list
+      if (!live) return;
+      const p = new URLSearchParams(location.search), s = Number(p.get("sig")), so = p.get("sort") as SortKey;
+      if (p.has("sig") && s >= 0 && s < market.sigs.length) setSig(s);
+      if (SORTS.some((x) => x.k === so)) setSort(so);
+      if (p.get("q")) setQ(p.get("q") || "");
+      setRows(list);
+    };
+    fetch(`/d/${market.key}.json`).then((r) => r.json()).then(apply).catch(() => apply(initial));
+    return () => { live = false; };
+  }, [market.key, market.sigs.length, initial]);
+
+  useEffect(() => { // keep filters in the URL so back and share work
+    const p = new URLSearchParams();
+    if (sig >= 0) p.set("sig", String(sig)); if (sort !== "score") p.set("sort", sort); if (q.trim()) p.set("q", q.trim());
+    const url = location.pathname + (p.size ? `?${p}` : "");
+    if (url !== location.pathname + location.search) history.replaceState(history.state, "", url);
+  }, [sig, sort, q]);
+
+  const all = rows ?? initial, loading = rows === null;
+  const filtered = useMemo(() => {
+    const t = q.trim().toLowerCase();
+    const out = all.filter((r) => (sig < 0 || r.f.includes(sig)) && (!t || r.a.toLowerCase().includes(t) || r.o.toLowerCase().includes(t) || r.z.startsWith(t)));
+    const by: Record<SortKey, (a: Row, b: Row) => number> = {
+      score: (a, b) => b.s - a.s, owed: (a, b) => b.w - a.w || b.s - a.s, value: (a, b) => b.v - a.v || b.s - a.s, addr: (a, b) => a.a.localeCompare(b.a),
+    };
+    return out.sort(by[sort]);
+  }, [all, sig, sort, q]);
+  const sorts = SORTS.filter((s) => !s.need || market[s.need]);
+  const busy = loading && (sig >= 0 || q.trim() !== "" || sort !== "score");
+
+  return (
+    <section aria-label="Deals">
+      <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg/85 px-4 py-3 backdrop-blur-xl">
+        <div className="flex items-center gap-2">
+          <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none]">
+            <FilterChip on={sig < 0} onClick={() => { setSig(-1); setN(PAGE); }} label="All" n={market.listed} />
+            {market.sigs.map((s, i) => s.n > 0 && <FilterChip key={s.label} on={sig === i} onClick={() => { setSig(sig === i ? -1 : i); setN(PAGE); }} label={s.label} n={s.n} />)}
+          </div>
+          <label className="shrink-0">
+            <span className="sr-only">Sort deals</span>
+            <select value={sort} onChange={(e) => { setSort(e.target.value as SortKey); setN(PAGE); }}
+              className="h-9 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-text focus:border-accent focus:outline-none">
+              {sorts.map((s) => <option key={s.k} value={s.k}>{s.label}</option>)}
+            </select>
+          </label>
+        </div>
+        {q.trim() && (
+          <div className="mt-2 flex items-center gap-2 text-sm text-muted">
+            Results for <Chip>{q.trim()}</Chip>
+            <button type="button" onClick={() => setQ("")} className="text-accent hover:underline">Clear</button>
+          </div>
+        )}
+      </div>
+      <p className="mt-4 text-sm text-muted num" aria-live="polite">
+        {busy ? "Loading all deals…" : `${filtered.length.toLocaleString("en-US")} ${filtered.length === 1 ? "deal" : "deals"}`}
+      </p>
+      {busy ? (
+        <div className="mt-3 grid gap-3 md:grid-cols-2">{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-36" />)}</div>
+      ) : filtered.length ? (
+        <>
+          <div className="mt-3 grid gap-3 md:grid-cols-2">{filtered.slice(0, n).map((r) => <LeadCard key={r.id} row={r} market={market.key} />)}</div>
+          {n < filtered.length && (
+            <div className="mt-6 flex justify-center">
+              <Button variant="secondary" onClick={() => setN(n + PAGE)}>Show more <span className="text-muted num">({(filtered.length - n).toLocaleString("en-US")} left)</span></Button>
+            </div>
+          )}
+        </>
+      ) : (
+        <div className="mt-3"><EmptyState title="No deals match" action={<Button variant="secondary" onClick={() => { setSig(-1); setQ(""); }}>Clear filters</Button>}>Try another signal or a shorter search.</EmptyState></div>
+      )}
+    </section>
+  );
+}
+
+function FilterChip({ on, onClick, label, n }: { on: boolean; onClick: () => void; label: string; n: number }) {
+  return (
+    <button type="button" aria-pressed={on} onClick={onClick}
+      className={`inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-muted hover:bg-hover hover:text-text"}`}>
+      {label}<span className={`num text-xs ${on ? "text-accent" : "text-faint"}`}>{n.toLocaleString("en-US")}</span>
+    </button>
+  );
+}
