@@ -61,28 +61,29 @@
     "page": 2000,
     "where": "LU IN ('R1','R2','R3') AND (MAIL_STATE <> 'MA' OR (OWN_OCC = 'N' AND NOT (UPPER(CAST(ST_NUM AS VARCHAR(10)) || ' ' || ST_NAME) LIKE UPPER(MAIL_STREET_ADDRESS) || '%')) OR (OVERALL_COND IN ('P - Poor','F - Fair') AND UPPER(CAST(ST_NUM AS VARCHAR(10)) || ' ' || ST_NAME) = UPPER(MAIL_STREET_ADDRESS)))",
     "map": {
-     "tag": "PID",
+     "tag": "pid",
      "addr": [
-      "ST_NUM",
-      "ST_NAME"
+      "st_num",
+      "st_name"
      ],
-     "zip": "ZIP_CODE",
-     "muni": "CITY",
-     "owner": "OWNER",
-     "mail": "MAIL_STREET_ADDRESS",
-     "mail_city": "MAIL_CITY",
-     "mail_state": "MAIL_STATE",
-     "mail_zip": "MAIL_ZIP_CODE",
-     "landuse": "LU",
-     "units": "RES_UNITS",
-     "year": "YR_BUILT",
-     "res_sqft": "LIVING_AREA",
-     "value": "TOTAL_VALUE"
+     "zip": "zip_code",
+     "muni": "city",
+     "owner": "owner",
+     "mail": "mail_street_address",
+     "mail_city": "mail_city",
+     "mail_state": "mail_state",
+     "mail_zip": "mail_zip_code",
+     "landuse": "lu",
+     "units": "res_units",
+     "year": "yr_built",
+     "res_sqft": "living_area",
+     "value": "total_value"
     },
     "extra": [
-     "OVERALL_COND",
-     "OWN_OCC"
-    ]
+     "overall_cond",
+     "own_occ"
+    ],
+    "order": "objectid"
    },
    "signals": [
     {
@@ -197,7 +198,7 @@
      "name": "condition",
      "weight": 35,
      "label": "building condition poor (assessor)",
-     "field": "OVERALL_COND",
+     "field": "overall_cond",
      "in": [
       "P - Poor"
      ]
@@ -206,7 +207,7 @@
      "name": "condition_fair",
      "weight": 15,
      "label": "building condition fair (assessor)",
-     "field": "OVERALL_COND",
+     "field": "overall_cond",
      "in": [
       "F - Fair"
      ]
