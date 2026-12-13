@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.tsx";
 import { ActiveChips } from "@/components/Assistant.tsx";
 import { setSpec, specs } from "@/lib/assist.ts";
@@ -15,7 +15,8 @@ const SORTS: { k: SortKey; label: string; need?: "hasOwed" | "hasValue" }[] = [
 
 /** Market list: sticky filter bar (signal chips with counts, search, sort), then paged lead cards.
  *  The server renders the first page; the full compact list (/d/<market>.json) loads after first paint. */
-export function MarketBrowser({ market, initial }: { market: Market; initial: Row[] }) {
+/** `slot` puts one full-width notice inside the list, before the card at index `at` (the Deals tab uses it for the add-on prompt). */
+export function MarketBrowser({ market, initial, slot }: { market: Market; initial: Row[]; slot?: { at: number; node: ReactNode } }) {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [sig, setSig] = useState(-1), [sort, setSort] = useState<SortKey>("score"), [q, setQ] = useState(""), [n, setN] = useState(PAGE);
 
@@ -97,7 +98,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
         <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{Array.from({ length: 6 }, (_, i) => <Skeleton key={i} className="h-36" />)}</div>
       ) : filtered.length ? (
         <>
-          <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{filtered.slice(0, n).map((r) => <LeadCard key={r.id} row={r} market={market.key} />)}</div>
+          <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{filtered.slice(0, n).map((r, i) => <Fragment key={r.id}>{slot && i === slot.at && <div className="@2xl:col-span-full">{slot.node}</div>}<LeadCard row={r} market={market.key} /></Fragment>)}</div>
           {n < filtered.length && (
             <div ref={more} className="mt-6 flex justify-center">
               <Button variant="secondary" onClick={() => setN(n + PAGE)}>Show more <span className="text-muted num">({(filtered.length - n).toLocaleString("en-US")} left)</span></Button>

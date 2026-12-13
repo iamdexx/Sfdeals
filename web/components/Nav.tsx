@@ -9,6 +9,7 @@ import { activeThread, deleteThread, newChat, openThread, threads, useThreadSync
 import { ageGroup } from "@/lib/threads.ts";
 import { TOOLS } from "@/lib/nav.ts";
 import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/assist.ts";
+import { pickMarket } from "@/lib/portfolio.ts";
 import { groupMarkets, matchMarkets, toggleFav } from "@/lib/markets.ts";
 
 export type M = { key: string; name: string; st: string; listed: number };
@@ -47,7 +48,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const flat: M[] = q.trim() ? hits : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
   // On the Deals tab and Cash buyers, picking a market just switches it in place (both follow the active market).
-  const go = (m?: M) => { if (!m) return; selectMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals" && path !== "/tools/buyers") router.push(`/m/${m.key}`); };
+  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals" && path !== "/tools/buyers") router.push(`/m/${m.key}`); };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (

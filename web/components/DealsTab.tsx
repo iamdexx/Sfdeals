@@ -3,6 +3,7 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
 import { Button, Card, EmptyState, Input, Skeleton } from "@/components/ui.tsx";
 import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/assist.ts";
+import { addonDismissed, addonInterest, dismissAddon, includedMarket, pickMarket, setInterest } from "@/lib/portfolio.ts";
 import { ago } from "@/lib/labels.ts";
 import { groupMarkets, matchMarkets } from "@/lib/markets.ts";
 import type { Market, Row } from "@/lib/types.ts";
@@ -20,8 +21,10 @@ export function DealsTab({ markets }: { markets: Market[] }) {
     const q = new URLSearchParams(location.search).get("m"); // share links: /deals?m=dallas_tx
     if (q && markets.some((x) => x.key === q)) selectMarket(q);
   }, [markets]);
-  const m = markets.find((x) => x.key === act);
-  const pick = (key: string) => { selectMarket(key); setChanging(false); window.scrollTo(0, 0); };
+  const inc = includedMarket.use(), interest = addonInterest.use(), dismissed = addonDismissed.use();
+  const m = markets.find((x) => x.key === act), incM = markets.find((x) => x.key === inc);
+  const pick = (key: string) => { pickMarket(key); setChanging(false); window.scrollTo(0, 0); }; // the first market picked becomes the included one
+  const isInc = !!m && m.key === inc, extra = !!m && !!incM && !isInc; // extra: browsing a market that is not the included one
 
   if (!ready) return <div aria-busy="true"><Skeleton className="h-24" /><Skeleton className="mt-4 h-40" /></div>;
 
@@ -38,16 +41,30 @@ export function DealsTab({ markets }: { markets: Market[] }) {
     <div>
       <Card className="flex flex-wrap items-center gap-3 p-4">
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-semibold uppercase tracking-wide text-faint">Deals in</p>
+          <p className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-faint">Deals in
+            {isInc && <span className="rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 text-[11px] normal-case tracking-normal text-accent">✓ Your included market</span>}</p>
           <h1 className="truncate text-2xl font-bold tracking-tight">{m.name}, {m.st}</h1>
-          <p className="mt-0.5 text-sm text-muted num">{m.listed > 0
-            ? `${nf(m.listed)} ranked deals · ${nf(m.hot)} strong signals${m.updated ? ` · updated ${ago(m.updated)}` : ""}`
-            : "County records coming soon"}</p>
+          <p className="mt-0.5 text-sm text-muted">{m.listed > 0 ? (m.updated ? `Updated ${ago(m.updated)}` : "Updated from public records") : "County records coming soon"}</p>
         </div>
         <Button variant="secondary" onClick={() => setChanging(true)}>Change market</Button>
       </Card>
+      {m.listed > 0 && !inc && (
+        <Card className="mt-3 flex flex-wrap items-center justify-between gap-3 p-4">
+          <p className="min-w-0 flex-1 text-sm text-muted">In the full product, one market is included with your account and extra markets are a paid add-on, coming soon. Make {m.name} your included market?</p>
+          <Button variant="secondary" onClick={() => includedMarket.set(m.key)}>Make {m.name} my included market</Button>
+        </Card>
+      )}
+      {extra && incM && (
+        <div role="note" className="mt-3 rounded-2xl border border-line-strong bg-accent-soft p-4">
+          <p className="text-sm"><b className="font-semibold">This isn&apos;t your included market ({incM.name}, {incM.st}).</b> Additional markets are a paid add-on in the full product, coming soon. Browsing {m.name} is free for now and nothing is locked.</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Button variant="secondary" onClick={() => selectMarket(incM.key)}>Back to {incM.name}</Button>
+            <Button variant="ghost" onClick={() => includedMarket.set(m.key)}>Make {m.name} my included market</Button>
+          </div>
+        </div>
+      )}
       <div className="mt-4">
-        {m.listed > 0 ? <MarketBrowser key={m.key} market={m} initial={NONE} /> : (
+        {m.listed > 0 ? <MarketBrowser key={m.key} market={m} initial={NONE} slot={extra ? { at: 2, node: <AddonPrompt market={m} state={interest.includes(m.key) ? "interested" : dismissed.includes(m.key) ? "dismissed" : "open"} /> } : undefined} /> : (
           <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`} action={<Button variant="secondary" onClick={() => setChanging(true)}>Choose another market</Button>}>
             We&apos;re working on getting this county&apos;s public distress records. Deals will appear here as soon as they&apos;re in.
           </EmptyState>
@@ -96,5 +113,33 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
         ))}
       </>)}
     </div>
+  );
+}
+
+/** "Add this market to your portfolio": a paid add-on that is not for sale yet. Non-blocking, no price, no payment, no login.
+ *  The two answers are remembered in this browser only. */
+function AddonPrompt({ market, state }: { market: Market; state: "open" | "dismissed" | "interested" }) {
+  const name = `${market.name}, ${market.st}`;
+  if (state === "interested") return (
+    <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-accent/40 bg-accent-soft p-4 text-sm">
+      <p className="min-w-0 flex-1"><b className="font-semibold">Noted: you&apos;re interested in adding {name}.</b> Saved on this device only. Add-ons aren&apos;t for sale yet and nothing was charged.</p>
+      <Button variant="ghost" onClick={() => setInterest(market.key, false)}>Undo</Button>
+    </div>
+  );
+  if (state === "dismissed") return (
+    <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-surface px-4 py-2 text-sm text-muted">
+      <span className="min-w-0 flex-1">Add {name} to your portfolio · paid add-on, coming soon</span>
+      <Button variant="ghost" onClick={() => setInterest(market.key, true)}>Notify me</Button>
+    </div>
+  );
+  return (
+    <section aria-label="Add this market to your portfolio" className="rounded-2xl border border-accent/40 bg-surface p-4 shadow-card">
+      <h2 className="text-base font-semibold">Add {name} to your portfolio?</h2>
+      <p className="mt-1 text-sm text-muted">Extra markets are a paid add-on, coming soon. There&apos;s no price yet, and nothing to buy or pay today. You can keep browsing this market free for now.</p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        <Button onClick={() => setInterest(market.key, true)}>Notify me</Button>
+        <Button variant="secondary" onClick={() => dismissAddon(market.key)}>Not now</Button>
+      </div>
+    </section>
   );
 }
