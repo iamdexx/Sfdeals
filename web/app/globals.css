@@ -84,6 +84,9 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
   .ap-docked { --ap: max(320px, min(var(--apw), calc(100vw - 856px))); padding-right: var(--ap); }
 }
 
+/* Phones: while the market chooser is on screen the floating Ask AI button would cover its pills; the tab bar's Ask AI tab is still there. */
+@media (max-width: 767px) { body:has([data-chooser]) button[aria-label="Open assistant"] { display: none; } }
+
 /* Chat home (/): ChatGPT-style plain canvas, no glow. */
 
 

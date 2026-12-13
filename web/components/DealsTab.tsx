@@ -97,7 +97,7 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
   const quick = [...favs, ...recent.filter((k) => !favs.includes(k))].map(by).filter((x): x is Market => !!x);
   const hits = q.trim() ? matchMarkets(q, markets).slice(0, 12) : [];
   return (
-    <div className="mt-5">
+    <div className="mt-5" data-chooser>
       <label className="block"><span className="sr-only">Search a city or state</span>
         <Input value={q} autoComplete="off" onChange={(e) => setQ(e.target.value)} placeholder="Search a city or state, e.g. Dallas, Texas, CA" aria-label="Search a city or state" />
       </label>
