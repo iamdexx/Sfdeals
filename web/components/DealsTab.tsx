@@ -1,8 +1,12 @@
 "use client";
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { useRouter } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
 import { Button, Card, EmptyState, Input, Skeleton } from "@/components/ui.tsx";
 import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/assist.ts";
+import { runQuery } from "@/components/Assistant.tsx";
+import { activeThread, newChat } from "@/lib/history.ts";
+import { PREVIEW } from "@/components/Assistant.tsx";
 import { addonDismissed, addonInterest, dismissAddon, includedMarket, pickMarket, setInterest } from "@/lib/portfolio.ts";
 import { ago } from "@/lib/labels.ts";
 import { groupMarkets, matchMarkets } from "@/lib/markets.ts";
@@ -48,6 +52,7 @@ export function DealsTab({ markets }: { markets: Market[] }) {
         </div>
         <Button variant="secondary" onClick={() => setChanging(true)}>Change market</Button>
       </Card>
+      <DealsAsk market={m} markets={markets} />
       {m.listed > 0 && !inc && (
         <Card className="mt-3 flex flex-wrap items-center justify-between gap-3 p-4">
           <p className="min-w-0 flex-1 text-sm text-muted">In the full product, one market is included with your account and extra markets are a paid add-on, coming soon. Make {m.name} your included market?</p>
@@ -141,5 +146,36 @@ function AddonPrompt({ market, state }: { market: Market; state: "open" | "dismi
         <Button variant="secondary" onClick={() => dismissAddon(market.key)}>Not now</Button>
       </div>
     </section>
+  );
+}
+
+/** A small ChatGPT-style composer, the homepage one (data-composer="home"), scoped to the selected market. Sending starts
+ *  a new chat in the existing chat flow and opens it at /?c=<id>. Preview only: the label says the assistant isn't connected. */
+function DealsAsk({ market, markets }: { market: Market; markets: Market[] }) {
+  const router = useRouter();
+  const [text, setText] = useState("");
+  const send = () => {
+    const q = text.trim(); if (!q) return;
+    selectMarket(market.key);
+    newChat();
+    runQuery(q, markets.map((x) => ({ key: x.key, name: x.name, st: x.st, listed: x.listed, sigs: x.sigs.map((s) => s.label), val: x.hasValue })), "/", {}, { page: true });
+    setText("");
+    // The chat history assigns the new chat its id right after the messages land; open that chat.
+    let tries = 0;
+    const go = () => { const id = activeThread.get(); if (id || tries++ > 20) router.push(id ? `/?c=${id}` : "/"); else setTimeout(go, 50); };
+    setTimeout(go, 0);
+  };
+  return (
+    <form className="mt-3" aria-label={`Ask about deals in ${market.name}`} onSubmit={(e) => { e.preventDefault(); send(); }}>
+      <div data-composer="home" className="flex min-h-14 items-end gap-2 rounded-[28px] border-[1.5px] border-[color-mix(in_srgb,var(--muted)_45%,transparent)] bg-raised p-1.5 pl-4 shadow-card transition-[border-color,box-shadow] focus-within:border-accent focus-within:shadow-card">
+        <label htmlFor="deals-ask" className="sr-only">Ask about deals in {market.name}</label>
+        <textarea id="deals-ask" rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
+          onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }}
+          placeholder={`Ask about deals in ${market.name}, e.g. vacant houses`}
+          className="max-h-40 min-h-12 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none" />
+        <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-11 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
+      </div>
+      <p className="mt-1.5 px-2 text-[11px] text-faint">{PREVIEW}. Answers open in the chat and use real public records.</p>
+    </form>
   );
 }
