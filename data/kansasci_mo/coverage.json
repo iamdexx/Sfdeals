@@ -1,10 +1,17 @@
 {
  "count": 41244,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Kansas City, MO",
+  "signal:Kansas City, MO:dangerous",
+  "signal:Kansas City, MO:fire",
+  "signal:Kansas City, MO:housing_case",
+  "signal:Kansas City, MO:nuisance_case",
+  "signal:Kansas City, MO:vacant_case"
+ ],
  "hot": 4213,
  "market": "kansasci_mo",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Kansas City, MO:dangerous: error: <urlopen error timed out>; signal:Kansas City, MO:fire: error: <urlopen error timed out>; signal:Kansas City, MO:vacant_case: error: <urlopen error timed out>; signal:Kansas City, MO:housing_case: error: <urlopen error timed out>; signal",
+ "stale_since": "2026-12-13T04:27:56Z",
+ "status": "stale",
  "updated": "2026-12-13T04:27:56Z"
 }

@@ -1,45 +1,90 @@
 {
+ "derived:arrears": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_rows": 1159,
+  "rows": 1159,
+  "status": "ok"
+ },
+ "derived:prior_arrears": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_rows": 1462,
+  "rows": 1462,
+  "status": "ok"
+ },
+ "derived:vacant": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_rows": 524,
+  "rows": 524,
+  "status": "ok"
+ },
  "parcels:Suffolk County": {
   "allow_empty": false,
-  "error": "Remote end closed connection without response",
-  "fetched_at": "2026-12-13T04:23:18Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:50:49Z",
+  "last_nonzero_at": "2026-12-13T11:50:49Z",
+  "last_nonzero_rows": 91266,
+  "rows": 91266,
+  "status": "ok"
  },
  "parcels:Suffolk County (Brookhaven)": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:23:06Z",
-  "last_nonzero_at": "2026-12-13T04:23:06Z",
+  "fetched_at": "2026-12-13T11:46:11Z",
+  "last_nonzero_at": "2026-12-13T11:46:11Z",
   "last_nonzero_rows": 22389,
   "rows": 22389,
   "status": "ok"
  },
  "parcels:Westchester County": {
   "allow_empty": false,
-  "error": "Remote end closed connection without response",
-  "fetched_at": "2026-12-13T04:23:30Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:54:54Z",
+  "last_nonzero_at": "2026-12-13T11:54:54Z",
+  "last_nonzero_rows": 70961,
+  "rows": 70961,
+  "status": "ok"
  },
  "signal:Suffolk County (Brookhaven):condition": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:22:58Z",
-  "last_nonzero_at": "2026-12-13T04:22:58Z",
+  "fetched_at": "2026-12-13T11:45:55Z",
+  "last_nonzero_at": "2026-12-13T11:45:55Z",
   "last_nonzero_rows": 1522,
   "rows": 1522,
+  "status": "ok"
+ },
+ "step:parcels": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:55:03Z",
+  "last_nonzero_at": "2026-12-13T11:55:03Z",
+  "last_nonzero_rows": 184616,
+  "rows": 184616,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_at": "2026-12-13T11:55:13Z",
+  "last_nonzero_rows": 131918,
+  "rows": 131918,
   "status": "ok"
  },
  "step:signals": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:22:58Z",
-  "last_nonzero_at": "2026-12-13T04:22:58Z",
+  "fetched_at": "2026-12-13T11:45:55Z",
+  "last_nonzero_at": "2026-12-13T11:45:55Z",
   "last_nonzero_rows": 1522,
   "rows": 1522,
   "status": "ok"

@@ -1,17 +1,17 @@
 {
  "parcels:Pima County": {
   "allow_empty": false,
-  "error": "HTTP Error 307: Temporary Redirect",
-  "fetched_at": "2026-12-13T04:25:06Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:46:47Z",
+  "last_nonzero_at": "2026-12-13T11:46:47Z",
+  "last_nonzero_rows": 147633,
+  "rows": 147633,
+  "status": "ok"
  },
  "signal:Pima County:housing_case": {
   "allow_empty": false,
   "error": "HTTP Error 307: Temporary Redirect",
-  "fetched_at": "2026-12-13T04:24:41Z",
+  "fetched_at": "2026-12-13T11:45:22Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
@@ -20,7 +20,7 @@
  "signal:Pima County:nuisance_case": {
   "allow_empty": false,
   "error": "HTTP Error 307: Temporary Redirect",
-  "fetched_at": "2026-12-13T04:24:54Z",
+  "fetched_at": "2026-12-13T11:45:35Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
@@ -29,10 +29,37 @@
  "signal:Pima County:vacant_case": {
   "allow_empty": false,
   "error": "HTTP Error 307: Temporary Redirect",
-  "fetched_at": "2026-12-13T04:24:28Z",
+  "fetched_at": "2026-12-13T11:45:10Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
   "status": "failed"
+ },
+ "step:parcels": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:46:51Z",
+  "last_nonzero_at": "2026-12-13T11:46:51Z",
+  "last_nonzero_rows": 147633,
+  "rows": 147633,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:46:56Z",
+  "last_nonzero_at": "2026-12-13T11:46:56Z",
+  "last_nonzero_rows": 61677,
+  "rows": 61677,
+  "status": "ok"
+ },
+ "step:signals": {
+  "allow_empty": true,
+  "error": null,
+  "fetched_at": "2026-12-13T11:45:35Z",
+  "last_nonzero_at": null,
+  "last_nonzero_rows": 0,
+  "rows": 0,
+  "status": "empty-ok"
  }
 }

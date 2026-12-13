@@ -1,9 +1,36 @@
 {
+ "derived:estate": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_rows": 206,
+  "rows": 206,
+  "status": "ok"
+ },
+ "derived:foreclosure_deed": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_rows": 49,
+  "rows": 49,
+  "status": "ok"
+ },
+ "derived:quitclaim": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_at": "2026-12-13T11:42:23Z",
+  "last_nonzero_rows": 700,
+  "rows": 700,
+  "status": "ok"
+ },
  "parcels:Hamilton County": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:37Z",
-  "last_nonzero_at": "2026-12-13T04:24:37Z",
+  "fetched_at": "2026-12-13T11:42:21Z",
+  "last_nonzero_at": "2026-12-13T11:42:21Z",
   "last_nonzero_rows": 30052,
   "rows": 30052,
   "status": "ok"
@@ -11,7 +38,7 @@
  "signal:Hamilton County:condemned": {
   "allow_empty": false,
   "error": "{'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []}",
-  "fetched_at": "2026-12-13T04:22:58Z",
+  "fetched_at": "2026-12-13T11:41:41Z",
   "last_nonzero_at": "2026-12-12T14:52:25Z",
   "last_nonzero_rows": 384,
   "rows": 0,
@@ -20,8 +47,8 @@
  "signal:Hamilton County:demolish": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:01Z",
-  "last_nonzero_at": "2026-12-13T04:24:01Z",
+  "fetched_at": "2026-12-13T11:41:43Z",
+  "last_nonzero_at": "2026-12-13T11:41:43Z",
   "last_nonzero_rows": 205,
   "rows": 205,
   "status": "ok"
@@ -29,8 +56,8 @@
  "signal:Hamilton County:foreclosure_filed": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:22:27Z",
-  "last_nonzero_at": "2026-12-13T04:22:27Z",
+  "fetched_at": "2026-12-13T11:41:10Z",
+  "last_nonzero_at": "2026-12-13T11:41:10Z",
   "last_nonzero_rows": 548,
   "rows": 548,
   "status": "ok"
@@ -38,8 +65,8 @@
  "signal:Hamilton County:tax_delinquent": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:22:26Z",
-  "last_nonzero_at": "2026-12-13T04:22:26Z",
+  "fetched_at": "2026-12-13T11:41:10Z",
+  "last_nonzero_at": "2026-12-13T11:41:10Z",
   "last_nonzero_rows": 1998,
   "rows": 1998,
   "status": "ok"
@@ -47,37 +74,55 @@
  "signal:Hamilton County:vacant_foreclosed": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:22:27Z",
-  "last_nonzero_at": "2026-12-13T04:22:27Z",
+  "fetched_at": "2026-12-13T11:41:10Z",
+  "last_nonzero_at": "2026-12-13T11:41:10Z",
   "last_nonzero_rows": 188,
   "rows": 188,
   "status": "ok"
  },
  "signal:Hamilton County:vacant_license": {
   "allow_empty": false,
-  "error": "{'code': 400, 'message': 'Failed to execute query.', 'details': []}",
-  "fetched_at": "2026-12-13T04:24:00Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:42Z",
+  "last_nonzero_at": "2026-12-13T11:41:42Z",
+  "last_nonzero_rows": 43,
+  "rows": 43,
+  "status": "ok"
  },
  "signal:Hamilton County:vacant_order": {
   "allow_empty": false,
-  "error": "{'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []}",
-  "fetched_at": "2026-12-13T04:23:29Z",
-  "last_nonzero_at": "2026-12-12T14:52:29Z",
-  "last_nonzero_rows": 636,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:42Z",
+  "last_nonzero_at": "2026-12-13T11:41:42Z",
+  "last_nonzero_rows": 338,
+  "rows": 338,
+  "status": "ok"
  },
  "step:parcels": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:38Z",
-  "last_nonzero_at": "2026-12-13T04:24:38Z",
+  "fetched_at": "2026-12-13T11:42:22Z",
+  "last_nonzero_at": "2026-12-13T11:42:22Z",
   "last_nonzero_rows": 30052,
   "rows": 30052,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:24Z",
+  "last_nonzero_at": "2026-12-13T11:42:24Z",
+  "last_nonzero_rows": 32977,
+  "rows": 32977,
+  "status": "ok"
+ },
+ "step:signals": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:43Z",
+  "last_nonzero_at": "2026-12-13T11:41:43Z",
+  "last_nonzero_rows": 3320,
+  "rows": 3320,
   "status": "ok"
  }
 }

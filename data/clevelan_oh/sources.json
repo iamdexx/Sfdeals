@@ -1,36 +1,54 @@
 {
+ "derived:tax_delq": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_rows": 9463,
+  "rows": 9463,
+  "status": "ok"
+ },
+ "derived:tax_foreclosure": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_rows": 2501,
+  "rows": 2501,
+  "status": "ok"
+ },
+ "derived:tax_lien": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_rows": 490,
+  "rows": 490,
+  "status": "ok"
+ },
  "parcels:Cuyahoga County": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:26:33Z",
-  "last_nonzero_at": "2026-12-13T04:26:33Z",
-  "last_nonzero_rows": 46840,
-  "rows": 46840,
+  "fetched_at": "2026-12-13T11:42:24Z",
+  "last_nonzero_at": "2026-12-13T11:42:24Z",
+  "last_nonzero_rows": 46839,
+  "rows": 46839,
   "status": "ok"
- },
- "parcels:Cuyahoga County#2": {
-  "allow_empty": false,
-  "error": "{'code': 499, 'details': [], 'message': 'Token Required'}",
-  "fetched_at": "2026-12-13T04:27:04Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
  },
  "signal:Cuyahoga County:boardup": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:54Z",
-  "last_nonzero_at": "2026-12-13T04:25:54Z",
-  "last_nonzero_rows": 2111,
-  "rows": 2111,
+  "fetched_at": "2026-12-13T11:41:17Z",
+  "last_nonzero_at": "2026-12-13T11:41:17Z",
+  "last_nonzero_rows": 2104,
+  "rows": 2104,
   "status": "ok"
  },
  "signal:Cuyahoga County:condemned": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:49Z",
-  "last_nonzero_at": "2026-12-13T04:25:49Z",
+  "fetched_at": "2026-12-13T11:41:09Z",
+  "last_nonzero_at": "2026-12-13T11:41:09Z",
   "last_nonzero_rows": 2569,
   "rows": 2569,
   "status": "ok"
@@ -38,8 +56,8 @@
  "signal:Cuyahoga County:fire": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:49Z",
-  "last_nonzero_at": "2026-12-13T04:25:49Z",
+  "fetched_at": "2026-12-13T11:41:10Z",
+  "last_nonzero_at": "2026-12-13T11:41:10Z",
   "last_nonzero_rows": 567,
   "rows": 567,
   "status": "ok"
@@ -47,8 +65,8 @@
  "signal:Cuyahoga County:housing_case": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:51Z",
-  "last_nonzero_at": "2026-12-13T04:25:51Z",
+  "fetched_at": "2026-12-13T11:41:15Z",
+  "last_nonzero_at": "2026-12-13T11:41:15Z",
   "last_nonzero_rows": 6413,
   "rows": 6413,
   "status": "ok"
@@ -56,19 +74,37 @@
  "signal:Cuyahoga County:vacant_viol": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:53Z",
-  "last_nonzero_at": "2026-12-13T04:25:53Z",
+  "fetched_at": "2026-12-13T11:41:16Z",
+  "last_nonzero_at": "2026-12-13T11:41:16Z",
   "last_nonzero_rows": 1003,
   "rows": 1003,
+  "status": "ok"
+ },
+ "step:parcels": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:25Z",
+  "last_nonzero_at": "2026-12-13T11:42:25Z",
+  "last_nonzero_rows": 46839,
+  "rows": 46839,
+  "status": "ok"
+ },
+ "step:score": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_at": "2026-12-13T11:42:27Z",
+  "last_nonzero_rows": 57415,
+  "rows": 57415,
   "status": "ok"
  },
  "step:signals": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:25:54Z",
-  "last_nonzero_at": "2026-12-13T04:25:54Z",
-  "last_nonzero_rows": 12663,
-  "rows": 12663,
+  "fetched_at": "2026-12-13T11:41:17Z",
+  "last_nonzero_at": "2026-12-13T11:41:17Z",
+  "last_nonzero_rows": 12656,
+  "rows": 12656,
   "status": "ok"
  }
 }

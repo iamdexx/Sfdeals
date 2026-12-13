@@ -1,9 +1,45 @@
 {
+ "derived:condition": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_at": null,
+  "last_nonzero_rows": 0,
+  "rows": 0,
+  "status": "failed"
+ },
+ "derived:condition_fair": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_at": null,
+  "last_nonzero_rows": 0,
+  "rows": 0,
+  "status": "failed"
+ },
+ "derived:estate": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_rows": 32,
+  "rows": 32,
+  "status": "ok"
+ },
+ "derived:heirs": {
+  "allow_empty": false,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_at": "2026-12-13T11:41:30Z",
+  "last_nonzero_rows": 26,
+  "rows": 26,
+  "status": "ok"
+ },
  "parcels:Middlesex County": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:09Z",
-  "last_nonzero_at": "2026-12-13T04:24:09Z",
+  "fetched_at": "2026-12-13T11:41:24Z",
+  "last_nonzero_at": "2026-12-13T11:41:24Z",
   "last_nonzero_rows": 19384,
   "rows": 19384,
   "status": "ok"
@@ -11,46 +47,55 @@
  "parcels:Suffolk County": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:14Z",
-  "last_nonzero_at": "2026-12-13T04:24:14Z",
+  "fetched_at": "2026-12-13T11:41:28Z",
+  "last_nonzero_at": "2026-12-13T11:41:28Z",
   "last_nonzero_rows": 1,
   "rows": 1,
   "status": "ok"
  },
  "signal:Suffolk County:abandoned": {
-  "allow_empty": false,
-  "error": "{'code': 404, 'details': [], 'message': 'Service not found'}",
-  "fetched_at": "2026-12-13T04:22:55Z",
+  "allow_empty": true,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:10Z",
   "last_nonzero_at": null,
   "last_nonzero_rows": 0,
   "rows": 0,
-  "status": "failed"
+  "status": "empty-ok"
  },
  "signal:Suffolk County:housing_complaint": {
   "allow_empty": false,
-  "error": "{'code': 404, 'details': [], 'message': 'Service not found'}",
-  "fetched_at": "2026-12-13T04:23:56Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:13Z",
+  "last_nonzero_at": "2026-12-13T11:41:13Z",
+  "last_nonzero_rows": 19,
+  "rows": 19,
+  "status": "ok"
  },
  "signal:Suffolk County:unsafe": {
   "allow_empty": false,
-  "error": "{'code': 404, 'details': [], 'message': 'Service not found'}",
-  "fetched_at": "2026-12-13T04:23:25Z",
-  "last_nonzero_at": null,
-  "last_nonzero_rows": 0,
-  "rows": 0,
-  "status": "failed"
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:11Z",
+  "last_nonzero_at": "2026-12-13T11:41:11Z",
+  "last_nonzero_rows": 25,
+  "rows": 25,
+  "status": "ok"
  },
  "step:parcels": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T04:24:15Z",
-  "last_nonzero_at": "2026-12-13T04:24:15Z",
+  "fetched_at": "2026-12-13T11:41:29Z",
+  "last_nonzero_at": "2026-12-13T11:41:29Z",
   "last_nonzero_rows": 19385,
   "rows": 19385,
+  "status": "ok"
+ },
+ "step:signals": {
+  "allow_empty": true,
+  "error": null,
+  "fetched_at": "2026-12-13T11:41:13Z",
+  "last_nonzero_at": "2026-12-13T11:41:13Z",
+  "last_nonzero_rows": 44,
+  "rows": 44,
   "status": "ok"
  }
 }
