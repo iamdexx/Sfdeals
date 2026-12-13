@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
@@ -9,7 +10,7 @@ import { activeThread, newChat } from "@/lib/history.ts";
 import { PREVIEW } from "@/components/Assistant.tsx";
 import { addonDismissed, addonInterest, dismissAddon, includedMarket, pickMarket, setInterest } from "@/lib/portfolio.ts";
 import { ago } from "@/lib/labels.ts";
-import { groupMarkets, matchMarkets } from "@/lib/markets.ts";
+import { closestMarkets, groupMarkets, matchMarkets } from "@/lib/markets.ts";
 import type { Market, Row } from "@/lib/types.ts";
 
 const NONE: Row[] = []; // module-level so MarketBrowser's effect does not see a new array on every render
@@ -96,6 +97,7 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
   const by = (k: string) => markets.find((x) => x.key === k);
   const quick = [...favs, ...recent.filter((k) => !favs.includes(k))].map(by).filter((x): x is Market => !!x);
   const hits = q.trim() ? matchMarkets(q, markets).slice(0, 12) : [];
+  const near = q.trim() && !hits.length ? closestMarkets(q, markets) : []; // FS-4: suggestions when nothing matches
   return (
     <div className="mt-5" data-chooser>
       <label className="block"><span className="sr-only">Search a city or state</span>
@@ -103,7 +105,14 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
       </label>
       {q.trim() ? (
         <div className="mt-4 flex flex-wrap gap-2">
-          {hits.length ? hits.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />) : <p className="text-sm text-muted">No market matches “{q}”. Try a state name or abbreviation.</p>}
+          {hits.length ? hits.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />) : <div className="w-full text-sm text-muted">
+            <p>No market matches “{q}”. Try a state name or abbreviation.</p>
+            <p className="mt-2 flex flex-wrap items-center gap-2">
+              {near.length > 0 && <span>Closest markets:</span>}
+              {near.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}
+              <Link href="/m" className="inline-flex min-h-11 items-center px-2 font-medium text-accent hover:underline">All markets</Link>
+            </p>
+          </div>}
         </div>
       ) : (<>
         {quick.length > 0 && <section aria-label="Recent and favorite markets" className="mt-5"><h2 className="mb-2 text-xs font-semibold uppercase tracking-wide text-faint">Recent</h2><div className="flex flex-wrap gap-2">{quick.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}</div></section>}

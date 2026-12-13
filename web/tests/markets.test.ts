@@ -111,3 +111,23 @@ test("nearbyMarkets: same state first, same region only, never itself or an empt
   assert.ok(n.includes("philadel_pa") && !n.includes("dallas_tx"));
   assert.deepEqual(nearbyMarkets(M[6], M, 2).map((m) => m.key), ["sanjose_ca"]);
 });
+
+test("FS-4: closest markets for a search that matches nothing are covered markets, typos first, max 3", async () => {
+  const { closestMarkets } = await import("../lib/markets.ts");
+  const R = [
+    ...M, { key: "phx", name: "Phoenix", st: "AZ", listed: 2636 }, { key: "omaha_ne", name: "Omaha", st: "NE", listed: 2546 },
+    { key: "stl", name: "St. Louis", st: "MO", listed: 2376 }, { key: "kansasci_mo", name: "Kansas City", st: "MO", listed: 2500 },
+  ];
+  assert.equal(matchMarkets("Bostn", R).length, 0);
+  assert.equal(closestMarkets("Bostn", R)[0].key, "boston_ma"); // typo: closest spelling first
+  assert.equal(closestMarkets("phily", R)[0].key, "philadel_pa"); // alias spelling
+  const sp = closestMarkets("Springfield", R);
+  assert.equal(sp.length, 3);
+  assert.deepEqual(sp.map((m) => m.key), ["phx", "omaha_ne", "buffalo_ny"]); // no alike spelling: largest listed, ties by name
+  assert.deepEqual(closestMarkets("Springfield MO", R).map((m) => m.key), ["kansasci_mo", "stl", "phx"]); // named state first
+  for (const q of ["Springfield", "Bostn", "xyzzy", "Springfield IL"]) {
+    const c = closestMarkets(q, R);
+    assert.ok(c.length <= 3 && c.every((m) => R.includes(m)), q); // only markets we cover
+  }
+  assert.deepEqual(closestMarkets("   ", R), []);
+});

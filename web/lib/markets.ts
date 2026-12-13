@@ -77,6 +77,52 @@ export function matchMarkets<M extends MarketLite>(q: string, markets: M[]): M[]
   return scored.sort((a, b) => b[1] - a[1]).map(([m]) => m);
 }
 
+/** Sørensen–Dice similarity on character bigrams, 0..1. */
+function dice(a: string, b: string): number {
+  if (a.length < 2 || b.length < 2) return a === b ? 1 : 0;
+  const grams = (s: string) => { const g = new Map<string, number>(); for (let i = 0; i < s.length - 1; i++) { const k = s.slice(i, i + 2); g.set(k, (g.get(k) ?? 0) + 1); } return g; };
+  const A = grams(a), B = grams(b); let hit = 0, na = 0, nb = 0;
+  for (const [k, n] of A) { na += n; hit += Math.min(n, B.get(k) ?? 0); }
+  for (const n of B.values()) nb += n;
+  return (2 * hit) / (na + nb);
+}
+
+/** How alike two normalized strings are, 0..1: the better of edit-distance similarity and bigram overlap. */
+const alike = (a: string, b: string) => Math.max(1 - lev(a, b) / Math.max(a.length, b.length, 1), dice(a, b));
+
+const ALIASES_BY_KEY: Record<string, string[]> = {};
+for (const [k, v] of Object.entries(ALIAS_NORM)) (ALIASES_BY_KEY[v] ??= []).push(k);
+
+/** Every spelling of a market a visitor might type: its name, its short label and its aliases. */
+function spellings(m: MarketLite): string[] {
+  const name = norm(m.name);
+  return [name, m.short ? norm(m.short) : "", ...(ALIASES_BY_KEY[m.key] ?? [])].filter(Boolean);
+}
+
+/** Suggestions for a search that matched nothing (FS-4): up to n covered markets, closest spelling first, compared
+ *  against names and aliases. Only when no market's spelling is at least loosely alike (best score under 0.45, e.g.
+ *  "Springfield"), fall back to the markets in the state the query names, if any, then the markets with the most
+ *  listed deals. Always real markets from the list passed in; never more than n. */
+export function closestMarkets<M extends MarketLite>(q: string, markets: M[], n = 3): M[] {
+  const full = norm(q); if (!full || !markets.length) return [];
+  // A trailing state ("bostn MA", "springfield, Missouri") narrows the suggestions to that state when we cover it.
+  const parts = full.split(" ");
+  let st = "", t = full;
+  for (let k = 1; k <= 2 && k < parts.length && !st; k++) {
+    const tail = parts.slice(-k).join(" ");
+    st = tail.length === 2 && STATE_NAMES[tail.toUpperCase()] ? tail.toUpperCase() : Object.keys(STATE_NAMES).find((a) => norm(STATE_NAMES[a]) === tail) ?? "";
+    if (st) t = parts.slice(0, -k).join(" ");
+  }
+  const pool = st && markets.some((m) => m.st.toUpperCase() === st) ? markets.filter((m) => m.st.toUpperCase() === st) : markets;
+  const ranked = pool.map((m) => [m, Math.max(...spellings(m).map((s) => alike(t, s)))] as const)
+    .sort((a, b) => b[1] - a[1] || (b[0].listed ?? 0) - (a[0].listed ?? 0) || a[0].name.localeCompare(b[0].name));
+  if (ranked[0][1] >= 0.45) return ranked.slice(0, n).map(([m]) => m);
+  const bySize = (a: M, b: M) => (b.listed ?? 0) - (a.listed ?? 0) || a.name.localeCompare(b.name);
+  const inState = st ? pool.filter((m) => m.st.toUpperCase() === st).sort(bySize) : [];
+  const rest = [...markets].sort(bySize).filter((m) => !inState.includes(m));
+  return [...inState, ...rest].slice(0, n);
+}
+
 function lev(a: string, b: string): number {
   const d = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) {
