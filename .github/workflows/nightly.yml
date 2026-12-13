@@ -75,6 +75,24 @@ jobs:
           path: ${{ runner.temp }}/outcome
           if-no-files-found: warn
           retention-days: 2
+      - name: forget dropped Cleveland county layer
+        # Deaven, Dec 13 2026: Cleveland runs on the public city layers only; the Cuyahoga County parcel layer
+        # (gis.cuyahogacounty.gov Open_Data_Parcels) is skipped indefinitely. sources.json keeps history per source,
+        # so the removed layer's old "parcels:Cuyahoga County#2" failure would otherwise stay listed in
+        # failed_sources forever. Only dropped once the config no longer references that layer.
+        if: always() && matrix.market == 'clevelan_oh'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          cfg = Path("sfdeals/metro/configs/clevelan_oh.json").read_text()
+          p = Path("data/clevelan_oh/sources.json")
+          if "gis.cuyahogacounty.gov" not in cfg and p.exists():
+              hist = json.loads(p.read_text())
+              if hist.pop("parcels:Cuyahoga County#2", None) is not None:
+                  p.write_text(json.dumps(hist, indent=1, sort_keys=True) + "\n")
+                  print("dropped stale sources.json record parcels:Cuyahoga County#2 (layer removed from config)")
+          PY
       - name: keep data
         # INTENTIONAL always(): a failed pull still uploads sources.json (the guard record) and the previous,
         # stale-stamped leads.json. Score never overwrites leads.json when a source guard trips.
@@ -109,6 +127,11 @@ jobs:
         with:
           pattern: data-*
           path: ${{ runner.temp }}/artifacts
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: outcome-*
+          path: ${{ runner.temp }}/outcomes
       - name: commit data
         env:
           BASE_SHA: ${{ github.sha }}
@@ -138,6 +161,15 @@ jobs:
           done
           echo "::error title=heartbeat::could not push data to main after 5 tries"
           exit 1
+      - name: market status summary
+        # per-market ok / stale / failing table on the job summary; fails only if every market pull failed.
+        # Reads the latest main's data/ so the table matches what this run published.
+        if: always()
+        env:
+          OUTCOMES: ${{ runner.temp }}/outcomes
+        run: |
+          git fetch -q origin main && git checkout -q origin/main -- data
+          python3 .github/scripts/heartbeat_summary.py "$OUTCOMES"
   site:
     # Vercel only: the app is deployed by the Vercel GitHub integration, which builds every push to main
     # (including the data commit this run's commit job pushes). No separate deploy step here.
