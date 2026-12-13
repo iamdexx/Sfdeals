@@ -149,7 +149,7 @@ const today=()=>new Date().toISOString().slice(0,10);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function load(){
   const file='leads.json';
-  try{const r=await fetch(`${DATA_ROOT}/${mk}/${file}?`+Date.now());if(!r.ok)throw Error('Lead data unavailable');const d=await r.json();leads=d.leads;meta=d;}catch(e){meta={error:String(e)}}
+  try{const r=await fetch(`${DATA_ROOT}/${mk}/${file}?`+Date.now());if(!r.ok)throw Error('Lead data unavailable');const d=await r.json();leads=d.leads;meta=d;SFDMetro.setPublishedOrder(d.leads);}catch(e){meta={error:String(e)}}
   for(const [t,c] of Object.entries(S.crm)){if(c.lead&&touched(c)&&!leads.some(l=>l.tag===t))leads.push({...c.lead,stale:true})}
   holdSync();
   try{buyers=await (await fetch(`${DATA_ROOT}/${mk}/buyers.json?`+Date.now())).json()}catch(e){buyers=[]}
@@ -176,7 +176,7 @@ function holdSync(){
 const heldTags=()=>new Set((S.held||[]).map(h=>h.tag));
 const newSince=()=>{const t=heldTags();return leads.slice(0,HOLD).filter(l=>!t.has(l.tag)).length};
 function refreshList(){S.held=null;holdSync();leadsView()}
-const compareLeads=SFDMetro.tieOrder;  // raw score, families, newest signal date, address: same order as the pipeline
+const compareLeads=SFDMetro.tieOrder;  // raw score, families, newest signal, then published pipeline position (same-day time of day), address: same order as the pipeline
 // Leads = the shared metro template (metro-template.js), parameterized only by the metro name and its data path.
 function leadsView(){
   const held=heldTags(),rows=leads.filter(l=>held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort(compareLeads);

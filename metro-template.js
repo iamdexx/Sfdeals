@@ -104,8 +104,25 @@
    * name + dataPath identify the metro; meta/rows are what dataPath/leads.json holds. */
   // the published score is clamped to 100; score_raw (only on leads that were above 100) keeps the real order. Ties on the shown score break on it first.
   function rawScore(l) { return l.score_raw != null ? l.score_raw : l.score; }
-  // Same order as the pipeline (sfdeals/metro/rank.py): raw score, then independent signal families (nfam), then newest signal date (last_sig, YYYY-MM-DD; undated last), then address. Value is not a step.
-  function tieOrder(a, b) { return rawScore(b) - rawScore(a) || (b.nfam || 0) - (a.nfam || 0) || String(b.last_sig || '').localeCompare(String(a.last_sig || '')) || String(a.addr || '').localeCompare(String(b.addr || '')); }
+  // Same order as the pipeline (sfdeals/metro/rank.py rank_key): raw score, then independent signal families (nfam), then newest signal (last_sig; undated last), then address. Value is not a step.
+  // rank.py compares the full signal timestamp (_last, epoch ms), but publishes last_sig as the date only (YYYY-MM-DD), so same-day leads
+  // can be ordered by time of day in a way the published fields cannot reproduce. leads.json is written in pipeline order, so when raw score,
+  // nfam and last_sig all tie, leads from the published file keep their published position (setPublishedOrder); anything else falls to address.
+  var pubPos = null;
+  function setPublishedOrder(rows) {
+    pubPos = new Map();
+    (rows || []).forEach(function (l, i) { if (l && l.tag != null && !pubPos.has(String(l.tag))) pubPos.set(String(l.tag), i); });
+  }
+  function cmpStr(x, y) { return x < y ? -1 : x > y ? 1 : 0; }  // code-point order, like Python string comparison
+  function tieOrder(a, b) {
+    var d = rawScore(b) - rawScore(a) || (b.nfam || 0) - (a.nfam || 0) || cmpStr(String(b.last_sig || ''), String(a.last_sig || ''));
+    if (d) return d;
+    if (pubPos && a.tag != null && b.tag != null) {
+      var ia = pubPos.get(String(a.tag)), ib = pubPos.get(String(b.tag));
+      if (ia !== undefined && ib !== undefined) return ia - ib;
+    }
+    return cmpStr(String(a.addr || ''), String(b.addr || ''));
+  }
   function render(c) {
     var q = st.q.toLowerCase();
     var match = function (l, s) { return s === 'all' || (l.why || []).some(function (w) { return w.indexOf(s) >= 0; }); };
@@ -152,5 +169,5 @@
     return list;
   }
   function reset() { st = {mode: 'list', q: '', sig: 'all', sort: 'score'}; }
-  window.SFDMetro = {rawScore: rawScore, tieOrder: tieOrder, cardHtml: cardHtml, heroHtml: heroHtml, badge: badge, writeup: writeup, topSeverity: topSeverity, WORD: WORD, human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
+  window.SFDMetro = {rawScore: rawScore, tieOrder: tieOrder, setPublishedOrder: setPublishedOrder, cardHtml: cardHtml, heroHtml: heroHtml, badge: badge, writeup: writeup, topSeverity: topSeverity, WORD: WORD, human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
 })();
