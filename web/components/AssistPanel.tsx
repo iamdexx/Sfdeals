@@ -67,7 +67,7 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
       <span title={PREVIEW} className="rounded-full border border-med/40 bg-med/10 px-1.5 py-0.5 text-[10px] font-semibold uppercase text-med">Preview</span>
     </div>
   );
-  const iconBtn = "grid size-9 place-items-center rounded-lg text-muted hover:bg-hover hover:text-text";
+  const iconBtn = "grid size-11 place-items-center rounded-lg text-muted hover:bg-hover hover:text-text";
 
   if (!L.open) return (
     <button type="button" onClick={() => setP({ open: true })} aria-label="Open assistant"
@@ -93,7 +93,7 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
       className={`fixed inset-x-0 bottom-[var(--tabh)] z-40 flex flex-col rounded-t-3xl border border-b-0 border-line-strong bg-surface shadow-[0_-12px_40px_-16px_rgb(31_27_22/0.35)] ${L.full ? "h-[calc(88dvh-var(--tabh))]" : "max-h-[46dvh]"}`}
       style={{ paddingBottom: "var(--tabh-pad)" }}>
       <div className="flex shrink-0 items-center justify-between px-4 pt-2">
-        <button type="button" onClick={() => setP({ full: !L.full })} className="flex items-center gap-2" aria-label={L.full ? "Shrink assistant" : "Expand assistant"}>{title}</button>
+        <button type="button" onClick={() => setP({ full: !L.full })} className="flex min-h-11 items-center gap-2" aria-label={L.full ? "Shrink assistant" : "Expand assistant"}>{title}</button>
         <div className="flex items-center gap-0.5">
           <ModeTabs />
           <button type="button" onClick={() => setP({ full: !L.full })} aria-label={L.full ? "Shrink assistant" : "Expand assistant"} className={iconBtn}>{L.full ? "▾" : "▴"}</button>

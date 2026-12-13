@@ -14,7 +14,7 @@ export function ModeTabs() {
   const mode = panel.use().mode ?? "chat";
   const tab = (m: "chat" | "alerts", label: string) => (
     <button type="button" role="tab" aria-selected={mode === m} onClick={() => setMode(m)}
-      className={`h-8 rounded-lg px-3 text-xs font-semibold transition ${mode === m ? "bg-surface text-text shadow-card" : "text-muted hover:text-text"}`}>{label}</button>
+      className={`h-11 rounded-lg px-3 text-xs font-semibold transition ${mode === m ? "bg-surface text-text shadow-card" : "text-muted hover:text-text"}`}>{label}</button>
   );
   return <div role="tablist" aria-label="Assistant mode" className="flex rounded-xl bg-hover p-0.5">{tab("chat", "Chat")}{tab("alerts", "🔔 Alerts")}</div>;
 }

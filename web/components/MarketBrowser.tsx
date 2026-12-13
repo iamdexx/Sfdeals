@@ -88,7 +88,7 @@ export function MarketBrowser({ market, initial, slot, searchable = false }: { m
           <label className="shrink-0 max-md:self-end">
             <span className="sr-only">Sort deals</span>
             <select value={sort} onChange={(e) => { setSort(e.target.value as SortKey); setN(PAGE); }}
-              className="h-9 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-text focus:border-accent focus:outline-none">
+              className="h-11 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-text focus:border-accent focus:outline-none">
               {sorts.map((s) => <option key={s.k} value={s.k}>{s.label}</option>)}
             </select>
           </label>
@@ -125,7 +125,7 @@ export function MarketBrowser({ market, initial, slot, searchable = false }: { m
 function FilterChip({ on, onClick, label, n }: { on: boolean; onClick: () => void; label: string; n: number }) {
   return (
     <button type="button" aria-pressed={on} onClick={onClick}
-      className={`inline-flex h-9 shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-muted hover:bg-hover hover:text-text"}`}>
+      className={`inline-flex h-11 shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-muted hover:bg-hover hover:text-text"}`}>
       {label}<span className={`num text-xs ${on ? "text-accent" : "text-faint"}`}>{n.toLocaleString("en-US")}</span>
     </button>
   );
