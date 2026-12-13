@@ -113,46 +113,47 @@ def run():
         if GOVBANK.search(p["owner"]) or not p["owner"]:
             continue
         score, why, signals, strong = 0, [], {}, bool(s and any(s.get(k) for k in STRONG))
+        fam = {}  # family -> highest weight: tax, foreclosure, vacancy and code enforcement each count once (see sfdeals/metro/families.py)
+        bump = lambda f, w: fam.__setitem__(f, max(fam.get(f, 0), w))  # noqa: E731
         if absentee:
             score += W["absentee"]; why.append("absentee")
             if p["mail_state"] and p["mail_state"] != "MO":
                 score += W["out_of_state"]; why.append("out of state")
         if tax_delinquent(p):
             strong = True
-            score += W["tax"]; why.append("tax delinquent $%s" % format(int(p["tax_bal"]), ","))
-            if p["tax_bal"] > 5000:
-                score += W["tax_big"]
+            why.append("tax delinquent $%s" % format(int(p["tax_bal"]), ","))
+            bump("tax", W["tax"] + (W["tax_big"] if p["tax_bal"] > 5000 else 0))
             signals["tax"] = [{"amount": p["tax_bal"], "year": "", "legal": "city tax balance, more than a year behind"}]
         if p["vac_year"]:
             w, label = vacant_weight(p["vac_year"], this_year)
             strong = strong or w >= W["vacant_mid"]
-            score += w; why.append(label)
-            if vb and (vb.get("vmaj") or vb.get("unpd")):
-                score += W["vacant_bad"]
+            why.append(label)
+            bump("vacancy", w + (W["vacant_bad"] if vb and (vb.get("vmaj") or vb.get("unpd")) else 0))
             signals["vacant"] = [{**(vb or {}), "year": p["vac_year"]}]
         ins = (s or {}).get("inspections", [])
         if ins:
             strong = True
             kinds = {i["kind"] for i in ins}
             if "condemned" in kinds:
-                score += W["condemned"]; why.append("condemned")
+                bump("enforcement", W["condemned"]); why.append("condemned")
             elif "secure" in kinds:
-                score += W["secure"]; why.append("notice to secure")
+                bump("enforcement", W["secure"]); why.append("notice to secure")
             viol = [i for i in ins if i["kind"] == "violation"]
             if viol:
-                score += min(W["violation"] * len(viol), 45); why.append("%d code violation%s" % (len(viol), "s" if len(viol) > 1 else ""))
+                bump("enforcement", min(W["violation"] * len(viol), 45)); why.append("%d code violation%s" % (len(viol), "s" if len(viol) > 1 else ""))
             signals["citations"] = [{"date": i["date"], "type": i["result"], "action": i["text"] or i["type"]} for i in sorted(ins, key=lambda i: i["date"], reverse=True)]
         if s and s["landtax"]:
-            score += W["landtax"]; why.append("land tax sale"); signals["landtax"] = s["landtax"]
+            bump("tax", W["landtax"]); why.append("land tax sale"); signals["landtax"] = s["landtax"]
         if s and s["county_vacant"]:
             strong = True
-            score += W["county_vacant"]; why.append("vacant (county survey)"); signals["county_vacant"] = s["county_vacant"]
+            bump("vacancy", W["county_vacant"]); why.append("vacant (county survey)"); signals["county_vacant"] = s["county_vacant"]
         if s and s["taxsale"]:
-            score += W["taxsale"]; why.append("county tax sale (%s)" % s["taxsale"][0]["status"].lower()); signals["taxsale"] = s["taxsale"]
+            bump("tax", W["taxsale"]); why.append("county tax sale (%s)" % s["taxsale"][0]["status"].lower()); signals["taxsale"] = s["taxsale"]
         if s and s["trustee"]:
-            score += W["trustee"]; why.append("trustee sale %s" % s["trustee"][0]["date"]); signals["trustee"] = s["trustee"]
+            bump("foreclosure", W["trustee"]); why.append("trustee sale %s" % s["trustee"][0]["date"]); signals["trustee"] = s["trustee"]
         if s and s["recorder"]:
-            score += W["preforeclosure"]; why.append("pre-foreclosure filed %s" % s["recorder"][0]["date"]); signals["recorder"] = s["recorder"]
+            bump("foreclosure", W["preforeclosure"]); why.append("pre-foreclosure filed %s" % s["recorder"][0]["date"]); signals["recorder"] = s["recorder"]
+        score += sum(fam.values())
         if ENTITY.search(p["owner"]):
             score += W["entity"]; why.append("investor owned")
         if score <= 0:

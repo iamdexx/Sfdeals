@@ -64,7 +64,9 @@ def run():
             score += W["preforeclosure"]; f = s["foreclosure"][0]
             why.append("sheriff sale %s, judgment $%s" % (f.get("sale_date") or "", format(int(f["judgment"]), ",")))
         if s and s["reo"]:
-            score += W["reo"]; why.append("bank took it back")
+            if not (s and s["foreclosure"]):  # same foreclosure chain as the sheriff sale above: counted once, at the higher weight
+                score += W["reo"]
+            why.append("bank took it back")
         if ENTITY.search(p["owner"]):
             score += W["entity"]
         if not s and absentee:
