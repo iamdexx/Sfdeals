@@ -1,33 +1,29 @@
 @import "tailwindcss";
 
-/* Design tokens. Dark is the default; [data-theme="light"] swaps the same tokens. Surfaces step up in lightness
-   (bg < surface < raised) so cards read as layers, not flat gray. One accent (emerald) for actions and focus. */
-/* Design tokens. Light and dark are equal themes built from the same token names; the default is set in
-   lib/theme.ts. Surfaces are layered (bg < surface < raised) with visible borders so cards read clearly in both. */
-/* Design system: the homepage art is the north star (deep ink green, emerald glow, faint grid, scan line, score
-   pins, Bricolage Grotesque). Light is the default: a pale green-tinted canvas with deep green accents and the same grid
-   texture; dark is the hero panel itself. See docs/specs/design-system.md. */
+/* Warm paper palette (docs: SF Deals color scheme proposal, direction A). Warm neutral base; ONE accent, the eticahub green #55C28A,
+   used for primary buttons, score pins and focus. Green TEXT uses --link (#287050 light, a shade darker than the proposal's #2F7D5A so it stays AA on tinted fills; #7FE3B0 dark) because #55C28A is only 2:1 on
+   light backgrounds. Focus ring light: #2F7D5A. Severity tags use their own hues. No gradients, glows, grid or scan effects. Light is the default; dark is a toggle. */
 :root, [data-theme="light"] {
-  --bg: #f2f6f3; --bg-glow: rgb(16 185 129 / 0.16); --surface: #ffffff; --raised: #ffffff; --hover: #e9f2ed;
-  --line: rgb(6 46 34 / 0.10); --line-strong: rgb(6 46 34 / 0.18);
-  --text: #08261c; --muted: #44584f; --faint: #566b61;
-  --accent: #046a4b; --accent-ink: #ffffff; --accent-soft: rgb(4 120 87 / 0.10);
-  --hot: #b8182d; --strong: #b03a0a; --med: #8f5606; --tag: #536259;
-  --shadow: 0 1px 2px rgb(5 20 15 / 0.06), 0 14px 32px -18px rgb(5 46 34 / 0.38);
-  --grid: rgb(4 120 87 / 0.07);
+  --bg: #F6F3EE; --surface: #FFFFFF; --raised: #EFEAE2; --hover: #E6DFD3;
+  --line: #E3DCD1; --line-strong: #CFC6B8;
+  --text: #1F1B16; --muted: #5C554C; --faint: #6F675D;
+  --accent: #55C28A; --accent-ink: #0B1F17; --accent-soft: rgb(85 194 138 / 0.16); --link: #287050; --ring: #2F7D5A;
+  --hot: #B3261E; --strong: #9A4708; --med: #7A5C0E; --tag: #5C554C;
+  --hot-bg: #F9E7E4; --strong-bg: #F8EBDD; --med-bg: #F5EFD9; --tag-bg: #ECE7DF;
+  --shadow: 0 1px 2px rgb(31 27 22 / 0.06), 0 10px 24px -16px rgb(31 27 22 / 0.22);
   color-scheme: light;
 }
 [data-theme="dark"] {
-  --bg: #05140f; --bg-glow: rgb(16 185 129 / 0.22); --surface: #0a1f18; --raised: #0f2a21; --hover: #143428;
-  --line: rgb(167 243 208 / 0.10); --line-strong: rgb(167 243 208 / 0.20);
-  --text: #ecfdf5; --muted: #a7c4b8; --faint: #7f9c90;
-  --accent: #34d399; --accent-ink: #032018; --accent-soft: rgb(52 211 153 / 0.14);
-  --hot: #fb7185; --strong: #fb923c; --med: #fcd34d; --tag: #94a89f;
-  --shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 18px 40px -18px rgb(0 0 0 / 0.85);
-  --grid: rgb(167 243 208 / 0.05);
+  --bg: #1B1814; --surface: #24201B; --raised: #2E2922; --hover: #38322A;
+  --line: #3A342C; --line-strong: #4E463B;
+  --text: #F3EEE6; --muted: #C2B9AC; --faint: #A3998B;
+  --accent: #55C28A; --accent-ink: #0B1F17; --accent-soft: rgb(85 194 138 / 0.18); --link: #7FE3B0; --ring: #55C28A;
+  --hot: #F28B82; --strong: #F0A35E; --med: #E0C36A; --tag: #BDB3A5;
+  --hot-bg: #3A2320; --strong-bg: #3A2C1E; --med-bg: #35301D; --tag-bg: #322D26;
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 28px -16px rgb(0 0 0 / 0.6);
   color-scheme: dark;
 }
-:root { --ink: #05140f; --ink-2: #071d16; --glow: #34d399; --tabh: 0px; --tabh-pad: env(safe-area-inset-bottom); }
+:root { --tabh: 0px; --tabh-pad: env(safe-area-inset-bottom); }
 @media (max-width: 767px) { :root { --tabh: calc(3.75rem + env(safe-area-inset-bottom)); --tabh-pad: 0px; } }
 
 @theme inline {
@@ -36,9 +32,12 @@
   --color-text: var(--text); --color-muted: var(--muted); --color-faint: var(--faint);
   --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
   --color-hot: var(--hot); --color-strong: var(--strong); --color-med: var(--med); --color-tag: var(--tag);
+  --color-link: var(--link); --color-ring: var(--ring);
+  --color-hot-bg: var(--hot-bg); --color-strong-bg: var(--strong-bg); --color-med-bg: var(--med-bg); --color-tag-bg: var(--tag-bg);
+
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-display-face), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --shadow-glow: 0 14px 34px -14px rgb(16 185 129 / 0.75);
+  --shadow-glow: 0 0 #0000;
   --radius-card: 1.25rem;
   --shadow-card: var(--shadow);
   /* Type scale (1.2 ratio) */
@@ -50,33 +49,14 @@ html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%
 body { overflow-x: clip; }
 body {
   min-height: 100dvh; font-feature-settings: "cv11", "ss01";
-  background:
-    radial-gradient(1000px 460px at 12% -120px, var(--bg-glow), transparent 70%) no-repeat,
-    radial-gradient(800px 380px at 100% 0, rgb(45 212 191 / 0.08), transparent 70%) no-repeat,
-    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 44px 44px,
-    var(--bg);
-  background-attachment: scroll;
+  background: var(--bg);
 }
 h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
-/* The hero panel as a reusable surface: top bar, tab bar, ink sections. */
-.ink-panel {
-  background:
-    radial-gradient(600px 120px at 10% 0, rgb(16 185 129 / 0.28), transparent 70%),
-    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(180deg, var(--ink), var(--ink-2));
-  color: #fff;
-}
-.ink-panel select { color: #fff; background-color: rgb(255 255 255 / 0.06); border-color: rgb(255 255 255 / 0.16); }
-.ink-panel select option { color: #08261c; background: #fff; }
-/* Signature scan line: a thin emerald sweep along the bottom edge of ink surfaces. */
-.scan-edge { position: relative; overflow: hidden; }
-.scan-edge::after { content: ""; position: absolute; left: -30%; bottom: 0; height: 1px; width: 30%; background: linear-gradient(90deg, transparent, var(--glow), transparent); animation: edge-scan 6s linear infinite; }
-@keyframes edge-scan { to { left: 100%; } }
-/* Cards lift and pick up the emerald edge on hover, like the hero pins. */
+/* Flat panel surface (was the dark ink panel). Kept as a class so older markup still renders on tokens. */
+.ink-panel { background: var(--raised); color: var(--text); }
+/* Cards lift a little on hover; the edge firms up. No colored glow. */
 .lift { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-.lift:hover { transform: translateY(-2px); box-shadow: var(--shadow), 0 0 0 1px rgb(16 185 129 / 0.35), 0 18px 40px -22px rgb(16 185 129 / 0.6); }
+.lift:hover { transform: translateY(-2px); border-color: var(--line-strong); }
 /* Scroll reveal (Reveal component). */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
 .reveal.in { opacity: 1; transform: none; }
@@ -85,7 +65,7 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 .hk-drawer { animation: hk-drawer .25s ease-out both; }
 .hk-sheet { animation: hk-sheet .25s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } .lift:hover { transform: none; } }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 10px; }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 10px; }
 ::selection { background: var(--accent-soft); }
 [data-theme="dark"] .when-dark-hide, :root:not([data-theme="dark"]) .when-light-hide { display: none; }
 .num { font-variant-numeric: tabular-nums; }
@@ -118,11 +98,11 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 .hk-dot { animation: hk-dot 1.6s ease-out infinite; }
 
 /* Chat feedback: a brief glow when results or a tool card appear or change (lib/reveal.ts). */
-@keyframes sfd-flash { 0% { box-shadow: 0 0 0 0 rgb(16 185 129 / 0); } 25% { box-shadow: 0 0 0 4px rgb(16 185 129 / .45), 0 0 32px -6px rgb(16 185 129 / .6); } 100% { box-shadow: 0 0 0 0 rgb(16 185 129 / 0); } }
+@keyframes sfd-flash { 0% { outline: 2px solid var(--line-strong); outline-offset: 2px; } 100% { outline: 2px solid transparent; outline-offset: 2px; } }
 .flash { animation: sfd-flash 1.3s ease-out; border-radius: 1.25rem; }
 @keyframes sfd-count { from { opacity: 0; transform: translateY(-6px) scale(.96); } to { opacity: 1; transform: none; } }
 .count-pop { animation: sfd-count .35s ease-out; }
-@media (prefers-reduced-motion: reduce) { .flash { animation: none; outline: 2px solid rgb(16 185 129 / .6); outline-offset: 2px; } .count-pop { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; outline: 2px solid var(--line-strong); outline-offset: 2px; } .count-pop { animation: none; } }
 
 /* Deal cards: a short fade and small rise when they appear (opacity and transform only, so no layout shift). The
    stagger is capped at the sixth card; everything is off under prefers-reduced-motion. */
@@ -131,3 +111,8 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 .card-in:nth-child(2) { animation-delay: 30ms; } .card-in:nth-child(3) { animation-delay: 60ms; } .card-in:nth-child(4) { animation-delay: 90ms; }
 .card-in:nth-child(5) { animation-delay: 120ms; } .card-in:nth-child(n+6) { animation-delay: 150ms; }
 @media (prefers-reduced-motion: reduce) { .card-in { animation: none; } }
+
+/* Warm paper: readable accent text and focus. #55C28A is the accent FILL; as text it is only ~2:1 on light, so every text-accent use renders in --link,
+   and focus borders use the ring color. (Unlayered, so it wins over the utilities layer.) */
+.text-accent, .hover\:text-accent:hover, .focus\:text-accent:focus { color: var(--link); }
+.focus\:border-accent:focus, .focus-within\:border-accent:focus-within, .hover\:border-accent:hover { border-color: var(--ring); }
