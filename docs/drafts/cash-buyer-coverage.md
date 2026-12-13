@@ -69,7 +69,7 @@ Fix classes: **parser (code)** = data is already pulled and a date or price form
 | houston_tx | Texas does not disclose sale prices. Harris layer has new_owner_date (epoch ms) but no price; config maps sale_date only | code (date-only mode) | S2 recent entity buyers, date only (no cash claim) |
 | imperial_ca | Imperial layer has DocumentNo only; no price | paid or request | none found free |
 | indianap_in | Marion layer has no sale fields | no free source found | none found (Hub search only) |
-| jacksonv_fl | Duval layer has day/month/year sale fields (SALESLDD/MM/YY) but no sale price; config maps sale_price to CAMA_VAL, which is an appraisal value, not a price | new source + code | S3 FDOR statewide cadastral (SALE_PRC1, SALE_YR1, SALE_MO1; month precision) |
+| jacksonv_fl | Split date fields (S1): the Duval layer has the last sale price in `CAMA_VAL` (already mapped as `sale_price`) but the sale date is split across `SALESLYY`, `SALESLMM` and `SALESLDD` (4-digit year), which the parser does not combine, so no row has a date | parser (code): split date fields (S1) | S1 split-date join (`cash-buyer-s1-sale-date-parser.md`); no new source needed |
 | kansasci_mo | Kansas City layer has no sale fields | no free source found | none found (Hub search only) |
 | losangel_ca | LA assessor roll in the layer has no sale fields; free LA County sales file not found | paid or request | none found free; see Deaven items |
 | memphis_tn | Shelby layer has no sale fields; county host speaks legacy TLS only | no free source found | none found (Hub search only) |
@@ -92,8 +92,10 @@ Fix classes: **parser (code)** = data is already pulled and a date or price form
 | virginia_va | Parcel layer has no sale fields | new source (config + join) | S4 Virginia Beach Property_Sales (598,776 rows, Sale_Price, Sales_Date, GPIN) |
 
 ## Counts by fix class
-- Parser or small code change on data already pulled: **minneapo_mn, baltimor_md, boston_ma (Middlesex only), milwauke_wi** (4).
-- New free source: **virginia_va** (Virginia Beach Property_Sales), **jacksonv_fl** (FDOR statewide) (2).
+The 25 of 58 non-empty and 33 empty totals are unchanged by the 2026-12-13 Jacksonville correction; only its fix class moved.
+
+- Parser or small code change on data already pulled: **minneapo_mn, baltimor_md, boston_ma (Middlesex only), milwauke_wi, jacksonv_fl** (5). Corrected 2026-12-13: jacksonv_fl moved here from "new free source" after Code Engineer showed `CAMA_VAL` is the last sale price.
+- New free source: **virginia_va** (Virginia Beach Property_Sales) (1).
 - Date-only "recent entity buyers" mode (no price, no cash claim): **houston_tx, austin_tx, fresno_ca, sanfranc_ca** now; **sacramen_ca, tucson_az** once their parcel pulls return (6).
 - Owner-change diff from our own snapshots (needs history): dallas_tx, sananton_tx, saltlake_ut (3).
 - No free source found or paid: atlanta_ga, birmingh_al, buffalo_ny, grandrap_mi, indianap_in, kansasci_mo, memphis_tn, neworlea_la, omaha_ne, stl, ventura_ca, losangel_ca, orangeco_ca, sandiego_ca, sanjose_ca, sanberna_ca, imperial_ca (17), plus riversid_ca parked.

@@ -1,5 +1,7 @@
 # Fix spec (priority bug): jacksonv_fl maps `sale_price` to `CAMA_VAL`, an appraised value
 
+> **WITHDRAWN (2026-12-13).** Code Engineer corrected this spec: **`CAMA_VAL` is not an appraisal. It is Duval's last sale price.** On 6 parcels it matched the Duval Property Appraiser's sales history exactly. For example, 12492 Weeping Branch has a last sale of $324,400 on 5/15/2020 against a just value of $427,296, and $100 nominal deeds sit on homes with just values around $242k. `docs/sources-jacksonv_fl.md` says the same (`CAMA_VAL` is the last sale price). I re-read that record today: `12492 WEEPING BRANCH CIR`, `CAMA_VAL` 324400, `SALESLYY/MM/DD` 2020/5/15. **No change is to be made from this spec.** The mapping stays. Jacksonville's buyer list is empty because the sale date is split across `SALESLYY`, `SALESLMM` and `SALESLDD`, which the parser does not combine; that join is now in `cash-buyer-s1-sale-date-parser.md`. The text below is kept only as a record of the withdrawn proposal. Every claim in it that `CAMA_VAL` is an appraisal is wrong.
+
 Data Engineer (Product Scout) fix spec for Code Engineer. Draft only, no code. Requested by CEO Advisor (PM), 2026-12-13, as the first item in the cash-buyer follow-up. Evidence: `origin/main` config `sfdeals/metro/configs/jacksonv_fl.json`, published `data/jacksonv_fl/leads.json` and `buyers.json` (heartbeat of 2026-12-13 7:37 AM CT), `web/scripts/prepare-data.mjs`, and the live layer `https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0` (`?f=json`, read-only, 2026-12-13).
 
 ## The bug
