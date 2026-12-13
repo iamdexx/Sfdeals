@@ -1,12 +1,18 @@
 {
  "count": 29751,
  "failed_sources": [
-  "signal:Hamilton County:condemned"
+  "parcels:Hamilton County",
+  "signal:Hamilton County:condemned",
+  "signal:Hamilton County:demolish",
+  "signal:Hamilton County:foreclosure_filed",
+  "signal:Hamilton County:tax_delinquent",
+  "signal:Hamilton County:vacant_foreclosed",
+  "signal:Hamilton County:vacant_license"
  ],
  "hot": 3226,
  "market": "cincinna_oh",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Hamilton County:tax_delinquent: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>; signal:Hamilton County:foreclosure_filed: error: <urlopen erro",
+ "stale_since": "2026-12-13T13:36:29Z",
+ "status": "stale",
  "updated": "2026-12-13T13:36:29Z"
 }
