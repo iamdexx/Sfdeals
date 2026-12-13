@@ -36,9 +36,11 @@ jobs:
   pull:
     needs: plan
     runs-on: ubuntu-latest
-    # INTENTIONAL: only markets listed as "nonblocking" in their config may fail without failing the run.
-    # Every other market failing (error, 0 rows, >50% drop) fails the job and the workflow.
-    continue-on-error: ${{ contains(fromJson(needs.plan.outputs.nonblocking), matrix.market) }}
+    # Per-market isolation: a market whose pull fails (source error such as Riverside 403, Ventura/Sacramento 400,
+    # Cleveland county 499, 0 rows, >50% drop, crash or timeout) is logged and skipped. Its job stays green so it
+    # cannot turn the run red; the failure is recorded as an outcome artifact and listed in the commit job summary
+    # and in data/status.json (stale). Markets marked "nonblocking" in their config keep their reason there.
+    # Setup failures (checkout, python, pip) still fail the job.
     strategy:
       fail-fast: false
       matrix:
@@ -48,10 +50,31 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: python -m sfdeals.run ${{ matrix.market }} all
+      - name: pull market
+        id: pull
+        continue-on-error: true
+        run: python -m sfdeals.run ${{ matrix.market }} all
         timeout-minutes: 40
         env:
           TRACERFY_API_KEY: ${{ secrets.TRACERFY_API_KEY }}
+      - name: record market outcome
+        # outcome-<market> artifact: "success" or "failure", read by the commit job for the summary and the all-failed check
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/outcome"
+          outcome="${{ steps.pull.outcome }}"
+          echo "${outcome:-failure}" > "$RUNNER_TEMP/outcome/${{ matrix.market }}"
+          if [ "$outcome" != "success" ]; then
+            echo "::warning title=${{ matrix.market }} pull failed::outcome=$outcome; this market is skipped, its previous leads stay (stamped stale by the guard) and the other markets still publish"
+          fi
+      - name: upload outcome
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: outcome-${{ matrix.market }}
+          path: ${{ runner.temp }}/outcome
+          if-no-files-found: warn
+          retention-days: 2
       - name: keep data
         # INTENTIONAL always(): a failed pull still uploads sources.json (the guard record) and the previous,
         # stale-stamped leads.json. Score never overwrites leads.json when a source guard trips.
