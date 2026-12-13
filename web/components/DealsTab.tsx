@@ -55,7 +55,7 @@ export function DealsTab({ markets }: { markets: Market[] }) {
       <DealsAsk market={m} markets={markets} />
       {m.listed > 0 && !inc && (
         <Card className="mt-3 flex flex-wrap items-center justify-between gap-3 p-4">
-          <p className="min-w-0 flex-1 text-sm text-muted">In the full product, one market is included with your account and extra markets are a paid add-on, coming soon. Make {m.name} your included market?</p>
+          <p className="min-w-[14rem] flex-1 text-sm text-muted">In the full product, one market is included with your account and extra markets are a paid add-on, coming soon. Make {m.name} your included market?</p>
           <Button variant="secondary" onClick={() => includedMarket.set(m.key)}>Make {m.name} my included market</Button>
         </Card>
       )}
