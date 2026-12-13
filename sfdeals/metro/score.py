@@ -181,7 +181,12 @@ def run(key):
     publish_scores(top)  # after the sort and the cap: those stay on the raw sum; only the published number is clamped to 100
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
-    save("buyers.json", cash_buyers(parcels))
+    from ..util import market_dir
+    if (market_dir() / "sales_layer_failed.json").exists() and (market_dir() / "buyers.json").exists():
+        print(f"{key} sales_layer failed this run: previous buyers.json kept", flush=True)
+        (market_dir() / "sales_layer_failed.json").unlink(missing_ok=True)  # marker is per run, never published
+    else:
+        save("buyers.json", cash_buyers(parcels))
     if any(c["parcels"].get("buyers_mode") == "entity_date_only" for c in cfg["counties"]):  # S2a: separate data-only file
         save("recent_buyers.json", recent_entity_buyers(parcels, cfg))
     write_future_dates_rejected()

@@ -261,7 +261,63 @@ def run(key):
             failed.append(c["name"])
     if failed and not out:
         raise RuntimeError(f"{key}: every parcel source failed: {failed}")
+    join_sales_layers(key, cfg, out)
     save("parcels.json.gz", out)
     if failed:
         raise RuntimeError(f"{key}: parcel sources failed the row guard: {failed} (previous leads.json is kept)")
     return len(out)
+
+
+def join_sales(parcels, sales, jf="GPIN", pf="tag", date_f="Sales_Date", price_f="Sale_Price"):
+    """S4: attach the latest sale per parcel from a sales layer joined by tag. Returns parcels matched."""
+    latest = {}
+    for s in sales:
+        t = s.get(jf)
+        if t in (None, ""):
+            continue
+        t = str(t).strip()
+        d = sale_date(s.get(date_f))  # future dates are blanked by the shared rule
+        if not d:
+            continue
+        if t not in latest or d > latest[t][0]:
+            latest[t] = (d, s.get(price_f))
+    n = 0
+    for p in parcels:
+        hit = latest.get(str(p.get(pf) or "").strip())
+        if hit:
+            p["sale_date"] = hit[0]
+            p["sale_price"] = int(num(hit[1])) if num(hit[1]) else None
+            n += 1
+    return n
+
+
+def join_sales_layers(key, cfg, out):
+    """Opt-in county key sales_layer (cash-buyer S4, Virginia Beach). A failure is nonblocking: parcels keep no sale,
+    and score keeps the previous buyers.json (marker data/<m>/sales_layer_failed.json, removed on success)."""
+    from ..util import market_dir
+    marker = market_dir() / "sales_layer_failed.json"
+    specs = [c["sales_layer"] for c in cfg.get("counties", []) if c.get("sales_layer")]
+    if not specs:
+        return
+    import datetime as dt
+    ok = True
+    for sl in specs:
+        cutoff = (dt.date.today() - dt.timedelta(days=30 * sl.get("months", 18))).isoformat()
+        where = sl.get("where", "1=1").replace("{cutoff}", cutoff)
+        j = sl.get("join", {})
+        m = sl.get("map", {})
+        fields = ",".join(dict.fromkeys([j.get("sales_field", "GPIN"), m.get("sale_date", "Sales_Date"), m.get("sale_price", "Sale_Price")]))
+        try:
+            sales = list(arcgis(sl["url"], where, fields, page=sl.get("page", 2000), order=sl.get("order", "OBJECTID"),
+                                timeout=sl.get("timeout", 120)))
+            n = join_sales(out, sales, j.get("sales_field", "GPIN"), j.get("parcel_tag", "tag"),
+                           m.get("sale_date", "Sales_Date"), m.get("sale_price", "Sale_Price"))
+            print(f"{key} sales_layer: {len(sales)} sales, {n} parcels matched", flush=True)
+        except Exception as e:  # noqa: BLE001  nonblocking
+            ok = False
+            print(f"::warning title={key} sales_layer failed::{str(e)[:200]} (nonblocking; previous buyers.json kept)", flush=True)
+    if ok:
+        marker.unlink(missing_ok=True)
+    else:
+        marker.parent.mkdir(parents=True, exist_ok=True)
+        marker.write_text("{}\n")
