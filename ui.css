@@ -76,3 +76,7 @@ nav button::before{position:relative;z-index:0}
 /* /classic light theme, WCAG AA contrast (QA on 5bf005a): the selected "All" chip was #0f9d58 on #e6f6ee (3.13:1); hot chips #d92d20 on #fde8e7 (4.11:1) and the hot score label #d92d20 on #eef1f6 (4.26:1). Light theme only; dark theme unchanged. */
 [data-theme=light] .mt-chip[aria-pressed=true],[data-theme=light] .mt-chip[aria-pressed=true] b{color:#0b7d45}
 [data-theme=light] .tag.sev-hot,[data-theme=light] .mt-score.sev-hot{color:#c6281c}
+
+/* /classic light theme, WCAG AA contrast: the active bottom-nav tab was #0f9d58 on the near-white nav (3.48:1); the stale-data note in the header is inline #f66 on #f4f6fa (2.64:1). Light theme only; dark theme unchanged. */
+[data-theme=light] nav button.on{color:#0c8349}
+[data-theme=light] #sub>span[style]{color:#cc2a1e!important}
