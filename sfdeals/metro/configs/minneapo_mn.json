@@ -12,7 +12,11 @@
     "where": "PR_TYP_NM1 IN ('RESIDENTIAL','RESIDENTIAL-TWO UNIT','TOWNHOUSE','RESIDENTIAL-ZERO LOT LINE') AND (HMSTD_CD1 = 'N' OR EARLIEST_DELQ_YR <> '  ' OR COMP_JUDG_IND = 'T')",
     "map": {
      "tag": "PID",
-     "addr": ["HOUSE_NO", "FRAC_HOUSE_NO", "STREET_NM"],
+     "addr": [
+      "HOUSE_NO",
+      "FRAC_HOUSE_NO",
+      "STREET_NM"
+     ],
      "zip": "ZIP_CD",
      "muni": "MUNIC_NM",
      "owner": "OWNER_NM",
@@ -44,7 +48,8 @@
       "addr": "Display",
       "case": "Violation_Case_Number",
       "kind": "Violation_Code_Description",
-      "status": "Status_Violation_Case"
+      "status": "Status_Violation_Case",
+      "date": "Processed_Date"
      }
     },
     {
@@ -58,7 +63,8 @@
       "addr": "Display",
       "case": "Violation_Case_Number",
       "kind": "Violation_Code_Description",
-      "status": "Status_Violation_Case"
+      "status": "Status_Violation_Case",
+      "date": "Processed_Date"
      }
     },
     {
@@ -72,7 +78,8 @@
       "addr": "Display",
       "case": "Violation_Case_Number",
       "kind": "Violation_Code_Description",
-      "status": "Status_Violation_Case"
+      "status": "Status_Violation_Case",
+      "date": "Processed_Date"
      }
     },
     {
@@ -86,7 +93,8 @@
       "addr": "Display",
       "case": "Violation_Case_Number",
       "kind": "Violation_Code_Description",
-      "status": "Status_Violation_Case"
+      "status": "Status_Violation_Case",
+      "date": "Processed_Date"
      }
     }
    ],
@@ -96,14 +104,66 @@
      "weight": 40,
      "label": "tax judgment entered, heading to forfeiture (county)",
      "field": "COMP_JUDG_IND",
-     "in": ["T"]
+     "in": [
+      "T"
+     ]
     },
     {
      "name": "tax_delinquent",
      "weight": 35,
      "label": "delinquent property taxes (county)",
      "field": "EARLIEST_DELQ_YR",
-     "in": ["00","01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","84","85","86","87","88","89","90","91","92","93","94","95","96","97","98","99"]
+     "in": [
+      "00",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99"
+     ]
     }
    ],
    "lookup": "https://www16.co.hennepin.mn.us/pins/pidresult.jsp?pid={tag}"

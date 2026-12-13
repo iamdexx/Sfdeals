@@ -45,7 +45,8 @@
       "addr": "address",
       "case": "caseorpermitnumber",
       "kind": "typeofwork",
-      "status": "status"
+      "status": "status",
+      "date": "start_date"
      }
     },
     {
@@ -58,7 +59,8 @@
       "tag": "opa_account_num",
       "addr": "address",
       "case": "casenumber",
-      "kind": "violationcodetitle"
+      "kind": "violationcodetitle",
+      "date": "casecreateddate"
      }
     },
     {
@@ -72,7 +74,8 @@
       "addr": "address",
       "case": "casenumber",
       "kind": "violationcodetitle",
-      "link": "publicnov"
+      "link": "publicnov",
+      "date": "casecreateddate"
      }
     },
     {
@@ -86,7 +89,8 @@
       "addr": "address",
       "case": "casenumber",
       "kind": "violationcodetitle",
-      "link": "publicnov"
+      "link": "publicnov",
+      "date": "casecreateddate"
      }
     },
     {
@@ -111,7 +115,8 @@
      "map": {
       "tag": "opa_id",
       "addr": "address",
-      "kind": "bldg_desc"
+      "kind": "bldg_desc",
+      "date": "date_update"
      }
     }
    ],
@@ -153,7 +158,7 @@
    "absentee",
    "out of state"
   ],
-  "lookup": "<a href=\"https://property.phila.gov/?p={tag}\" target=\"_blank\">Property record (OPA)</a> \u00b7 <a href=\"https://li.phila.gov/property-history/search?address={addr}\" target=\"_blank\">L&I history</a> \u00b7 <a href=\"https://tax-services.phila.gov/_/\" target=\"_blank\">Tax balance</a>",
+  "lookup": "<a href=\"https://property.phila.gov/?p={tag}\" target=\"_blank\">Property record (OPA)</a> · <a href=\"https://li.phila.gov/property-history/search?address={addr}\" target=\"_blank\">L&I history</a> · <a href=\"https://tax-services.phila.gov/_/\" target=\"_blank\">Tax balance</a>",
   "title_cos": "Lead Title, Landmark Abstract, Trident Land Transfer, all in the Philadelphia area",
   "title_call": "Lead Title or Landmark Abstract",
   "law": "Pennsylvania lets you assign a purchase contract; put the assignment right in the contract and never market the house itself. Philadelphia also requires a wholesaler license from L&I (Wholesale Residential Real Property Business License) and a written disclosure to the seller before signing. Foreclosure is judicial, so filings are public at the Court of Common Pleas.",
