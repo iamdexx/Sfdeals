@@ -70,12 +70,12 @@ export function MarketBrowser({ market, initial, slot }: { market: Market; initi
   return (
     <section aria-label="Deals">
       <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg px-4 py-3">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-col gap-2 md:flex-row md:items-center">
           <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none]">
             <FilterChip on={sig < 0} onClick={() => { setSig(-1); setN(PAGE); }} label="All" n={market.listed} />
             {market.sigs.map((s, i) => s.n > 0 && <FilterChip key={s.label} on={sig === i} onClick={() => { setSig(sig === i ? -1 : i); setN(PAGE); }} label={s.label} n={s.n} />)}
           </div>
-          <label className="shrink-0">
+          <label className="shrink-0 max-md:self-end">
             <span className="sr-only">Sort deals</span>
             <select value={sort} onChange={(e) => { setSort(e.target.value as SortKey); setN(PAGE); }}
               className="h-9 rounded-xl border border-line-strong bg-surface px-3 text-sm font-medium text-text focus:border-accent focus:outline-none">
