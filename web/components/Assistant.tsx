@@ -210,7 +210,9 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
       <div data-composer={home ? "home" : undefined} className={home ? "flex min-h-14 items-end gap-2 rounded-[28px] border-[1.5px] border-[color-mix(in_srgb,var(--muted)_45%,transparent)] bg-raised p-1.5 pl-4 shadow-card transition-[border-color,box-shadow] focus-within:border-accent focus-within:shadow-card" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
         <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
-          onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
+          onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); }
+            // The market pick buttons sit above the composer in the thread, so Tab from here used to skip them (only Shift+Tab reached them).
+            else if (e.key === "Tab" && !e.shiftKey && !slashOpen) { const cards = document.querySelectorAll<HTMLElement>('[data-card="pick"]'); const first = cards[cards.length - 1]?.querySelector<HTMLElement>('button, a'); if (first) { e.preventDefault(); first.focus(); } } }}
           placeholder={home ? (hereM ? `Try: vacant houses in ${hereM.name} with back taxes` : ASK_PLACEHOLDER) : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
           className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-11"}`} />
         {home ? (

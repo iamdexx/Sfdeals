@@ -56,7 +56,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
-      <li key={m.key + ":" + i} role="option" aria-selected={i === hi} className={`group flex items-center rounded-xl ${i === hi ? "bg-hover" : ""}`} onMouseEnter={() => setHi(i)}>
+      <li key={m.key + ":" + i} id={`${id}-o${i}`} role="option" aria-selected={i === hi} className={`group flex items-center rounded-xl ${i === hi ? "bg-hover" : ""}`} onMouseEnter={() => setHi(i)}>
         <button type="button" onClick={() => go(m)} className="flex min-h-11 min-w-0 flex-1 items-center gap-2 px-3 text-left text-sm">
           <span className="min-w-0 flex-1 truncate"><b className="font-medium">{m.name}</b>, {m.st}</span>
           <span className="num text-xs text-faint">{m.listed ? m.listed.toLocaleString("en-US") : "(coming soon)"}</span>
@@ -78,7 +78,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
         <div className="fixed inset-x-2 top-16 z-[70] flex max-h-[75dvh] flex-col overflow-hidden rounded-2xl border border-line-strong bg-raised text-text shadow-card md:absolute md:inset-x-auto md:left-0 md:top-full md:mt-2 md:w-[22rem]">
           <div className="border-b border-line p-2">
             <label htmlFor={id + "q"} className="sr-only">Find a market</label>
-            <input id={id + "q"} ref={input} value={q} autoComplete="off" placeholder="City or state, e.g. buf, Alabama, NY"
+            <input id={id + "q"} ref={input} value={q} autoComplete="off" role="combobox" aria-expanded={open} aria-controls={id} aria-autocomplete="list" aria-activedescendant={flat.length ? `${id}-o${Math.min(hi, flat.length - 1)}` : undefined} placeholder="City or state, e.g. buf, Alabama, NY"
               onChange={(ev) => { setQ(ev.target.value); setHi(0); }}
               onKeyDown={(ev) => {
                 if (ev.key === "ArrowDown") { ev.preventDefault(); setHi((h) => Math.min(h + 1, flat.length - 1)); }
@@ -92,7 +92,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
             {q.trim() ? (hits.length ? hits.map((m) => row(m, next())) : (
               <li className="px-3 py-3 text-sm text-muted">
                 <p className="py-1">No market matches “{q}”. Try a state name or abbreviation.</p>
-                <ClosestLine near={near} label={suggestionLabel(sug)} hi={hi} next={next} onPick={go} onHover={setHi} onAll={() => setOpen(false)} />
+                <ClosestLine near={near} label={suggestionLabel(sug)} hi={hi} next={next} onPick={go} onHover={setHi} onAll={() => setOpen(false)} optId={id} />
               </li>
             )) : (<>
               {favs.length > 0 && <><li role="presentation" className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-faint">★ Favorites</li>{favs.map(byKey).filter((m): m is M => !!m).map((m) => row(m, next()))}</>}
@@ -118,13 +118,13 @@ export function MarketPicker({ markets }: { markets: M[] }) {
 
 /** FS-4: under "No market matches", one line of up to 3 covered markets (each picks that market like a normal result)
  *  and an "All markets" link to /m. */
-function ClosestLine({ near, label, hi, next, onPick, onHover, onAll }: { near: M[]; label: string; hi: number; next: () => number; onPick: (m: M) => void; onHover: (i: number) => void; onAll: () => void }) {
+function ClosestLine({ near, label, hi, next, onPick, onHover, onAll, optId }: { near: M[]; label: string; hi: number; next: () => number; onPick: (m: M) => void; onHover: (i: number) => void; onAll: () => void; optId: string }) {
   const link = "inline-flex min-h-11 items-center rounded-lg px-1.5 font-medium text-link underline-offset-2 hover:bg-hover hover:underline";
   return (
     <p className="flex flex-wrap items-center gap-x-0.5">
       {near.length > 0 && <span className="pr-1">{label}</span>}
       {near.map((m) => { const i = next(); return (
-        <button key={m.key} type="button" onClick={() => onPick(m)} onMouseEnter={() => onHover(i)} aria-label={`Switch to ${m.name}, ${m.st}`} className={`${link} ${i === hi ? "bg-hover" : ""}`}>{m.name}, {m.st}</button>
+        <button key={m.key} type="button" onClick={() => onPick(m)} onMouseEnter={() => onHover(i)} aria-label={`Switch to ${m.name}, ${m.st}`} role="option" aria-selected={i === hi} id={`${optId}-o${i}`} className={`${link} ${i === hi ? "bg-hover" : ""}`}>{m.name}, {m.st}</button>
       ); })}
       <Link href="/m" onClick={onAll} className={`${link} text-accent`}>All markets</Link>
     </p>
