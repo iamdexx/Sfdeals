@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { allMarketsText, clipSources, listedText, marketDescription, marketIntro, signalLabels } from "../lib/seo.ts";
+import { allMarketsText, clipSources, listedText, marketDescription, marketIntro, marketJsonLd, homeJsonLd, signalLabels } from "../lib/seo.ts";
 
 test("2,500 is the listing cap and prints as 2,500+", () => {
   assert.equal(listedText(2500), "2,500+");
@@ -35,4 +35,13 @@ test("market intro: counts, signals with counts, date, no stale note when fresh"
   assert.doesNotMatch(t, /unused|few days old/);
   assert.match(t, /Data last updated December 13, 2026\./);
   assert.match(marketIntro({ ...m, fresh: false }).join(" "), /few days old/);
+});
+test("json-ld: breadcrumb and collection page only, valid dates, absolute urls", () => {
+  const ld = marketJsonLd({ key: "phx", name: "Phoenix", st: "AZ", listed: 2500, sigs: [], updated: "2026-12-13T04:28:17Z" }, "https://x.test", "d");
+  const parsed = JSON.parse(JSON.stringify(ld));
+  assert.deepEqual(parsed["@graph"].map((x: { "@type": string }) => x["@type"]), ["BreadcrumbList", "CollectionPage"]);
+  assert.equal(parsed["@graph"][0].itemListElement[2].item, "https://x.test/m/phx");
+  assert.equal(parsed["@graph"][1].dateModified, "2026-12-13T04:28:17.000Z");
+  assert.equal((marketJsonLd({ key: "k", name: "A", st: "B", listed: 1, sigs: [], updated: "" }, "https://x.test", "d")["@graph"][1] as { dateModified?: string }).dateModified, undefined);
+  assert.deepEqual(homeJsonLd("https://x.test")["@graph"].map((x) => x["@type"]), ["WebSite", "Organization"]);
 });

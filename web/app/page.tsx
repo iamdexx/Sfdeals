@@ -5,7 +5,9 @@ import { Feed, Hero, HotFeed, Reveal, type HotItem } from "@/components/Hook.tsx
 import { getMarkets, getPulse } from "@/lib/data.ts";
 import { TOOLS } from "@/lib/nav.ts";
 import { ASK_TITLE } from "@/lib/pitch.ts";
-import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMeta } from "@/lib/site.ts";
+import { JsonLd } from "@/components/JsonLd.tsx";
+import { homeJsonLd } from "@/lib/seo.ts";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE, pageMeta } from "@/lib/site.ts";
 
 // Home: one first screen with the pitch and the chat window side by side (the chat scrolls inside its own window, so
 // the page never grows); below it a compact "Hottest now | Live from public records" pair, how it works, markets and
@@ -65,6 +67,7 @@ export default function Home() {
   );
   return (
     <>
+      <JsonLd data={homeJsonLd(SITE)} />
       <Hero pulse={pulse} chat={<ChatView variant="home" markets={am} hero={askHead} prompts={prompts} top={top} />} />
       <Reveal className="mt-6 md:mt-8">
         <section id="today" aria-label="Hottest deals and live public records" className="grid scroll-mt-20 grid-cols-1 gap-4 rounded-[28px] bg-raised p-4 text-text md:grid-cols-2 md:p-6 [&>*]:min-w-0">

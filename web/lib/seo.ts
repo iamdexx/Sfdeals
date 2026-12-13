@@ -46,4 +46,25 @@ export function marketIntro(m: IntroMarket): string[] {
   return out;
 }
 
+/** Structured data for a market page: breadcrumb and collection page only. No deals, addresses, owners, offers or listings. */
+export function marketJsonLd(m: SeoMarket & { key: string; updated: string }, site: string, description: string) {
+  const label = `${m.name}, ${m.st}`, url = `${site}/m/${m.key}`, ok = !!m.updated && Number.isFinite(Date.parse(m.updated));
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${site}/` },
+        { "@type": "ListItem", position: 2, name: "All markets", item: `${site}/m` },
+        { "@type": "ListItem", position: 3, name: label, item: url }] },
+      { "@type": "CollectionPage", name: `${label} distressed property leads`, url, description,
+        isPartOf: { "@type": "WebSite", name: "SF Deals", url: `${site}/` }, ...(ok ? { dateModified: new Date(m.updated).toISOString() } : {}) },
+    ],
+  };
+}
+
+/** Home: the site and the organization. No logo, sameAs, contact fields or SearchAction until those really exist. */
+export function homeJsonLd(site: string) {
+  return { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "SF Deals", url: `${site}/` }, { "@type": "Organization", name: "SF Deals", url: `${site}/` }] };
+}
+
 export const allMarketsText = (count: number) => `Browse distressed-property leads across ${count} U.S. markets, grouped by state. Every market is built from county public records.`;

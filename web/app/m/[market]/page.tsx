@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
+import { JsonLd } from "@/components/JsonLd.tsx";
 import { MarketIntro } from "@/components/MarketIntro.tsx";
 import { ButtonLink, EmptyState } from "@/components/ui.tsx";
 import { getMarket, getMarkets, getRows } from "@/lib/data.ts";
 import { ago } from "@/lib/labels.ts";
 import { nearbyMarkets } from "@/lib/markets.ts";
-import { marketDescription } from "@/lib/seo.ts";
-import { pageMeta } from "@/lib/site.ts";
+import { marketDescription, marketJsonLd } from "@/lib/seo.ts";
+import { SITE, pageMeta } from "@/lib/site.ts";
 
 type P = { params: Promise<{ market: string }> };
 export const dynamicParams = false;
@@ -31,6 +32,7 @@ export default async function MarketPage({ params }: P) {
   const nearby = getMarkets().filter((x) => x.st === m.st && x.key !== m.key && x.listed > 0).slice(0, 4);
   return (
     <div>
+      {m.listed > 0 && <JsonLd data={marketJsonLd(m, SITE, marketDescription(m))} />}
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted"><Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href="/m" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">All markets</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}</span></nav>
       <header className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
