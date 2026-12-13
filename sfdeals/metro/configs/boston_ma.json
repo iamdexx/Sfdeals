@@ -88,46 +88,104 @@
     {
      "name": "abandoned",
      "weight": 30,
-     "label": "abandoned building reported to the city (last 30 days)",
-     "url": "https://gisportal.boston.gov/arcgis/rest/services/Live/lagan_311_cases_opened_past_30_days/FeatureServer/0",
-     "where": "land_usage IN ('R1','R2','R3') AND TYPE = 'Abandoned Building'",
+     "optional": true,
+     "allow_empty": true,
+     "kind": "csv",
+     "addr_only": true,
+     "label": "open abandoned building report to the city (311)",
+     "url": "https://data.boston.gov/dataset/8048697b-ad64-4bfc-b090-ee00169f2323/resource/254adca6-64ab-4c5c-9fc0-a6da622be185/download",
+     "filter": {
+      "case_status": [
+       "In progress",
+       "Submit",
+       "Needs Reallocation"
+      ]
+     },
+     "filter_re": {
+      "service_name": "^Abandoned Building"
+     },
+     "join": {
+      "addr": [
+       "street_number",
+       "street_name"
+      ]
+     },
      "map": {
-      "tag": "parcel_num",
-      "addr": "location",
-      "case": "CASE_REFERENCE",
-      "kind": "TYPE",
-      "status": "CASE_STATUS",
-      "opened": "OPEN_DT"
+      "tag": null,
+      "addr": "_addr",
+      "zip": "zip_code",
+      "case": "case_id",
+      "kind": "service_name",
+      "status": "case_status",
+      "opened": "open_date"
      }
     },
     {
      "name": "unsafe",
      "weight": 25,
-     "label": "unsafe building complaint (last 30 days)",
-     "url": "https://gisportal.boston.gov/arcgis/rest/services/Live/lagan_311_cases_opened_past_30_days/FeatureServer/0",
-     "where": "land_usage IN ('R1','R2','R3') AND TYPE IN ('Unsafe Dangerous Conditions','Squalid Living Conditions','Illegal Rooming House','Illegal Occupancy')",
+     "optional": true,
+     "kind": "csv",
+     "addr_only": true,
+     "label": "open unsafe structure report to the city (311)",
+     "url": "https://data.boston.gov/dataset/8048697b-ad64-4bfc-b090-ee00169f2323/resource/254adca6-64ab-4c5c-9fc0-a6da622be185/download",
+     "filter": {
+      "case_status": [
+       "In progress",
+       "Submit",
+       "Needs Reallocation"
+      ]
+     },
+     "filter_re": {
+      "service_name": "^Unsafe Structure"
+     },
+     "join": {
+      "addr": [
+       "street_number",
+       "street_name"
+      ]
+     },
      "map": {
-      "tag": "parcel_num",
-      "addr": "location",
-      "case": "CASE_REFERENCE",
-      "kind": "TYPE",
-      "status": "CASE_STATUS",
-      "opened": "OPEN_DT"
+      "tag": null,
+      "addr": "_addr",
+      "zip": "zip_code",
+      "case": "case_id",
+      "kind": "service_name",
+      "status": "case_status",
+      "opened": "open_date"
      }
     },
     {
      "name": "housing_complaint",
      "weight": 20,
-     "label": "housing complaint to city inspectors (last 30 days)",
-     "url": "https://gisportal.boston.gov/arcgis/rest/services/Live/lagan_311_cases_opened_past_30_days/FeatureServer/0",
-     "where": "land_usage IN ('R1','R2','R3') AND TYPE IN ('Unsatisfactory Living Conditions','Maintenance Complaint - Residential','Maintenance - Homeowner','Chronic Dampness/Mold','Heat - Excessive, Insufficient','Unsatisfactory Utilities - Electrical, Plumbing','No Utilities Residential - Water','Sewage/Septic Back-Up')",
+     "optional": true,
+     "kind": "csv",
+     "addr_only": true,
+     "label": "open housing complaint to city inspectors (311)",
+     "url": "https://data.boston.gov/dataset/8048697b-ad64-4bfc-b090-ee00169f2323/resource/254adca6-64ab-4c5c-9fc0-a6da622be185/download",
+     "filter": {
+      "case_status": [
+       "In progress",
+       "Submit",
+       "Needs Reallocation"
+      ]
+     },
+     "filter_re": {
+      "service_name": "^(Unsatisfactory Living Conditions|Insufficient Heat)"
+     },
+     "join": {
+      "addr": [
+       "street_number",
+       "street_name"
+      ]
+     },
      "map": {
-      "tag": "parcel_num",
-      "addr": "location",
-      "case": "CASE_REFERENCE",
-      "kind": "TYPE",
-      "status": "CASE_STATUS",
-      "opened": "OPEN_DT"
+      "tag": null,
+      "addr": "_addr",
+      "zip": "zip_code",
+      "case": "case_id",
+      "kind": "service_name",
+      "status": "case_status",
+      "opened": "open_date"
      }
     }
    ],
@@ -175,13 +233,13 @@
   "title_call": "a Massachusetts real estate closing attorney",
   "law": "Massachusetts is an attorney state: a licensed attorney must run the closing. You can assign a purchase contract if the contract allows it; tell the seller in writing and sell only your contract, never the house. Most foreclosures are non-judicial (power of sale), with notices published in a local paper.",
   "groups": "\"Massachusetts Real Estate Investors Association (MassREIA)\", \"Black Diamond Real Estate Investors Group\", \"Boston Real Estate Investors Association\"",
-  "prefc": "<b>Estate or heirs</b>: the town still lists a late owner's estate or heirs as owner, so the family has not sold yet. <b>Condition</b> comes from the Boston assessor's inspection. <b>Complaints</b> are reports to the city's 311 line in the last 30 days for housing problems, unsafe or abandoned buildings. Boston leads include 1 to 3 family houses; the towns in Middlesex County are single family only.",
+  "prefc": "<b>Estate or heirs</b>: the town still lists a late owner's estate or heirs as owner, so the family has not sold yet. <b>Condition</b> comes from the Boston assessor's inspection. <b>Complaints</b> are open reports to the city's 311 line for housing problems, unsafe or abandoned buildings. Boston leads include 1 to 3 family houses; the towns in Middlesex County are single family only.",
   "sos": "<a href=\"https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx\" target=\"_blank\">MA Corporations Division search</a>",
   "buyers_h": "Active cash buyers (assessor sale records)",
   "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the town sale data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the MA Corporations Division search and call.",
   "buyers_empty": "No buyers listed yet. The state sale dates are in a format the buyer list cannot read yet.",
   "repairs": "Repairs, Boston area rough numbers per house: cosmetic 25-40k, kitchen+baths 50-80k, roof 15-30k, heating system 10-20k, lead paint deleading 10-30k, full gut 120-200k.",
-  "sources": "MassGIS statewide assessor parcel table (Middlesex County towns: owner, mailing address, value, year built, last sale), City of Boston FY26 assessing layer (owner occupied flag, building condition), Boston 311 cases from the last 30 days (housing, unsafe and abandoned building reports)",
+  "sources": "MassGIS statewide assessor parcel table (Middlesex County towns: owner, mailing address, value, year built, last sale), City of Boston FY26 assessing layer (owner occupied flag, building condition), open Boston 311 cases (data.boston.gov new system) (housing, unsafe and abandoned building reports)",
   "contracts": "mo"
  }
 }
