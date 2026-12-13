@@ -182,6 +182,8 @@ def run(key):
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
     save("buyers.json", cash_buyers(parcels))
+    if any(c["parcels"].get("buyers_mode") == "entity_date_only" for c in cfg["counties"]):  # S2a: separate data-only file
+        save("recent_buyers.json", recent_entity_buyers(parcels, cfg))
     write_future_dates_rejected()
     try:
         from . import recency
@@ -231,3 +233,32 @@ def cash_buyers(parcels, months=18, min_buys=2):
            for k, v in by.items() if v["buys"] >= min_buys]
     out.sort(key=lambda b: (-b["buys"], b["name"]))
     return out[:150]
+
+
+RECENT_LABEL = "Recent entity buyers (price not public)"
+
+
+def recent_entity_buyers(parcels, cfg, months=18, min_buys=2):
+    """S2a (cash-buyer S2): entity owners with 2+ dated owner changes inside the 18-month window, where the county
+    publishes a date but no price. Same entity filter as cash_buyers, no price test. Written to
+    data/<m>/recent_buyers.json only for markets whose parcels entry sets buyers_mode = entity_date_only; buyers.json
+    is untouched. Future dates never count (shared future-date rule)."""
+    since = (dt.date.today() - dt.timedelta(days=30 * months)).isoformat()
+    cap = parcels_mod.sale_date_cap()
+    by = defaultdict(lambda: {"buys": 0, "last": ""})
+    for p in parcels:
+        d = p.get("sale_date") or ""
+        if not d or d > cap or d < "1900-01-01" or d < since:
+            continue
+        if not ENTITY.search(p["owner"]) or GOVBANK.search(p["owner"]) or BUILDER.search(p["owner"]):
+            continue
+        b = by[p["owner"]]
+        b["buys"] += 1; b["last"] = max(b["last"], d)
+        b["mail"] = "%s, %s %s" % (p["mail"], p["mail_city"], p["mail_state"]) if p["mail"] else ""
+    out = [{"name": k, "buys": v["buys"], "last": v["last"], "mail": v.get("mail", "")} for k, v in by.items() if v["buys"] >= min_buys]
+    out.sort(key=lambda b: (-b["buys"], b["name"]))
+    name = cfg.get("name") or ""
+    return {"label": RECENT_LABEL, "as_of": dt.date.today().isoformat(), "window_months": months, "basis": "owner-change date",
+            "note": "Dates are the county's owner-change or recording date, not a verified deed date. A change can be a trust or "
+                    "LLC transfer rather than a purchase. No sale price is published for this market.",
+            "buyers": out[:150]}
