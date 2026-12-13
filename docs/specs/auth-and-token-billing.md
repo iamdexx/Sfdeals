@@ -68,6 +68,8 @@ These definitions are proposals only. What counts, and what each costs, is Deave
 | 11 | Definitions of a search token and a generation token (section 4) | Deaven (business) |
 | 12 | Legal review of pricing, terms and data use | Deaven (business/legal) |
 | 13 | When to approve building this and switch the live app off no-auth | Deaven |
+| 14 | Price of an additional market add-on, and whether it is per market per month or one-time (section 8) | Deaven (business) |
+| 15 | Where market entitlements are stored and how the server enforces them (section 8) | CEO Advisor (architecture) |
 
 No prices are proposed here. All numbers are placeholders until Deaven sets them: price per token = [TBD], margin = [TBD], plan prices = [TBD], free allowance = [TBD, default none for LLM].
 
@@ -81,3 +83,24 @@ No prices are proposed here. All numbers are placeholders until Deaven sets them
 - **Public data.** Lead data is public in the repo and at `/data/...`; a login wall alone does not protect it.
 - **Our own LLM spend.** The enrichment pipeline on `feat/ai-enrichment` can call an LLM per lead in the heartbeat if its env opts in; that is our cost and needs its own budget and cap.
 - **Accounts and cost.** Auth, payment and database providers need accounts and may cost money; none exist today.
+
+## 8. Market access model (confirmed Dec 13, 2026)
+
+Deaven confirmed how markets are sold in the final product:
+
+1. **One market is included at sign-up.** Each new account gets exactly one market included: the user's home or work area, chosen at sign-up.
+2. **Every additional market is a paid add-on line item** on the account (the "portfolio" add-on). The free tier shows only the included market's deals; all other markets sit behind the add-on.
+3. **Enforcement must be server-side, behind auth.** The server decides which markets an account may read, using the signed-in account's entitlements. A hidden or disabled button, a localStorage flag, or a client-side check is not enforcement. Market lists and deal data for a market the account has not bought must not be returned to that account. Because lead data is public today (section 7, "Public data"), this also means moving market data off public paths when the build is approved.
+4. **Pricing is TBD by Deaven** (decision 14). No price appears in the app or in copy until he sets one.
+5. **Changing the included market** (for example after a move) is a product rule Deaven still has to set: how often, and whether it is free.
+
+**What the live app does today (browser-only preview, no enforcement).** Under the zero-auth rule that stands until Deaven approves this build, the Deals tab only previews the model. It hides, blurs and locks nothing:
+
+- The first market a visitor picks is saved in this browser as their "included market" (`web/lib/portfolio.ts`, localStorage `sfd_included_market`) and is labelled "Your included market". They can change it.
+- Opening any other market still shows every deal, with a note that additional markets are a paid add-on in the full product, coming soon, and an inline "Add <market> to your portfolio?" prompt with "Notify me" and "Not now" (localStorage `sfd_addon_interest` and `sfd_addon_dismissed`). It shows no price, takes no payment and needs no login. "Notify me" only records interest on that device; nothing is sent anywhere.
+- None of these keys is an entitlement. They must be ignored by the server build and replaced by server-held entitlements.
+
+**Escalations.**
+
+- **CEO Advisor (architecture):** where market entitlements live (an account-level table in the same database as the token ledger, or the payment processor's subscription items), how the server checks them on every read, how a purchase or cancellation of an add-on propagates (webhook, then entitlement row), how the included market is set and changed, and how public data paths are closed for markets an account does not own.
+- **Deaven (business):** the add-on price and billing period (per market per month or one-time), whether any free trial of an extra market exists, the rule for changing the included market, and whether "home or work area" means one city or a wider metro.
