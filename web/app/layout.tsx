@@ -4,6 +4,7 @@ import { AppShell } from "@/components/Nav.tsx";
 import { getMarkets } from "@/lib/data.ts";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE, SITE_NAME } from "@/lib/site.ts";
 import { DEFAULT_THEME, themeScript } from "@/lib/theme.ts";
+import { withShortLabels } from "@/lib/markets.ts";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -24,7 +25,7 @@ export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme
 const scrollScript = `try{if(location.pathname==="/"&&!location.hash&&"scrollRestoration" in history){history.scrollRestoration="manual";scrollTo(0,0);addEventListener("pageshow",function(){if(!location.hash)scrollTo(0,0)})}}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const markets = getMarkets().map((m) => ({ key: m.key, name: m.name, st: m.st, listed: m.listed, sigs: m.sigs.map((s) => s.label), val: m.hasValue }));
+  const markets = withShortLabels(getMarkets().map((m) => ({ key: m.key, name: m.name, st: m.st, listed: m.listed, sigs: m.sigs.map((s) => s.label), val: m.hasValue })));
   return (
     <html lang="en" data-theme={DEFAULT_THEME === "dark" ? "dark" : "light"} className={`${inter.variable} ${display.variable}`} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript() }} /><script dangerouslySetInnerHTML={{ __html: scrollScript }} /></head>

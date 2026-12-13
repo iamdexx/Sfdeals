@@ -1,6 +1,6 @@
 // Market lookup shared by the market picker and the assistant (pure, no React, so tests can run it).
 
-export type MarketLite = { key: string; name: string; st: string; listed?: number };
+export type MarketLite = { key: string; name: string; st: string; listed?: number; short?: string };
 
 export const STATE_NAMES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware",
@@ -40,6 +40,12 @@ export const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\
 /** Alias lookup on an already-normalized query. Alias keys are normalized too, so "l.a." and "la" both hit. */
 const ALIAS_NORM: Record<string, string> = Object.fromEntries(Object.entries(ALIASES).map(([k, v]) => [norm(k), v]));
 export const aliasKey = (t: string) => ALIAS_NORM[t];
+
+/** Short label for tight spots such as the header market picker on phones ("Brookhaven, NY" instead of
+ *  "Brookhaven (Suffolk County), NY"). Only markets whose full label does not fit are listed. */
+export const SHORT_LABELS: Record<string, string> = { newyork_ny: "Brookhaven" };
+export const withShortLabels = <M extends MarketLite>(markets: M[]): (M & { short?: string })[] =>
+  markets.map((m) => (SHORT_LABELS[m.key] ? { ...m, short: SHORT_LABELS[m.key] } : m));
 
 /** Type-ahead: city, state name or abbreviation. Best matches first. */
 export function matchMarkets<M extends MarketLite>(q: string, markets: M[]): M[] {
