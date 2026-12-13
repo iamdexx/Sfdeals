@@ -421,8 +421,8 @@ function Results({ spec, markets, onChange, actions = false }: { spec: FilterSpe
           <div ref={list} className="mt-3 grid gap-3 md:grid-cols-2">{rows.map((r) => actions ? (
             <div key={r.id} className="min-w-0 space-y-1.5" data-card="deal">
               <LeadCard row={r} market={m.key} />
-              <div className="flex gap-1.5 px-1">{(["offer", "buyers", "pipeline"] as const).map((k) => (
-                <button key={k} type="button" onClick={() => dealTool(k, r, m)} className="rounded-full border border-line-strong px-2.5 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">
+              <div className="flex flex-wrap gap-1.5 px-1">{(["offer", "buyers", "pipeline"] as const).map((k) => (
+                <button key={k} type="button" onClick={() => dealTool(k, r, m)} className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full border border-line-strong px-2.5 text-xs font-medium text-muted hover:bg-hover hover:text-text">
                   {k === "offer" ? "＄ What to offer" : k === "buyers" ? "☰ Who buys here" : "▤ Save"}</button>))}</div>
             </div>
           ) : <LeadCard key={r.id} row={r} market={m.key} />)}</div>

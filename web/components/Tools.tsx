@@ -69,7 +69,7 @@ export function PipelineBoard() {
                 <ul className="space-y-2">
                   {col.map((x) => (
                     <li key={x.mk + x.id}><Card className="p-3">
-                      <Link href={`/m/${x.mk}/${x.id}`} className="block truncate font-medium hover:text-accent">{x.addr}</Link>
+                      <Link href={`/m/${x.mk}/${x.id}`} className="flex min-h-11 items-center font-medium hover:text-accent"><span className="truncate">{x.addr}</span></Link>
                       <div className="text-xs text-muted">{x.place} · score {x.score}</div>
                       <div className="mt-2 flex items-center gap-2">
                         <label className="sr-only" htmlFor={`st-${x.mk}-${x.id}`}>Stage</label>

@@ -46,9 +46,9 @@ export function AlertsView({ markets }: { markets: AMarket[] }) {
       <div>
         <div className={label}>Metros</div>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
-          {chosen.map((m) => <button key={m.key} type="button" onClick={() => set({ metros: toggle(p.metros, m.key) })} aria-label={`Remove ${m.name}`} className="inline-flex h-7 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 text-xs font-medium text-accent">{m.name}<span aria-hidden>×</span></button>)}
+          {chosen.map((m) => <button key={m.key} type="button" onClick={() => set({ metros: toggle(p.metros, m.key) })} aria-label={`Remove ${m.name}`} className="inline-flex h-11 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-3 text-xs font-medium text-accent">{m.name}<span aria-hidden>×</span></button>)}
           <select aria-label="Add a metro" value="" onChange={(e) => e.target.value && set({ metros: [...p.metros, e.target.value] })}
-            className="h-7 rounded-full border border-line-strong bg-surface px-2 text-xs text-muted focus:border-accent focus:outline-none">
+            className="h-11 rounded-full border border-line-strong bg-surface px-3 text-xs text-muted focus:border-accent focus:outline-none">
             <option value="">+ Add metro</option>{live.filter((m) => !p.metros.includes(m.key)).map((m) => <option key={m.key} value={m.key}>{m.name}, {m.st}</option>)}
           </select>
         </div>
