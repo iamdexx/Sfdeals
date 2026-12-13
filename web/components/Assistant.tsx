@@ -195,14 +195,14 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
           ))}
         </ul>
       )}
-      <div className={home ? "flex items-end gap-2 rounded-[28px] border border-line-strong bg-surface p-2 pl-3 shadow-[0_8px_30px_-12px_rgb(15_23_42/0.25)] focus-within:border-accent" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
+      <div data-composer={home ? "home" : undefined} className={home ? "flex min-h-14 items-end gap-2 rounded-[28px] border-[1.5px] border-[color-mix(in_srgb,var(--muted)_45%,transparent)] bg-raised p-1.5 pl-4 shadow-[0_1px_2px_rgb(8_38_28/0.06),0_10px_28px_-14px_rgb(8_38_28/0.35)] transition-[border-color,box-shadow] focus-within:border-accent focus-within:shadow-[0_0_0_4px_color-mix(in_srgb,var(--accent)_22%,transparent),0_10px_28px_-14px_rgb(8_38_28/0.35)]" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
         <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
           placeholder={home ? ASK_PLACEHOLDER : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
           className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-10"}`} />
         {home ? (
-          <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-10 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
+          <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-11 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
         ) : <Button type="submit" disabled={!text.trim()} aria-label="Send" className="min-h-10 px-3">↑</Button>}
       </div>
     </form>
