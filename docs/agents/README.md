@@ -5,24 +5,25 @@ This folder is docs only. It defines who owns what, what each role works on, and
 It does not change the app.
 
 Written 2026-12-13 against \`main\` at \`c05dfbe\`. Paths below were checked against the repo tree on that commit.
+Updated the same day: Deaven decided **not to create new bots**. The seven first-wave roles map onto existing agents, and each agent keeps its current identity and access.
 
 ## Roster
 
-### First wave (live): no new paid infrastructure needed
+### First wave: existing agents, remapped
 
-| # | Role | File | Owns (short) |
-|---|------|------|--------------|
-| 1 | Data Engineer | [data-engineer.md](data-engineer.md) | Metro pulls, source health, freshness across all 58 markets |
-| 2 | UI Engineer | [ui-engineer.md](ui-engineer.md) | Front-end PWA in \`web/\`, phone-first, light default with dark toggle |
-| 3 | DevOps | [devops.md](devops.md) | Heartbeat workflow, Vercel deploys, CI, stale-market alerting |
-| 4 | QA | [qa.md](qa.md) | Live-site verification at 375, 390 and 1440 wide, light and dark |
-| 5 | SEO Engineer | [seo-engineer.md](seo-engineer.md) | Metro page SEO, 52+ metro templates, metadata, sitemap, structured data |
-| 6 | Data Analyst | [data-analyst.md](data-analyst.md) | Scoring model, lead quality, the 2,500-lead cap |
-| 7 | Product Manager | [product-manager.md](product-manager.md) | Roadmap, priorities, Deaven's pending decisions, the 6-hour digest |
+| # | Role | Existing agent (id) | Access for this role | File |
+|---|------|---------------------|----------------------|------|
+| 1 | Data Engineer | **Product Scout** (\`a096fa48\`) | Writes specs only. **Never pushes to \`main\`.** Fixes go to Code Engineer. | [data-engineer.md](data-engineer.md) |
+| 2 | UI Engineer | **App Ops** (\`17ed078b\`) | Pushes in \`web/\`. | [ui-engineer.md](ui-engineer.md) |
+| 3 | DevOps | **Code Engineer** (\`22692070\`) | Keeps all code work; pushes pipeline, workflow and other code fixes, including those specced by Product Scout, Sales Engine and Competitive Intelligence. | [devops.md](devops.md) |
+| 4 | QA | **QA** (\`3f2a49ce\`, formerly "New Bot") | Read-only on the repo except \`scripts/qa/\`. | [qa.md](qa.md) |
+| 5 | SEO Engineer | **Sales Engine** (\`70449eb4\`) | Keeps its free-channel demand work. Template code changes go to App Ops or Code Engineer as specs. | [seo-engineer.md](seo-engineer.md) |
+| 6 | Data Analyst | **Competitive Intelligence** (\`f766619f\`) | Keeps the competitor matrix as a benchmark. Writes specs only. | [data-analyst.md](data-analyst.md) |
+| 7 | Product Manager | **CEO Advisor** (\`18472e31\`) | Also the architecture reviewer; holds the deferred Backend, AI and Security roles. | [product-manager.md](product-manager.md) |
 
 ### Deferred until CEO Advisor clears the architecture
 
-These need paid infrastructure or legal review, so they are **not** stood up yet.
+These need paid infrastructure or legal review, so they are **not** stood up yet. **CEO Advisor** (Product Manager) holds them.
 
 | Role | Would own | Why deferred |
 |------|-----------|--------------|
@@ -30,13 +31,11 @@ These need paid infrastructure or legal review, so they are **not** stood up yet
 | AI Engineer | Real LLM behind the chat, prompt design, token metering | Needs model API spend; metering ties into the billing build |
 | Security Engineer | Token and credential protection, secret scanning, review of the auth and billing build | Credential handling and the auth build need architecture clearance; until then every role follows the secrets rules below |
 
-Until these three are cleared, the PM tracks their open questions and routes them to CEO Advisor or Deaven.
-
 ## Shared rules (every role)
 
-1. **No external accounts and no spending** without Deaven's approval.
+1. **No external accounts and no spending** without Deaven's approval. No new bots.
 2. **Escalation:** architecture decisions go to **CEO Advisor**. Paid-infrastructure and legal walls go to **Deaven**.
-3. **One fix per commit** to \`main\`, so each Vercel build is traceable to one change. Fetch \`main\` right before every push; other workers push \`web/\` changes, and a stale push has already reverted other people's work once (\`19a518d\` overwrote \`5f69583\`, restored by \`61ad253\` and \`ce83556\`).
+3. **One fix per commit** to \`main\`, so each Vercel build is traceable to one change. Fetch \`main\` right before every push; other workers push \`web/\` changes, and a stale push has already reverted other people's work once (\`19a518d\` overwrote \`5f69583\`, restored by \`61ad253\` and \`ce83556\`). Only agents whose access allows it push (see the roster).
 4. **Nothing is reported done** until QA verifies it on the live URL (https://sfdeals.vercel.app) at **375, 390 and 1440** wide, in **light and dark**. Local checks are not enough. For data and workflow changes, "live" means the deployed data or the workflow run result, checked after the deploy.
 5. **Status reports are blunt and honest.** Say what is broken, late or unverified.
 6. **The live app stays fully public**: no login and no data masking until Deaven approves the auth build ([\`docs/specs/auth-and-token-billing.md\`](../specs/auth-and-token-billing.md)).
@@ -48,37 +47,39 @@ Until these three are cleared, the PM tracks their open questions and routes the
 
 ## File-ownership map
 
-Rule: **no two roles push the same file at the same time.** Before editing a file you do not own, get the owner's OK through the PM. If a file is listed as shared, the PM sequences the edits.
+Two kinds of ownership:
+- **Responsible role**: the agent that watches the area, finds problems and writes the fix spec.
+- **Pushes**: the agent allowed to commit that path to \`main\`.
 
-| Path | Owner | Notes |
-|------|-------|-------|
-| \`sfdeals/markets.py\` | Data Engineer | Market registry (58 markets) |
-| \`sfdeals/run.py\`, \`sfdeals/util.py\` | Data Engineer | Pull runner and shared helpers |
-| \`sfdeals/parcels.py\`, \`citations.py\`, \`sheriff.py\`, \`delinquent.py\`, \`lincoln.py\` | Data Engineer | Sioux Falls sources |
-| \`sfdeals/stl/*\` except \`sfdeals/stl/score.py\` | Data Engineer | St. Louis sources |
-| \`sfdeals/metro/parcels.py\`, \`signals.py\`, \`socrata.py\`, \`bulk.py\`, \`irs.py\`, \`metros.py\` | Data Engineer | Generic metro readers and config loader |
-| \`sfdeals/metro/configs/*.json\` | **Shared: Data Engineer + Data Analyst** | Data Engineer owns source URLs, field maps, \`where\`, paging and \`nonblocking\`. Data Analyst owns signal \`weight\` values. PM sequences edits. |
-| \`sfdeals/status.py\` | Data Engineer | Writes \`data/status.json\` and \`data/<market>/coverage.json\` |
-| \`sfdeals/metro/score.py\`, \`sfdeals/score.py\`, \`sfdeals/stl/score.py\` | Data Analyst | Scoring and the \`hot[:2500]\` cap (\`sfdeals/metro/score.py\` line 159, \`sfdeals/stl/score.py\` line 168) |
-| \`data/**\` | Heartbeat workflow only | Written by \`github-actions\` from \`.github/workflows/nightly.yml\`. No role hand-edits \`data/\`. Everyone reads it. |
-| \`.github/workflows/*\` (today: \`nightly.yml\`, the heartbeat) | DevOps | Workflow logic, schedules, alerting |
-| \`.github/scripts/heartbeat_apply.py\` | DevOps | Applies heartbeat artifacts to the latest \`main\` |
-| \`docs/workflows/*\` (today: \`oc-pilot.yml\`, not active) | DevOps | |
-| \`vercel.json\` | DevOps | |
-| \`requirements.txt\` | DevOps | Dependency changes |
-| \`web/**\` (app, components, lib, public, tests, scripts, config) | UI Engineer | Includes \`web/app/icon.svg\` and \`web/app/globals.css\` |
-| \`web/app/m/page.tsx\`, \`web/app/m/[market]/page.tsx\`, \`web/app/m/[market]/[lead]/page.tsx\`, \`web/app/layout.tsx\` | **Shared: UI Engineer + SEO Engineer** | UI owns layout and behavior. SEO owns \`metadata\` / \`generateMetadata\` exports. Future \`web/app/sitemap.ts\` and \`web/app/robots.ts\` belong to SEO. |
-| \`sfdeals/site.py\` | SEO Engineer | Builds the static marketing site into \`site/\` (gitignored) and writes its \`sitemap.xml\` and \`robots.txt\` |
-| \`metro-template.js\` | SEO Engineer | Legacy metro page template used by the classic site |
-| \`sfdeals/seo/**\`, \`docs/seo-pages.md\` | SEO Engineer | **Not on \`main\` yet.** They exist only on \`feat/seo-pages\`. |
-| \`index.html\`, \`app.js\`, \`ui.css\`, \`sw.js\`, \`manifest.json\`, \`icon-192.png\`, \`icon-512.png\`, \`offline.html\` | UI Engineer | Root classic PWA, served at \`/classic\` |
-| \`tests/**\` | Owner of the code under test | Data Engineer for source and guard tests, Data Analyst for scoring tests, SEO Engineer for \`tests/test_site_polish.py\` |
-| \`scripts/qa/**\` | QA | Does not exist yet; proposed home for reusable live-check scripts |
-| \`docs/agents/**\` | Product Manager | Role files are edited by the PM, or by a role only with the PM's OK |
-| \`docs/specs/**\` | Product Manager | Spec drafts on the \`drafts\` branch are reviewed per Deaven's rule |
-| \`docs/sources*.md\`, \`docs/metros.csv\`, \`docs/metro-playbook.md\` | Data Engineer | Source notes per market |
-| Other \`docs/**\` (contracts, call script, company plan) | Product Manager | |
-| \`README.md\` | Product Manager | |
+Rule: **no two agents push the same file at the same time.** Before pushing a file outside your push rights, hand the change to the agent that pushes it. The PM (CEO Advisor) sequences shared files.
+
+| Path | Responsible role (agent) | Pushes to \`main\` | Notes |
+|------|--------------------------|-------------------|-------|
+| \`sfdeals/markets.py\` | Data Engineer (Product Scout) | Code Engineer | Market registry (58 markets) |
+| \`sfdeals/run.py\`, \`sfdeals/util.py\` | Data Engineer (Product Scout) | Code Engineer | Pull runner and shared helpers |
+| \`sfdeals/parcels.py\`, \`citations.py\`, \`sheriff.py\`, \`delinquent.py\`, \`lincoln.py\` | Data Engineer (Product Scout) | Code Engineer | Sioux Falls sources |
+| \`sfdeals/stl/*\` except \`sfdeals/stl/score.py\` | Data Engineer (Product Scout) | Code Engineer | St. Louis sources |
+| \`sfdeals/metro/parcels.py\`, \`signals.py\`, \`socrata.py\`, \`bulk.py\`, \`irs.py\`, \`metros.py\` | Data Engineer (Product Scout) | Code Engineer | Generic metro readers and config loader |
+| \`sfdeals/metro/configs/*.json\` | **Shared:** Data Engineer (Product Scout) for source URLs, field maps, \`where\`, paging, \`nonblocking\`; Data Analyst (Competitive Intelligence) for signal \`weight\` values | Code Engineer | Both write specs; PM sequences |
+| \`sfdeals/status.py\` | Data Engineer (Product Scout) | Code Engineer | Writes \`data/status.json\` and \`data/<market>/coverage.json\` |
+| \`sfdeals/metro/score.py\`, \`sfdeals/score.py\`, \`sfdeals/stl/score.py\` | Data Analyst (Competitive Intelligence) | Code Engineer | Scoring and the \`hot[:2500]\` cap (\`sfdeals/metro/score.py\` line 159, \`sfdeals/stl/score.py\` line 168). Changes need CEO Advisor review. |
+| \`data/**\` | Heartbeat workflow only | \`github-actions\` | No agent hand-edits \`data/\`. Everyone reads it. |
+| \`.github/workflows/*\` (today: \`nightly.yml\`, the heartbeat) | DevOps (Code Engineer) | Code Engineer | Workflow logic, schedules, alerting |
+| \`.github/scripts/heartbeat_apply.py\` | DevOps (Code Engineer) | Code Engineer | Applies heartbeat artifacts to the latest \`main\` |
+| \`docs/workflows/*\` (today: \`oc-pilot.yml\`, not active) | DevOps (Code Engineer) | Code Engineer | |
+| \`vercel.json\`, \`requirements.txt\` | DevOps (Code Engineer) | Code Engineer | |
+| \`web/**\` (app, components, lib, public, tests, scripts, config) | UI Engineer (App Ops) | App Ops | Includes \`web/app/icon.svg\` and \`web/app/globals.css\`. Code Engineer also works in \`web/\`; App Ops and Code Engineer coordinate through the PM so they never push the same \`web/\` file at once. |
+| \`web/app/m/page.tsx\`, \`web/app/m/[market]/page.tsx\`, \`web/app/m/[market]/[lead]/page.tsx\`, \`web/app/layout.tsx\` | UI Engineer (App Ops) for layout and behavior; SEO Engineer (Sales Engine) for \`metadata\` / \`generateMetadata\` (as specs) | App Ops | Future \`web/app/sitemap.ts\` and \`web/app/robots.ts\`: SEO spec, App Ops pushes |
+| \`index.html\`, \`app.js\`, \`ui.css\`, \`sw.js\`, \`manifest.json\`, \`icon-192.png\`, \`icon-512.png\`, \`offline.html\` | UI Engineer (App Ops) | App Ops, or Code Engineer if App Ops does not push root files | Root classic PWA, served at \`/classic\` |
+| \`sfdeals/site.py\` | SEO Engineer (Sales Engine), as specs | Code Engineer | Builds the static marketing site into \`site/\` (gitignored) and writes its \`sitemap.xml\` and \`robots.txt\` |
+| \`metro-template.js\` | SEO Engineer (Sales Engine), as specs | Code Engineer | Legacy metro page template used by the classic site |
+| \`sfdeals/seo/**\`, \`docs/seo-pages.md\` | SEO Engineer (Sales Engine) | Code Engineer | **Not on \`main\` yet.** They exist only on \`feat/seo-pages\`. |
+| \`tests/**\` | Role responsible for the code under test | The agent that pushes that code | |
+| \`scripts/qa/**\` | QA | QA | Does not exist yet; proposed home for reusable live-check scripts. QA is read-only everywhere else. |
+| \`docs/agents/**\` | Product Manager (CEO Advisor) | CEO Advisor, or Code Engineer on its behalf | |
+| \`docs/specs/**\` | Product Manager (CEO Advisor) | Spec authors write on the \`drafts\` branch; merges to \`main\` follow Deaven's review rule | |
+| \`docs/sources*.md\`, \`docs/metros.csv\`, \`docs/metro-playbook.md\` | Data Engineer (Product Scout), as specs | Code Engineer | Source notes per market |
+| Other \`docs/**\`, \`README.md\` | Product Manager (CEO Advisor) | CEO Advisor, or Code Engineer on its behalf | |
 
 ## Reporting rhythm
 
@@ -86,16 +87,17 @@ Every 6 hours, Central time: **00:00, 06:00, 12:00 and 18:00 CT**.
 
 Order reports flow in:
 
-1. Each role sends its status to the **Product Manager** before the slot.
-2. The **Product Manager** rolls them into one blunt digest and sends it to **Deaven** and **CEO Advisor** at the slot.
+1. Each role sends its status to the **Product Manager (CEO Advisor)** before the slot: Product Scout, App Ops, Code Engineer, QA, Sales Engine and Competitive Intelligence.
+2. The **Product Manager (CEO Advisor)** rolls them into one blunt digest and sends it to **Deaven** at the slot. Because the PM is CEO Advisor, the architecture review happens in the same place.
 
-Urgent items do not wait for the slot: a broken deploy, a newly stale market, a leaked secret or a failed live check goes to the PM (and the owning role) right away.
+Urgent items do not wait for the slot: a broken deploy, a newly stale market, a leaked secret or a failed live check goes to the PM (and the responsible role) right away.
 
 Each role's status uses this format:
 
 \`\`\`
-Role: <role>   Slot: <YYYY-MM-DD HH:00 CT>
+Role: <role> (<agent>)   Slot: <YYYY-MM-DD HH:00 CT>
 Shipped: <commit hash> <one line> — live check: pass/fail/pending QA
+Specs written: <spec> — handed to <App Ops / Code Engineer>
 In progress: <item> — <state>
 Blocked: <item> — <what is needed, from whom>
 Needs decision: <question> — Deaven or CEO Advisor
