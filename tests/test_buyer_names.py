@@ -32,3 +32,14 @@ def test_recent_entity_buyers_merge_variants():
     ps = [p("HDZ - INTERIORS LLC"), p("HDZ - INTERIORS LLC"), p("HDZ INTERIORS LLC"), p("PERSON NAME")]
     r = score.recent_entity_buyers(ps, {})
     assert [(x["name"], x["buys"]) for x in r["buyers"]] == [("HDZ - INTERIORS LLC", 3)]
+
+
+def test_key_deletes_straight_and_curly_apostrophes():
+    assert score.buyer_key("SCHNEIDER'S PROPERTIES LLC") == score.buyer_key("SCHNEIDERS PROPERTIES LLC") == "SCHNEIDERS PROPERTIES LLC"
+    assert score.buyer_key("SCHNEIDER\u2019S PROPERTIES LLC") == "SCHNEIDERS PROPERTIES LLC"
+    assert score.buyer_key("o'brien \u2019 holdings, llc") == "OBRIEN HOLDINGS LLC"
+
+
+def test_cash_buyers_merge_apostrophe_variants():
+    b = score.cash_buyers([p("SCHNEIDERS PROPERTIES LLC")] * 7 + [p("SCHNEIDER'S PROPERTIES LLC")] * 3)
+    assert [(x["name"], x["buys"]) for x in b] == [("SCHNEIDERS PROPERTIES LLC", 10)]

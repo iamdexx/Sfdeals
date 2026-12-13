@@ -216,9 +216,10 @@ def write_future_dates_rejected():
 
 
 def buyer_key(name):
-    """Normalized grouping key for buyer names: uppercase, punctuation to spaces, whitespace collapsed
-    ('AAIA RML, LLC' and 'AAIA RML LLC' are one buyer)."""
-    return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper())).strip()
+    """Normalized grouping key for buyer names: uppercase, apostrophes deleted, other punctuation to spaces,
+    whitespace collapsed ('AAIA RML, LLC' and 'AAIA RML LLC' are one buyer; "SCHNEIDER'S" and 'SCHNEIDERS' too)."""
+    s = (name or "").upper().replace("'", "").replace("\u2019", "")  # apostrophes are deleted: SCHNEIDER'S == SCHNEIDERS
+    return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", s)).strip()
 
 
 def display_name(spellings):
