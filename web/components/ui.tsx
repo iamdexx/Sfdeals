@@ -35,7 +35,7 @@ const DOT_CLS: Record<Sev, string> = { hot: "bg-hot-tag", strong: "bg-strong", m
 export function Tip({ text }: { text: string }) {
   return (
     <span className="group relative inline-flex">
-      <button type="button" aria-label={text} title={text} className="grid size-4 place-items-center rounded-full text-[11px] leading-none text-faint hover:text-accent focus:text-accent">ⓘ</button>
+      <button type="button" aria-label={text} title={text} className="-m-3.5 grid size-11 place-items-center rounded-full text-[11px] leading-none text-faint hover:text-accent focus:text-accent">ⓘ</button>
       <span role="tooltip" className="pointer-events-none absolute bottom-full left-1/2 z-50 mb-2 hidden w-60 -translate-x-1/2 rounded-xl border border-line-strong bg-raised p-2.5 text-left text-xs font-normal normal-case leading-snug tracking-normal text-text shadow-card group-hover:block group-focus-within:block">{text}</span>
     </span>
   );
