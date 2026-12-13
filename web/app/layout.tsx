@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   description: DEFAULT_DESCRIPTION,
   openGraph: { siteName: SITE_NAME, type: "website", locale: "en_US" },
   twitter: { card: "summary" },
+  manifest: "/manifest.json",
+  icons: { icon: [{ url: "/icon.svg", sizes: "any", type: "image/svg+xml" }], apple: [{ url: "/icons/180", sizes: "180x180", type: "image/png" }] },
 };
 export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F6F3EE" }, { media: "(prefers-color-scheme: dark)", color: "#1B1814" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
 
