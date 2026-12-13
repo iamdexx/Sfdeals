@@ -44,14 +44,14 @@ def test_1_omaha_shaped_stack_publishes_100_keeps_raw(tmp_path, monkeypatch):
     sigs_ = [sg("1", "taxsale", 45), sg("1", "demolish", 45), sg("1", "vacated", 30), sg("1", "housing_case", 25), sg("1", "condition", 35)]
     out = run_score(tmp_path, monkeypatch, [parcel("1", occ="N")], sigs_, cfg_for(*NAMES))
     l = by_tag(out, "1")
-    assert l["score"] == 100 and l["score_raw"] == 200 and out["hot"] == 1
+    assert l["score"] == 100 and l["score_raw"] == 145 and out["hot"] == 1  # family-max: demolish/vacated/housing_case count once (45)
     assert len(l["why"]) == 6 and "absentee" in l["why"]
 
 
 def test_2_oc_shaped_tag_stack_and_same_parcel_without_tag(tmp_path, monkeypatch):
     sigs_ = [sg("1", "code", 25), sg("1", "taxsale", 45), sg("1", "tax_delinquent", 30, True), sg("2", "code", 25), sg("2", "taxsale", 45)]
     out = run_score(tmp_path, monkeypatch, [parcel("1", occ="N"), parcel("2", occ="N")], sigs_, cfg_for(*NAMES))
-    assert by_tag(out, "1")["score"] == 100 and by_tag(out, "1")["score_raw"] == 120
+    assert by_tag(out, "1")["score"] == 90 and "score_raw" not in by_tag(out, "1")  # family-max: the tax_delinquent tag is the same tax family as taxsale
     assert by_tag(out, "2")["score"] == 90 and "score_raw" not in by_tag(out, "2")
 
 
@@ -75,7 +75,7 @@ def test_5_tag_only_never_makes_a_lead_hot_clamped_or_not(tmp_path, monkeypatch)
     assert out["count"] == 1 and out["hot"] == 0 and out["leads"] == []
     sigs_ = [sg("2", "taxsale", 80), sg("2", "tax_delinquent", 30, True)]  # raw 130 with the tag: hot because of taxsale only
     out = run_score(tmp_path, monkeypatch, [parcel("2", occ="N")], sigs_, cfg_for(*NAMES))
-    assert out["hot"] == 1 and by_tag(out, "2")["score"] == 100 and by_tag(out, "2")["score_raw"] == 130
+    assert out["hot"] == 1 and by_tag(out, "2")["score"] == 100 and "score_raw" not in by_tag(out, "2")  # tag adds nothing next to taxsale (same family): 20 + 80
 
 
 def test_6_order_stays_on_raw_and_ties_break_by_address(tmp_path, monkeypatch):

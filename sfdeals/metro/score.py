@@ -9,6 +9,7 @@ from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previou
 from . import metros
 from .irs import norm_name
 from .dates import parse_date
+from .families import family_of
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
 KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
@@ -135,10 +136,16 @@ def run(key):
             score += W["absentee"]; why.append("absentee")
             if p["mail_state"] and p["mail_state"] != cfg["state"]:
                 score += W["out_of_state"]; why.append("out of state")
+        fam_w = {}  # family -> highest weight on this parcel: signals of one family are the same fact, counted once
         for name, items in s.items():
-            score += items[0]["weight"]; why.append(items[0]["label"]); signals[name] = items
-        for name, items in tags.items():
-            score += items[0]["weight"]; why.append(items[0]["label"])
+            why.append(items[0]["label"]); signals[name] = items
+            f = family_of(name)
+            fam_w[f] = max(fam_w.get(f, 0), items[0]["weight"])
+        for name, items in tags.items():  # tag-only layers rank too, but only add weight in a family no stronger signal already covers
+            why.append(items[0]["label"])
+            f = family_of(name)
+            fam_w[f] = max(fam_w.get(f, 0), items[0]["weight"])
+        score += sum(fam_w.values())
         if ENTITY.search(p["owner"]) and not exempt:
             score += W["entity"]; why.append("investor owned")
         if score <= 0:

@@ -88,7 +88,7 @@ def test_two_complaint_layers_share_one_signal_name_without_double_counting(tmp_
     sg = [{**c, "tag": "1"}, {**c, "tag": "1"}, {"sig": "code", "weight": 25, "label": "y", "tag": "2", "addr": ""}, {**c, "tag": "2"}]
     out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("complaint_311", True), ("code", False)))
     assert out["hot"] == 1 and out["count"] == 2
-    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 35
+    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 25  # code 25 and the 311 tag are one enforcement family: counted once
 
 
 def test_epicla_expired_permits_unincorporated_only_and_ain_join():
@@ -121,5 +121,5 @@ def test_tax_flag_alongside_the_power_to_sell_notice_does_not_make_new_hot_leads
     sg = [{"sig": "tax_delinquent", "weight": 30, "label": "t", "tag": "1", "addr": "", "tag_only": True},
           {"sig": "taxsale", "weight": 45, "label": "n", "tag": "2", "addr": ""}, {"sig": "tax_delinquent", "weight": 30, "label": "t", "tag": "2", "addr": "", "tag_only": True}]
     out = score_leads(tmp_path, monkeypatch, parcels, sg, cfg_for(("tax_delinquent", True), ("taxsale", False)))
-    assert out["count"] == 2 and out["hot"] == 1  # the flag alone is a lead, never hot; a notice parcel keeps its hot status and scores 75
-    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 75
+    assert out["count"] == 2 and out["hot"] == 1  # the flag alone is a lead, never hot; a notice parcel keeps its hot status and scores 45
+    assert next(l for l in out["leads"] if l["tag"] == "2")["score"] == 45  # taxsale 45 and the tax flag (30) are one tax family: counted once
