@@ -19,7 +19,7 @@ hartford_ct,Hartford,CT,50,present,Capitol region Sale_Date/Sale_Price,2026-11-0
 houston_tx,Houston,TX,0,empty,,,2026-11-28 18:59 CT,Texas does not disclose sale prices. Harris layer has new_owner_date (epoch ms) but no price; config maps sale_date only,code (date-only mode),"S2 recent entity buyers, date only (no cash claim)",
 imperial_ca,Imperial,CA,0,empty,,,2026-12-11 04:28 CT,Imperial layer has DocumentNo only; no price,paid or request,none found free,
 indianap_in,Indianapolis,IN,0,empty,,,2026-12-02 13:56 CT,Marion layer has no sale fields,no free source found,none found (Hub search only),
-jacksonv_fl,Jacksonville,FL,0,empty,,,2026-12-02 13:56 CT,"Duval layer has day/month/year sale fields (SALESLDD/MM/YY) but no sale price; config maps sale_price to CAMA_VAL, which is an appraisal value, not a price",new source + code,"S3 FDOR statewide cadastral (SALE_PRC1, SALE_YR1, SALE_MO1; month precision)",
+jacksonv_fl,Jacksonville,FL,0,empty,,,2026-12-02 13:56 CT,"Split date fields (S1): CAMA_VAL is the last sale price and is mapped; the sale date is split across SALESLYY, SALESLMM and SALESLDD (4-digit year), which the parser does not combine",parser (code): split date fields (S1),S1 split-date join (cash-buyer-s1-sale-date-parser.md); no new source needed,
 kansasci_mo,Kansas City,MO,0,empty,,,2026-12-02 13:56 CT,Kansas City layer has no sale fields,no free source found,none found (Hub search only),
 lasvegas_nv,Las Vegas,NV,150,present,Clark DOCDATE/SALEPRICE,2026-12-04,2026-12-10 23:19 CT,,,,
 losangel_ca,Los Angeles,CA,0,empty,,,2026-12-11 04:44 CT,LA assessor roll in the layer has no sale fields; free LA County sales file not found,paid or request,none found free; see Deaven items,

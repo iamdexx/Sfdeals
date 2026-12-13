@@ -53,16 +53,16 @@ Specs and fix notes by the Data Engineer (Product Scout). Plain Markdown, no exe
 | fix-signal-dates.md | Canonical signal date for the 25 undated markets |
 | fix-market-labels.md | Market label corrections |
 | branch-summary-2026-12-13.md | Branch summary |
-| cash-buyer-coverage.md / .csv | Cash-buyer inventory: 25 of 58 markets have a list |
+| cash-buyer-coverage.md / .csv | Cash-buyer inventory: 25 of 58 markets have a list (Jacksonville row corrected 2026-12-13: split date fields, S1) |
 | cash-buyer-sources.md | Ranked free sources S1 to S4 (the separate specs below supersede its S1 to S4 sections) |
 
 ### Cash-buyer follow-up specs (PM decisions 2026-12-13)
 | # | Spec file (docs/drafts/) | Item | Markets | Status |
 |---|---|---|---|---|
-| 1 | fix-jacksonv_fl-sale-price-mapping.md | Priority bug: `sale_price` mapped to `CAMA_VAL` (appraisal), shown as a last-sale price on 2,324 of 2,500 published leads | jacksonv_fl | Spec, awaiting build. Config-only |
-| 2 | cash-buyer-s1-sale-date-parser.md | S1 rework: sale-date formats (Baltimore, Boston Middlesex; Milwaukee fee price **held**: robots Disallow plus unverified rate; Minneapolis held). Replaces the S1 section of cash-buyer-sources.md | baltimor_md, boston_ma, milwauke_wi (held) | Spec, awaiting Code Engineer re-review. Boston gated on a readable robots line |
+| 1 | fix-jacksonv_fl-sale-price-mapping.md | **WITHDRAWN 2026-12-13.** Proposed removing the `sale_price` mapping to `CAMA_VAL`; Code Engineer showed `CAMA_VAL` is Duval's last sale price, so nothing is to be changed. Kept as a record | jacksonv_fl | Withdrawn. Jacksonville is handled by S1 (row 2) |
+| 2 | cash-buyer-s1-sale-date-parser.md | S1 rework: sale-date formats (Baltimore, Boston Middlesex; Milwaukee fee price **held**: robots Disallow plus unverified rate; Minneapolis held), plus the Jacksonville split-date join (`SALESLYY`/`SALESLMM`/`SALESLDD`, 4-digit year) added 2026-12-13. Replaces the S1 section of cash-buyer-sources.md | baltimor_md, jacksonv_fl, boston_ma, milwauke_wi (held) | Spec. Baltimore and Jacksonville buildable; Boston gated on a readable robots line; Milwaukee and Minneapolis held |
 | 3 | cash-buyer-s2-recent-entity-buyers.md | S2 rework: "Recent entity buyers (price not public)", data-only new file `recent_buyers.json`; S2b snapshot diff with Actions-cache storage plan; SoCal source check (none found) | houston_tx, austin_tx, fresno_ca, sanfranc_ca (Oakland); later sacramen_ca, tucson_az; S2b: dallas_tx, sananton_tx, saltlake_ut | Spec, awaiting Code Engineer re-review. Nothing visible in the app until a separate UI task |
-| 4 | cash-buyer-s3-s4-florida-virginia-beach.md | S3 + S4 rework: Jacksonville from the FDOR statewide file (freshness plan for the annual roll); Virginia Beach Property_Sales joined by GPIN (config shape and tests for the join) | jacksonv_fl, virginia_va | Spec, awaiting Code Engineer re-review. Not in the first build, per the review |
+| 4 | cash-buyer-s3-s4-florida-virginia-beach.md | S3 + S4 rework: FDOR statewide file (optional cross-check for Jacksonville and future Florida markets; Jacksonville no longer depends on it); Virginia Beach Property_Sales joined by GPIN (config shape and tests for the join) | virginia_va (S3 optional) | Spec, reviewed thumbs up (26ac4884). Not in the first build |
 | 5 | fix-future-sale-dates.md | Reject sale and buyer dates later than today +1 day (Detroit's 2202-11-20). Scan of all 25 lists: only Detroit affected | all markets (shared); Detroit list changes | Spec, awaiting build. Expected diff: detroit_mi buyers.json only |
 | 6 | fix-stale-suspect-layers.md | Pittsburgh flagged stale-suspect (newest sale 2025-11-25, layer edited 2026-03-11); how freshness detects a stale-suspect layer (data-recency dimension, status values unchanged); optional fresher source (WPRDC, CC0, no owner names) | pittsbur_pa; detection for all markets | Spec, awaiting build. Flag recorded in the freshness notes |
 
