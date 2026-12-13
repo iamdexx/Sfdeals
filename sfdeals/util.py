@@ -26,6 +26,22 @@ def _cert_lenient(url):
     return any(host == h or host.endswith("." + h) for h in CERT_LENIENT_HOSTS)
 
 
+def strip_default_port(url):
+    """https://host:443/x -> https://host/x (and http :80). Some signed-URL hosts (the AWS S3 links that data.boston.gov
+    redirects to) sign the Host header without the port, and urllib sends the port when the redirect Location has one,
+    which makes S3 answer 403."""
+    p = urllib.parse.urlsplit(url)
+    if p.username is None and (p.scheme, p.port) in (("https", 443), ("http", 80)):
+        host = p.hostname if ":" not in (p.hostname or "") else "[%s]" % p.hostname
+        return urllib.parse.urlunsplit(p._replace(netloc=host))
+    return url
+
+
+class _PortlessRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return super().redirect_request(req, fp, code, msg, headers, strip_default_port(newurl))
+
+
 def fetch(url, data=None, headers=None, timeout=60, retries=3):
     h = {"User-Agent": UA, "Accept": "*/*"}
     if headers:
@@ -36,7 +52,7 @@ def fetch(url, data=None, headers=None, timeout=60, retries=3):
     for i in range(retries):
         try:
             req = urllib.request.Request(url, data=body, headers=h)
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+            with urllib.request.build_opener(_PortlessRedirect, urllib.request.HTTPSHandler(context=ctx)).open(req, timeout=timeout) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
