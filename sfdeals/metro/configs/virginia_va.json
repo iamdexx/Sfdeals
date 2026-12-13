@@ -25,6 +25,21 @@
     },
     "paging": "id"
    },
+   "sales_layer": {
+    "url": "https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Property_Sales_/FeatureServer/0",
+    "where": "Sale_Price >= 10000 AND Sales_Date >= DATE '{cutoff}' AND Land_USE_yes_or_no <> 'Yes'",
+    "join": {
+     "sales_field": "GPIN",
+     "parcel_tag": "tag"
+    },
+    "map": {
+     "sale_price": "Sale_Price",
+     "sale_date": "Sales_Date"
+    },
+    "page": 2000,
+    "order": "OBJECTID",
+    "nonblocking": true
+   },
    "signals": [
     {
      "name": "unsafe",

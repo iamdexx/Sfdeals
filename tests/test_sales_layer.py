@@ -57,3 +57,11 @@ def test_sales_layer_error_is_nonblocking_and_keeps_previous_buyers(tmp_path, mo
     parcels.join_sales_layers("v", cfg, ps)  # does not raise
     assert (tmp_path / "v" / "sales_layer_failed.json").exists() and ps[0]["sale_date"] == ""
     util.set_market("sf")
+
+
+def test_only_virginia_beach_has_a_sales_layer():
+    on = sorted(k for k, m in metros.METROS.items() if any(c.get("sales_layer") for c in m["counties"]))
+    assert on == ["virginia_va"]
+    sl = metros.METROS["virginia_va"]["counties"][0]["sales_layer"]
+    assert "Land_USE_yes_or_no <> 'Yes'" in sl["where"] and "Sale_Price >= 10000" in sl["where"]
+    assert sl["join"] == {"sales_field": "GPIN", "parcel_tag": "tag"}
