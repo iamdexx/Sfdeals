@@ -3,7 +3,7 @@ import datetime as dt
 
 import pytest
 
-from sfdeals.metro import parcels, score
+from sfdeals.metro import metros, parcels, score
 
 
 @pytest.mark.parametrize("raw,want", [("05222023", "2023-05-22"), (5222023, ""), ("13222023", ""), ("05322023", ""), ("00000000", ""),
@@ -53,3 +53,11 @@ def test_cash_buyers_with_baltimore_shaped_parcels():
     ps = [parcels.row({"T": t_, "O": o, "M": "1 MAIN ST", "SALEDATE": _mmddyyyy(d), "SALEPRIC": p}, spec, "Baltimore City", "MD") for t_, o, d, p in raw]
     b = score.cash_buyers(ps)
     assert [(x["name"], x["buys"], x["last"]) for x in b] == [("BETA CAPITAL LLC", 2, recent.isoformat())]
+
+
+def test_baltimore_city_config_opts_in_and_county_does_not():
+    c = {x["name"]: x["parcels"] for x in metros.METROS["baltimor_md"]["counties"]}
+    assert c["Baltimore City"].get("sale_date_format") == "MMDDYYYY"
+    assert "sale_date_format" not in c["Baltimore County"]
+    others = [k for k, m in metros.METROS.items() if k != "baltimor_md" and any(x["parcels"].get("sale_date_format") for x in m["counties"])]
+    assert others == []  # opt-in: no other market changes
