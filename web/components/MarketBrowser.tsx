@@ -58,7 +58,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
 
   return (
     <section aria-label="Deals">
-      <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg/85 px-4 py-3 backdrop-blur-xl">
+      <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg px-4 py-3">
         <div className="flex items-center gap-2">
           <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none]">
             <FilterChip on={sig < 0} onClick={() => { setSig(-1); setN(PAGE); }} label="All" n={market.listed} />
