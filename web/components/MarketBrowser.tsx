@@ -2,6 +2,7 @@
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.tsx";
 import { ActiveChips } from "@/components/Assistant.tsx";
+import { HeaderOffset } from "@/components/HeaderOffset.tsx";
 import { setSpec, specs } from "@/lib/assist.ts";
 import { applySpec } from "@/lib/assistant.ts";
 import { matchesQuery, rowText } from "@/lib/dealsearch.ts";
@@ -70,7 +71,8 @@ export function MarketBrowser({ market, initial, slot, searchable = false }: { m
 
   return (
     <section aria-label="Deals">
-      <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg px-4 py-3">
+      <HeaderOffset />
+      <div className="sticky top-[var(--hdr)] z-30 -mx-4 border-b border-line bg-bg px-4 py-3">
         {searchable && (
           <label className="relative mb-2 block">
             <span className="sr-only">Search deals in {market.name}</span>

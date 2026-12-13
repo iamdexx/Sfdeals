@@ -26,7 +26,7 @@
   --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 28px -16px rgb(0 0 0 / 0.6);
   color-scheme: dark;
 }
-:root { --tabh: 0px; --tabh-pad: env(safe-area-inset-bottom); }
+:root { --hdr: 57px; /* sticky site header height; components/HeaderOffset.tsx keeps it exact */ --tabh: 0px; --tabh-pad: env(safe-area-inset-bottom); }
 @media (max-width: 767px) { :root { --tabh: calc(3.75rem + env(safe-area-inset-bottom)); --tabh-pad: 0px; } }
 
 @theme inline {
