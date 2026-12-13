@@ -89,6 +89,9 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
       const m = markets.find((x) => x.key === spec.market)!;
       if (!m.listed) out.push(say(`County records for ${m.name} aren't available yet, so there's nothing to filter there.`));
       else {
+        // A search that names another market switches the shared active market, like the header picker and "switch to X",
+        // so the header, open tool cards and the composer follow the results (they used to stay on the old market on /).
+        if (named && named.key === m.key && activeMarket.get() !== m.key) selectMarket(m.key);
         if (!opts.page) { setSpec(m.key, spec); if (path !== `/m/${m.key}`) go = `/m/${m.key}`; }
         out.push(say(opts.page ? `${refined ? "I narrowed your last search." : "I turned your words into the filters below."} These are real deals from the ${m.name} records; remove a chip to widen the search.`
           : `I filtered the ${m.name} list with the chips below. Every deal shown is a real record; remove a chip to widen it.`, { spec }));
