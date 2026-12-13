@@ -63,6 +63,7 @@ Specs and fix notes by the Data Engineer (Product Scout). Plain Markdown, no exe
 | 2 | cash-buyer-s1-sale-date-parser.md | S1 rework: sale-date formats (Baltimore, Boston Middlesex; Milwaukee fee price **held**: robots Disallow plus unverified rate; Minneapolis held). Replaces the S1 section of cash-buyer-sources.md | baltimor_md, boston_ma, milwauke_wi (held) | Spec, awaiting Code Engineer re-review. Boston gated on a readable robots line |
 | 3 | cash-buyer-s2-recent-entity-buyers.md | S2 rework: "Recent entity buyers (price not public)", data-only new file `recent_buyers.json`; S2b snapshot diff with Actions-cache storage plan; SoCal source check (none found) | houston_tx, austin_tx, fresno_ca, sanfranc_ca (Oakland); later sacramen_ca, tucson_az; S2b: dallas_tx, sananton_tx, saltlake_ut | Spec, awaiting Code Engineer re-review. Nothing visible in the app until a separate UI task |
 | 4 | cash-buyer-s3-s4-florida-virginia-beach.md | S3 + S4 rework: Jacksonville from the FDOR statewide file (freshness plan for the annual roll); Virginia Beach Property_Sales joined by GPIN (config shape and tests for the join) | jacksonv_fl, virginia_va | Spec, awaiting Code Engineer re-review. Not in the first build, per the review |
+| 5 | fix-future-sale-dates.md | Reject sale and buyer dates later than today +1 day (Detroit's 2202-11-20). Scan of all 25 lists: only Detroit affected | all markets (shared); Detroit list changes | Spec, awaiting build. Expected diff: detroit_mi buyers.json only |
 
 ## 311, building permits and liens (Competitive Intelligence agent)
 
