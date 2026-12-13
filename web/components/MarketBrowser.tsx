@@ -80,7 +80,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
           </div>
         )}
       </div>
-      <p className="mt-4 text-sm text-muted num" aria-live="polite">
+      <p className="mt-3 text-sm text-muted num" aria-live="polite">
         {busy ? "Loading all deals…" : `${filtered.length.toLocaleString("en-US")} ${filtered.length === 1 ? "deal" : "deals"}`}
       </p>
       {busy ? (

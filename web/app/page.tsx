@@ -39,7 +39,7 @@ export default function Home() {
     </div>
   );
   const below = (
-    <div className="space-y-10">
+    <div className="space-y-8">
       <section aria-labelledby="mk-h">
         <div className="mb-3 flex items-end justify-between gap-4"><h3 id="mk-h" className="font-display text-xl font-bold">{pulse.markets} metros and counting</h3><Link href="/m" className="text-sm font-medium text-accent hover:underline">All markets →</Link></div>
         <div className="flex flex-wrap gap-2">{big.slice(0, 14).map((m) => (
@@ -62,17 +62,17 @@ export default function Home() {
   return (
     <>
       <Hero pulse={pulse} chat={<ChatView variant="home" markets={am} hero={askHead} prompts={prompts} top={top} />} />
-      <Reveal className="mt-8 md:mt-10">
-        <section id="today" aria-label="Hottest deals and live public records" className="ink-panel grid scroll-mt-20 grid-cols-1 gap-4 rounded-[28px] p-4 text-white md:grid-cols-2 md:p-5 [&>*]:min-w-0">
+      <Reveal className="mt-6 md:mt-8">
+        <section id="today" aria-label="Hottest deals and live public records" className="ink-panel grid scroll-mt-20 grid-cols-1 gap-4 rounded-[28px] p-4 text-white md:grid-cols-2 md:p-6 [&>*]:min-w-0">
           <HotFeed items={hot} />
           <Feed items={pulse.feed} recent7={pulse.recent7} />
         </section>
       </Reveal>
-      <Reveal className="mt-14 md:mt-20">
-        <section aria-labelledby="how-h" className="ink-panel scan-edge relative overflow-hidden rounded-[32px] p-6 shadow-[0_40px_100px_-40px_rgba(4,120,87,.6)] md:p-10">
+      <Reveal className="mt-6 md:mt-8">
+        <section aria-labelledby="how-h" className="ink-panel scan-edge relative overflow-hidden rounded-[32px] p-6 shadow-[0_40px_100px_-40px_rgba(4,120,87,.6)] md:p-8">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-300">How it works</p>
           <h2 id="how-h" className="mt-1 max-w-2xl text-3xl font-extrabold md:text-4xl">From a public record to a phone call in three steps.</h2>
-          <ol className="mt-8 grid gap-5 md:grid-cols-3">
+          <ol className="mt-6 grid gap-4 md:grid-cols-3">
             {PHOTOS.map((p, i) => (
               <li key={p.src} className="group overflow-hidden rounded-[1.5rem] border border-white/10 bg-white/[0.04]">
                 <div className="relative aspect-[3/2] overflow-hidden">
@@ -82,13 +82,13 @@ export default function Home() {
                   <div aria-hidden className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.06)_1px,transparent_1px)] bg-[size:28px_28px]" />
                   <span className="absolute left-4 top-4 grid size-10 place-items-center rounded-full border border-emerald-300/60 bg-[#052e22] font-display text-lg font-bold text-emerald-200 shadow-[0_0_24px_-4px_rgba(52,211,153,.9)]">{i + 1}</span>
                 </div>
-                <div className="p-5"><h3 className="font-display text-xl font-bold text-white">{p.step}</h3><p className="mt-1 text-sm leading-relaxed text-white/70">{p.text(pulse.feedsOk.toLocaleString("en-US"))}</p></div>
+                <div className="p-4"><h3 className="font-display text-xl font-bold text-white">{p.step}</h3><p className="mt-1 text-sm leading-relaxed text-white/70">{p.text(pulse.feedsOk.toLocaleString("en-US"))}</p></div>
               </li>
             ))}
           </ol>
         </section>
       </Reveal>
-      <Reveal className="mt-10 md:mt-14">{below}</Reveal>
+      <Reveal className="mt-6 md:mt-8">{below}</Reveal>
     </>
   );
 }

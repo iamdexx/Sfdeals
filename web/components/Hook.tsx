@@ -41,7 +41,7 @@ export function HotFeed({ items }: { items: HotItem[] }) {
   }, [items.length]);
   const shown = Array.from({ length: Math.min(5, items.length) }, (_, k) => items[(i + k) % items.length]);
   return (
-    <div className="relative h-full rounded-3xl border border-white/10 bg-white/[0.06] p-4 shadow-[0_30px_80px_-30px_rgba(0,0,0,.8)] backdrop-blur-md md:p-5" data-hot>
+    <div className="relative h-full rounded-3xl border border-white/10 bg-white/[0.06] p-4 shadow-[0_30px_80px_-30px_rgba(0,0,0,.8)] backdrop-blur-md" data-hot>
       <div className="flex items-center justify-between gap-3">
         <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-rose-300"><span aria-hidden>🔥</span>Hottest now</p>
         <Link href="/deals" className="text-xs text-white/60 hover:text-white">See all →</Link>
@@ -74,7 +74,7 @@ export function Feed({ items, recent7 }: { items: PulseItem[]; recent7: number }
   }, [items.length]);
   const shown = Array.from({ length: Math.min(5, items.length) }, (_, k) => items[(i + k) % items.length]);
   return (
-    <div className="relative h-full rounded-3xl border border-white/10 bg-white/[0.06] p-4 shadow-[0_30px_80px_-30px_rgba(0,0,0,.8)] backdrop-blur-md md:p-5" data-feed>
+    <div className="relative h-full rounded-3xl border border-white/10 bg-white/[0.06] p-4 shadow-[0_30px_80px_-30px_rgba(0,0,0,.8)] backdrop-blur-md" data-feed>
       <div className="flex items-center justify-between gap-3">
         <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-emerald-300">
           <span aria-hidden className="relative flex size-2"><span className="hk-dot absolute inline-flex size-full rounded-full bg-emerald-400" /><span className="relative inline-flex size-2 rounded-full bg-emerald-400" /></span>

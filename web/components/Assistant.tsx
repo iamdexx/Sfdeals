@@ -219,9 +219,9 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
   if (home) return (
     <div className="flex h-full min-h-0 flex-col" data-home={empty ? "empty" : "chat"}>
       <div className="relative min-h-0 flex-1">
-        <div ref={scroller} onScroll={onScroll} data-scroller className="h-full space-y-5 overflow-y-auto overscroll-contain px-1 pb-3 pt-1 [scrollbar-gutter:stable]" aria-live="polite">
+        <div ref={scroller} onScroll={onScroll} data-scroller className="h-full space-y-4 overflow-y-auto overscroll-contain px-1 pb-3 pt-1 [scrollbar-gutter:stable]" aria-live="polite">
           {empty ? (
-            <div className="flex min-h-full flex-col justify-end">
+            <div className="flex min-h-full flex-col justify-start gap-1">
               {hero}
               {!!prompts?.length && (
                 <ul className="grid gap-2 sm:grid-cols-2" aria-label="Try asking">
