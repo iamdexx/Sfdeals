@@ -46,7 +46,8 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const groups = q.trim() ? [] : groupMarkets(markets);
   const flat: M[] = q.trim() ? hits : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
-  const go = (m?: M) => { if (!m) return; selectMarket(m.key); setOpen(false); setQ(""); router.push(`/m/${m.key}`); };
+  // On the Deals tab, picking a market just switches it in place (the tab shows the active market's deals).
+  const go = (m?: M) => { if (!m) return; selectMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals") router.push(`/m/${m.key}`); };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
