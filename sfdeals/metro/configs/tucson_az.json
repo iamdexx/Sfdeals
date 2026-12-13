@@ -7,7 +7,7 @@
   {
    "name": "Pima County",
    "parcels": {
-    "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/IT/Parcels/MapServer/0",
+    "url": "https://services3.arcgis.com/9coHY2fvuFjG9HQX/arcgis/rest/services/PAREGION_10272026/FeatureServer/0",
     "page": 2000,
     "where": "PARCEL_USE LIKE '01%' AND (JURIS_OL = 'TUCSON' OR ADDRESS NOT LIKE CONCAT(SUBSTRING(SITE_ADDRESS,1,8),'%') OR STATE_PROVINCE <> 'AZ')",
     "map": {
@@ -28,6 +28,7 @@
     {
      "name": "vacant_case",
      "weight": 30,
+     "optional": true,
      "label": "vacant or neglected building case (city)",
      "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Vacant/Nuisance Buildings','VANS Program')",
@@ -43,6 +44,7 @@
     {
      "name": "housing_case",
      "weight": 25,
+     "optional": true,
      "label": "housing or building code case (city)",
      "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Minimum  Housing','Building')",
@@ -58,6 +60,7 @@
     {
      "name": "nuisance_case",
      "weight": 15,
+     "optional": true,
      "label": "property upkeep case (city)",
      "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Property Maintenance','Lien Foreclosure Program')",
