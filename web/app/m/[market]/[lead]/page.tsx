@@ -51,7 +51,7 @@ export default async function DealPage({ params }: P) {
     <article className="min-w-0 max-lg:pb-20">
       <DealContext deal={ctx} />
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted">
-        <Link href="/" className="inline-flex min-h-11 items-center hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href={`/m/${m.key}`} className="inline-flex min-h-11 items-center hover:text-text">{m.name}</Link> <span aria-hidden>/</span> <span className="text-text">Deal</span>
+        <Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href={`/m/${m.key}`} className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">{m.name}</Link> <span aria-hidden>/</span> <span className="text-text">Deal</span>
       </nav>
 
       <header className="mt-4 flex items-start gap-4">
