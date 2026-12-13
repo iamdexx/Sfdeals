@@ -244,6 +244,12 @@ def keep_previous_leads(reason):
     if prev:
         prev.setdefault("stale_since", prev.get("updated") or _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
         prev["stale_reason"] = reason[:300]
+        try:  # bring an old kept file up to the current scoring contract (clamp, nfam, last_sig, tie-break order)
+            import copy
+            from .metro.kept import normalize_kept
+            prev = normalize_kept(copy.deepcopy(prev), MARKET)
+        except Exception as e:  # noqa: BLE001  never lose the stale stamp because normalizing failed
+            print(f"{MARKET} kept leads.json not normalized: {str(e)[:200]}", flush=True)
         save("leads.json", prev)
     raise RuntimeError(f"{MARKET} score: {reason}; kept previous leads.json ({prev.get('hot', 0)} hot), marked stale")
 
