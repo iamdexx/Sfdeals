@@ -1,7 +1,7 @@
 # Washington (District of Columbia) sources
 
 The metro's principal county is Fairfax County, VA, but Fairfax publishes no owner names or mailing addresses in bulk, so the metro
-runs on the District of Columbia, which does. Config `state` is `DC` so in-District owners are not flagged out of state; `ui.st` stays `VA` as the metro list has it.
+runs on the District of Columbia, which does. Config `state` is `DC` so in-District owners are not flagged out of state; `ui.st` is `DC`, matching the data (changed from `VA`; the key `washingt_va` is kept).
 
 Working, free, unattended:
 - DC Office of Tax and Revenue public extract (ITSPE), `maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/MapServer/53`
