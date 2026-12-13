@@ -28,9 +28,8 @@
     {
      "name": "vacant_case",
      "weight": 30,
-     "optional": true,
      "label": "vacant or neglected building case (city)",
-     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "url": "https://services3.arcgis.com/9coHY2fvuFjG9HQX/arcgis/rest/services/Code_Enforcement_Cases_HFL/FeatureServer/0",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Vacant/Nuisance Buildings','VANS Program')",
      "map": {
       "tag": "CASENUMBER",
@@ -44,9 +43,8 @@
     {
      "name": "housing_case",
      "weight": 25,
-     "optional": true,
      "label": "housing or building code case (city)",
-     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "url": "https://services3.arcgis.com/9coHY2fvuFjG9HQX/arcgis/rest/services/Code_Enforcement_Cases_HFL/FeatureServer/0",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Minimum  Housing','Building')",
      "map": {
       "tag": "CASENUMBER",
@@ -60,9 +58,8 @@
     {
      "name": "nuisance_case",
      "weight": 15,
-     "optional": true,
      "label": "property upkeep case (city)",
-     "url": "https://mapdata.tucsonaz.gov/arcgis/rest/services/PublicMaps/PermitsCode/MapServer/102",
+     "url": "https://services3.arcgis.com/9coHY2fvuFjG9HQX/arcgis/rest/services/Code_Enforcement_Cases_HFL/FeatureServer/0",
      "where": "status <> 'Closed - Unfounded' AND (UNITORSUITE IS NULL OR UNITORSUITE = '') AND (status NOT LIKE 'Closed%' OR OPENEDDATE >= CURRENT_TIMESTAMP - 730) AND casetype IN ('Property Maintenance','Lien Foreclosure Program')",
      "map": {
       "tag": "CASENUMBER",
