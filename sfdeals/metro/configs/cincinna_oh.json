@@ -98,22 +98,27 @@
       "case": "NUMBER_KEY",
       "status": "DATA_STATUS",
       "area": "COMMUNITY"
-     }
+     },
+     "optional": true
     },
     {
      "name": "vacant_order",
      "weight": 25,
-     "label": "ordered kept vacant (city code enforcement)",
-     "url": "https://cagisonline.hamilton-co.org/arcgis/rest/services/Cincinnati/CodeEnforcement/MapServer/0",
-     "order": "ESRI_OID",
-     "where": "NOTATION <> 'CONDEMNATION' AND DATA_STATUS <> 'DUPLICAT'",
+     "optional": true,
+     "kind": "socrata",
+     "addr_only": true,
+     "label": "barricaded or ordered kept vacant (city code enforcement)",
+     "url": "https://data.cincinnati-oh.gov/resource/cncm-znd6.json",
+     "where": "sub_type_desc IN ('VACANT RES BLDG-BARRC PRIORITY','VACANT COMM BLDG-BARRC','BARRICADE RESIDENTIAL','EMERGENCY BARRICADE CASE') AND entered_date >= '{since:730}' AND data_status NOT IN ('CLOSED','CLOS-NO','CLOS-DUP','DUPLICAT','DUPCOMP','VOID','FINISHED','COMPLNCE','ABAT-OWN','CLOS-CIT','CLOS-TRN','CLOS-RI','CLOS-EOY','CLOS-ABT','CLOSE-T','CLOSE-NO','FIN DO')",
+     "order": "number_key",
+     "page": 5000,
      "map": {
-      "oid": "ESRI_OID",
-      "tag": "PARCEL",
-      "addr": "ADDRESS",
-      "case": "NUMBER_KEY",
-      "status": "DATA_STATUS",
-      "area": "COMMUNITY"
+      "tag": null,
+      "addr": "full_address",
+      "case": "number_key",
+      "status": "data_status",
+      "opened": "entered_date",
+      "area": "neighborhood"
      }
     },
     {
@@ -125,12 +130,12 @@
      "where": "SUB_TYPE LIKE 'R%'",
      "map": {
       "oid": "ESRI_OID",
-      "tag": "PARCEL",
       "addr": "ADDRESS",
       "case": "NUMBER_KEY",
       "status": "DATA_STATUS",
       "area": "COMMUNITY"
-     }
+     },
+     "addr_only": true
     },
     {
      "name": "demolish",

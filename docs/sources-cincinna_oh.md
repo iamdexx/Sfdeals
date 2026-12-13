@@ -30,3 +30,9 @@ Dead ends:
 - Hamilton County Clerk of Courts foreclosure dockets and the sheriff sale list: not on ArcGIS, not searched further.
 
 Next: the eActivities code cases once the engine can join address parts, Hamilton County sheriff sale list and treasurer tax lien sale list, then Butler County (auditor ArcGIS) as the second county, and Kenton and Boone PVA data for the Kentucky side.
+
+Update (2026-12-13): the city removed layer 0 of `Cincinnati/CodeEnforcement/MapServer` (only layers 1 "Hazardous Building Code Enforcement Cases", still used by `demolish`, and 2 "Lead Abatement" remain) and dropped `PARCEL` from `VacantBuildingLicenses/MapServer/0`.
+- `vacant_order` now reads the public Socrata set `data.cincinnati-oh.gov/resource/cncm-znd6` (Code Enforcement, no app token, robots.txt Crawl-delay 1, anonymous reads), matched by address (`full_address`). Filter: `sub_type_desc` in the vacant/barricade values (VACANT RES BLDG-BARRC PRIORITY, VACANT COMM BLDG-BARRC, BARRICADE RESIDENTIAL, EMERGENCY BARRICADE CASE), opened in the last 730 days, and a `data_status` not in the closed set. Live test 2026-12-13: 340 rows, 338 with a street address. **The value lists are a proposal and need Data Analyst sign-off**; the signal is `optional`, so a wrong list cannot hold the market back.
+- `condemned` has no replacement: the Socrata set has one condemnation row, from 2015 ("Building, condemn request com"). The signal is `optional` and keeps failing on the removed layer 0 until a source is found (layer 1 has no NOTATION or PARCEL field).
+- `vacant_license`: `PARCEL` dropped from the map, `addr_only` set, same URL (43 rows).
+- Address-only signals match only parcels already pulled: this parcel layer has no single situs address field (ADDRNO, ADDRST, ADDRSF), so the by-address parcel backfill (`addr_field`) cannot be used here.
