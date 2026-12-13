@@ -121,6 +121,8 @@ def run(key):
     for c in cfg["counties"]:
         spec = c["parcels"]
         kw = {"page": spec.get("page", 2000), "order": spec.get("order", "OBJECTID"), "paging": spec.get("paging", "offset")}
+        if spec.get("timeout"):  # optional per-source request timeout (seconds), same key as signal layers
+            kw["timeout"] = spec["timeout"]
         before = len(out)
         try:
             for a in arcgis(spec["url"], spec["where"], fields(spec), **kw):
