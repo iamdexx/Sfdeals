@@ -6,18 +6,18 @@ CITY = "St. Louis City"
 COUNTY = "St. Louis County"
 
 
-def arcgis(url, where, fields, page=2000, order="OBJECTID", limit=1_000_000, paging="offset"):
+def arcgis(url, where, fields, page=2000, order="OBJECTID", limit=1_000_000, paging="offset", timeout=120):
     """Yield attribute dicts from an ArcGIS layer, paging with resultOffset. POSTs the query so long
     where clauses (id lists) do not hit the GET url limit."""
     if paging == "id":  # keyset paging: servers that 400 on deep resultOffset still answer "id > last"
-        yield from _arcgis_by_id(url, where, fields, page, order, limit)
+        yield from _arcgis_by_id(url, where, fields, page, order, limit, timeout)
         return
     offset = 0
     while offset < limit:
         body = urllib.parse.urlencode({"where": where, "outFields": fields, "returnGeometry": "false", "orderByFields": order,
                                        "resultOffset": offset, "resultRecordCount": page, "f": "json"}).encode()
         for attempt in range(4):  # county servers throw sporadic 400/500 pages on heavy where clauses
-            d = fetch_json(f"{url}/query", data=body, timeout=120)
+            d = fetch_json(f"{url}/query", data=body, timeout=timeout)
             if "error" not in d:
                 break
             time.sleep(3 * (attempt + 1))
@@ -43,7 +43,7 @@ def ms_date(v):
         return ""
 
 
-def _arcgis_by_id(url, where, fields, page, idf, limit):
+def _arcgis_by_id(url, where, fields, page, idf, limit, timeout=120):
     flds = fields if fields == "*" or idf in fields.split(",") else f"{fields},{idf}"
     last, n = None, 0
     while n < limit:
@@ -52,7 +52,7 @@ def _arcgis_by_id(url, where, fields, page, idf, limit):
             "where": w, "outFields": flds, "returnGeometry": "false", "orderByFields": idf,
             "resultRecordCount": page, "f": "json"}).encode()
         for attempt in range(4):
-            d = fetch_json(f"{url}/query", data=body, timeout=120)
+            d = fetch_json(f"{url}/query", data=body, timeout=timeout)
             if "error" not in d:
                 break
             time.sleep(3 * (attempt + 1))

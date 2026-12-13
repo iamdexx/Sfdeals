@@ -106,7 +106,7 @@ def source_rows(s):
     if kind == "arcgis":
         sl = s.get("slots")
         flds = [v for v in s["map"].values() if v and not v.startswith("_")]
-        kw = dict(page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"))
+        kw = dict(page=s.get("page", 2000), order=s.get("order", "OBJECTID"), paging=s.get("paging", "offset"), timeout=s.get("timeout", 120))  # "timeout": slow hosted layers (Detroit blight_tickets pages take 15-45 s)
         if not sl:
             yield from arcgis(s["url"], since(s.get("where", "1=1")), ",".join(dict.fromkeys(flds)), **kw)
             return

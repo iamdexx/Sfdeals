@@ -16,3 +16,16 @@ def test_arcgis_by_id_follows_transfer_limit(monkeypatch):
     monkeypatch.setattr(stl, "fetch_json", lambda *a, **k: pages.pop(0))
     monkeypatch.setattr(stl.time, "sleep", lambda s: None)
     assert len(list(stl.arcgis("u", "1=1", "OBJECTID", page=2000, paging="id"))) == 1010
+
+
+def test_arcgis_timeout_is_passed_to_the_request_and_defaults_to_120(monkeypatch):
+    seen = []
+
+    def fake(url, data=None, timeout=None, **k):
+        seen.append(timeout)
+        return {"features": [{"attributes": {"OBJECTID": 1}}]}
+
+    monkeypatch.setattr(stl, "fetch_json", fake)
+    list(stl.arcgis("http://x", "1=1", "OBJECTID", page=5))
+    list(stl.arcgis("http://x", "1=1", "OBJECTID", page=5, paging="id", timeout=300))
+    assert seen == [120, 300]
