@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
 import { Button, Card, EmptyState, Input, Skeleton } from "@/components/ui.tsx";
@@ -80,18 +80,25 @@ export function DealsTab({ markets }: { markets: Market[] }) {
   );
 }
 
-function Pill({ m, on, onPick }: { m: Market; on: boolean; onPick: (k: string) => void }) {
+type Opt = { i: number; active: boolean; id: string };
+
+function Pill({ m, on, onPick, opt }: { m: Market; on: boolean; onPick: (k: string) => void; opt?: Opt }) {
   return (
     <button type="button" onClick={() => onPick(m.key)} aria-current={on ? "true" : undefined}
-      className={`inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-text hover:bg-hover"}`}>
+      {...(opt ? { id: opt.id, role: "option", "aria-selected": opt.active } : {})}
+      className={`inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-text hover:bg-hover"} ${opt?.active ? "outline outline-2 outline-offset-2 outline-accent" : ""}`}>
       <span>{m.name}, {m.st}</span><span className="num text-xs text-faint">{m.listed ? nf(m.listed) : "(coming soon)"}</span>
     </button>
   );
 }
 
-/** One place to choose a market: type a city or state, or tap a recent, favorite or any market grouped by state. */
+/** One place to choose a market: type a city or state, or tap a recent, favorite or any market grouped by state.
+ *  Keyboard: the search box is a combobox over the market list (same pattern as the header picker in Nav.tsx): Up/Down move
+ *  the highlight (aria-activedescendant), Enter picks the highlighted market, Escape closes the list. The market pills stay
+ *  clickable and still reachable with Tab, as before. */
 function Chooser({ markets, current, onPick }: { markets: Market[]; current?: string; onPick: (k: string) => void }) {
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(""), [hi, setHi] = useState(0), [open, setOpen] = useState(true);
+  const id = useId(), listId = id + "-list";
   const recent = recentMarkets.use(), favs = favMarkets.use();
   const groups = groupMarkets(markets);
   const by = (k: string) => markets.find((x) => x.key === k);
@@ -99,34 +106,56 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
   const hits = q.trim() ? matchMarkets(q, markets).slice(0, 12) : [];
   const sug = q.trim() && !hits.length ? marketSuggestions(q, markets) : { markets: [] as Market[], similar: false }; // FS-4: suggestions when nothing matches
   const near = sug.markets;
+  const flat: Market[] = q.trim() ? (hits.length ? hits : near) : [...quick, ...groups.flatMap((g) => g.states.flatMap((s) => s.markets))];
+  const h = Math.min(hi, flat.length - 1);
+  let n = -1; // option index in reading order, matching `flat`
+  const opt = (): Opt => { const i = ++n; return { i, active: open && i === h, id: `${id}-o${i}` }; };
+  const move = (d: number) => { setOpen(true); setHi(Math.max(0, Math.min(h + d, flat.length - 1))); };
+  useEffect(() => { if (open && flat.length) document.getElementById(`${id}-o${h}`)?.scrollIntoView({ block: "nearest" }); }, [h, open, flat.length, id]);
   return (
     <div className="mt-5" data-chooser>
       <label className="block"><span className="sr-only">Search a city or state</span>
-        <Input value={q} autoComplete="off" onChange={(e) => setQ(e.target.value)} placeholder="Search a city or state, e.g. Dallas, Texas, CA" aria-label="Search a city or state" />
+        <Input value={q} autoComplete="off" onChange={(e) => { setQ(e.target.value); setHi(0); setOpen(true); }} placeholder="Search a city or state, e.g. Dallas, Texas, CA" aria-label="Search a city or state"
+          role="combobox" aria-expanded={open} aria-controls={listId} aria-autocomplete="list" aria-activedescendant={open && flat.length ? `${id}-o${h}` : undefined}
+          onKeyDown={(e) => {
+            if (e.key === "ArrowDown") { e.preventDefault(); move(1); }
+            else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+            else if (e.key === "Enter") { e.preventDefault(); if (open && flat[h]) onPick(flat[h].key); }
+            else if (e.key === "Escape" && open) { e.preventDefault(); setOpen(false); }
+          }} />
       </label>
+      <div hidden={!open}>
       {q.trim() ? (
-        <div className="mt-4 flex flex-wrap gap-2">
-          {hits.length ? hits.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />) : <div className="w-full text-sm text-muted">
+        hits.length ? (
+          <div id={listId} role="listbox" aria-label="Markets" className="mt-4 flex flex-wrap gap-2">
+            {hits.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} opt={opt()} />)}
+          </div>
+        ) : (
+          // FS-4 no-match state: the "All markets" link is not an option, so the listbox is the row of suggestions only.
+          <div className="mt-4 text-sm text-muted">
             <p>No market matches “{q}”. Try a state name or abbreviation.</p>
-            <p className="mt-2 flex flex-wrap items-center gap-2">
-              {near.length > 0 && <span>{suggestionLabel(sug)}</span>}
-              {near.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              <div id={listId} role="listbox" aria-label="Markets" className="contents">
+                {near.length > 0 && <span role="presentation">{suggestionLabel(sug)}</span>}
+                {near.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} opt={opt()} />)}
+              </div>
               <Link href="/m" className="inline-flex min-h-11 items-center px-2 font-medium text-accent hover:underline">All markets</Link>
-            </p>
-          </div>}
-        </div>
-      ) : (<>
-        {quick.length > 0 && <section aria-label="Recent and favorite markets" className="mt-5"><h2 className="mb-2 text-xs font-semibold uppercase tracking-wide text-faint">Recent</h2><div className="flex flex-wrap gap-2">{quick.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}</div></section>}
+            </div>
+          </div>
+        )
+      ) : (<div id={listId} role="listbox" aria-label="Markets">
+        {quick.length > 0 && <section role="presentation" className="mt-5"><h2 role="presentation" className="mb-2 text-xs font-semibold uppercase tracking-wide text-faint">Recent</h2><div role="presentation" className="flex flex-wrap gap-2">{quick.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} opt={opt()} />)}</div></section>}
         {groups.map((g) => (
-          <section key={g.region} aria-label={g.region} className="mt-6">
-            <h2 className="text-xs font-semibold uppercase tracking-wide text-faint">{g.region}</h2>
+          <section key={g.region} role="presentation" className="mt-6">
+            <h2 role="presentation" className="text-xs font-semibold uppercase tracking-wide text-faint">{g.region}</h2>
             {g.states.map((s) => (
-              <div key={s.st} className="mt-3"><h3 className="mb-1.5 text-sm font-semibold text-muted">{s.name}</h3>
-                <div className="flex flex-wrap gap-2">{s.markets.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}</div></div>
+              <div key={s.st} role="presentation" className="mt-3"><h3 role="presentation" className="mb-1.5 text-sm font-semibold text-muted">{s.name}</h3>
+                <div role="presentation" className="flex flex-wrap gap-2">{s.markets.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} opt={opt()} />)}</div></div>
             ))}
           </section>
         ))}
-      </>)}
+      </div>)}
+      </div>
     </div>
   );
 }
