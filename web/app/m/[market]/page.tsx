@@ -33,7 +33,7 @@ export default async function MarketPage({ params }: P) {
   return (
     <div>
       {m.listed > 0 && <JsonLd data={marketJsonLd(m, SITE, marketDescription(m))} />}
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted"><Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href="/m" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">All markets</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}</span></nav>
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted"><Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href="/m" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">All markets</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}, {m.st}</span></nav>
       <header className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{m.name}, {m.st}</h1>
