@@ -43,7 +43,8 @@
       "tag": "pin",
       "amount": "cert_amt2",
       "year": "tax_sale_year",
-      "taxpayer": "taxpayer"
+      "taxpayer": "taxpayer",
+      "date": "created_date"
      }
     },
     {
@@ -58,7 +59,8 @@
       "tag": "pin",
       "addr": "address",
       "amount": "amt",
-      "year": "year"
+      "year": "year",
+      "date": "created_date"
      }
     },
     {
@@ -74,7 +76,8 @@
       "case": "b1_alt_id",
       "kind": "structure_type",
       "status": "demo_order_status",
-      "link": "link"
+      "link": "link",
+      "date": "demo_order_date"
      }
     },
     {
@@ -90,7 +93,8 @@
       "case": "b1_alt_id",
       "kind": "structure_type",
       "status": "demo_order_status",
-      "link": "link"
+      "link": "link",
+      "date": "demo_order_date"
      }
     },
     {
@@ -107,7 +111,8 @@
       "case": "permitnum",
       "status": "statuscurrent",
       "link": "link",
-      "reason": "vacate_reason"
+      "reason": "vacate_reason",
+      "date": "initial_inspection"
      }
     },
     {
@@ -123,7 +128,8 @@
       "addr": "originaladdress1",
       "case": "permitnum",
       "status": "statuscurrent",
-      "link": "link"
+      "link": "link",
+      "date": "initial_inspection"
      }
     },
     {
@@ -139,7 +145,8 @@
       "addr": "originaladdress1",
       "case": "permitnum",
       "status": "statuscurrent",
-      "link": "link"
+      "link": "link",
+      "date": "initial_inspection"
      }
     },
     {
@@ -153,7 +160,8 @@
      "map": {
       "tag": "pin",
       "addr": "property_address",
-      "year": "year"
+      "year": "year",
+      "date": "created_date"
      }
     }
    ],
@@ -188,7 +196,7 @@
    "absentee",
    "out of state"
   ],
-  "lookup": "<a href=\"https://beacon.schneidercorp.com/Application.aspx?AppID=1221&amp;LayerID=37105&amp;PageTypeID=4&amp;PageID=14212&amp;KeyValue={tag}\" target=\"_blank\">Assessor record</a> \u00b7 <a href=\"https://payments.dctreasurer.org/taxinfo.xhtml?parc={tag}\" target=\"_blank\">Treasurer taxes</a>",
+  "lookup": "<a href=\"https://beacon.schneidercorp.com/Application.aspx?AppID=1221&amp;LayerID=37105&amp;PageTypeID=4&amp;PageID=14212&amp;KeyValue={tag}\" target=\"_blank\">Assessor record</a> · <a href=\"https://payments.dctreasurer.org/taxinfo.xhtml?parc={tag}\" target=\"_blank\">Treasurer taxes</a>",
   "title_cos": "TitleCore National, Nebraska Title Company, Ambassador Title Services, all in Omaha",
   "title_call": "TitleCore National or Nebraska Title Company",
   "law": "Nebraska's license law counts anyone who is paid to negotiate a sale for someone else, or who deals in options to buy real estate, as a broker. Buy on a real purchase contract, tell the seller in writing that you may assign it, sell only your contract and never the house, and have a Nebraska attorney check your paperwork. Most Nebraska home loans are deeds of trust, so foreclosure is usually a trustee sale with no court case.",
