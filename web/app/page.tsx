@@ -63,7 +63,7 @@ export default function Home() {
     <>
       <Hero pulse={pulse} chat={<ChatView variant="home" markets={am} hero={askHead} prompts={prompts} top={top} />} />
       <Reveal className="mt-8 md:mt-10">
-        <section id="today" aria-label="Hottest deals and live public records" className="ink-panel grid scroll-mt-20 gap-4 rounded-[28px] p-4 text-white md:grid-cols-2 md:p-5">
+        <section id="today" aria-label="Hottest deals and live public records" className="ink-panel grid scroll-mt-20 grid-cols-1 gap-4 rounded-[28px] p-4 text-white md:grid-cols-2 md:p-5 [&>*]:min-w-0">
           <HotFeed items={hot} />
           <Feed items={pulse.feed} recent7={pulse.recent7} />
         </section>

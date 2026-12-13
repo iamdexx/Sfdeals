@@ -46,7 +46,8 @@
   --text-2xl: 1.62rem; --text-3xl: 1.95rem; --text-4xl: 2.5rem; --text-5xl: 3.25rem;
 }
 
-html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
+html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; overflow-x: clip; } /* belt and braces: the real fix is min-w-0 on grid children */
+body { overflow-x: clip; }
 body {
   min-height: 100dvh; font-feature-settings: "cv11", "ss01";
   background:
