@@ -30,6 +30,7 @@ export type ToolKind = "offer" | "buyers" | "pipeline" | "deals" | "markets";
 export type AlertItem = { mk: string; place: string; id: string; a: string; z: string; s: number; v: number; chip: string };
 export type Msg = { id: string; role: "user" | "assistant"; text: string; spec?: FilterSpec | null; tool?: { kind: ToolKind; mk?: string; deal?: DealCtx; follow?: boolean };
   /** Market keys to choose from (ambiguous or unknown market names). */ pick?: string[];
+  /** FS-4: show an All markets link to /m after the picks (unknown market names). */ allMarkets?: boolean;
   /** The market the assistant just switched to (confirmation card). */ switched?: string;
   alert?: { at: number; items: AlertItem[]; cost: number; total: number; left: number } };
 export const chat = localStore<Msg[]>("sfd_chat", []);

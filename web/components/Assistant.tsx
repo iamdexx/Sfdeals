@@ -7,7 +7,7 @@ import { PipelineButton } from "@/components/Pipeline.tsx";
 import { Button, Chip, LeadCard, Skeleton } from "@/components/ui.tsx";
 import { AlertCard } from "@/components/Alerts.tsx";
 import { activeMarket, chat, context, loadRows, selectMarket, setMode, setSpec, specs, type Ctx, type DealCtx, type Msg, type ToolKind } from "@/lib/assist.ts";
-import { parseSwitch } from "@/lib/markets.ts";
+import { closestMarkets, parseSwitch } from "@/lib/markets.ts";
 import { atBottom, countChange, isAppend, revealIn } from "@/lib/reveal.ts";
 import { newChat, useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
@@ -56,7 +56,10 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
         : `Switched to ${m.name}, ${m.st}. County records for ${m.name} aren't available yet.`,
         { switched: m.key, spec: m.listed && opts.page ? { market: m.key, limit: 6 } : undefined }));
     } else if (sw.kind === "many") out.push(say(`Which one did you mean? Pick a market.`, { pick: sw.list.map((x) => x.key) }));
-    else out.push(say(`I couldn't find a market called “${sw.target}”. Did you mean one of these?`, { pick: sw.near.map((x) => x.key) }));
+    else { // FS-4: same no-match state as the market picker: keep "No market matches", then closest covered markets and All markets
+      const near = closestMarkets(sw.target, markets);
+      out.push(say(`No market matches “${sw.target}”.${near.length ? "\nClosest markets:" : ""}`, { pick: near.map((x) => x.key), allMarkets: true }));
+    }
   } else if (t.startsWith("/alert") || want(/\b(alert|notify|digest)\b/)) {
     const metros = markets.filter((x) => x.listed && t.includes(x.name.toLowerCase())).map((x) => x.key);
     const signals = SIGNAL_WORDS.filter((x) => t.includes(x)), zips = t.match(/\b\d{5}\b/g) ?? [];
@@ -176,7 +179,8 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
         {!peek && m.switched && <SwitchCard mk={m.switched} markets={markets} />}
         {!peek && !!m.pick?.length && (
           <div className="flex flex-wrap gap-1.5" data-card="pick">{m.pick.map((k) => { const x = markets.find((y) => y.key === k); return x ? (
-            <button key={k} type="button" onClick={() => run(`switch to ${x.name}, ${x.st}`, `Switch to ${x.name}, ${x.st}`)} className="min-h-11 rounded-full border border-accent/40 bg-accent-soft px-4 text-sm font-medium text-accent hover:brightness-110">{x.name}, {x.st}</button>) : null; })}</div>
+            <button key={k} type="button" onClick={() => run(`switch to ${x.name}, ${x.st}`, `Switch to ${x.name}, ${x.st}`)} className="min-h-11 rounded-full border border-accent/40 bg-accent-soft px-4 text-sm font-medium text-accent hover:brightness-110">{x.name}, {x.st}</button>) : null; })}
+            {m.allMarkets && <Link href="/m" className="inline-flex min-h-11 items-center px-2 text-sm font-medium text-accent hover:underline">All markets</Link>}</div>
         )}
         {!peek && m.spec && (page ? <Results spec={m.spec} markets={markets} actions={home} onChange={(s) => chat.set((l) => l.map((x) => (x.id === m.id ? { ...x, spec: s } : x)))} />
           : <div className="flex flex-wrap gap-1.5">{chipsFor(m.spec, markets).map((c) => <Chip key={c.key}>{c.label}</Chip>)}</div>)}
