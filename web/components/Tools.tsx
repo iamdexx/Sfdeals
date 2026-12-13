@@ -33,7 +33,7 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
   }, [mk]);
   const m = markets.find((x) => x.key === mk), list = data?.mk === mk ? data.list : null, recent = data?.mk === mk ? data.recent : null;
   return (
-    <div className="mx-auto max-w-3xl">
+    <div className="mx-auto max-w-3xl pb-20 md:pb-0">
       <h1 className="text-2xl font-bold tracking-tight">{recent?.label || "Cash buyers"}</h1>
       <p className="mt-1 text-muted">Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.</p>
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4">
