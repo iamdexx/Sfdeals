@@ -97,7 +97,7 @@ export function MarketBrowser({ market, initial, slot, searchable = false }: { m
         {q.trim() && (
           <div className="mt-2 flex items-center gap-2 text-sm text-muted">
             Results for <Chip>{q.trim()}</Chip>
-            <button type="button" onClick={() => setQ("")} className="text-accent hover:underline">Clear</button>
+            <button type="button" onClick={() => setQ("")} className="inline-flex min-h-11 items-center px-2 text-accent hover:underline">Clear</button>
           </div>
         )}
       </div>
