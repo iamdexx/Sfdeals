@@ -1,10 +1,13 @@
 # Review: fix-atlanta_ga
 
-Spec: docs/drafts/fix-atlanta_ga.md (commit 2232b3794f6fb5a1680b9cb21eee6e8750d9aab3)
+Spec: docs/drafts/fix-atlanta_ga.md (commit de3a1be355adaa0592de7c8462ff27d3d8042790, revised)
 
 Decision: **thumbs up**
 
 Build notes:
-- Implement layer 1 (Alpharetta open code-enforcement, config-only) and the norm_addr rule with a unit test. EXCLUDE layer 2 (in-rem list on personal account pthomas7285, unlicensed, SITE_NOT_INITIALIZED): needs a Deaven terms decision, not built. Weights are placeholders: tag-only, not hot, until Data Analyst sets weights.
+- Config-only: alpharetta_code_case signal, addr_field "Address" on the Fulton spec, label text and ui.name/ui.sources/ui.prefc config strings saying Alpharetta. Set `tag_only: true` (not hot) until the Data Analyst sets weights.
+- No edits to front-end files (metro-template.js, web/lib/labels.ts): UI is paused. Rely on humanize output.
+- In-rem list stays rejected. robots.txt 404 and no terms found: unclear, not banned; note it in sources doc.
+- Add a test for the config and the address-only match.
 
 All builds: no auth added, no UI work, existing markets must not regress; one commit per fix; verify on the next nightly heartbeat and the live site.
