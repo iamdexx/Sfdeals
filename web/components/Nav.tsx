@@ -57,7 +57,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
       <li key={m.key + ":" + i} role="option" aria-selected={i === hi} className={`group flex items-center rounded-xl ${i === hi ? "bg-hover" : ""}`} onMouseEnter={() => setHi(i)}>
         <button type="button" onClick={() => go(m)} className="flex min-h-11 min-w-0 flex-1 items-center gap-2 px-3 text-left text-sm">
           <span className="min-w-0 flex-1 truncate"><b className="font-medium">{m.name}</b>, {m.st}</span>
-          <span className="num text-xs text-faint">{m.listed ? m.listed.toLocaleString("en-US") : "soon"}</span>
+          <span className="num text-xs text-faint">{m.listed ? m.listed.toLocaleString("en-US") : "(coming soon)"}</span>
         </button>
         <button type="button" onClick={() => favMarkets.set((l) => toggleFav(l, m.key))} aria-pressed={on} aria-label={on ? `Remove ${m.name} from favorites` : `Add ${m.name} to favorites`}
           className={`mr-1 grid size-11 place-items-center rounded-lg ${on ? "text-med" : "text-faint opacity-60 hover:opacity-100"}`}>{on ? "★" : "☆"}</button>
@@ -318,7 +318,7 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
       {hist && <HistoryDrawer onClose={() => setHist(false)} />}
       <CommandBar markets={markets} />
       <main id="main" className={home ? "@container mx-auto max-w-6xl px-4 pb-28 pt-3 md:pb-10 md:pt-5" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? (L.full ? "pb-[50dvh]" : "pb-[calc(var(--tabh)+5rem)] md:pb-24") : "pb-28 md:pb-24"}`}>{children}</main>
-      <footer className="mx-auto max-w-6xl px-4 pb-24 md:pb-8"><Link href="/m" className="inline-flex min-h-11 items-center text-sm font-medium text-muted hover:text-text">All markets</Link></footer>
+      <footer className="mx-auto max-w-6xl px-4 pb-24 md:pb-8"><Link href="/m" className="inline-flex min-h-11 items-center text-sm font-medium text-muted hover:text-text">Market index</Link></footer>
       <AssistPanel markets={markets} />
       <TabBar />
     </div>
