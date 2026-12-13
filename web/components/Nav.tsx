@@ -12,7 +12,7 @@ import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/ass
 import { pickMarket } from "@/lib/portfolio.ts";
 import { groupMarkets, matchMarkets, toggleFav } from "@/lib/markets.ts";
 
-export type M = { key: string; name: string; st: string; listed: number };
+export type M = { key: string; name: string; st: string; listed: number; short?: string };
 export type MS = M & { sigs: string[]; val: boolean };
 
 export function ThemeToggle() {
@@ -70,7 +70,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
       <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="listbox" aria-expanded={open} aria-controls={id}
         title="Switch market: type a city or state, or pick a recent or favorite one"
         className="flex h-11 max-w-[14rem] items-center gap-2 rounded-full border border-line-strong bg-surface pl-3 pr-2.5 text-sm font-medium text-text hover:bg-hover">
-        <span aria-hidden className="text-link">◎</span><span className="truncate">{cur ? `${cur.name}, ${cur.st}` : "All markets"}</span><span aria-hidden className="text-[10px] text-muted">▾</span>
+        <span aria-hidden className="text-link">◎</span><span className="truncate">{cur ? `${cur.short ?? cur.name}, ${cur.st}` : "All markets"}</span><span aria-hidden className="text-[10px] text-muted">▾</span>
       </button>
       {open && (
         <div className="fixed inset-x-2 top-16 z-[70] flex max-h-[75dvh] flex-col overflow-hidden rounded-2xl border border-line-strong bg-raised text-text shadow-card md:absolute md:inset-x-auto md:left-0 md:top-full md:mt-2 md:w-[22rem]">
