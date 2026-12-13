@@ -72,3 +72,7 @@ nav button::before{position:relative;z-index:0}
 .mt-signals h3{margin:14px 0 6px}.mt-sigs{margin:0;padding-left:18px}.mt-sigs li{margin:6px 0}
 .coach{background:var(--accbg);border-color:var(--accline)}
 @media (min-width:1000px){main{max-width:1120px}.mt-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}}
+
+/* /classic light theme, WCAG AA contrast (QA on 5bf005a): the selected "All" chip was #0f9d58 on #e6f6ee (3.13:1); hot chips #d92d20 on #fde8e7 (4.11:1) and the hot score label #d92d20 on #eef1f6 (4.26:1). Light theme only; dark theme unchanged. */
+[data-theme=light] .mt-chip[aria-pressed=true],[data-theme=light] .mt-chip[aria-pressed=true] b{color:#0b7d45}
+[data-theme=light] .tag.sev-hot,[data-theme=light] .mt-score.sev-hot{color:#c6281c}
