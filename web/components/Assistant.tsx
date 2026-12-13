@@ -313,7 +313,7 @@ export function ActiveChips({ mk, markets, className = "mb-2" }: { mk: string; m
   );
 }
 
-type Buyer = { name?: string; buys?: number; typical?: number; last?: string };
+type Buyer = { name?: string; buys?: number; typical?: number; last?: string; mail?: string };
 function SwitchCard({ mk, markets }: { mk: string; markets: AMarket[] }) {
   const m = markets.find((x) => x.key === mk); if (!m) return null;
   return (
@@ -332,22 +332,53 @@ export function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]
   );
   const box = "rounded-2xl border border-accent/25 bg-raised p-3 shadow-card";
   if (tool.kind === "offer") return <div className={box} data-tool="offer">{head(tool.deal ? `Offer · ${tool.deal.addr}` : "Offer calculator", "/tools/offer")}<OfferCalc compact arv={tool.deal?.value} /></div>;
-  if (tool.kind === "buyers") return <div className={box} data-tool="buyers">{head(`Cash buyers · ${markets.find((m) => m.key === bmk)?.name ?? ""}`, `/tools/buyers?m=${bmk}`)}<BuyersMini mk={bmk!} /></div>;
+  if (tool.kind === "buyers") return <BuyersTool box={box} mk={bmk!} name={markets.find((m) => m.key === bmk)?.name ?? ""} head={head} />;
   if (tool.kind === "pipeline") return <div className={box} data-tool="pipeline">{head("Saved deals", "/tools/pipeline")}<PipeMini deal={tool.deal} mk={live} markets={markets} /></div>;
   if (tool.kind === "deals") return <div className={box} data-tool="deals">{head("Top deals", "/deals")}{top?.length ? <div className="grid gap-3 md:grid-cols-2">{top.slice(0, 4).map((r) => <LeadCard key={r.mk + r.id} row={r} market={r.mk} marketName={r.name} />)}</div> : <p className="text-sm text-muted">The highest-scored deals in every market, ranked from public records.</p>}</div>;
   return <div className={box} data-tool="markets">{head("Markets", "/m")}<div className="flex flex-wrap gap-1.5">{markets.filter((m) => m.listed).slice(0, 14).map((m) => <Link key={m.key} href={`/m/${m.key}`}><Chip>{m.name}</Chip></Link>)}</div></div>;
 }
 
-function BuyersMini({ mk }: { mk: string }) {
-  const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
-  useEffect(() => { let live = true; fetch(`/data/${mk}/buyers.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then((j) => live && setData({ mk, list: Array.isArray(j) ? j : [] })); return () => { live = false; }; }, [mk]);
-  const list = data?.mk === mk ? data.list : null;
-  if (!list) return <Skeleton className="h-24" />;
-  if (!list.length) return <p className="text-sm text-muted">No buyer list for this market yet. We list buyers where the county publishes sale records we can read.</p>;
+type RecentBuyers = { label?: string; note?: string; buyers: Buyer[] };
+
+/** Lead card / chat buyer section. buyers.json first; when it is empty and data/<m>/recent_buyers.json exists (S2a),
+ *  that list is shown under its own label and note, with no price. */
+function BuyersTool({ box, mk, name, head }: { box: string; mk: string; name: string; head: (title: string, href: string) => ReactNode }) {
+  const [data, setData] = useState<{ mk: string; list: Buyer[]; recent: RecentBuyers | null } | null>(null);
+  useEffect(() => {
+    let live = true;
+    fetch(`/data/${mk}/buyers.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then(async (j) => {
+      const list: Buyer[] = Array.isArray(j) ? j : [];
+      let recent: RecentBuyers | null = null;
+      if (!list.length) {
+        recent = await fetch(`/data/${mk}/recent_buyers.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+        if (!recent || !Array.isArray(recent.buyers) || !recent.buyers.length) recent = null;
+      }
+      if (live) setData({ mk, list, recent });
+    });
+    return () => { live = false; };
+  }, [mk]);
+  const d = data?.mk === mk ? data : null, recent = d?.recent ?? null;
+  const title = recent ? `${recent.label || "Recent entity buyers (price not public)"} · ${name}` : `Cash buyers · ${name}`;
   return (
-    <ul className="divide-y divide-line text-sm">
-      {list.slice(0, 6).map((b, i) => <li key={i} className="flex items-baseline justify-between gap-3 py-1.5"><span className="min-w-0 truncate font-medium">{b.name}</span><span className="shrink-0 text-xs text-muted num">{b.buys} buys{b.typical ? ` · ~$${Math.round(b.typical / 1000)}K` : ""}</span></li>)}
-    </ul>
+    <div className={box} data-tool="buyers">{head(title, `/tools/buyers?m=${mk}`)}
+      {!d ? <Skeleton className="h-24" /> : d.list.length ? (
+        <ul className="divide-y divide-line text-sm">
+          {d.list.slice(0, 6).map((b, i) => <li key={i} className="flex items-baseline justify-between gap-3 py-1.5"><span className="min-w-0 truncate font-medium">{b.name}</span><span className="shrink-0 text-xs text-muted num">{b.buys} buys{b.typical ? ` · ~$${Math.round(b.typical / 1000)}K` : ""}</span></li>)}
+        </ul>
+      ) : recent ? (
+        <div>
+          {recent.note && <p className="mb-1 text-xs text-muted">{recent.note}</p>}
+          <ul className="divide-y divide-line text-sm">
+            {recent.buyers.slice(0, 6).map((b, i) => (
+              <li key={i} className="flex items-baseline justify-between gap-3 py-1.5">
+                <span className="min-w-0"><span className="block truncate font-medium">{b.name}</span>{b.mail && <span className="block truncate text-xs text-muted">{b.mail}</span>}</span>
+                <span className="shrink-0 text-right text-xs text-muted num">{b.buys} buys{b.last && <span className="block">last {b.last}</span>}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : <p className="text-sm text-muted">No buyer list for this market yet. We list buyers where the county publishes sale records we can read.</p>}
+    </div>
   );
 }
 

@@ -6,6 +6,7 @@ import { STAGES, pipeline, type Stage } from "@/lib/local.ts";
 import { activeMarket, selectMarket } from "@/lib/assist.ts";
 
 type Buyer = { name?: string; buys?: number; typical?: number; last?: string; mail?: string };
+type Recent = { label?: string; note?: string; buyers: Buyer[] };
 const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en-US") : "");
 
 /** Active cash buyers per market, from data/<market>/buyers.json (deed records). */
@@ -14,24 +15,45 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
   const act = activeMarket.use();
   useEffect(() => { const q = new URLSearchParams(location.search).get("m"); if (q && markets.some((x) => x.key === q)) setTimeout(() => selectMarket(q), 0); }, [markets]);
   const mk = markets.some((x) => x.key === act) ? act : "";
-  const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
+  const [data, setData] = useState<{ mk: string; list: Buyer[]; recent: Recent | null } | null>(null);
   useEffect(() => {
     if (!mk) return;
     let live = true;
-    fetch(`/data/${mk}/buyers.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then((j) => live && setData({ mk, list: Array.isArray(j) ? j : [] }));
+    // buyers.json first; only when it is empty, look for data/<m>/recent_buyers.json (S2a: a date but no public price).
+    fetch(`/data/${mk}/buyers.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []).then(async (j) => {
+      const list: Buyer[] = Array.isArray(j) ? j : [];
+      let recent: Recent | null = null;
+      if (!list.length) {
+        recent = await fetch(`/data/${mk}/recent_buyers.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+        if (!recent || !Array.isArray(recent.buyers) || !recent.buyers.length) recent = null;
+      }
+      if (live) setData({ mk, list, recent });
+    });
     return () => { live = false; };
   }, [mk]);
-  const m = markets.find((x) => x.key === mk), list = data?.mk === mk ? data.list : null;
+  const m = markets.find((x) => x.key === mk), list = data?.mk === mk ? data.list : null, recent = data?.mk === mk ? data.recent : null;
   return (
     <div className="mx-auto max-w-3xl">
-      <h1 className="text-2xl font-bold tracking-tight">Cash buyers</h1>
+      <h1 className="text-2xl font-bold tracking-tight">{recent?.label || "Cash buyers"}</h1>
       <p className="mt-1 text-muted">Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.</p>
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4">
         <div className="min-w-0"><p className="text-xs font-semibold uppercase tracking-wide text-faint">Market</p><p className="truncate font-semibold">{m ? `${m.name}, ${m.st}` : "No market chosen yet"}</p></div>
         <ButtonLink href="/deals?pick=1" variant="secondary">{m ? "Change market" : "Choose a market"}</ButtonLink>
       </div>
       <div className="mt-6">
-        {!mk ? <EmptyState title="Choose a market first" action={<ButtonLink href="/deals?pick=1">Choose a market</ButtonLink>}>Pick a city in the Deals tab and its cash buyers show up here.</EmptyState> : !list ? <Skeleton className="h-40" /> : !list.length ? (
+        {!mk ? <EmptyState title="Choose a market first" action={<ButtonLink href="/deals?pick=1">Choose a market</ButtonLink>}>Pick a city in the Deals tab and its cash buyers show up here.</EmptyState> : !list ? <Skeleton className="h-40" /> : !list.length && recent ? (
+          <div>
+            {recent.note && <p className="mb-3 text-sm text-muted">{recent.note}</p>}
+            <Card className="divide-y divide-line">
+              {recent.buyers.slice(0, 50).map((b, i) => (
+                <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3">
+                  <div className="min-w-0"><div className="font-semibold">{b.name}</div>{b.mail && <div className="text-sm text-muted">{b.mail}</div>}</div>
+                  <div className="text-right text-sm num"><b>{b.buys} buys</b>{b.last && <div className="text-xs text-muted">last {b.last}</div>}</div>
+                </div>
+              ))}
+            </Card>
+          </div>
+        ) : !list.length ? (
           <EmptyState title={`No buyer list for ${m?.name} yet`}>We list buyers where the county publishes sale records we can read. Try another market.</EmptyState>
         ) : (
           <Card className="divide-y divide-line">
