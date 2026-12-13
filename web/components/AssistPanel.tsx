@@ -71,7 +71,7 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
 
   if (!L.open) return (
     <button type="button" onClick={() => setP({ open: true })} aria-label="Open assistant"
-      className="fixed bottom-[calc(var(--tabh)+1.25rem)] right-5 z-40 flex h-12 items-center gap-2 rounded-full bg-accent px-5 font-semibold text-accent-ink shadow-card hover:brightness-110">
+      className="fixed bottom-[calc(var(--tabh)+1.25rem)] right-5 z-40 flex h-12 items-center gap-2 rounded-full bg-accent px-5 font-semibold text-accent-ink shadow-[0_12px_32px_-12px_var(--accent)] hover:brightness-110">
       <span aria-hidden>✦</span>Ask AI
     </button>
   );
@@ -90,7 +90,7 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
 
   return ( // phone and small laptop: bottom sheet. Peek shows the input, chips and the latest reply; expand for the chat.
     <section aria-label="Assistant" data-panel={L.full ? "full" : "peek"}
-      className={`fixed inset-x-0 bottom-[var(--tabh)] z-40 flex flex-col rounded-t-3xl border border-b-0 border-line-strong bg-surface shadow-[0_-12px_40px_-16px_rgb(31_27_22/0.35)] ${L.full ? "h-[calc(88dvh-var(--tabh))]" : "max-h-[46dvh]"}`}
+      className={`fixed inset-x-0 bottom-[var(--tabh)] z-40 flex flex-col rounded-t-3xl border border-b-0 border-line-strong bg-surface shadow-[0_-12px_40px_-16px_rgba(5,20,15,.45)] ${L.full ? "h-[calc(88dvh-var(--tabh))]" : "max-h-[46dvh]"}`}
       style={{ paddingBottom: "var(--tabh-pad)" }}>
       <div className="flex shrink-0 items-center justify-between px-4 pt-2">
         <button type="button" onClick={() => setP({ full: !L.full })} className="flex items-center gap-2" aria-label={L.full ? "Shrink assistant" : "Expand assistant"}>{title}</button>
@@ -100,7 +100,8 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
           <button type="button" onClick={() => setP({ open: false, full: false })} aria-label="Close assistant" className={iconBtn}>×</button>
         </div>
       </div>
-      {L.mode === "alerts" ? <AlertsView markets={markets} /> : <ChatView markets={markets} variant="sheet" peek={!L.full} />}
+      {/* Collapsed on phones: a slim one-line bar (title row only). The chat opens when the bar is expanded. */}
+      {L.full && (L.mode === "alerts" ? <AlertsView markets={markets} /> : <ChatView markets={markets} variant="sheet" peek={false} />)}
     </section>
   );
 }

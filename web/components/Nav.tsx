@@ -47,10 +47,8 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const groups = q.trim() ? [] : groupMarkets(markets);
   const flat: M[] = q.trim() ? hits : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
-  // On the chat home, the Deals tab and Cash buyers, picking a market switches it in place: those pages follow the
-  // shared active market, so the visitor stays where they are instead of being sent to the market page.
-  const stay = path === "/" || path === "/assistant" || path === "/deals" || path === "/tools/buyers";
-  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (!stay) router.push(`/m/${m.key}`); };
+  // On the Deals tab and Cash buyers, picking a market just switches it in place (both follow the active market).
+  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals" && path !== "/tools/buyers") router.push(`/m/${m.key}`); };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
@@ -60,7 +58,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
           <span className="num text-xs text-faint">{m.listed ? m.listed.toLocaleString("en-US") : "soon"}</span>
         </button>
         <button type="button" onClick={() => favMarkets.set((l) => toggleFav(l, m.key))} aria-pressed={on} aria-label={on ? `Remove ${m.name} from favorites` : `Add ${m.name} to favorites`}
-          className={`mr-1 grid size-8 place-items-center rounded-lg ${on ? "text-med" : "text-faint opacity-60 hover:opacity-100"}`}>{on ? "★" : "☆"}</button>
+          className={`mr-1 grid size-8 place-items-center rounded-lg ${on ? "text-amber-500" : "text-faint opacity-60 hover:opacity-100"}`}>{on ? "★" : "☆"}</button>
       </li>
     );
   };
@@ -69,8 +67,8 @@ export function MarketPicker({ markets }: { markets: M[] }) {
     <div ref={box} className="relative" onBlur={(ev) => { if (!box.current?.contains(ev.relatedTarget as Node)) setOpen(false); }}>
       <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="listbox" aria-expanded={open} aria-controls={id}
         title="Switch market: type a city or state, or pick a recent or favorite one"
-        className="flex h-9 max-w-[14rem] items-center gap-2 rounded-full border border-line-strong bg-surface pl-3 pr-2.5 text-sm font-medium text-text hover:bg-hover">
-        <span aria-hidden className="text-link">◎</span><span className="truncate">{cur ? `${cur.name}, ${cur.st}` : "All markets"}</span><span aria-hidden className="text-[10px] text-muted">▾</span>
+        className="flex h-9 max-w-[14rem] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] pl-3 pr-2.5 text-sm font-medium text-white hover:bg-white/10">
+        <span aria-hidden className="text-emerald-300">◎</span><span className="truncate">{cur ? `${cur.name}, ${cur.st}` : "All markets"}</span><span aria-hidden className="text-[10px] text-white/60">▾</span>
       </button>
       {open && (
         <div className="fixed inset-x-2 top-16 z-[70] flex max-h-[75dvh] flex-col overflow-hidden rounded-2xl border border-line-strong bg-raised text-text shadow-card md:absolute md:inset-x-auto md:left-0 md:top-full md:mt-2 md:w-[22rem]">
@@ -197,12 +195,12 @@ function HistoryDrawer({ onClose }: { onClose: () => void }) {
   const path = usePathname(), router = useRouter();
   return (
     <div className="fixed inset-0 z-[60]" role="dialog" aria-modal="true" aria-label="Your chats">
-      <button type="button" aria-label="Close chats" className="absolute inset-0 bg-black/45" onClick={onClose} />
-      <div className="hk-drawer absolute inset-y-0 left-0 flex w-80 max-w-[86vw] flex-col border-r border-line bg-surface shadow-card">
+      <button type="button" aria-label="Close chats" className="absolute inset-0 bg-[#05140f]/50 backdrop-blur-[2px]" onClick={onClose} />
+      <div className="hk-drawer absolute inset-y-0 left-0 flex w-80 max-w-[86vw] flex-col border-r border-line bg-surface shadow-[0_30px_80px_-20px_rgba(5,20,15,.6)]">
         <div className="flex h-14 items-center justify-between px-4"><span className="font-display text-lg font-bold">Your chats</span>
           <button type="button" onClick={onClose} aria-label="Close chats" className="grid size-9 place-items-center rounded-xl text-muted hover:bg-hover">×</button></div>
         <div className="px-3"><button type="button" onClick={() => { newChat(); onClose(); if (path !== "/") router.push("/"); }}
-          className="flex h-11 w-full items-center gap-2 rounded-xl bg-accent px-3 text-sm font-semibold text-accent-ink hover:brightness-110"><span aria-hidden>✎</span>New chat</button></div>
+          className="flex h-11 w-full items-center gap-2 rounded-xl bg-accent px-3 text-sm font-semibold text-accent-ink shadow-glow hover:brightness-110"><span aria-hidden>✎</span>New chat</button></div>
         <div className="flex-1 overflow-y-auto px-3 py-3"><History onNavigate={onClose} /></div>
         <p className="border-t border-line px-4 py-3 text-xs text-faint">Chats are saved in this browser only.</p>
       </div>
@@ -218,7 +216,7 @@ function ToolsMenu() {
   return (
     <div ref={box} className="relative" onBlur={(e) => { if (!box.current?.contains(e.relatedTarget as Node)) setOpen(false); }}>
       <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"
-        className="flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium text-muted hover:bg-hover hover:text-text">Tools <span aria-hidden className="text-[10px]">▾</span></button>
+        className="flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium text-white/75 hover:bg-white/10 hover:text-white">Tools <span aria-hidden className="text-[10px]">▾</span></button>
       {open && (
         <div role="menu" className="absolute right-0 top-full z-50 mt-2 w-80 overflow-hidden rounded-2xl border border-line-strong bg-raised p-1.5 text-text shadow-card">
           {MORE.map((t) => (
@@ -235,7 +233,7 @@ function ToolsMenu() {
 
 function Credits() {
   const w = wallet.use();
-  return <Link href="/assistant" title="Free AI credits. Only Deal Alerts use them today." className="flex h-9 items-center gap-1.5 rounded-full border border-line-strong bg-raised px-3 text-xs font-semibold text-text hover:bg-hover"><span aria-hidden className="text-link">✦</span><span className="num">{Math.round(w.balance)}</span><span className="max-lg:sr-only">credits</span></Link>;
+  return <Link href="/assistant" title="Free AI credits. Only Deal Alerts use them today." className="flex h-9 items-center gap-1.5 rounded-full border border-emerald-300/25 bg-emerald-300/10 px-3 text-xs font-semibold text-emerald-100 hover:bg-emerald-300/20"><span aria-hidden className="text-emerald-300">✦</span><span className="num">{Math.round(w.balance)}</span><span className="max-lg:sr-only">credits</span></Link>;
 }
 
 /** Phone: bottom tab bar (Home, Deals, Ask AI, Saved, More). More opens a sheet with the rest. */
@@ -247,19 +245,19 @@ function TabBar() {
   const on = (h: string) => (h === "/" ? path === "/" : path.startsWith(h));
   return (
     <>
-      <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface md:hidden" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
+      <nav aria-label="Main" className="ink-panel fixed inset-x-0 bottom-0 z-40 border-t border-white/10 md:hidden" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
         <ul className="grid h-[3.75rem] grid-cols-5">
           {tabs.map((t) => (
             <li key={t.href}><Link href={t.href} title={t.href === "/" ? "Home" : tool(t.href).desc} aria-current={on(t.href) ? "page" : undefined}
-              className={`flex h-full flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${on(t.href) ? "text-link" : "text-muted"}`}>
+              className={`flex h-full flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${on(t.href) ? "text-emerald-300" : "text-white/60"}`}>
               <span aria-hidden className="text-lg leading-none">{t.icon}</span>{t.label}</Link></li>
           ))}
-          <li><button type="button" onClick={() => setMore(true)} className="flex h-full w-full flex-col items-center justify-center gap-0.5 text-[11px] font-medium text-muted"><span aria-hidden className="text-lg leading-none">⋯</span>More</button></li>
+          <li><button type="button" onClick={() => setMore(true)} className="flex h-full w-full flex-col items-center justify-center gap-0.5 text-[11px] font-medium text-white/60"><span aria-hidden className="text-lg leading-none">⋯</span>More</button></li>
         </ul>
       </nav>
       {more && (
         <div className="fixed inset-0 z-[60] md:hidden" role="dialog" aria-modal="true" aria-label="More">
-          <button type="button" aria-label="Close" className="absolute inset-0 bg-black/45" onClick={() => setMore(false)} />
+          <button type="button" aria-label="Close" className="absolute inset-0 bg-[#05140f]/50" onClick={() => setMore(false)} />
           <div className="hk-sheet absolute inset-x-0 bottom-0 max-h-[80dvh] overflow-y-auto rounded-t-[28px] border-t border-line bg-surface p-4 shadow-card" style={{ paddingBottom: "calc(1rem + env(safe-area-inset-bottom))" }}>
             <div aria-hidden className="mx-auto mb-3 h-1 w-10 rounded-full bg-line-strong" />
             <ul className="space-y-1">
@@ -289,21 +287,21 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
   useThreadSync(path);
   const pageMk = currentMarket(path);
   useEffect(() => { if (pageMk && markets.some((m) => m.key === pageMk)) selectMarket(pageMk); }, [pageMk, markets]);
-  const iconBtn = "grid size-9 shrink-0 place-items-center rounded-full text-muted hover:bg-hover hover:text-text";
+  const iconBtn = "grid size-9 shrink-0 place-items-center rounded-full text-white/75 hover:bg-white/10 hover:text-white";
   return (
     <div className={`${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
-      <header className="sticky top-0 z-[45] border-b border-line bg-surface text-text">
+      <header className="ink-panel sticky top-0 z-[45] border-b border-white/10 text-white">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-1.5 px-3 md:px-4">
           {chatty && <button type="button" onClick={() => setHist(true)} aria-label="Your chats" title="Your chats and New chat" className={iconBtn}>☰</button>}
           <Link href="/" onClick={() => newChat()} className="mr-1 flex shrink-0 items-center gap-2 font-display text-[17px] font-extrabold tracking-tight" aria-label="SF Deals home">
-            <span aria-hidden className="grid size-8 place-items-center rounded-xl bg-accent text-sm font-black text-accent-ink">SF</span><span className="max-sm:hidden">SF Deals</span>
+            <span aria-hidden className="grid size-8 place-items-center rounded-xl bg-emerald-400 text-sm font-black text-[#032018] shadow-[0_0_24px_-4px_rgba(52,211,153,.8)]">SF</span><span className="max-sm:hidden">SF Deals</span>
           </Link>
           <div className="min-w-0 max-md:[&_button>span:nth-child(2)]:max-w-[7.5rem]"><MarketPicker markets={markets} /></div>
           <nav aria-label="Main" className="ml-1 hidden items-center gap-0.5 md:flex">
             {PRIMARY.map((h) => {
               const on = path.startsWith(h);
               return <Link key={h} href={h} title={tool(h).desc} aria-current={on ? "page" : undefined}
-                className={`flex h-9 items-center rounded-full px-3 text-sm font-medium transition ${on ? "bg-accent-soft text-link" : "text-muted hover:bg-hover hover:text-text"}`}>{SHORT[h]}</Link>;
+                className={`flex h-9 items-center rounded-full px-3 text-sm font-medium transition ${on ? "bg-emerald-300/15 text-emerald-200" : "text-white/75 hover:bg-white/10 hover:text-white"}`}>{SHORT[h]}</Link>;
             })}
             <ToolsMenu />
           </nav>
@@ -311,13 +309,13 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
             <button type="button" onClick={openCommand} aria-label="Search or ask (⌘K)" title="Search a city, ZIP or address, or ask the assistant (⌘K)" className={iconBtn}>⌕</button>
             {chatty && <button type="button" onClick={() => newChat()} aria-label="New chat" title="Start a new chat" className={`${iconBtn} md:hidden`}>✎</button>}
             <div className="hidden sm:block"><Credits /></div>
-            <div className="hidden md:block [&_button]:text-muted [&_button:hover]:bg-hover"><ThemeToggle /></div>
+            <div className="hidden md:block [&_button]:text-white/75 [&_button:hover]:bg-white/10"><ThemeToggle /></div>
           </div>
         </div>
       </header>
       {hist && <HistoryDrawer onClose={() => setHist(false)} />}
       <CommandBar markets={markets} />
-      <main id="main" className={home ? "@container mx-auto max-w-6xl px-4 pb-28 pt-3 md:pb-10 md:pt-5" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? "pb-[50dvh]" : "pb-28 md:pb-24"}`}>{children}</main>
+      <main id="main" className={home ? "@container mx-auto max-w-6xl px-4 pb-28 pt-3 md:pb-10 md:pt-5" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? (L.full ? "pb-[50dvh]" : "pb-[calc(var(--tabh)+5rem)] md:pb-24") : "pb-28 md:pb-24"}`}>{children}</main>
       <AssistPanel markets={markets} />
       <TabBar />
     </div>
