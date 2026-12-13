@@ -8,6 +8,7 @@ from collections import defaultdict
 from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads, publish_scores
 from . import metros
 from .irs import norm_name
+from .dates import parse_date
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
 KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
@@ -27,7 +28,10 @@ def derived(p, rules, today_ms):
             d = x.get(r["since_field"])
             hit = bool(d) and (today_ms - float(d)) / 86400000 <= r.get("since_days", 730)
         if hit:
-            out[r["name"]] = [{"sig": r["name"], "weight": r["weight"], "label": r["label"], "value": v}]
+            row = {"sig": r["name"], "weight": r["weight"], "label": r["label"], "value": v}
+            if r.get("date_field") and (dd := parse_date(x.get(r["date_field"]))):  # C2: the parcel field (an "extra" column) that dates the rule
+                row["date"] = dd
+            out[r["name"]] = [row]
     return out
 
 

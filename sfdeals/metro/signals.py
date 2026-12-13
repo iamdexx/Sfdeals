@@ -2,10 +2,11 @@
 import datetime as dt
 import re
 from collections import Counter, defaultdict
-from ..util import save, norm_addr, source_check, fetch_json
+from ..util import save, load, norm_addr, source_check, fetch_json
 from .. import util
 from ..stl import arcgis
 from . import metros
+from .dates import parse_date
 
 
 def since(text):
@@ -72,6 +73,8 @@ def row(a, s):
     for k, f in m.items():
         if k not in ("tag", "addr"):
             r[k] = a.get(f)
+    if m.get("date"):  # canonical signal date (spec fix-signal-dates C1): always YYYY-MM-DD, or '' when unreadable
+        r["date"] = parse_date(a.get(m["date"]))
     if s.get("tag_only"):
         r["tag_only"] = True
     for flag in ("owner_match", "zip_level", "govbank_exempt"):
@@ -175,15 +178,56 @@ def source_rows(s):
         raise RuntimeError(f"unknown signal kind {kind}")
 
 
+def layer_edit_date(url):
+    """The layer's last edit date (ArcGIS editingInfo.lastEditDate, epoch ms) as YYYY-MM-DD, or '' if it has none."""
+    try:
+        d = fetch_json(url + ("&" if "?" in url else "?") + "f=json", timeout=60, retries=2)
+        return parse_date((d.get("editingInfo") or {}).get("lastEditDate"))
+    except Exception as e:  # noqa: BLE001  a fallback date never fails the pull
+        print(f"::warning title=layer edit date::{url[-70:]}: {str(e)[:120]}", flush=True)
+        return ""
+
+
+def first_seen_key(r):
+    return "|".join((r["sig"], r["tag"] or r["addr"], str(r.get("case") or "")))
+
+
+def date_fallback(s, rows, seen, today):
+    """Rows of a layer with no date field of its own (spec C3). "date_fallback": "edit" stamps the layer's last edit date
+    (weak: the layer, not the case); "first_seen" stamps the first run a (signal, tag or address, case) pair appeared in,
+    kept in data/<market>/first_seen.json (engine-written). Rows that have a date are untouched; fallback rows carry
+    date_src so the UI and the analyst can tell them apart."""
+    mode = s.get("date_fallback")
+    if not mode:
+        return
+    edit = layer_edit_date(s["url"]) if mode == "edit" and s.get("kind", "arcgis") == "arcgis" else ""
+    for r in rows:
+        if r.get("date"):
+            continue
+        d = edit if mode == "edit" else seen.setdefault(first_seen_key(r), today)
+        if d:
+            r["date"], r["date_src"] = d, mode
+
+
 def run(key):
     cfg = metros.METROS[key]
     out, failed = [], []
+    today = dt.date.today().isoformat()
+    first_seen = {}                      # "sig|tag or addr|case" -> first run date, only for signals with date_fallback: first_seen
+    fs_old, fs_names = load("first_seen.json", {}) or {}, set()
     for c in cfg["counties"]:
         for s in c.get("signals", []):
             src = f"signal:{c['name']}:{s.get('source', s['name'])}"
             n_trip = len(util.TRIPPED.get(util.MARKET, []))
             try:
                 got = [r for r in (row(a, s) for a in source_rows(s)) if keep(r, s)]
+                if s.get("date_fallback") == "first_seen":
+                    fs_names.add(s["name"])
+                    seen = {k: v for k, v in fs_old.items() if k.split("|", 1)[0] == s["name"]}
+                    date_fallback(s, got, seen, today)
+                    first_seen.update({first_seen_key(r): seen[first_seen_key(r)] for r in got if r.get("date_src") == "first_seen"})
+                else:
+                    date_fallback(s, got, {}, today)
                 out += got
                 print(f"{key} signals: {src} {len(got)} rows", flush=True)
                 if source_check(src, len(got), allow_empty=s.get("allow_empty", False)):
@@ -200,6 +244,8 @@ def run(key):
     if failed and not out:
         raise RuntimeError(f"{key}: every signal source failed: {failed}")
     save("signals.json.gz", out)
+    if fs_names:  # keep other signals' history; this run's first_seen signals are replaced by the pairs still present
+        save("first_seen.json", {**{k: v for k, v in fs_old.items() if k.split("|", 1)[0] not in fs_names}, **first_seen})
     for c in cfg["counties"]:
         if c.get("heatmap"):
             try:
