@@ -26,11 +26,11 @@ export function Card({ className, ...p }: ComponentProps<"div">) {
 }
 
 const SEV_CLS: Record<Sev, string> = {
-  hot: "text-hot bg-hot-bg border-transparent", strong: "text-strong bg-strong-bg border-transparent",
+  hot: "text-hot-tag bg-hot-tag-bg border-transparent", strong: "text-strong bg-strong-bg border-transparent",
   med: "text-med bg-med-bg border-transparent", tag: "text-tag bg-tag-bg border-line",
 };
 // Severity tags: flat tinted pill in the severity hue (hot, strong, med, tag) with a dot. The ScoreBadge is a flat accent pin.
-const DOT_CLS: Record<Sev, string> = { hot: "bg-hot", strong: "bg-strong", med: "bg-med", tag: "bg-tag" };
+const DOT_CLS: Record<Sev, string> = { hot: "bg-hot-tag", strong: "bg-strong", med: "bg-med", tag: "bg-tag" };
 /** A small ⓘ that explains a term on hover, tap or keyboard focus. */
 export function Tip({ text }: { text: string }) {
   return (

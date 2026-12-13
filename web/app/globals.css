@@ -1,15 +1,17 @@
 @import "tailwindcss";
 
-/* Warm paper palette (docs: SF Deals color scheme proposal, direction A). Warm neutral base; ONE accent, the eticahub green #55C28A,
-   used for primary buttons, score pins and focus. Green TEXT uses --link (#287050 light, a shade darker than the proposal's #2F7D5A so it stays AA on tinted fills; #7FE3B0 dark) because #55C28A is only 2:1 on
-   light backgrounds. Focus ring light: #2F7D5A. Severity tags use their own hues. No gradients, glows, grid or scan effects. Light is the default; dark is a toggle. */
+/* Warm paper palette with a muted MOSS accent (desaturated from the eticahub green, which stays only on HOT severity tags).
+   Light: accent fill #5E6B3F with paper-colored text #F6F3EE; moss text/links #4A5530. Dark: sage accent fill #A3AE7E with #1B1814 text;
+   sage text/links #BCC79C. Accent TEXT renders in --link (see the rule at the end). Severity: hot = bright #55C28A fill with #0B1F17 text;
+   strong = terracotta, med = ochre, tag = warm stone. Light is the default; dark is a toggle. */
 :root, [data-theme="light"] {
   --bg: #F6F3EE; --surface: #FFFFFF; --raised: #EFEAE2; --hover: #E6DFD3;
   --line: #E3DCD1; --line-strong: #CFC6B8;
   --text: #1F1B16; --muted: #5C554C; --faint: #6F675D;
-  --accent: #55C28A; --accent-ink: #0B1F17; --accent-soft: rgb(85 194 138 / 0.16); --link: #287050; --ring: #2F7D5A;
-  --hot: #B3261E; --strong: #9A4708; --med: #7A5C0E; --tag: #5C554C;
-  --hot-bg: #F9E7E4; --strong-bg: #F8EBDD; --med-bg: #F5EFD9; --tag-bg: #ECE7DF;
+  --accent: #5E6B3F; --accent-ink: #F6F3EE; --accent-soft: rgb(94 107 63 / 0.16); --link: #4A5530; --ring: #5E6B3F;
+  --hot: #B3261E; --strong: #7A4A2E; --med: #6B5320; --tag: #55504A;
+  --hot-bg: #F9E7E4; --strong-bg: #F3E7DD; --med-bg: #F1EAD3; --tag-bg: #EAE6DF;
+  --hot-tag: #0B1F17; --hot-tag-bg: #55C28A;
   --shadow: 0 1px 2px rgb(31 27 22 / 0.06), 0 10px 24px -16px rgb(31 27 22 / 0.22);
   color-scheme: light;
 }
@@ -17,9 +19,10 @@
   --bg: #1B1814; --surface: #24201B; --raised: #2E2922; --hover: #38322A;
   --line: #3A342C; --line-strong: #4E463B;
   --text: #F3EEE6; --muted: #C2B9AC; --faint: #A3998B;
-  --accent: #55C28A; --accent-ink: #0B1F17; --accent-soft: rgb(85 194 138 / 0.18); --link: #7FE3B0; --ring: #55C28A;
-  --hot: #F28B82; --strong: #F0A35E; --med: #E0C36A; --tag: #BDB3A5;
-  --hot-bg: #3A2320; --strong-bg: #3A2C1E; --med-bg: #35301D; --tag-bg: #322D26;
+  --accent: #A3AE7E; --accent-ink: #1B1814; --accent-soft: rgb(163 174 126 / 0.20); --link: #BCC79C; --ring: #A3AE7E;
+  --hot: #F28B82; --strong: #E3A98A; --med: #D9C27E; --tag: #C4BEB4;
+  --hot-bg: #3A2320; --strong-bg: #3A2A22; --med-bg: #34301F; --tag-bg: #322E29;
+  --hot-tag: #0B1F17; --hot-tag-bg: #55C28A;
   --shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 12px 28px -16px rgb(0 0 0 / 0.6);
   color-scheme: dark;
 }
@@ -33,6 +36,7 @@
   --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
   --color-hot: var(--hot); --color-strong: var(--strong); --color-med: var(--med); --color-tag: var(--tag);
   --color-link: var(--link); --color-ring: var(--ring);
+  --color-hot-tag: var(--hot-tag); --color-hot-tag-bg: var(--hot-tag-bg);
   --color-hot-bg: var(--hot-bg); --color-strong-bg: var(--strong-bg); --color-med-bg: var(--med-bg); --color-tag-bg: var(--tag-bg);
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -112,7 +116,7 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 .card-in:nth-child(5) { animation-delay: 120ms; } .card-in:nth-child(n+6) { animation-delay: 150ms; }
 @media (prefers-reduced-motion: reduce) { .card-in { animation: none; } }
 
-/* Warm paper: readable accent text and focus. #55C28A is the accent FILL; as text it is only ~2:1 on light, so every text-accent use renders in --link,
+/* Readable accent text and focus. The accent is the FILL; as text it is only ~2:1 on light, so every text-accent use renders in --link,
    and focus borders use the ring color. (Unlayered, so it wins over the utilities layer.) */
 .text-accent, .hover\:text-accent:hover, .focus\:text-accent:focus { color: var(--link); }
 .focus\:border-accent:focus, .focus-within\:border-accent:focus-within, .hover\:border-accent:hover { border-color: var(--ring); }
