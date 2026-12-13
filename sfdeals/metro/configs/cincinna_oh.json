@@ -154,7 +154,8 @@
       "addr": "ADDRESS",
       "case": "NUMBER_KEY",
       "status": "DATA_STATUS",
-      "city_lien": "BALANCE"
+      "city_lien": "BALANCE",
+      "date": "DATE_A"
      }
     }
    ],
@@ -174,7 +175,8 @@
       "CT - Certificate of Transfer"
      ],
      "since_field": "SALDAT",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALDAT"
     },
     {
      "name": "foreclosure_deed",
@@ -187,7 +189,8 @@
       "PS - Private Selling Officer's Deed"
      ],
      "since_field": "SALDAT",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALDAT"
     },
     {
      "name": "quitclaim",
@@ -199,7 +202,8 @@
       "QE - Quit Claim Deed (EX)"
      ],
      "since_field": "SALDAT",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALDAT"
     }
    ],
    "lookup": "https://wedge.hcauditor.org/"
