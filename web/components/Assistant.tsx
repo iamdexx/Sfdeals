@@ -37,7 +37,8 @@ const say = (text: string, extra: Partial<Msg> = {}): Msg => ({ id: uid(), role:
  *  deal searches become filters applied to the real market list. Returns where to navigate, if anywhere. */
 export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, opts: { page?: boolean; shown?: string } = {}): string | null {
   q = q.trim(); if (!q) return null;
-  const t = q.toLowerCase(), here = marketOf(path), deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
+  const act = activeMarket.get();
+  const t = q.toLowerCase(), here = marketOf(path) ?? (act && (path === "/" || path === "/assistant" || path === "/deals") ? act : undefined), deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
   if (t === "/clear") { chat.set([]); return null; }
   const out: Msg[] = [{ id: uid(), role: "user", text: opts.shown ?? q }];
   let go: string | null = null;
@@ -110,7 +111,9 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
   const msgs = chat.use(), path = usePathname(), router = useRouter(), ctx = context.use(), w = wallet.use();
   const [text, setText] = useState("");
   const end = useRef<HTMLDivElement>(null);
-  const home = variant === "home", page = variant === "page" || home, here = marketOf(path);
+  const home = variant === "home", page = variant === "page" || home;
+  const liveMk = activeMarket.use(); // the shared active market, set by the header switcher
+  const here = marketOf(path) ?? (liveMk && (path === "/" || path === "/assistant" || path === "/deals") ? liveMk : undefined);
   const deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
   const hereM = markets.find((x) => x.key === here);
   // Panels follow the newest message. The home page only scrolls when the person sends something, so a reload keeps
@@ -201,7 +204,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
         <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
-          placeholder={home ? ASK_PLACEHOLDER : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
+          placeholder={home ? (hereM ? `Try: vacant houses in ${hereM.name} with back taxes` : ASK_PLACEHOLDER) : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
           className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-10"}`} />
         {home ? (
           <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-11 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>

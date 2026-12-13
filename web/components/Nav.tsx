@@ -47,8 +47,10 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const groups = q.trim() ? [] : groupMarkets(markets);
   const flat: M[] = q.trim() ? hits : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
-  // On the Deals tab and Cash buyers, picking a market just switches it in place (both follow the active market).
-  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals" && path !== "/tools/buyers") router.push(`/m/${m.key}`); };
+  // On the chat home, the Deals tab and Cash buyers, picking a market switches it in place: those pages follow the
+  // shared active market, so the visitor stays where they are instead of being sent to the market page.
+  const stay = path === "/" || path === "/assistant" || path === "/deals" || path === "/tools/buyers";
+  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (!stay) router.push(`/m/${m.key}`); };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
