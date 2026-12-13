@@ -64,7 +64,7 @@ export function DealsTab({ markets }: { markets: Market[] }) {
         </div>
       )}
       <div className="mt-4">
-        {m.listed > 0 ? <MarketBrowser key={m.key} market={m} initial={NONE} slot={extra ? { at: 2, node: <AddonPrompt market={m} state={interest.includes(m.key) ? "interested" : dismissed.includes(m.key) ? "dismissed" : "open"} /> } : undefined} /> : (
+        {m.listed > 0 ? <MarketBrowser key={m.key} market={m} initial={NONE} searchable slot={extra ? { at: 2, node: <AddonPrompt market={m} state={interest.includes(m.key) ? "interested" : dismissed.includes(m.key) ? "dismissed" : "open"} /> } : undefined} /> : (
           <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`} action={<Button variant="secondary" onClick={() => setChanging(true)}>Choose another market</Button>}>
             We&apos;re working on getting this county&apos;s public distress records. Deals will appear here as soon as they&apos;re in.
           </EmptyState>

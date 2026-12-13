@@ -4,6 +4,7 @@ import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.ts
 import { ActiveChips } from "@/components/Assistant.tsx";
 import { setSpec, specs } from "@/lib/assist.ts";
 import { applySpec } from "@/lib/assistant.ts";
+import { matchesQuery, rowText } from "@/lib/dealsearch.ts";
 import type { Market, Row } from "@/lib/types.ts";
 
 const PAGE = 24;
@@ -16,7 +17,7 @@ const SORTS: { k: SortKey; label: string; need?: "hasOwed" | "hasValue" }[] = [
 /** Market list: sticky filter bar (signal chips with counts, search, sort), then paged lead cards.
  *  The server renders the first page; the full compact list (/d/<market>.json) loads after first paint. */
 /** `slot` puts one full-width notice inside the list, before the card at index `at` (the Deals tab uses it for the add-on prompt). */
-export function MarketBrowser({ market, initial, slot }: { market: Market; initial: Row[]; slot?: { at: number; node: ReactNode } }) {
+export function MarketBrowser({ market, initial, slot, searchable = false }: { market: Market; initial: Row[]; slot?: { at: number; node: ReactNode }; searchable?: boolean }) {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [sig, setSig] = useState(-1), [sort, setSort] = useState<SortKey>("score"), [q, setQ] = useState(""), [n, setN] = useState(PAGE);
 
@@ -45,7 +46,7 @@ export function MarketBrowser({ market, initial, slot }: { market: Market; initi
   const spec = specs.use()[market.key]; // filters the assistant set from plain English; real rows only
   const filtered = useMemo(() => {
     const t = q.trim().toLowerCase();
-    const out = all.filter((r) => (sig < 0 || r.f.includes(sig)) && (!t || r.a.toLowerCase().includes(t) || r.o.toLowerCase().includes(t) || r.z.startsWith(t)));
+    const out = all.filter((r) => (sig < 0 || r.f.includes(sig)) && (!t || (searchable ? matchesQuery(rowText(r, market), t) : r.a.toLowerCase().includes(t) || r.o.toLowerCase().includes(t) || r.z.startsWith(t))));
     const by: Record<SortKey, (a: Row, b: Row) => number> = {
       score: (a, b) => b.s - a.s, owed: (a, b) => b.w - a.w || b.s - a.s, value: (a, b) => b.v - a.v || b.s - a.s, addr: (a, b) => a.a.localeCompare(b.a),
     };
@@ -53,7 +54,7 @@ export function MarketBrowser({ market, initial, slot }: { market: Market; initi
     if (!spec) return out;
     const hit = applySpec(out, { ...spec, limit: spec.limit ?? out.length }, market.sigs.map((x) => x.label));
     return sort === "score" ? hit : hit.sort(by[sort]);
-  }, [all, sig, sort, q, spec, market.sigs]);
+  }, [all, sig, sort, q, spec, market, searchable]);
   const sorts = SORTS.filter((s) => !s.need || market[s.need]);
   const busy = loading && (initial.length === 0 || sig >= 0 || q.trim() !== "" || sort !== "score" || !!spec);
   // Load the next page when the end of the list nears the screen, so a long market scrolls on instead of stopping at
@@ -70,6 +71,15 @@ export function MarketBrowser({ market, initial, slot }: { market: Market; initi
   return (
     <section aria-label="Deals">
       <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg px-4 py-3">
+        {searchable && (
+          <label className="relative mb-2 block">
+            <span className="sr-only">Search deals in {market.name}</span>
+            <span aria-hidden className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-muted">⌕</span>
+            <input type="search" value={q} onChange={(e) => { setQ(e.target.value); setN(PAGE); }} autoComplete="off"
+              placeholder={`Search deals in ${market.name}: address, keyword or signal`}
+              className="h-11 w-full rounded-xl border border-line-strong bg-surface pl-10 pr-3 text-base text-text placeholder:text-faint focus:border-accent focus:outline-none" />
+          </label>
+        )}
         <div className="flex flex-col gap-2 md:flex-row md:items-center">
           <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none]">
             <FilterChip on={sig < 0} onClick={() => { setSig(-1); setN(PAGE); }} label="All" n={market.listed} />
@@ -106,7 +116,7 @@ export function MarketBrowser({ market, initial, slot }: { market: Market; initi
           )}
         </>
       ) : (
-        <div className="mt-3"><EmptyState title="No deals match" action={<Button variant="secondary" onClick={() => { setSig(-1); setQ(""); setSpec(market.key, null); }}>Clear filters</Button>}>Try another signal or a shorter search.</EmptyState></div>
+        <div className="mt-3"><EmptyState title={q.trim() ? `No deals in ${market.name} match “${q.trim()}”` : "No deals match"} action={<Button variant="secondary" onClick={() => { setSig(-1); setQ(""); setSpec(market.key, null); }}>Clear filters</Button>}>Try another signal or a shorter search.</EmptyState></div>
       )}
     </section>
   );
