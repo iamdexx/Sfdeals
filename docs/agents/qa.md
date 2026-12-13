@@ -79,3 +79,41 @@ Not verified: <items reported done without a live check>
 **Writes**
 - `scripts/qa/**` only (proposed), if scripts are copied in
 - Pass/fail results in the 6-hour report to the PM
+
+## Open fix specs: full-site audit, Dec 13 2026 (prod 94abcef / 0443835)
+
+### FIX-CHAT-1: Footer "New chat" and /clear overwrite the previous conversation
+Status: open, owner Code Engineer
+Severity: High (a user's saved chat is lost without warning)
+Repro: https://sfdeals.vercel.app/ at 375, 390 or 1440, light or dark. Send "Vacant houses in Philadelphia". Click "New chat" under the composer (or send /clear). Send "buyers in Fresno". Open the chats drawer.
+Expected: two entries, Philadelphia intact. Actual: the Philadelphia entry is gone and its ?c= id now holds the Fresno chat.
+Suspected: web/components/Assistant.tsx line 218 (footer) and line 42 (/clear) call chat.set([]) instead of newChat() from lib/history.ts. syncStep in lib/threads.ts then saves under the old id. Fix: call newChat() in both places.
+Owning commits: 37b67ba, 6168d5a (with eaa9da4).
+Shots: /workspace/sf-deals/qa-shots/fullsite/chat/run1/persist/<w>-<scheme>-06_drawer_after_footer_newchat.png, -07_drawer_after_clear.png, -05_drawer_two.png
+
+### FIX-CHAT-2: A search naming a market doesn't switch the active market on /
+Status: open, owner Code Engineer
+Severity: Medium (header, open tools and composer contradict the results)
+Repro: on /, pick Fresno, CA, send /buyers, then send "show me deals in Dallas".
+Expected: same as "switch to Dallas" (header, buyers card and composer go to Dallas). Actual: results show Dallas, but everything else stays Fresno.
+Suspected: parseSwitch in web/lib/markets.ts returns null for "show me ... deals in Dallas". runQuery (Assistant.tsx line 92) search branch never calls selectMarket on /. Fix: call selectMarket(m.key) when a search resolves to a market different from the active one.
+Owning commits: 6168d5a, 1ee9421.
+Shots: /workspace/sf-deals/qa-shots/fullsite/chat/run1/switch/<w>-<scheme>-01_home_show_me_dallas.png
+### FS-1: Chat deal-card buttons too small on phones
+Status: open, owner Code Engineer
+Severity: Medium. Repro: / at 375 or 390, ask "10 hottest deals in Cleveland". The "What to offer", "Who buys here" and "Save" buttons are 80x42 and 87x42; expected at least 44px tall. File: web/components/Assistant.tsx ~line 420 (px-2.5 py-1 text-xs); use min-h-11 px-3. Commit: 37b67ba. Shot: /workspace/sf-deals/qa-shots/fullsite/site/run2/prefill/375-light-chat_offer.png
+
+### FS-2: Deal Alerts metro chip and "+ Add metro" are 28px tall
+Status: open, owner Code Engineer
+Severity: Medium. Repro: /assistant at 375 or 390, tap Alerts and add a metro. The chip is 94x28 and the select 231x28; expected at least 44px. File: web/components/Alerts.tsx (h-7 to h-11). Commit: 6168d5a. Shot: /workspace/sf-deals/qa-shots/fullsite/site/run2/tools/375-dark-alerts.png
+
+### FS-3: Saved deals address link is 24px tall
+Status: open, owner Code Engineer
+Severity: Low-Medium. Repro: save a deal, open /tools/pipeline at 375 or 390. The link is 291x24. File: web/components/Tools.tsx PipelineBoard Link (add min-h-11 flex items-center). Commit: 7771c12. Shot: /workspace/sf-deals/qa-shots/fullsite/site/run2/tools/375-light-pipeline.png
+
+### FS-4: "Springfield" shows no pick-list in the market picker
+Status: open, owner Code Engineer
+Severity: Medium. Repro: open the picker on / and type "Springfield". It shows "No market matches"; expected a pick-list of candidates with states. No Springfield market exists in data/markets.json. Needs a product call: add an ambiguous-city list ("Springfield, IL / MO / MA: not covered yet" plus the nearest covered markets) or drop the example. Files: web/lib/markets.ts matchMarkets/resolveMarket, web/components/Nav.tsx MarketPicker no-match state. Commit: 97898b8. Shots: /workspace/sf-deals/qa-shots/fullsite/site/run2/picker/
+
+Low priority: not-found.tsx has no h1; --faint on hover is 4.20:1 (3b7c442); 6 card radius sizes; HistoryDrawer ignores Escape (4034915); /home-classic still live off-system.
+Status: open, owner Code Engineer
