@@ -1,7 +1,7 @@
 """Join every distress signal onto the parcel table and rank leads."""
 import datetime as dt, re
 from collections import defaultdict
-from .util import load, save, GOVBANK, ENTITY
+from .util import load, save, GOVBANK, ENTITY, publish_scores
 
 WEAK_CITATIONS = {"Snow"}
 W = {"absentee": 20, "out_of_state": 10, "tax": 30, "tax_big": 10, "citation": 15, "citation_repeat": 10,
@@ -75,7 +75,7 @@ def run():
         leads.append({**p, "score": score, "why": why, "signals": {k: (sorted(v, key=lambda c: c["date"], reverse=True) if k == "citations" else v) for k, v in (s or {}).items() if v}, "as_of": today})
     leads.sort(key=lambda x: (-x["score"], x["addr"]))
     hot = [l for l in leads if l["why"] != ["absentee"] and l["why"] != ["absentee", "out of state"]]
-    save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads), "hot": len(hot), "leads": hot[:2000],
+    save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads), "hot": len(hot), "leads": publish_scores(hot[:2000]),
                         "absentee_only": len(leads) - len(hot)})
     buyers = defaultdict(lambda: {"name": "", "buys": 0, "total": 0.0, "last": ""})
     for s in sh["results"]:

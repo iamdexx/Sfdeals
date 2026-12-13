@@ -1,7 +1,7 @@
 """Rank St. Louis City + County residential parcels by distress signals."""
 import datetime as dt
 from collections import defaultdict
-from ..util import load, save, GOVBANK, ENTITY
+from ..util import load, save, GOVBANK, ENTITY, publish_scores
 
 W = {"absentee": 20, "out_of_state": 10, "tax": 30, "tax_big": 10, "vacant_new": 30, "vacant_mid": 15, "vacant_old": 5, "vacant_bad": 10,
      "condemned": 35, "secure": 25, "violation": 15, "landtax": 35, "county_vacant": 15, "taxsale": 45, "trustee": 60, "preforeclosure": 50, "entity": -15}
@@ -166,6 +166,7 @@ def run():
     leads.sort(key=lambda x: (-x["score"], x["addr"]))
     hot = [l for l in leads if l.pop("hot")]
     top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]
+    publish_scores(top)  # after the sort and the cap (both on the raw sum)
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads), "hot": len(hot), "leads": top,
                         "absentee_only": len(leads) - len(hot),
                         "city": sum(l["county"] == "St. Louis City" for l in hot), "county": sum(l["county"] == "St. Louis County" for l in hot)})
