@@ -46,7 +46,7 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
             {recent.note && <p className="mb-3 text-sm text-muted">{recent.note}</p>}
             <Card className="divide-y divide-line">
               {recent.buyers.slice(0, 50).map((b, i) => (
-                <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3">
+                <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3 max-md:pr-32">
                   <div className="min-w-0"><div className="font-semibold">{b.name}</div>{b.mail && <div className="text-sm text-muted">{b.mail}</div>}</div>
                   <div className="text-right text-sm num"><b>{b.buys} buys</b>{b.last && <div className="text-xs text-muted">last {b.last}</div>}</div>
                 </div>
@@ -58,7 +58,7 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
         ) : (
           <Card className="divide-y divide-line">
             {list.slice(0, 50).map((b, i) => (
-              <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3">
+              <div key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-4 py-3 max-md:pr-32">
                 <div className="min-w-0"><div className="font-semibold">{b.name}</div>{b.mail && <div className="text-sm text-muted">{b.mail}</div>}</div>
                 <div className="text-right text-sm num"><b>{b.buys} buys</b>{usd(b.typical) && <span className="text-muted"> · typical {usd(b.typical)}</span>}{b.last && <div className="text-xs text-muted">last {b.last}</div>}</div>
               </div>
