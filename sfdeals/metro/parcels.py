@@ -97,6 +97,58 @@ def sale_date(v):
     return check_sale_date(v[:10]) if re.match(r"\d{4}-\d{2}-\d{2}", v) else ""
 
 
+SALE_FORMATS = {"YYYYMMDD": (0, 4, 4, 6, 6, 8, 8), "MMDDYYYY": (4, 8, 0, 2, 2, 4, 8), "YYYYMM": (0, 4, 4, 6, None, None, 6)}
+
+
+def _ymd_or_empty(y, m, d):
+    import datetime as dt
+    try:
+        y, m, d = int(y), int(m), int(d)
+        if y < 1900:
+            return ""
+        return dt.date(y, m, d).isoformat()
+    except (TypeError, ValueError):
+        return ""
+
+
+def sale_date_fmt(v, fmt):
+    """Explicit-format sale date (cash-buyer S1, opt-in by the parcels key sale_date_format): 'MMDDYYYY',
+    'YYYYMMDD' or 'YYYYMM' (day 01) digit strings -> 'YYYY-MM-DD'. Wrong length, non-digits, an impossible month or
+    day, a year before 1900 or a future date (shared rule) give ''. Never auto-detected, never repaired."""
+    if fmt not in SALE_FORMATS:
+        raise ValueError(f"unknown sale_date_format {fmt!r}")
+    if v is None or isinstance(v, bool):
+        return ""
+    s = str(int(v)) if isinstance(v, int) else str(v).strip()
+    y0, y1, m0, m1, d0, d1, n = SALE_FORMATS[fmt]
+    if len(s) != n or not s.isdigit():
+        return ""
+    return check_sale_date(_ymd_or_empty(s[y0:y1], s[m0:m1], s[d0:d1] if d0 is not None else 1))
+
+
+def sale_date_parts(a, parts):
+    """Sale date from three split fields (cash-buyer S1 Change 2, opt-in by the parcels key sale_date_parts
+    {year, month, day}, e.g. Jacksonville SALESLYY/SALESLMM/SALESLDD). The year must be 4-digit and 1900 or later:
+    a missing part, year 0, a placeholder year (100-1899) or a 2-digit year gives '' (never expanded to a century);
+    an impossible month or day gives ''; a future date is rejected by the shared rule."""
+    vals = []
+    for k in ("year", "month", "day"):
+        v = a.get(parts[k])
+        if v in (None, "") or isinstance(v, bool):
+            return ""
+        try:
+            f = float(v)
+        except (TypeError, ValueError):
+            return ""
+        if f != int(f):
+            return ""
+        vals.append(int(f))
+    y, m, d = vals
+    if y < 1900 or y > 9999:
+        return ""
+    return check_sale_date(_ymd_or_empty(y, m, d))
+
+
 def pick(a, f):
     if isinstance(f, list):
         return " ".join(str(a.get(x) or "").strip() for x in f if a.get(x) not in (None, ""))
@@ -132,7 +184,9 @@ def row(a, spec, county, state):
         "mail_zip": mail_zip, "occ": occ, "landuse": g("landuse"),
         "units": int(num(g("units")) or 1), "units_raw": int(num(g("units")) or 0), "sqft": None, "res_sqft": int(num(g("res_sqft")) or 0) or None,
         "year": int(year) if year else None, "value": int(value) if value else None, "tax_bal": 0, "vac_year": 0,
-        "sale_date": sale_date(g("sale_date")), "sale_price": int(price) if price else None,
+        "sale_date": (sale_date_parts(a, spec["sale_date_parts"]) if spec.get("sale_date_parts")
+                      else sale_date_fmt(g("sale_date"), spec["sale_date_format"]) if spec.get("sale_date_format")
+                      else sale_date(g("sale_date"))), "sale_price": int(price) if price else None,
         "home_state": state,
         "x": {k: a.get(k) for k in spec.get("extra", [])},
     }
@@ -142,6 +196,7 @@ def fields(spec):
     out = []
     for v in spec["map"].values():
         out += v if isinstance(v, list) else [v]
+    out += list((spec.get("sale_date_parts") or {}).values())  # S1 Change 2: request the split date fields
     return ",".join(dict.fromkeys(out + list(spec.get("extra", []))))
 
 
