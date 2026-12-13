@@ -6,9 +6,10 @@ on:
     - cron: "17 12,14,16,18,20,22 * * *"
     - cron: "17 0,2,4 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [sfdeals/**, config.json, requirements.txt, .github/workflows/nightly.yml]
+  # No push trigger: every push to sfdeals/** started a run, and GitHub keeps only one waiting run per
+  # concurrency group, so each new push cancelled the waiting one (runs 197-219 lost most of their queue).
+  # A push that changed shared code while a run was going also made the commit job drop all 58 markets' data.
+  # Data now refreshes on the schedule and on workflow_dispatch only.
 permissions:
   contents: write
 concurrency:
@@ -54,7 +55,7 @@ jobs:
         id: pull
         continue-on-error: true
         run: python -m sfdeals.run ${{ matrix.market }} all
-        timeout-minutes: 40
+        timeout-minutes: 20  # one slow market (Kansas City: 6 dead sources x ~6 min of timeouts = 37 min) must not hold the run
         env:
           TRACERFY_API_KEY: ${{ secrets.TRACERFY_API_KEY }}
       - name: record market outcome
