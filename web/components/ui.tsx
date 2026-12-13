@@ -29,6 +29,9 @@ const SEV_CLS: Record<Sev, string> = {
   hot: "text-hot bg-hot/12 border-hot/30", strong: "text-strong bg-strong/12 border-strong/30",
   med: "text-med bg-med/12 border-med/30", tag: "text-tag bg-tag/10 border-tag/25",
 };
+// Severity tags stay quiet: neutral text, hairline border, no fill; only the small dot carries the colour. The big
+// ScoreBadge is the one loud severity signal on a card.
+const DOT_CLS: Record<Sev, string> = { hot: "bg-hot", strong: "bg-strong", med: "bg-med", tag: "bg-tag" };
 /** A small ⓘ that explains a term on hover, tap or keyboard focus. */
 export function Tip({ text }: { text: string }) {
   return (
@@ -42,12 +45,13 @@ export const COUNTY_VALUE_TIP = "The county tax assessor's estimate of what the 
 export const OWES_TIP = "Unpaid property taxes or liens on public record. Owners who owe a lot are often more willing to sell.";
 
 export function Chip({ sev = "tag", children, className }: { sev?: Sev; children: ReactNode; className?: string }) {
-  return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border px-2.5 py-1 text-xs font-medium", SEV_CLS[sev], className)}>
-    {sev !== "tag" && <span aria-hidden className="size-1.5 shrink-0 rounded-full bg-current" />}<span className="truncate">{children}</span></span>;
+  if (sev === "tag") return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border px-2.5 py-1 text-xs font-medium", SEV_CLS.tag, className)}><span className="truncate">{children}</span></span>;
+  return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border border-line px-2 py-0.5 text-[11px] font-normal text-muted", className)}>
+    <span aria-hidden className={cx("size-1.5 shrink-0 rounded-full", DOT_CLS[sev])} /><span className="truncate">{children}</span></span>;
 }
 export function ScoreBadge({ score, sev, size = "md" }: { score: number; sev: Sev; size?: "md" | "lg" }) {
   return (
-    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], sev === "hot" && "shadow-[0_0_22px_-8px_currentColor]", size === "lg" ? "size-20" : "size-14")}>
+    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], sev === "hot" && "shadow-[0_0_14px_-8px_currentColor]", size === "lg" ? "size-20" : "size-14")}>
       <span className={cx("font-bold leading-none", size === "lg" ? "text-3xl" : "text-xl")}>{score}</span>
       <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide opacity-90">{SEV_WORD[sev]}</span>
     </div>
@@ -70,15 +74,17 @@ export function Skeleton({ className }: { className?: string }) {
 /** One lead in a list: address first, owner and ZIP, the score badge, up to three severity chips, add-to-pipeline. */
 export function LeadCard({ row, market, marketName }: { row: Row; market: string; marketName?: string }) {
   const meta = [row.o, row.z, marketName].filter(Boolean).join(" · ");
+  const [lead, ...rest] = row.c; // the strongest signal reads as the one-line explanation; the others are quiet tags
   return (
     <div className="lift relative min-w-0 rounded-[1.25rem] border border-line bg-surface p-4 shadow-card">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
-          <h3 className="truncate text-base font-semibold">
+          <h3 className="truncate text-[17px] font-semibold leading-snug tracking-tight">
             <Link href={`/m/${market}/${row.id}`} className="after:absolute after:inset-0 after:rounded-2xl hover:text-accent">{row.a || "Address not listed"}</Link>
           </h3>
-          {meta && <p className="mt-0.5 truncate text-sm text-muted">{meta}</p>}
-          <div className="mt-3 flex flex-wrap gap-1.5">{row.c.map(([t, s]) => <Chip key={t} sev={s} className="max-w-[16rem]">{t}</Chip>)}</div>
+          {lead && <p className="mt-1 line-clamp-2 text-sm leading-snug text-text/85">{lead[0]}</p>}
+          {meta && <p className="mt-1 truncate text-xs text-faint">{meta}</p>}
+          {rest.length > 0 && <div className="mt-2 flex flex-wrap gap-1.5">{rest.map(([t, s]) => <Chip key={t} sev={s} className="max-w-[16rem]">{t}</Chip>)}</div>}
         </div>
         <ScoreBadge score={row.s} sev={row.sev} />
       </div>
