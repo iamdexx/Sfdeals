@@ -4,6 +4,10 @@ Data Engineer (Product Scout) fix spec. Draft only, no code. Evidence: `origin/m
 
 **Classification: one shared code change plus per-market config entries.** The tie-break rule change itself goes to the Data Analyst (proposal) and CEO Advisor (decision), because it changes which leads publish.
 
+> **PM approved 2026-12-13; Data Analyst sign-off required before ship.** The PM (CEO Advisor) approved shipping the parser change and the config for the 13 markets, as specs.
+>
+> **Interim rule (until the date parser ships):** at the 2,500 lead cap, the tie-break **skips the date key** for markets with no dated signals and keeps today's order, `(-score, addr)` in `score.py`. The UI tie-break (`f31bc98`: shown score, then `score_raw`, then address) is also unchanged. No market changes its published order before the parser and the Data Analyst sign-off land.
+
 ## The 25 markets
 The baseline has 27 markets at `pct_dated` = 0. Atlanta and Riverside publish 0 leads, which leaves these 25 of 56:
 austin_tx, boston_ma, cincinna_oh, clt, grandrap_mi, jacksonv_fl, louisvil_ky, memphis_tn, minneapo_mn, newyork_ny, oklahoma_ok, omaha_ne, philadel_pa, phx, pittsbur_pa, portland_or, sacramen_ca, saltlake_ut, sananton_tx, sanfranc_ca, seattle_wa, tpa, tucson_az, ventura_ca, washingt_va.
@@ -84,10 +88,70 @@ Format key: **epoch ms** = esriFieldTypeDate. Field types come from layer metada
 | ventura_ca | irs_auto_revocation (`irs_revocations` kind) | IRS file revocation date (not opened today) | not verified | pass the revocation date through as `date` inside the irs reader | C1 plus the reader change |
 | washingt_va | taxsale, tax_delinquent, vacant, blighted (DCGIS Property_and_Land /53) | `SALEDATE` / `DEEDDATE` are deed dates; `EXTRACTDAT` is the extract date; no tax-sale or class date | epoch ms | `date_fallback: "first_seen"` (a deed date would mislead) | C3 |
 
+## 13-market config: exact entries
+Add the `date` key to the `map` of each signal entry below, in `sfdeals/metro/configs/<market>.json`. Nothing else in the entry changes. Some names repeat; each repeated entry is a separate block in the `signals` array, told apart by its URL.
+- **Ship condition:** C1 parser (section above) plus **Data Analyst sign-off**.
+- **Before that,** adding these keys is harmless, because nothing reads `date` yet and Sacramento already maps `date`.
+
+| # | Market | County entry | Signal name | Layer (URL ends with) | Add to `map` | Source format |
+|---|---|---|---|---|---|---|
+| 1 | clt | counties[0] Mecklenburg County | `demolish` | `HNS/CodeEnforcementOrderstoDemolish/MapServer/0` | `"date": "DateCreated"` | epoch ms |
+| 2 | clt | counties[0] | `housing_case` | `HNS/CodeEnforcementNewAndOpenCases/MapServer/0` | `"date": "DateCreated"` | epoch ms |
+| 3 | clt | counties[0] | `nuisance_case` | `HNS/CodeEnforcementNewAndOpenCases/MapServer/0` | `"date": "DateCreated"` | epoch ms |
+| 4 | minneapo_mn | counties[0] Hennepin County | `boarded` | `CaseViolations/FeatureServer/0` | `"date": "Processed_Date"` | epoch ms |
+| 5 | minneapo_mn | counties[0] | `vacant` | `CaseViolations/FeatureServer/0` | `"date": "Processed_Date"` | epoch ms |
+| 6 | minneapo_mn | counties[0] | `housing_case` | `CaseViolations/FeatureServer/0` | `"date": "Processed_Date"` | epoch ms |
+| 7 | minneapo_mn | counties[0] | `nuisance_case` | `CaseViolations/FeatureServer/0` | `"date": "Processed_Date"` | epoch ms |
+| 8 | sananton_tx | counties[0] Bexar County | `dangerous` | `311_All_Service_Calls/FeatureServer/0` | `"date": "OpenedDateTime"` | epoch ms |
+| 9 | sananton_tx | counties[0] | `housing_case` | `311_All_Service_Calls/FeatureServer/0` | `"date": "OpenedDateTime"` | epoch ms |
+| 10 | sananton_tx | counties[0] | `vacant_case` | `311_All_Service_Calls/FeatureServer/0` | `"date": "OpenedDateTime"` | epoch ms |
+| 11 | sananton_tx | counties[0] | `nuisance` | `311_All_Service_Calls/FeatureServer/0` | `"date": "OpenedDateTime"` | epoch ms |
+| 12 | sananton_tx | counties[0] | `absentee_reg` | `311_All_Service_Calls/FeatureServer/0` | `"date": "OpenedDateTime"` | epoch ms |
+| 13 | sananton_tx | counties[0] | `vacant_registry` | `OHP_Vacant_Buildings_Parcels_Public/FeatureServer/0` | `"date": "LatestInspectionDate"` | epoch ms |
+| 14 | philadel_pa | counties[0] Philadelphia County | `demolish` | `DEMOLITIONS/FeatureServer/0` | `"date": "start_date"` | epoch ms. Note: the layer was republished empty on 2026-12-13 at 1:23 AM CT; the PM accepted Philadelphia going stale |
+| 15 | philadel_pa | counties[0] | `unsafe` | `UNSAFE/FeatureServer/0` | `"date": "casecreateddate"` | epoch ms |
+| 16 | philadel_pa | counties[0] | `court` | `VIOLATIONS/FeatureServer/0` | `"date": "casecreateddate"` | epoch ms |
+| 17 | philadel_pa | counties[0] | `vacant_viol` | `VIOLATIONS/FeatureServer/0` | `"date": "casecreateddate"` | epoch ms |
+| 18 | philadel_pa | counties[0] | `vacant_bldg` | `Vacant_Indicators_Bldg/FeatureServer/0` | `"date": "date_update"` | epoch ms |
+| 19 | omaha_ne | counties[0] Douglas County | `taxsale` | `Hosted/DC_Tax_Lien_Auction_(View)/FeatureServer/0` | `"date": "created_date"` | epoch ms |
+| 20 | omaha_ne | counties[0] | `county_lien` | `Hosted/DC_Tax_Liens_view/FeatureServer/0` | `"date": "created_date"` | epoch ms |
+| 21 | omaha_ne | counties[0] | `demolish` (1st) | `Hosted/Omaha_Planned_Demolition_view/FeatureServer/0` | `"date": "demo_order_date"` | epoch ms |
+| 22 | omaha_ne | counties[0] | `demolish` (2nd) | `Hosted/Omaha_Contracted_Demolitions_view/FeatureServer/0` | `"date": "demo_order_date"` | epoch ms |
+| 23 | omaha_ne | counties[0] | `vacated` | `Hosted/Omaha_Code_Violations_view/FeatureServer/0` | `"date": "initial_inspection"` | epoch ms |
+| 24 | omaha_ne | counties[0] | `housing_case` (both entries) | `Hosted/Omaha_Code_Violations_view/FeatureServer/0` | `"date": "initial_inspection"` | epoch ms |
+| 25 | omaha_ne | counties[0] | `weeds` | `Hosted/DC_Weed_Nuisance_current_year_view/FeatureServer/0` | `"date": "created_date"` | epoch ms |
+| 26 | louisvil_ky | counties[0] Jefferson County | `condemned` | `PM_SiteVisit_Violations/FeatureServer/0` | `"date": "G6A_G6_COMPL_DD"` | epoch ms |
+| 27 | louisvil_ky | counties[0] | `vacant` (PM_SiteVisit_Violations entry) | `PM_SiteVisit_Violations/FeatureServer/0` | `"date": "G6A_G6_COMPL_DD"` | epoch ms |
+| 28 | louisvil_ky | counties[0] | `vacant` (pm_occupancy entry) | `pm_occupancy/FeatureServer/0` | `"date": "Inspection_Date"` | epoch ms |
+| 29 | louisvil_ky | counties[0] | `housing_case` | `PM_SiteVisit_Violations/FeatureServer/0` | `"date": "G6A_G6_COMPL_DD"` | epoch ms |
+| 30 | louisvil_ky | counties[0] | `nuisance_case` | `PM_SiteVisit_Violations/FeatureServer/0` | `"date": "G6A_G6_COMPL_DD"` | epoch ms |
+| 31 | louisvil_ky | counties[0] | `city_foreclosure` | `2021_Present_Metro_Foreclosure/FeatureServer/0` | `"date": "Action_Filed"` | epoch ms |
+| 32 | seattle_wa | counties[2] Pierce County | `derelict` | `Code%20Violations/FeatureServer/0` | `"date": "opendate"` | epoch ms |
+| 33 | seattle_wa | counties[2] | `unfit` | `Code%20Violations/FeatureServer/0` | `"date": "opendate"` | epoch ms |
+| 34 | seattle_wa | counties[2] | `nuisance` | `Code%20Violations/FeatureServer/0` | `"date": "opendate"` | epoch ms |
+| 35 | cincinna_oh | counties[0] Hamilton County | `foreclosure_filed` | `Cincinnati/VacantBuildingLicenses/MapServer/1` | `"date": "DATE_FORECLOSED"` | epoch ms |
+| 36 | cincinna_oh | counties[0] | `vacant_foreclosed` | `Cincinnati/VacantBuildingLicenses/MapServer/1` | `"date": "DATE_FORECLOSED"` | epoch ms |
+| 37 | cincinna_oh | counties[0] | `vacant_license` | `Cincinnati/VacantBuildingLicenses/MapServer/0` | `"date": "ENTERED_DATE"` | epoch ms |
+| 38 | cincinna_oh | counties[0] | `condemned`, `vacant_order` | replacement Socrata `https://data.cincinnati-oh.gov/resource/cncm-znd6.json` (fix-cincinna_oh.md) | `"date": "entered_date"`, in the replacement block when it is built | floating timestamp (ISO) |
+| 39 | pittsbur_pa | counties[0] Allegheny County | `condemned` | `condemned_dead_end/FeatureServer/0` | `"date": "create_date_UNIX"` | **epoch seconds** (C1 must handle it) |
+| 40 | pittsbur_pa | counties[0] | `dead_end` | `condemned_dead_end/FeatureServer/0` | `"date": "create_date_UNIX"` | epoch seconds |
+| 41 | saltlake_ut | counties[0] Salt Lake County | `boarded` | `Hosted/Boarded_Vacant_Last5Years_Geocoded/FeatureServer/9` | `"date": "user_record_date"` | string `M/D/YY h:mm AM` (C1 must handle it) |
+| 42 | saltlake_ut | counties[0] | `vacant` | `Hosted/Boarded_Vacant_Last5Years_Geocoded/FeatureServer/9` | `"date": "user_record_date"` | string `M/D/YY h:mm AM` |
+| 43 | portland_or | counties[0] Multnomah County | `county_code_case` | `CodeComplianceBacklog/FeatureServer/0` | `"date": "COMPLAINTRECEIVEDDATE"` | string `DD-Mon-YY` (C1 must handle it) |
+| 44 | sacramen_ca | counties[0] Sacramento County | `housing_case`, `boardup`, `junk` | `SalesForce311_View/FeatureServer/0` | **no change**: already `"date": "DateCreated"` | epoch ms |
+| 45 | boston_ma | counties[1] Suffolk County | `abandoned`, `unsafe`, `housing_complaint` | replacement CSV "311 Service Requests - NEW SYSTEM" (fix-boston_ma.md) | `"date": "open_date"`, in the replacement CSV block when it is built | string timestamp (format not sampled) |
+
+**Left out of the 13-market config on purpose:**
+- No verified date field: Cincinnati `demolish` (`DEMO_DATE` format unverified) and `tax_delinquent`.
+- No date field: Louisville `boarded` / `cut_list`, Philadelphia `taxdelq`, Pittsburgh `code_case` / `clean_lien` / `tax_delinquent`, Seattle `condition`.
+- These fall back per the main table (C3).
+
+**Acceptance:** after C1 and this config ship, each market above shows `pct_dated` > 0 in the Data Analyst baseline. Signal rows carry `date` as `YYYY-MM-DD`.
+
 ## Order of work
 1. C1 plus the config `date` entries on the 13 markets that have a real case or filing date: clt, minneapo_mn, sananton_tx, philadel_pa, omaha_ne, louisvil_ky, seattle_wa, cincinna_oh, pittsbur_pa, saltlake_ut, portland_or, sacramen_ca, boston_ma. This covers most code-case volume.
 2. C2 for the deed-date derived signals (austin_tx, oklahoma_ok quitclaim, portland_or, sacramen_ca, sanfranc_ca, tpa, boston_ma Middlesex).
 3. C3 `first_seen` for the rest (jacksonv_fl, memphis_tn, grandrap_mi, newyork_ny, washingt_va, ventura_ca condition, tpa condition, the no-date layers). Markets made up only of `first_seen` rows (jacksonv_fl, memphis_tn, grandrap_mi, washingt_va, and newyork_ny until its layers return) get no real recency until history builds.
-4. C4 tie-break only after the Data Analyst and CEO Advisor sign off.
+4. C4 tie-break only after the Data Analyst signs off. Until the parser ships, the interim rule at the top applies: no date key in the tie-break.
 
 Stale layers to note (from editDate, not freshness failures): Philadelphia tax delinquency (2023-06), Portland county code backlog (2019-04), Salt Lake boarded/vacant (2024-09), Seattle building-age condition (2021-02).
