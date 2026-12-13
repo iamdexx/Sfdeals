@@ -102,14 +102,16 @@
 
   /* render(ctx): ctx = {name, dataPath, meta, rows, sigs, el, open(tag), statusOf(tag), extra(html), onChange(st)}
    * name + dataPath identify the metro; meta/rows are what dataPath/leads.json holds. */
+  // the published score is clamped to 100; score_raw (only on leads that were above 100) keeps the real order. Ties on the shown score break on it first.
+  function rawScore(l) { return l.score_raw != null ? l.score_raw : l.score; }
   function render(c) {
     var q = st.q.toLowerCase();
     var match = function (l, s) { return s === 'all' || (l.why || []).some(function (w) { return w.indexOf(s) >= 0; }); };
     var qm = c.rows.filter(function (l) { return !q || (l.addr || '').toLowerCase().indexOf(q) >= 0 || (l.owner || '').toLowerCase().indexOf(q) >= 0 || String(l.zip || '').indexOf(q) === 0; });
     var list = qm.filter(function (l) { return match(l, st.sig); });
     var strongN = function (l) { return sevChips(l).filter(function (c) { return c.level !== 'tag'; }).length; };
-    if (st.sort === 'signals') list = list.slice().sort(function (a, b) { return strongN(b) - strongN(a) || b.score - a.score; });
-    else if (st.sort === 'value') list = list.slice().sort(function (a, b) { return (b.value || 0) - (a.value || 0) || b.score - a.score; });
+    if (st.sort === 'signals') list = list.slice().sort(function (a, b) { return strongN(b) - strongN(a) || rawScore(b) - rawScore(a); });
+    else if (st.sort === 'value') list = list.slice().sort(function (a, b) { return (b.value || 0) - (a.value || 0) || rawScore(b) - rawScore(a); });
     var m = c.meta || {}, count = m.count != null ? m.count : c.rows.length, hot = m.hot != null ? m.hot : c.rows.filter(function (l) { return (l.why || []).some(function (w) { return WEAK.indexOf(w) < 0; }); }).length;
     var sigs = (c.sigs || ['all']).map(function (s) { return {s: s, n: qm.filter(function (l) { return match(l, s); }).length}; }).filter(function (x) { return x.n || x.s === 'all' || x.s === st.sig; });
     if (!c.rows || !c.rows.length) {
@@ -148,5 +150,5 @@
     return list;
   }
   function reset() { st = {mode: 'list', q: '', sig: 'all', sort: 'score'}; }
-  window.SFDMetro = {cardHtml: cardHtml, heroHtml: heroHtml, badge: badge, writeup: writeup, topSeverity: topSeverity, WORD: WORD, human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
+  window.SFDMetro = {rawScore: rawScore, cardHtml: cardHtml, heroHtml: heroHtml, badge: badge, writeup: writeup, topSeverity: topSeverity, WORD: WORD, human: human, LABELS: LABELS, render: render, signalsSection: signalsSection, chips: chips, severity: severity, detail: detail, reset: reset, state: function () { return st; }};
 })();

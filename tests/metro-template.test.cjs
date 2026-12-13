@@ -71,3 +71,12 @@ test('a market with no listed leads shows a short notice, no empty list, map or 
   assert.match(el2.innerHTML, /mt-grid/);
   assert.ok(!el2.innerHTML.includes('mt-unavailable'));
 });
+test('score ties at the published cap of 100 break on score_raw first, then address (Analyst spec test 12)', () => {
+  const m = html.match(/const compareLeads=([^;]*);/);
+  assert.ok(m, 'compareLeads present');
+  const cmp = vm.runInNewContext('(' + m[1] + ')', {SFDMetro: T});
+  const rows = [{addr: '1 A ST', score: 100, score_raw: 105}, {addr: '2 B ST', score: 100, score_raw: 200}, {addr: '3 C ST', score: 99}, {addr: '0 Z ST', score: 100, score_raw: 105}, {addr: '4 D ST', score: 200}];
+  assert.deepEqual(rows.slice().sort(cmp).map(l => l.addr), ['2 B ST', '4 D ST', '0 Z ST', '1 A ST', '3 C ST']);  // raw 200 twice (2 B by address; 4 D is an inbound seller lead scored 200 with no score_raw), raw 105 by address, then 99
+  assert.equal(T.rawScore({score: 100, score_raw: 200}), 200); assert.equal(T.rawScore({score: 80}), 80);
+  assert.ok(!/b\.score\s*-\s*a\.score/.test(fs.readFileSync(path.join(root, 'metro-template.js'), 'utf8') + html), 'no sort left on the clamped score alone');
+});
