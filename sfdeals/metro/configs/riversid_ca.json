@@ -85,7 +85,7 @@
    "tax defaulted",
    "absentee"
   ],
-  "lookup": "PIN {tag}: <a href=\"https://rivcoview.rivcoacr.org/#/Property-Search/search/mv_Location:PIN/{tag}\" target=\"_blank\">Assessor (RivCoView)</a> \u00b7 <a href=\"https://ca-riverside-ttc.publicaccessnow.com/PropertySearch.aspx\" target=\"_blank\">Tax Collector</a>",
+  "lookup": "PIN {tag}: <a href=\"https://rivcoview.rivcoacr.org/#/Property-Search/search/mv_Location:PIN/{tag}\" target=\"_blank\">Assessor (RivCoView)</a> · <a href=\"https://ca-riverside-ttc.publicaccessnow.com/PropertySearch.aspx\" target=\"_blank\">Tax Collector</a>",
   "title_cos": "First American Title, Fidelity National Title, Lawyers Title, all with Riverside offices",
   "title_call": "First American Title or Fidelity National Title",
   "law": "California lets you assign a purchase contract and closes through escrow, so your title company is an escrow and title office. Tell the seller in writing that you may assign it and never market the house itself, only your contract. California is a non-judicial foreclosure state: notices of default are recorded at the County Recorder, not filed in court.",
@@ -99,5 +99,10 @@
   "sources": "Riverside County Assessor parcel layer (owner, mailing address, class, structure value), Riverside County Treasurer-Tax Collector tax sale inventory (tax defaulted parcels subject to the power of sale)",
   "contracts": "mo"
  },
- "nonblocking": "Riverside County parcel and tax sale layers answer HTTP 403 to runners; only part of the metro pulls."
+ "nonblocking": "Riverside County parcel and tax sale layers answer HTTP 403 to runners; only part of the metro pulls.",
+ "blocked": {
+  "reason": "Cloudflare bot challenge on gis.countyofriverside.us (HTTP 403, cf-mitigated: challenge) for the parcel layer and both tax sale layers",
+  "since": "2026-12-11",
+  "decision": "parked by the PM 2026-12-13; contacting the county for an allow-list or a bulk file is Deaven's call, and if he says no the market is dropped. No workaround."
+ }
 }

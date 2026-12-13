@@ -2,7 +2,9 @@
 
 {markets: {market: {updated, stale_since, stale_reason, hot, count, status, failed_sources:[...]}}}
 Also writes data/<market>/coverage.json (that market's record plus its key).
-status is "ok", "stale" (last pull tripped a guard; previous leads kept) or "missing" (no leads.json).
+status is "ok", "stale" (last pull tripped a guard; previous leads kept), "missing" (no leads.json) or "blocked"
+(the market's config carries a top-level "blocked" flag: parked, e.g. a bot challenge; adds blocked_reason and
+blocked_since, and never falls back to stale or ok).
 Stdlib only, so the heartbeat commit job can run it without installing anything."""
 import datetime as dt
 import json
@@ -10,6 +12,7 @@ from pathlib import Path
 
 LAG_HOURS = 6
 DATA = Path(__file__).resolve().parent.parent / "data"
+CONFIGS = Path(__file__).resolve().parent / "metro" / "configs"
 
 
 def _read(p):
@@ -19,8 +22,17 @@ def _read(p):
         return None
 
 
-def build(data=None):
+def _blocked(configs, key):
+    c = _read(configs / f"{key}.json") or {}
+    b = c.get("blocked")
+    if not b:
+        return None
+    return b if isinstance(b, dict) else {"reason": str(b)}
+
+
+def build(data=None, configs=None):
     data = data or DATA
+    configs = configs or CONFIGS
     out = {}
     for d in sorted(x for x in data.iterdir() if x.is_dir() and x.name != "pilot"):
         leads = _read(d / "leads.json")
@@ -35,6 +47,9 @@ def build(data=None):
                        "stale_reason": leads.get("stale_reason"), "hot": leads.get("hot"), "count": leads.get("count"),
                        "status": "stale" if stale else ("ok" if leads.get("updated") or leads.get("as_of") else "missing"),
                        "failed_sources": failed}
+        b = _blocked(configs, d.name)
+        if b:
+            out[d.name].update({"status": "blocked", "blocked_reason": b.get("reason"), "blocked_since": b.get("since")})
     # age check without a wall clock (an unchanged pull must not create a data commit): a market whose last good
     # pull is more than LAG_HOURS behind the freshest market is stale even if no guard stamped it
     def ts(v):
@@ -60,6 +75,9 @@ def main():
         (DATA / k / "coverage.json").write_text(json.dumps({"market": k, **v}, indent=1, sort_keys=True) + "\n")
     bad = {k: v for k, v in s["markets"].items() if v["status"] != "ok"}
     for k, v in bad.items():
+        if v["status"] == "blocked":
+            print(f"::warning title={k} blocked::since {v.get('blocked_since') or '?'}: {(v.get('blocked_reason') or '')[:200]}")
+            continue
         print(f"::warning title={k} not fresh::{v['status']} since {v['stale_since'] or '?'}: {(v['stale_reason'] or '')[:200]}")
     print(f"status.json: {len(s['markets'])} markets, {len(bad)} not fresh")
 

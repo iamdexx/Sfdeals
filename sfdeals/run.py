@@ -9,9 +9,21 @@ from . import util
 from .markets import MARKETS
 
 
+def blocked_reason(key):
+    """A metro config with a top-level "blocked" flag is parked (e.g. a Cloudflare bot challenge): no pull is attempted,
+    so nothing retries the blocked host every heartbeat and the previous data/<market>/ files stay exactly as they are."""
+    from .metro import metros
+    b = (metros.METROS.get(key) or {}).get("blocked")
+    return (b.get("reason") if isinstance(b, dict) else b) or None
+
+
 def run_market(key, names):
     m = MARKETS[key]
     util.set_market(key)
+    why = blocked_reason(key)
+    if why:
+        print(f"::warning title={key} blocked::{why[:200]} (not pulled; previous files kept)", flush=True)
+        return []
     if names in ([], ["all"]):
         names = list(m["steps"])
     failed = []
