@@ -130,9 +130,9 @@ export function Hero({ pulse, chat, display = "font-display" }: { pulse: Pulse; 
             </a>
             <span className="text-xs text-faint max-md:hidden">{CTA_NOTE}</span>
           </div>
-          <dl className="mt-5 grid grid-cols-4 gap-x-3 border-t border-line pt-4 md:mt-7">
+          <dl className="mt-5 grid grid-cols-[repeat(4,auto)] justify-between gap-x-3 border-t border-line pt-4 md:mt-7">
             {proof.map(([v, label]) => (
-              <div key={label} className="min-w-0"><dt className="sr-only">{label}</dt><dd><span className="block truncate text-base font-bold tracking-tight sm:text-xl xl:text-2xl"><CountUp value={v} /></span><span className="block text-[10px] leading-tight text-faint sm:text-xs">{label}</span></dd></div>
+              <div key={label}><dt className="sr-only">{label}</dt><dd><span className="block whitespace-nowrap text-base font-bold tracking-tight sm:text-xl md:text-base xl:text-xl 2xl:text-2xl"><CountUp value={v} /></span><span className="block text-[10px] leading-tight text-faint sm:text-xs">{label}</span></dd></div>
             ))}
           </dl>
         </div>
