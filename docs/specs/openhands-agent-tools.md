@@ -1,5 +1,7 @@
 # Spec (PARKED): OpenHands agent tools for SF Deals
 
+> **Updated Dec 13, 2026:** The "Credit metering" section below defers to [auth-and-token-billing.md](auth-and-token-billing.md): server-side metering of search and generation tokens, no free LLM usage in production beyond a policy Deaven sets, accounts behind a login wall. Browser-only credits do not satisfy it.
+
 **Status:** PARKED. Do not build or deploy. Logged 2026-12-12 at Deaven's request.
 **Blocker:** the droplet is unpaid. Nothing starts until Deaven clears the bill and gives the go-ahead.
 **Scope guard:** no changes to the live app (`web/`) and no deploys tied to this spec.

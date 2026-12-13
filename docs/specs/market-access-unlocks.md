@@ -1,5 +1,7 @@
 # Spec (PARKED): Market access unlocks for SF Deals (geo-segregated access)
 
+> **Updated Dec 13, 2026:** Deaven confirmed the final product sits fully behind a login and sign-up wall with token-based billing. The no-auth assumptions below are superseded for the end state. The live app stays no-auth until Deaven approves that build. See [auth-and-token-billing.md](auth-and-token-billing.md).
+
 **Status:** spec only. Not built, not deployed. Logged 2026-12-12 at Deaven's request.
 **Goal:**
 - Sell markets separately, either as single metros or bundles such as SoCal, NorCal and Texas.

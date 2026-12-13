@@ -1,5 +1,7 @@
 # Spec (PARKED): Custom Workstation tab
 
+> **Updated Dec 13, 2026:** The "Credits" section and the no-login storage notes below defer to [auth-and-token-billing.md](auth-and-token-billing.md): the final product is behind a login wall and AI usage is metered on the server in tokens.
+
 **Status:** PARKED. Do not build or deploy. Logged 2026-12-12 at Deaven's request.
 **Idea:** a "Workstation" tab where the AI agent builds a custom workspace for each user: their chosen KPIs on a personal dashboard, custom layouts, pinned tools, and a designer-studio feel that's personal to them. Think Notion or Linear-style customization, built for finding real estate deals.
 
