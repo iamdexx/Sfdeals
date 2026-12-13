@@ -2,6 +2,7 @@
 import datetime as dt
 from collections import defaultdict
 from ..util import load, save, GOVBANK, ENTITY, publish_scores
+from ..metro.rank import last_signal_ms, rank_key, iso
 
 W = {"absentee": 20, "out_of_state": 10, "tax": 30, "tax_big": 10, "vacant_new": 30, "vacant_mid": 15, "vacant_old": 5, "vacant_bad": 10,
      "condemned": 35, "secure": 25, "violation": 15, "landtax": 35, "county_vacant": 15, "taxsale": 45, "trustee": 60, "preforeclosure": 50, "entity": -15}
@@ -102,6 +103,7 @@ def run():
     phones = load("phones.json", {}) or {}
 
     today = dt.date.today().isoformat()
+    now_ms = dt.datetime.now(dt.timezone.utc).timestamp() * 1000
     this_year = dt.date.today().year
     leads = []
     for p in parcels:
@@ -154,6 +156,7 @@ def run():
         if s and s["recorder"]:
             bump("foreclosure", W["preforeclosure"]); why.append("pre-foreclosure filed %s" % s["recorder"][0]["date"]); signals["recorder"] = s["recorder"]
         score += sum(fam.values())
+        nfam = len(fam)
         if ENTITY.search(p["owner"]):
             score += W["entity"]; why.append("investor owned")
         if score <= 0:
@@ -162,11 +165,15 @@ def run():
         cheap = (mkt and mkt < MIN_MARKET and not (s and (s.get("trustee") or s.get("recorder") or s.get("taxsale") or s.get("landtax")))
                  and not (p.get("tax_bal") or 0) >= 5000)
         ph = phones.get(p["tag"])
-        leads.append({**p, "mkt": mkt, "score": score, "why": why, "signals": signals, "as_of": today, "hot": bool(strong and not cheap),
+        leads.append({**p, "mkt": mkt, "score": score, "why": why, "signals": signals, "as_of": today, "nfam": nfam, "_last": last_signal_ms(signals.values(), now_ms), "hot": bool(strong and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
-    leads.sort(key=lambda x: (-x["score"], x["addr"]))
+    leads.sort(key=rank_key)  # raw score, families, newest signal, address
     hot = [l for l in leads if l.pop("hot")]
     top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]
+    for l in top:
+        l["last_sig"] = iso(l.pop("_last"))
+        if not l["last_sig"]:
+            del l["last_sig"]
     publish_scores(top)  # after the sort and the cap (both on the raw sum)
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads), "hot": len(hot), "leads": top,
                         "absentee_only": len(leads) - len(hot),
