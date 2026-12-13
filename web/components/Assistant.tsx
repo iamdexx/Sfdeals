@@ -7,7 +7,7 @@ import { PipelineButton } from "@/components/Pipeline.tsx";
 import { Button, Chip, LeadCard, Skeleton } from "@/components/ui.tsx";
 import { AlertCard } from "@/components/Alerts.tsx";
 import { activeMarket, chat, context, loadRows, selectMarket, setMode, setSpec, specs, type Ctx, type DealCtx, type Msg, type ToolKind } from "@/lib/assist.ts";
-import { closestMarkets, parseSwitch } from "@/lib/markets.ts";
+import { marketSuggestions, parseSwitch, suggestionLabel } from "@/lib/markets.ts";
 import { atBottom, countChange, isAppend, revealIn } from "@/lib/reveal.ts";
 import { newChat, useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
@@ -57,8 +57,8 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
         { switched: m.key, spec: m.listed && opts.page ? { market: m.key, limit: 6 } : undefined }));
     } else if (sw.kind === "many") out.push(say(`Which one did you mean? Pick a market.`, { pick: sw.list.map((x) => x.key) }));
     else { // FS-4: same no-match state as the market picker: keep "No market matches", then closest covered markets and All markets
-      const near = closestMarkets(sw.target, markets);
-      out.push(say(`No market matches “${sw.target}”.${near.length ? "\nClosest markets:" : ""}`, { pick: near.map((x) => x.key), allMarkets: true }));
+      const sug = marketSuggestions(sw.target, markets), near = sug.markets;
+      out.push(say(`No market matches “${sw.target}”.${near.length ? "\n" + suggestionLabel(sug) : ""}`, { pick: near.map((x) => x.key), allMarkets: true }));
     }
   } else if (t.startsWith("/alert") || want(/\b(alert|notify|digest)\b/)) {
     const metros = markets.filter((x) => x.listed && t.includes(x.name.toLowerCase())).map((x) => x.key);

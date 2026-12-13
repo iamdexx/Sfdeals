@@ -10,7 +10,7 @@ import { ageGroup } from "@/lib/threads.ts";
 import { TOOLS } from "@/lib/nav.ts";
 import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/assist.ts";
 import { pickMarket } from "@/lib/portfolio.ts";
-import { closestMarkets, groupMarkets, matchMarkets, toggleFav } from "@/lib/markets.ts";
+import { groupMarkets, marketSuggestions, matchMarkets, suggestionLabel, toggleFav } from "@/lib/markets.ts";
 
 export type M = { key: string; name: string; st: string; listed: number; short?: string };
 export type MS = M & { sigs: string[]; val: boolean };
@@ -44,7 +44,8 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   useEffect(() => { if (open) { setTimeout(() => input.current?.focus(), 0); } }, [open]);
   const byKey = (k: string) => markets.find((m) => m.key === k);
   const hits = q.trim() ? matchMarkets(q, markets) : [];
-  const near = q.trim() && !hits.length ? closestMarkets(q, markets) : []; // FS-4: suggestions when nothing matches
+  const sug = q.trim() && !hits.length ? marketSuggestions(q, markets) : { markets: [] as M[], similar: false }; // FS-4: suggestions when nothing matches
+  const near = sug.markets;
   const groups = q.trim() ? [] : groupMarkets(markets);
   const flat: M[] = q.trim() ? (hits.length ? hits : near) : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
@@ -91,7 +92,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
             {q.trim() ? (hits.length ? hits.map((m) => row(m, next())) : (
               <li className="px-3 py-3 text-sm text-muted">
                 <p className="py-1">No market matches “{q}”. Try a state name or abbreviation.</p>
-                <ClosestLine near={near} hi={hi} next={next} onPick={go} onHover={setHi} onAll={() => setOpen(false)} />
+                <ClosestLine near={near} label={suggestionLabel(sug)} hi={hi} next={next} onPick={go} onHover={setHi} onAll={() => setOpen(false)} />
               </li>
             )) : (<>
               {favs.length > 0 && <><li role="presentation" className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-faint">★ Favorites</li>{favs.map(byKey).filter((m): m is M => !!m).map((m) => row(m, next()))}</>}
@@ -117,11 +118,11 @@ export function MarketPicker({ markets }: { markets: M[] }) {
 
 /** FS-4: under "No market matches", one line of up to 3 covered markets (each picks that market like a normal result)
  *  and an "All markets" link to /m. */
-function ClosestLine({ near, hi, next, onPick, onHover, onAll }: { near: M[]; hi: number; next: () => number; onPick: (m: M) => void; onHover: (i: number) => void; onAll: () => void }) {
+function ClosestLine({ near, label, hi, next, onPick, onHover, onAll }: { near: M[]; label: string; hi: number; next: () => number; onPick: (m: M) => void; onHover: (i: number) => void; onAll: () => void }) {
   const link = "inline-flex min-h-11 items-center rounded-lg px-1.5 font-medium text-link underline-offset-2 hover:bg-hover hover:underline";
   return (
     <p className="flex flex-wrap items-center gap-x-0.5">
-      {near.length > 0 && <span className="pr-1">Closest markets:</span>}
+      {near.length > 0 && <span className="pr-1">{label}</span>}
       {near.map((m) => { const i = next(); return (
         <button key={m.key} type="button" onClick={() => onPick(m)} onMouseEnter={() => onHover(i)} aria-label={`Switch to ${m.name}, ${m.st}`} className={`${link} ${i === hi ? "bg-hover" : ""}`}>{m.name}, {m.st}</button>
       ); })}

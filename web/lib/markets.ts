@@ -99,6 +99,31 @@ function spellings(m: MarketLite): string[] {
   return [name, m.short ? norm(m.short) : "", ...(ALIASES_BY_KEY[m.key] ?? [])].filter(Boolean);
 }
 
+/** Best spelling similarity at or above this counts as a genuine name, short-label or alias match. */
+export const SIMILAR_MIN = 0.45;
+export type Suggestions<M> = {
+  markets: M[];
+  /** true: at least one suggestion is a genuine spelling match ("Closest markets:").
+   *  false: nothing was alike, so these are the state / most-listed fallback ("Popular markets:"). */
+  similar: boolean;
+};
+/** closestMarkets() plus whether the suggestions came from a real spelling match or from the fallback (FS-4 label). */
+export function marketSuggestions<M extends MarketLite>(q: string, markets: M[], n = 3): Suggestions<M> {
+  const list = closestMarkets(q, markets, n);
+  if (!list.length) return { markets: list, similar: false };
+  const full = norm(q), parts = full.split(" ");
+  let t = full;
+  for (let k = 1; k <= 2 && k < parts.length; k++) {
+    const tail = parts.slice(-k).join(" ");
+    if ((tail.length === 2 && STATE_NAMES[tail.toUpperCase()]) || Object.values(STATE_NAMES).some((v) => norm(v) === tail)) { t = parts.slice(0, -k).join(" "); break; }
+  }
+  // Same measure closestMarkets() ranks by, checked on the suggestions actually shown: a state-narrowed list can leave
+  // out the one market whose spelling matches ("bostn TX"), and then the list is not a closest-spelling list.
+  const best = Math.max(...list.map((m) => Math.max(...spellings(m).map((s) => alike(t, s)))));
+  return { markets: list, similar: best >= SIMILAR_MIN };
+}
+export const suggestionLabel = (s: { similar: boolean }) => (s.similar ? "Closest markets:" : "Popular markets:");
+
 /** Suggestions for a search that matched nothing (FS-4): up to n covered markets, closest spelling first, compared
  *  against names and aliases. Only when no market's spelling is at least loosely alike (best score under 0.45, e.g.
  *  "Springfield"), fall back to the markets in the state the query names, if any, then the markets with the most
@@ -116,7 +141,7 @@ export function closestMarkets<M extends MarketLite>(q: string, markets: M[], n 
   const pool = st && markets.some((m) => m.st.toUpperCase() === st) ? markets.filter((m) => m.st.toUpperCase() === st) : markets;
   const ranked = pool.map((m) => [m, Math.max(...spellings(m).map((s) => alike(t, s)))] as const)
     .sort((a, b) => b[1] - a[1] || (b[0].listed ?? 0) - (a[0].listed ?? 0) || a[0].name.localeCompare(b[0].name));
-  if (ranked[0][1] >= 0.45) return ranked.slice(0, n).map(([m]) => m);
+  if (ranked[0][1] >= SIMILAR_MIN) return ranked.slice(0, n).map(([m]) => m);
   const bySize = (a: M, b: M) => (b.listed ?? 0) - (a.listed ?? 0) || a.name.localeCompare(b.name);
   const inState = st ? pool.filter((m) => m.st.toUpperCase() === st).sort(bySize) : [];
   const rest = [...markets].sort(bySize).filter((m) => !inState.includes(m));

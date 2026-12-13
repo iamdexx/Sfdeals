@@ -131,3 +131,20 @@ test("FS-4: closest markets for a search that matches nothing are covered market
   }
   assert.deepEqual(closestMarkets("   ", R), []);
 });
+
+test("FS-4 label: 'Closest markets:' only for a genuine spelling match, otherwise 'Popular markets:'", async () => {
+  const { marketSuggestions, suggestionLabel } = await import("../lib/markets.ts");
+  const R = [
+    ...M, { key: "phx", name: "Phoenix", st: "AZ", listed: 2636 }, { key: "omaha_ne", name: "Omaha", st: "NE", listed: 2546 },
+    { key: "stl", name: "St. Louis", st: "MO", listed: 2376 }, { key: "kansasci_mo", name: "Kansas City", st: "MO", listed: 2500 },
+  ];
+  const label = (q: string) => suggestionLabel(marketSuggestions(q, R));
+  assert.equal(label("Bostn"), "Closest markets:"); // typo of a name
+  assert.equal(label("phily"), "Closest markets:"); // typo of an alias
+  assert.equal(label("Springfield"), "Popular markets:"); // most-listed fallback
+  assert.equal(label("xyzzy"), "Popular markets:");
+  assert.equal(label("Springfield MO"), "Popular markets:"); // state fallback
+  assert.equal(label("bostn TX"), "Popular markets:"); // this fixture has no Houston; the TX list holds no spelling match for "bostn"
+  assert.deepEqual(marketSuggestions("Bostn", R).markets.map((m) => m.key), ["boston_ma", "rocheste_ny", "birmingh_al"]);
+  assert.deepEqual(marketSuggestions("Springfield", R).markets.map((m) => m.key), ["phx", "omaha_ne", "buffalo_ny"]);
+});

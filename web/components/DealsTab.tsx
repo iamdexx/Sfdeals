@@ -10,7 +10,7 @@ import { activeThread, newChat } from "@/lib/history.ts";
 import { PREVIEW } from "@/components/Assistant.tsx";
 import { addonDismissed, addonInterest, dismissAddon, includedMarket, pickMarket, setInterest } from "@/lib/portfolio.ts";
 import { ago } from "@/lib/labels.ts";
-import { closestMarkets, groupMarkets, matchMarkets } from "@/lib/markets.ts";
+import { groupMarkets, marketSuggestions, matchMarkets, suggestionLabel } from "@/lib/markets.ts";
 import type { Market, Row } from "@/lib/types.ts";
 
 const NONE: Row[] = []; // module-level so MarketBrowser's effect does not see a new array on every render
@@ -97,7 +97,8 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
   const by = (k: string) => markets.find((x) => x.key === k);
   const quick = [...favs, ...recent.filter((k) => !favs.includes(k))].map(by).filter((x): x is Market => !!x);
   const hits = q.trim() ? matchMarkets(q, markets).slice(0, 12) : [];
-  const near = q.trim() && !hits.length ? closestMarkets(q, markets) : []; // FS-4: suggestions when nothing matches
+  const sug = q.trim() && !hits.length ? marketSuggestions(q, markets) : { markets: [] as Market[], similar: false }; // FS-4: suggestions when nothing matches
+  const near = sug.markets;
   return (
     <div className="mt-5" data-chooser>
       <label className="block"><span className="sr-only">Search a city or state</span>
@@ -108,7 +109,7 @@ function Chooser({ markets, current, onPick }: { markets: Market[]; current?: st
           {hits.length ? hits.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />) : <div className="w-full text-sm text-muted">
             <p>No market matches “{q}”. Try a state name or abbreviation.</p>
             <p className="mt-2 flex flex-wrap items-center gap-2">
-              {near.length > 0 && <span>Closest markets:</span>}
+              {near.length > 0 && <span>{suggestionLabel(sug)}</span>}
               {near.map((x) => <Pill key={x.key} m={x} on={x.key === current} onPick={onPick} />)}
               <Link href="/m" className="inline-flex min-h-11 items-center px-2 font-medium text-accent hover:underline">All markets</Link>
             </p>
