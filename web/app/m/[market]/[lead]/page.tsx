@@ -49,8 +49,8 @@ export default async function DealPage({ params }: P) {
     <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[minmax(0,1fr)_24rem]">
     <article className="min-w-0 max-lg:pb-20">
       <DealContext deal={ctx} />
-      <nav aria-label="Breadcrumb" className="text-sm text-muted">
-        <Link href="/" className="hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href={`/m/${m.key}`} className="hover:text-text">{m.name}</Link> <span aria-hidden>/</span> <span className="text-text">Deal</span>
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted">
+        <Link href="/" className="inline-flex min-h-11 items-center hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href={`/m/${m.key}`} className="inline-flex min-h-11 items-center hover:text-text">{m.name}</Link> <span aria-hidden>/</span> <span className="text-text">Deal</span>
       </nav>
 
       <header className="mt-4 flex items-start gap-4">
@@ -85,7 +85,7 @@ export default async function DealPage({ params }: P) {
                 <div className="flex items-start justify-between gap-3"><h3 className="font-semibold">{cap(s.label)}</h3><Chip sev={s.sev} className="shrink-0">{SEV_WORD[s.sev]}</Chip></div>
                 {s.facts.length > 0 && <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3">{s.facts.map(([k, v]) => <div key={k}><dt className="text-xs text-muted">{k}</dt><dd className="num text-sm font-medium">{v}</dd></div>)}</dl>}
                 {s.note && <p className="mt-3 line-clamp-3 text-sm text-muted">{s.note}</p>}
-                {s.link && <a href={s.link} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-medium text-accent hover:underline">View source record ↗</a>}
+                {s.link && <a href={s.link} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-11 items-center text-sm font-medium text-accent hover:underline">View source record ↗</a>}
               </Card></li>
             ))}
           </ul>
