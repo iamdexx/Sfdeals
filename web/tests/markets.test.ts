@@ -148,3 +148,18 @@ test("FS-4 label: 'Closest markets:' only for a genuine spelling match, otherwis
   assert.deepEqual(marketSuggestions("Bostn", R).markets.map((m) => m.key), ["boston_ma", "rocheste_ny", "birmingh_al"]);
   assert.deepEqual(marketSuggestions("Springfield", R).markets.map((m) => m.key), ["phx", "omaha_ne", "buffalo_ny"]);
 });
+
+test("FS-4 chat fuzzy match: Atlantis no longer auto-switches to Atlanta; real typos still do; 'san' still asks which one", () => {
+  const A = [...M, { key: "atlanta_ga", name: "Atlanta", st: "GA", listed: 0 }, { key: "baltimor_md", name: "Baltimore", st: "MD", listed: 2500 }];
+  const sw = (q: string) => parseSwitch(q, A);
+  const atl = sw("go to Atlantis");
+  assert.equal(atl?.kind, "none"); // 2 edits from Atlanta: no-match state with suggestions, not a switch
+  assert.equal(atl?.kind === "none" && atl.near[0].key, "atlanta_ga"); // Atlanta is still offered as a suggestion
+  assert.equal(resolveMarket("Atlantis", A).kind, "none");
+  for (const [q, key] of [["switch to Bostn", "boston_ma"], ["switch to Philadelpha", "philadel_pa"], ["switch to buffallo", "buffalo_ny"],
+    ["switch to balitmore", "baltimor_md"], ["go to Alanta", "atlanta_ga"]] as const) {
+    const r = sw(q); assert.equal(r?.kind, "one", q); assert.equal(r?.kind === "one" && r.m.key, key, q);
+  }
+  const san = sw("switch to san");
+  assert.equal(san?.kind, "many"); assert.equal(san?.kind === "many" && san.list.length, 3);
+});

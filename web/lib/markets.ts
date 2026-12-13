@@ -157,6 +157,18 @@ function lev(a: string, b: string): number {
   return d[b.length];
 }
 
+/** Optimal string alignment distance: like lev(), but a swap of two adjacent letters costs 1 ("balitmore" -> "baltimore"). */
+function osa(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
+  for (let i = 0; i <= a.length; i++) d[i][0] = i;
+  for (let j = 0; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+
 export type Resolve<M> = { kind: "one"; m: M } | { kind: "many"; list: M[] } | { kind: "none"; near: M[] };
 /** A spoken market name to one market, a pick list, or the closest suggestions. */
 export function resolveMarket<M extends MarketLite>(raw: string, markets: M[]): Resolve<M> {
@@ -177,8 +189,10 @@ export function resolveMarket<M extends MarketLite>(raw: string, markets: M[]): 
   const pre = markets.filter((m) => norm(m.name).startsWith(t) || norm(m.name).split(" ").some((w) => w === t));
   if (pre.length === 1 && t.length >= 3) return { kind: "one", m: pre[0] };
   if (pre.length > 1) return { kind: "many", list: pre.slice(0, 6) };
-  const near = [...markets].map((m) => [m, lev(t, norm(m.name))] as const).sort((a, b) => a[1] - b[1]);
-  if (near[0] && near[0][1] <= Math.max(1, Math.floor(t.length / 4)) && (near[1]?.[1] ?? 99) > near[0][1]) return { kind: "one", m: near[0][0] };
+  const near = [...markets].map((m) => [m, osa(t, norm(m.name))] as const).sort((a, b) => a[1] - b[1] || lev(t, norm(a[0].name)) - lev(t, norm(b[0].name)));
+  // Typo tolerance for the chat's auto-switch: one edit, where swapping two neighbouring letters ("balitmore") counts
+  // as one. The old plain-distance limit grew with length (2 edits from 8 letters), so "Atlantis" switched to Atlanta.
+  if (near[0] && near[0][1] <= 1 && (near[1]?.[1] ?? 99) > near[0][1]) return { kind: "one", m: near[0][0] };
   return { kind: "none", near: near.slice(0, 3).map(([m]) => m) };
 }
 
