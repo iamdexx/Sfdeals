@@ -72,7 +72,11 @@ def main():
     # data/<market>/coverage.json: the same record next to the market's leads, so a page can read freshness
     # without knowing the registry (a page must still render when the file is absent)
     for k, v in s["markets"].items():
-        (DATA / k / "coverage.json").write_text(json.dumps({"market": k, **v}, indent=1, sort_keys=True) + "\n")
+        rec = {"market": k, **v}
+        prev = _read(DATA / k / "coverage.json")  # keep the engine-written future sale-date count (score step)
+        if isinstance(prev, dict) and "future_dates_rejected" in prev:
+            rec["future_dates_rejected"] = prev["future_dates_rejected"]
+        (DATA / k / "coverage.json").write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
     bad = {k: v for k, v in s["markets"].items() if v["status"] != "ok"}
     for k, v in bad.items():
         if v["status"] == "blocked":

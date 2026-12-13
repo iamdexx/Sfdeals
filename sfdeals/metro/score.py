@@ -7,6 +7,7 @@ import time
 from collections import defaultdict
 from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads, publish_scores
 from . import metros
+from . import parcels as parcels_mod
 from .irs import norm_name
 from .dates import parse_date
 from .families import family_of
@@ -181,15 +182,39 @@ def run(key):
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
     save("buyers.json", cash_buyers(parcels))
+    write_future_dates_rejected()
     return len(hot), len(leads)
+
+
+def write_future_dates_rejected():
+    """data/<market>/coverage.json gains future_dates_rejected (engine-written): sale dates rejected as later than
+    today + 1 day while parsing parcels, plus any future date cash_buyers skipped. status.py keeps the key."""
+    from ..util import market_dir
+    import json
+    p = market_dir() / "coverage.json"
+    try:
+        cov = json.loads(p.read_text()) if p.exists() else {}
+    except ValueError:
+        cov = {}
+    if not isinstance(cov, dict):
+        cov = {}
+    cov["future_dates_rejected"] = parcels_mod.FUTURE_REJECTED
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(cov, indent=1, sort_keys=True) + "\n")
 
 
 def cash_buyers(parcels, months=18, min_buys=2):
     """Entity owners who bought 2+ houses recently: the cash buyer list, straight from the assessor's sale data."""
     since = (dt.date.today() - dt.timedelta(days=30 * months)).isoformat()
+    cap = parcels_mod.sale_date_cap()
     by = defaultdict(lambda: {"buys": 0, "prices": [], "last": ""})
     for p in parcels:
         d = p.get("sale_date") or ""
+        if d > cap:  # belt and braces: a future date set another way never counts (and is never repaired)
+            parcels_mod.FUTURE_REJECTED += 1
+            continue
+        if d and d < "1900-01-01":
+            continue
         if d < since or not ENTITY.search(p["owner"]) or GOVBANK.search(p["owner"]) or BUILDER.search(p["owner"]):
             continue
         if (p.get("sale_price") or 0) < 10000:      # $0 and $100 transfers are deeds between related entities, not buys

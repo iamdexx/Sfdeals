@@ -52,17 +52,49 @@ def num(v):
         return None
 
 
+# Future sale/deed/buyer dates (fix-future-sale-dates): rows whose sale date was rejected as later than today + 1 day
+# (UTC) in this market run. Written to data/<market>/coverage.json by score as future_dates_rejected. Never applied to
+# signal dates (sheriff sale, auction and hearing dates can legitimately be in the future).
+FUTURE_REJECTED = 0
+
+
+def reset_future_rejected():
+    global FUTURE_REJECTED
+    FUTURE_REJECTED = 0
+
+
+def sale_date_cap():
+    """Latest accepted sale date: today (UTC) + 1 day, as 'YYYY-MM-DD'. The one-day allowance covers the runner's UTC
+    date running ahead of a Central-time recording date."""
+    import datetime as dt
+    return (dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1)).isoformat()
+
+
+def check_sale_date(d):
+    """A parsed 'YYYY-MM-DD' sale date, or '' when it is later than today + 1 day or earlier than 1900-01-01.
+    A rejected future date is counted; a future year is never repaired (2202 stays rejected, not 2022)."""
+    global FUTURE_REJECTED
+    if not d:
+        return ""
+    if d > sale_date_cap():
+        FUTURE_REJECTED += 1
+        return ""
+    if d < "1900-01-01":
+        return ""
+    return d
+
+
 def sale_date(v):
-    """'03/01/2013', '2013-03-01' or an ArcGIS ms epoch -> 'YYYY-MM-DD'."""
+    """'03/01/2013', '2013-03-01' or an ArcGIS ms epoch -> 'YYYY-MM-DD' ('' for a future or pre-1900 date)."""
     if not v:
         return ""
     if isinstance(v, (int, float)):
-        return ms_date(v)
+        return check_sale_date(ms_date(v))
     v = str(v).strip()
     m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
     if m:
-        return "%s-%02d-%02d" % (m.group(3), int(m.group(1)), int(m.group(2)))
-    return v[:10] if re.match(r"\d{4}-\d{2}-\d{2}", v) else ""
+        return check_sale_date("%s-%02d-%02d" % (m.group(3), int(m.group(1)), int(m.group(2))))
+    return check_sale_date(v[:10]) if re.match(r"\d{4}-\d{2}-\d{2}", v) else ""
 
 
 def pick(a, f):
@@ -115,6 +147,7 @@ def fields(spec):
 
 def run(key):
     cfg = metros.METROS[key]
+    reset_future_rejected()  # the future sale-date count is per market run (score writes it to coverage.json)
     want = {s["tag"] for s in load("signals.json.gz", []) or [] if s["tag"]}
     out, seen = [], set()
     failed = []
