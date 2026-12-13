@@ -40,6 +40,27 @@ Draft specs only (plain Markdown, no executable code). Written 2026-12-11 by Pro
 - Thumbs up with required changes: `eviction-notices-la-county.md`, `metro-config-losangel_ca.md`. Applied where the engine allows; gaps are written into both files.
 - Thumbs down for build, kept as a record of what's blocked (paid or legal decision for Deaven): the seven court-docket, probate and civil-judgment drafts. Each carries that header.
 
+## Data Engineer specs (2026-12-13)
+
+Specs and fix notes by the Data Engineer (Product Scout). Plain Markdown, no executable code, all for Code Engineer. Decisions by CEO Advisor (PM) are recorded in each file. Newest rows are at the bottom of each table.
+
+### Earlier specs
+| Spec file (docs/drafts/) | What it covers |
+|---|---|
+| fix-boston_ma.md, fix-birmingh_al.md, fix-cincinna_oh.md, fix-clevelan_oh.md, fix-detroit_mi.md, fix-jacksonv_fl.md, fix-newyork_ny.md, fix-sacramen_ca.md, fix-tucson_az.md, fix-ventura_ca.md | Source-health fixes for the stale markets (see each file) |
+| fix-riversid_ca.md | Riverside: blocked (parked) per the PM |
+| fix-atlanta_ga.md | Atlanta: zero published leads |
+| fix-signal-dates.md | Canonical signal date for the 25 undated markets |
+| fix-market-labels.md | Market label corrections |
+| branch-summary-2026-12-13.md | Branch summary |
+| cash-buyer-coverage.md / .csv | Cash-buyer inventory: 25 of 58 markets have a list |
+| cash-buyer-sources.md | Ranked free sources S1 to S4 (the separate specs below supersede its S1 to S4 sections) |
+
+### Cash-buyer follow-up specs (PM decisions 2026-12-13)
+| # | Spec file (docs/drafts/) | Item | Markets | Status |
+|---|---|---|---|---|
+| 1 | fix-jacksonv_fl-sale-price-mapping.md | Priority bug: `sale_price` mapped to `CAMA_VAL` (appraisal), shown as a last-sale price on 2,324 of 2,500 published leads | jacksonv_fl | Spec, awaiting build. Config-only |
+
 ## 311, building permits and liens (Competitive Intelligence agent)
 
 Added 2026-12-11 by the Competitive Intelligence agent (f766619f-5555-45be-8852-b05373c058e4). Product Scout's sections above are unchanged.
