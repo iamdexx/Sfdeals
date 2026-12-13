@@ -46,7 +46,7 @@ export function HotFeed({ items }: { items: HotItem[] }) {
         <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-emerald-300"><span aria-hidden className="relative flex size-2"><span className="hk-dot absolute inline-flex size-full rounded-full bg-emerald-400" /><span className="relative inline-flex size-2 rounded-full bg-emerald-400" /></span>Hottest now</p>
         <Link href="/deals" className="text-xs text-white/60 hover:text-white">See all →</Link>
       </div>
-      <p className="mt-2 text-sm text-white/70">The top-scored deal in each market right now, from {items.length} markets.</p>
+      <p className="mt-2 min-h-12 text-sm text-white/70">The top-scored deal in each market right now, from {items.length} markets.</p>
       <ul className="mt-3 space-y-2" aria-live="off">
         {shown.map((x, k) => (
           <li key={x.mk + x.id + (k === 0 ? i : "")} className={k === 0 ? "hk-in" : ""}>
@@ -82,7 +82,7 @@ export function Feed({ items, recent7 }: { items: PulseItem[]; recent7: number }
         </p>
         <Link href="/m" className="text-xs text-white/60 hover:text-white">All markets →</Link>
       </div>
-      <p className="mt-2 text-sm text-white/70"><b className="text-lg text-white"><CountUp value={recent7} /></b> new code cases, tax notices and filings hit our records in the last 7 days.</p>
+      <p className="mt-2 min-h-12 text-sm text-white/70"><b className="text-lg text-white"><CountUp value={recent7} /></b> new code cases, tax notices and filings hit our records in the last 7 days.</p>
       <ul className="mt-3 space-y-2" aria-live="off">
         {shown.map((x, k) => (
           <li key={x.mk + x.id + (k === 0 ? i : "")} className={k === 0 ? "hk-in" : ""}>
