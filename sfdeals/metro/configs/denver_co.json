@@ -104,7 +104,8 @@
       "PB: PROBATE COURT"
      ],
      "since_field": "SALE_DATE",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALE_DATE"
     },
     {
      "name": "quitclaim",
@@ -115,7 +116,8 @@
       "QC: QUIT CLAIM"
      ],
      "since_field": "SALE_DATE",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALE_DATE"
     },
     {
      "name": "foreclosed",
@@ -128,7 +130,8 @@
       "DF: DEED/LIEU OF FRCLSR"
      ],
      "since_field": "SALE_DATE",
-     "since_days": 730
+     "since_days": 730,
+     "date_field": "SALE_DATE"
     }
    ],
    "lookup": "https://property.spatialest.com/co/denver#/property/{tag}"
