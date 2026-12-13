@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
+import { MarketIntro } from "@/components/MarketIntro.tsx";
 import { ButtonLink, EmptyState } from "@/components/ui.tsx";
 import { getMarket, getMarkets, getRows } from "@/lib/data.ts";
 import { ago } from "@/lib/labels.ts";
@@ -40,6 +41,7 @@ export default async function MarketPage({ params }: P) {
           </dl>
         )}
       </header>
+      {m.listed > 0 && <MarketIntro m={m} />}
       <div className="mt-6">
         {m.listed > 0 ? <MarketBrowser market={m} initial={getRows(m.key).slice(0, 24)} /> : (
           <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`}

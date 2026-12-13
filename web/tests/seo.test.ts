@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { allMarketsText, listedText, marketDescription, signalLabels } from "../lib/seo.ts";
+import { allMarketsText, clipSources, listedText, marketDescription, marketIntro, signalLabels } from "../lib/seo.ts";
 
 test("2,500 is the listing cap and prints as 2,500+", () => {
   assert.equal(listedText(2500), "2,500+");
@@ -20,4 +20,19 @@ test("market description has a count, two signals and stays within 160 character
 });
 test("all-markets text uses the real count", () => {
   assert.match(allMarketsText(58), /across 58 U\.S\. markets/);
+});
+test("sources are cut at 160 characters on a word boundary", () => {
+  assert.equal(clipSources("County parcel layer."), "County parcel layer");
+  const c = clipSources("County assessor parcel layer, ".repeat(12));
+  assert.ok(c.length <= 164 && c.endsWith("..."));
+});
+test("market intro: counts, signals with counts, date, no stale note when fresh", () => {
+  const m = { name: "Phoenix", st: "AZ", listed: 2500, count: 273131, hot: 21567, updated: "2026-12-13T04:28:17Z", fresh: true, sources: "County Assessor parcel layer",
+    sigs: [{ label: "all" }, { label: "Tax lien", n: 226 }, { label: "Unused", n: 0 }] };
+  const t = marketIntro(m).join(" ");
+  assert.match(t, /Phoenix, AZ has 2,500\+ ranked leads from 273,131 properties checked, and 21,567/);
+  assert.match(t, /tax lien \(226\)\./);
+  assert.doesNotMatch(t, /unused|few days old/);
+  assert.match(t, /Data last updated December 13, 2026\./);
+  assert.match(marketIntro({ ...m, fresh: false }).join(" "), /few days old/);
 });

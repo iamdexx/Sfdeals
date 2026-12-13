@@ -22,4 +22,28 @@ export function marketDescription(m: SeoMarket): string {
   return d.length > 160 ? d.slice(0, 157).trimEnd() + "..." : d;
 }
 
+export type IntroMarket = SeoMarket & { count: number; hot: number; updated: string; fresh: boolean; sources?: string };
+
+/** The records line, cut at 160 characters on a word boundary. */
+export function clipSources(s: string, max = 160): string {
+  const t = s.replace(/\s+/g, " ").trim().replace(/[.;]+$/, "");
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max), at = Math.max(cut.lastIndexOf(","), cut.lastIndexOf(" "));
+  return cut.slice(0, at > 40 ? at : max).replace(/[,;(\s]+$/, "") + "...";
+}
+
+/** Plain sentences for the server-rendered market intro. Only counts and labels the pipeline publishes: no deal data, no
+ *  legal text, no advice. */
+export function marketIntro(m: IntroMarket): string[] {
+  const num = (n: number) => n.toLocaleString("en-US");
+  const sigs = m.sigs.filter((s) => s.label.trim().toLowerCase() !== "all" && (s.n ?? 0) > 0).map((s) => `${s.label.trim().toLowerCase()} (${num(s.n ?? 0)})`);
+  const when = m.updated && Number.isFinite(Date.parse(m.updated)) ? new Date(m.updated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
+  const out = [`${m.name}, ${m.st} has ${listedText(m.listed)} ranked leads from ${num(m.count)} properties checked, and ${num(m.hot)} of those properties carry a strong signal.`];
+  if (sigs.length) out.push(`The signals matched here, with the number of listed leads each one appears on: ${sigs.join(", ")}.`);
+  if (m.sources) out.push(`Records come from: ${clipSources(m.sources)}.`);
+  out.push("Leads are ranked by a distress score: the more signs of distress on public record, the higher a property ranks. Each deal page lists the public records behind its score. Public records can be paid or closed after they are published.");
+  if (when) out.push(`Data last updated ${when}.${m.fresh ? "" : " Some county records may be a few days old."}`);
+  return out;
+}
+
 export const allMarketsText = (count: number) => `Browse distressed-property leads across ${count} U.S. markets, grouped by state. Every market is built from county public records.`;

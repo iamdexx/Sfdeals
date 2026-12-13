@@ -9,6 +9,8 @@ export type Market = {
   key: string; name: string; st: string; count: number; hot: number; listed: number;
   updated: string; fresh: boolean; sigs: { label: string; n: number }[];
   hasValue: boolean; hasOwed: boolean;
+  /** Where the records come from, in the pipeline's own words (data/markets.json "sources"). */
+  sources?: string;
 };
 export type Deal = {
   id: string; tag: string; addr: string; zip: string; city: string; county: string; owner: string; mail: string;

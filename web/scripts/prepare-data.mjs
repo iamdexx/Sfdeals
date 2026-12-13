@@ -83,7 +83,7 @@ for (const [key, m] of Object.entries(markets)) {
     key, name: human(m.name) || key, st: human(m.st), count: Number(file.count ?? st.count) || 0, hot: Number(file.hot ?? st.hot) || 0, listed: rows.length,
     updated: file.updated || st.updated || "", fresh: st.status ? st.status === "ok" : !file.stale_since,
     sigs: sigLabels.map((s, i) => ({ label: shortLabel(s), n: rows.filter((r) => r.f.includes(i)).length })),
-    hasValue: rows.some((r) => r.v > 0), hasOwed: rows.some((r) => r.w > 0),
+    hasValue: rows.some((r) => r.v > 0), hasOwed: rows.some((r) => r.w > 0), sources: String(m.sources || "").trim(),
     top: rows.slice(0, 1).map((r) => ({ ...r, mk: key })),
   });
   fs.writeFileSync(path.join(PUB, `${key}.json`), JSON.stringify(rows));
