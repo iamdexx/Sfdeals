@@ -76,7 +76,7 @@ export function LeadCard({ row, market, marketName }: { row: Row; market: string
   const meta = [row.o, row.z, marketName].filter(Boolean).join(" · ");
   const [lead, ...rest] = row.c; // the strongest signal reads as the one-line explanation; the others are quiet tags
   return (
-    <div className="lift relative min-w-0 rounded-[1.25rem] border border-line bg-surface p-4 shadow-card">
+    <div className="lift card-in relative min-w-0 rounded-[1.25rem] border border-line bg-surface p-4 shadow-card">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-[17px] font-semibold leading-snug tracking-tight">

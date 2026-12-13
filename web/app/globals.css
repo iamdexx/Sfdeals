@@ -123,3 +123,11 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
 @keyframes sfd-count { from { opacity: 0; transform: translateY(-6px) scale(.96); } to { opacity: 1; transform: none; } }
 .count-pop { animation: sfd-count .35s ease-out; }
 @media (prefers-reduced-motion: reduce) { .flash { animation: none; outline: 2px solid rgb(16 185 129 / .6); outline-offset: 2px; } .count-pop { animation: none; } }
+
+/* Deal cards: a short fade and small rise when they appear (opacity and transform only, so no layout shift). The
+   stagger is capped at the sixth card; everything is off under prefers-reduced-motion. */
+@keyframes card-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.card-in { animation: card-in .22s ease-out backwards; }
+.card-in:nth-child(2) { animation-delay: 30ms; } .card-in:nth-child(3) { animation-delay: 60ms; } .card-in:nth-child(4) { animation-delay: 90ms; }
+.card-in:nth-child(5) { animation-delay: 120ms; } .card-in:nth-child(n+6) { animation-delay: 150ms; }
+@media (prefers-reduced-motion: reduce) { .card-in { animation: none; } }
