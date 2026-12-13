@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { aliasKey, groupMarkets, matchMarkets, parseSwitch, pushRecent, resolveMarket, toggleFav } from "../lib/markets.ts";
+import { aliasKey, groupMarkets, nearbyMarkets, matchMarkets, parseSwitch, pushRecent, resolveMarket, toggleFav } from "../lib/markets.ts";
 
 const M = [
   { key: "birmingh_al", name: "Birmingham", st: "AL", listed: 1093 }, { key: "boston_ma", name: "Boston", st: "MA", listed: 58 },
@@ -98,4 +98,12 @@ test("periods in alias keys still work", () => {
   assert.equal(aliasKey("la"), "losangel_ca");
   assert.equal(first("l.a."), "losangel_ca");
   assert.equal(resolved("d.c."), "washingt_va");
+});
+
+test("nearbyMarkets: same state first, same region only, never itself or an empty market", () => {
+  const n = nearbyMarkets(M[2], M, 6).map((m) => m.key);
+  assert.deepEqual(n.slice(0, 2), ["newyork_ny", "rocheste_ny"]);
+  assert.ok(!n.includes("buffalo_ny") && !n.includes("riversid_ca"));
+  assert.ok(n.includes("philadel_pa") && !n.includes("dallas_tx"));
+  assert.deepEqual(nearbyMarkets(M[6], M, 2).map((m) => m.key), ["sanjose_ca"]);
 });

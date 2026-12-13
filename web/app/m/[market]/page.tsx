@@ -6,6 +6,7 @@ import { MarketIntro } from "@/components/MarketIntro.tsx";
 import { ButtonLink, EmptyState } from "@/components/ui.tsx";
 import { getMarket, getMarkets, getRows } from "@/lib/data.ts";
 import { ago } from "@/lib/labels.ts";
+import { nearbyMarkets } from "@/lib/markets.ts";
 import { marketDescription } from "@/lib/seo.ts";
 import { pageMeta } from "@/lib/site.ts";
 
@@ -24,10 +25,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function MarketPage({ params }: P) {
   const m = getMarket((await params).market);
   if (!m) notFound();
+  const all = getMarkets(), near = nearbyMarkets(m, all).map(({ key, name, st }) => ({ key, name, st }));
+  // Small regions have fewer than 6 neighbours: top up with the largest markets elsewhere, under their own heading.
+  const more = near.length < 6 ? all.filter((x) => x.listed > 0 && x.key !== m.key && !near.some((n) => n.key === x.key)).sort((a, b) => b.listed - a.listed || a.name.localeCompare(b.name)).slice(0, 6 - near.length).map(({ key, name, st }) => ({ key, name, st })) : [];
   const nearby = getMarkets().filter((x) => x.st === m.st && x.key !== m.key && x.listed > 0).slice(0, 4);
   return (
     <div>
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted"><Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}</span></nav>
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-muted"><Link href="/" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">Home</Link> <span aria-hidden>/</span> <Link href="/m" className="-mx-2 inline-flex min-h-11 items-center px-2 hover:text-text">All markets</Link> <span aria-hidden>/</span> <span className="text-text">{m.name}</span></nav>
       <header className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{m.name}, {m.st}</h1>
@@ -41,7 +45,7 @@ export default async function MarketPage({ params }: P) {
           </dl>
         )}
       </header>
-      {m.listed > 0 && <MarketIntro m={m} />}
+      {m.listed > 0 && <MarketIntro m={m} nearby={near} more={more} />}
       <div className="mt-6">
         {m.listed > 0 ? <MarketBrowser market={m} initial={getRows(m.key).slice(0, 24)} /> : (
           <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`}

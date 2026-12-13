@@ -24,6 +24,17 @@ for (const [r, sts] of REGIONS) for (const s of sts) REGION_OF[s] = r;
 export const regionOf = (st: string) => REGION_OF[st.toUpperCase()] ?? "Other";
 export const REGION_ORDER = REGIONS.map(([r]) => r);
 
+/** Up to n other markets with listed leads in the same region: the same state first, then states by their order in the
+ *  region list (which keeps neighbours together), then the larger market. No coordinates are published, so this is the
+ *  closest ordering the data supports. */
+export function nearbyMarkets<M extends MarketLite>(m: M, all: M[], n = 6): M[] {
+  const region = regionOf(m.st), order = REGIONS.find(([r]) => r === region)?.[1] ?? [];
+  const pos = (st: string) => { const i = order.indexOf(st.toUpperCase()); return i < 0 ? 99 : i; }, here = pos(m.st);
+  return all.filter((x) => x.key !== m.key && (x.listed ?? 0) > 0 && regionOf(x.st) === region)
+    .sort((a, b) => (a.st === m.st ? 0 : 1) - (b.st === m.st ? 0 : 1) || Math.abs(pos(a.st) - here) - Math.abs(pos(b.st) - here) || (b.listed ?? 0) - (a.listed ?? 0) || a.name.localeCompare(b.name))
+    .slice(0, n);
+}
+
 /** Nicknames people type for markets we cover. */
 export const ALIASES: Record<string, string> = {
   philly: "philadel_pa", nyc: "newyork_ny", "new york city": "newyork_ny", la: "losangel_ca", "l.a.": "losangel_ca", sf: "sf",
