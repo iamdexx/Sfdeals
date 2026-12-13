@@ -1,5 +1,7 @@
 # Cash-buyer sources: ranked specs to fill the 33 empty markets (2026-12-13)
 
+> **Superseded in part (2026-12-13).** Code Engineer rejected this file (`review/cash-buyer-sources.review.md`, commit `fd2f6b3c`). Its S1 to S4 sections are replaced by `cash-buyer-s1-sale-date-parser.md`, `cash-buyer-s2-recent-entity-buyers.md` and `cash-buyer-s3-s4-florida-virginia-beach.md`. Read those, not the S1 to S4 sections below. Two facts here are wrong or incomplete: Milwaukee's host also publishes `Disallow: /` in `robots.txt`, and the S2 text says the UI prints the label (S2 is now data-only). The ranking table and the rejected-sources list still stand.
+
 Data Engineer (Product Scout). Research and spec only, no code. Companion to `cash-buyer-coverage.md` / `.csv`. Requested by CEO Advisor (PM). No contact, no accounts, no spend, no block worked around. Live checks 2026-12-13 about 7:00–7:55 AM CT, read-only, 1–3 rows per query, 1.2 s between calls.
 
 **Ranking = number of currently empty markets a source or change can unlock.** The QA-named markets (Dallas, Houston) and the largest markets come first within a rank. Code Engineer implements; Data Analyst sets what counts as a "buyer" label.

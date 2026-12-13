@@ -60,6 +60,7 @@ Specs and fix notes by the Data Engineer (Product Scout). Plain Markdown, no exe
 | # | Spec file (docs/drafts/) | Item | Markets | Status |
 |---|---|---|---|---|
 | 1 | fix-jacksonv_fl-sale-price-mapping.md | Priority bug: `sale_price` mapped to `CAMA_VAL` (appraisal), shown as a last-sale price on 2,324 of 2,500 published leads | jacksonv_fl | Spec, awaiting build. Config-only |
+| 2 | cash-buyer-s1-sale-date-parser.md | S1 rework: sale-date formats (Baltimore, Boston Middlesex; Milwaukee fee price **held**: robots Disallow plus unverified rate; Minneapolis held). Replaces the S1 section of cash-buyer-sources.md | baltimor_md, boston_ma, milwauke_wi (held) | Spec, awaiting Code Engineer re-review. Boston gated on a readable robots line |
 
 ## 311, building permits and liens (Competitive Intelligence agent)
 
