@@ -94,12 +94,12 @@ export function DealChat({ d, market }: { d: Dossier; market: AMarket }) {
       </div>
       <div className="shrink-0 border-t border-line p-2">
         <div className="-mx-1 mb-2 flex gap-1.5 overflow-x-auto px-1 [scrollbar-width:none]" aria-label="Suggested questions">
-          {DEAL_PROMPTS.map(([label, q]) => <button key={label} type="button" onClick={() => ask(q)} data-deal-prompt={label} className="shrink-0 rounded-full border border-line-strong bg-surface px-3 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>)}
+          {DEAL_PROMPTS.map(([label, q]) => <button key={label} type="button" onClick={() => ask(q)} data-deal-prompt={label} className="min-h-11 shrink-0 rounded-full border border-line-strong bg-surface px-3.5 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>)}
         </div>
         <form onSubmit={(e) => { e.preventDefault(); ask(text); }} className="flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 focus-within:border-accent">
           <label htmlFor="deal-ask" className="sr-only">Ask about this deal</label>
-          <input id="deal-ask" value={text} onChange={(e) => setText(e.target.value)} maxLength={300} placeholder="Ask about this property…" className="h-10 min-w-0 flex-1 bg-transparent px-2 text-base text-text placeholder:text-faint focus:outline-none md:text-sm" />
-          <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-10 place-items-center rounded-xl bg-accent text-accent-ink disabled:opacity-40">↑</button>
+          <input id="deal-ask" value={text} onChange={(e) => setText(e.target.value)} maxLength={300} placeholder="Ask about this property…" className="h-11 min-w-0 flex-1 bg-transparent px-2 text-base text-text placeholder:text-faint focus:outline-none md:text-sm" />
+          <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-11 place-items-center rounded-xl bg-accent text-accent-ink disabled:opacity-40">↑</button>
         </form>
       </div>
     </div>

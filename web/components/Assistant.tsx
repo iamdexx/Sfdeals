@@ -173,7 +173,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
         {!peek && m.switched && <SwitchCard mk={m.switched} markets={markets} />}
         {!peek && !!m.pick?.length && (
           <div className="flex flex-wrap gap-1.5" data-card="pick">{m.pick.map((k) => { const x = markets.find((y) => y.key === k); return x ? (
-            <button key={k} type="button" onClick={() => run(`switch to ${x.name}, ${x.st}`, `Switch to ${x.name}, ${x.st}`)} className="rounded-full border border-accent/40 bg-accent-soft px-3 py-1.5 text-sm font-medium text-accent hover:brightness-110">{x.name}, {x.st}</button>) : null; })}</div>
+            <button key={k} type="button" onClick={() => run(`switch to ${x.name}, ${x.st}`, `Switch to ${x.name}, ${x.st}`)} className="min-h-11 rounded-full border border-accent/40 bg-accent-soft px-4 text-sm font-medium text-accent hover:brightness-110">{x.name}, {x.st}</button>) : null; })}</div>
         )}
         {!peek && m.spec && (page ? <Results spec={m.spec} markets={markets} actions={home} onChange={(s) => chat.set((l) => l.map((x) => (x.id === m.id ? { ...x, spec: s } : x)))} />
           : <div className="flex flex-wrap gap-1.5">{chipsFor(m.spec, markets).map((c) => <Chip key={c.key}>{c.label}</Chip>)}</div>)}
@@ -186,7 +186,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
   const chipRow = (
     <div className="-mx-1 mb-2 flex gap-1.5 overflow-x-auto px-1 pb-0.5 [scrollbar-width:none]" aria-label="Suggestions">
       {suggest.map(([label, q]) => (
-        <button key={label} type="button" onClick={() => run(q, label)} className="shrink-0 rounded-full border border-line-strong bg-surface px-3 py-1 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>
+        <button key={label} type="button" onClick={() => run(q, label)} className="min-h-11 shrink-0 rounded-full border border-line-strong bg-surface px-3.5 text-xs font-medium text-muted hover:bg-hover hover:text-text">{label}</button>
       ))}
     </div>
   );
@@ -205,10 +205,10 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}
           placeholder={home ? (hereM ? `Try: vacant houses in ${hereM.name} with back taxes` : ASK_PLACEHOLDER) : deal ? "Ask, or / for tools" : hereM ? `Search ${hereM.name}…` : "Ask or search deals…"}
-          className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-10"}`} />
+          className={`max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-text placeholder:text-faint focus:outline-none ${home ? "min-h-12" : "min-h-11"}`} />
         {home ? (
           <button type="submit" disabled={!text.trim()} aria-label="Send" className="grid size-11 shrink-0 place-items-center rounded-full bg-text text-lg font-bold text-bg transition hover:opacity-85 disabled:opacity-25">↑</button>
-        ) : <Button type="submit" disabled={!text.trim()} aria-label="Send" className="min-h-10 px-3">↑</Button>}
+        ) : <Button type="submit" disabled={!text.trim()} aria-label="Send" className="min-h-11 px-3">↑</Button>}
       </div>
     </form>
   );
@@ -390,7 +390,7 @@ function Results({ spec, markets, onChange, actions = false }: { spec: FilterSpe
         <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-line bg-surface px-3 py-2 text-sm" data-card="market">
           <b>{m.name}, {m.st}</b><span className="num text-muted">{m.listed.toLocaleString("en-US")} ranked deals</span>
           {m.sigs.slice(0, 4).map((s) => <Chip key={s}>{s}</Chip>)}
-          <Link href={`/m/${m.key}`} className="ml-auto text-xs font-medium text-accent hover:underline">Open market →</Link>
+          <Link href={`/m/${m.key}`} className="-my-2 ml-auto inline-flex min-h-11 items-center text-xs font-medium text-accent hover:underline">Open market →</Link>
         </div>
       )}
       <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center gap-2 rounded-xl bg-bg/90 px-1 py-1.5 backdrop-blur" aria-label="Filters">
@@ -398,14 +398,14 @@ function Results({ spec, markets, onChange, actions = false }: { spec: FilterSpe
           {delta ? countChange(delta.from, delta.to) : `${count} deal${count === 1 ? "" : "s"}`}</span>}
         {chips.map((c) => (
           <button key={c.key} type="button" onClick={() => onChange(removeChip(spec, c.key as ChipKey))} aria-label={`Remove filter ${c.label}`}
-            className="inline-flex h-8 items-center gap-1.5 rounded-full border border-accent/40 bg-accent-soft px-3 text-sm font-medium text-accent hover:brightness-110">
+            className="inline-flex h-11 items-center gap-1.5 rounded-full border border-accent/40 bg-accent-soft px-3 text-sm font-medium text-accent hover:brightness-110">
             {c.label}<span aria-hidden>×</span>
           </button>
         ))}
         {!chips.length && <span className="text-sm text-muted">No filters left.</span>}
         {add.map(([label, next]) => next && (
           <button key={label} type="button" onClick={() => onChange(next)} aria-label={`Add filter ${label}`} data-add={label}
-            className="inline-flex h-8 items-center gap-1 rounded-full border border-dashed border-line-strong px-3 text-sm font-medium text-muted hover:border-accent hover:text-accent">+ {label}</button>
+            className="inline-flex h-11 items-center gap-1 rounded-full border border-dashed border-line-strong px-3 text-sm font-medium text-muted hover:border-accent hover:text-accent">+ {label}</button>
         ))}
       </div>
       {!m ? (
