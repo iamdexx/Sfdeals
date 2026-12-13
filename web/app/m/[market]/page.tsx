@@ -5,6 +5,7 @@ import { MarketBrowser } from "@/components/MarketBrowser.tsx";
 import { ButtonLink, EmptyState } from "@/components/ui.tsx";
 import { getMarket, getMarkets, getRows } from "@/lib/data.ts";
 import { ago } from "@/lib/labels.ts";
+import { marketDescription } from "@/lib/seo.ts";
 import { pageMeta } from "@/lib/site.ts";
 
 type P = { params: Promise<{ market: string }> };
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!m) return {};
   // Markets with no listed leads are an empty shell: keep them out of search results until they have deals.
   if (m.listed === 0) return { title: `${m.name}, ${m.st} (coming soon)`, robots: { index: false, follow: true } };
-  const title = `${m.name}, ${m.st} distressed property deals`, description = `${m.listed.toLocaleString("en-US")} ranked motivated-seller leads in ${m.name}, ${m.st} from public records.`;
+  const title = `${m.name}, ${m.st} distressed property deals`, description = marketDescription(m);
   return { title, description, ...pageMeta({ title: `${title} · SF Deals`, description, path: "/m/" + m.key }) };
 }
 

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { MarketGrid } from "@/components/ui.tsx";
 import { getMarkets } from "@/lib/data.ts";
+import { allMarketsText } from "@/lib/seo.ts";
 import { pageMeta } from "@/lib/site.ts";
 
 export function generateMetadata(): Metadata {
-  return { title: "All markets", ...pageMeta({ title: "All markets · SF Deals", path: "/m" }) };
+  const description = allMarketsText(getMarkets().length);
+  return { title: "All markets", description, ...pageMeta({ title: "All markets · SF Deals", description, path: "/m" }) };
 }
 
 export default function Markets() {
@@ -13,7 +15,7 @@ export default function Markets() {
   return (
     <div>
       <h1 className="text-3xl font-bold tracking-tight">All markets</h1>
-      <p className="mt-1 text-muted">{markets.length} cities, grouped by state.</p>
+      <p className="mt-1 text-muted">{allMarketsText(markets.length)}</p>
       <div className="mt-8 space-y-8">
         {states.map((st) => (
           <section key={st} aria-label={st}>
