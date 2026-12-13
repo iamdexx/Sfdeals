@@ -24,7 +24,7 @@ export function OfferCalc({ arv: value = 0, compact = false }: { arv?: number; c
       <span className={`flex items-center gap-1 ${compact ? "text-xs font-semibold" : "text-sm font-semibold"}`}>{label}<Tip text={tip} /></span>
       <div className="relative mt-1">
         {unit === "$" && <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted">$</span>}
-        <Input id={id + k} data-field={k} inputMode="decimal" value={v} onChange={(e) => set(e.target.value)} className={`${unit === "$" ? "pl-7" : ""} ${compact ? "h-10 text-sm" : ""}`} />
+        <Input id={id + k} data-field={k} inputMode="decimal" value={v} onChange={(e) => set(e.target.value)} className={`${unit === "$" ? "pl-7" : ""} ${compact ? "h-11 text-sm" : ""}`} />
         {unit === "%" && <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-muted">%</span>}
       </div>
       <span className="mt-1 block text-xs text-muted">{help}</span>

@@ -73,10 +73,10 @@ export function PipelineBoard() {
                       <div className="text-xs text-muted">{x.place} · score {x.score}</div>
                       <div className="mt-2 flex items-center gap-2">
                         <label className="sr-only" htmlFor={`st-${x.mk}-${x.id}`}>Stage</label>
-                        <select id={`st-${x.mk}-${x.id}`} value={x.stage} onChange={(e) => move(x.mk, x.id, e.target.value as Stage)} className="h-9 flex-1 rounded-lg border border-line-strong bg-surface px-2 text-sm">
+                        <select id={`st-${x.mk}-${x.id}`} value={x.stage} onChange={(e) => move(x.mk, x.id, e.target.value as Stage)} className="h-11 flex-1 rounded-lg border border-line-strong bg-surface px-2 text-sm">
                           {STAGES.map((s) => <option key={s}>{s}</option>)}
                         </select>
-                        <button type="button" onClick={() => drop(x.mk, x.id)} className="h-9 rounded-lg px-2 text-sm text-muted hover:bg-hover hover:text-text">Remove</button>
+                        <button type="button" onClick={() => drop(x.mk, x.id)} className="h-11 rounded-lg px-3 text-sm text-muted hover:bg-hover hover:text-text">Remove</button>
                       </div>
                     </Card></li>
                   ))}

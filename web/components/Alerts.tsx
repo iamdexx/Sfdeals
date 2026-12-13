@@ -60,7 +60,7 @@ export function AlertsView({ markets }: { markets: AMarket[] }) {
           <div className="mt-1.5 flex flex-wrap gap-1.5" aria-label="Signals">
             {sigOpts.map((s) => { const on = p.signals.includes(s); return (
               <button key={s} type="button" aria-pressed={on} onClick={() => set({ signals: toggle(p.signals, s) })}
-                className={`h-7 rounded-full border px-2.5 text-xs font-medium ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong text-muted hover:bg-hover"}`}>{s[0].toUpperCase() + s.slice(1)}</button>); })}
+                className={`h-11 rounded-full border px-3 text-xs font-medium ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong text-muted hover:bg-hover"}`}>{s[0].toUpperCase() + s.slice(1)}</button>); })}
           </div>
         )}
         <p className="mt-1 text-[11px] text-faint">None selected = any hot lead.</p>
@@ -70,21 +70,21 @@ export function AlertsView({ markets }: { markets: AMarket[] }) {
         <div className={label}>Price range (assessed value)</div>
         {hasPrice ? (
           <div className="mt-1.5 grid grid-cols-2 gap-2">
-            <input aria-label="Minimum value" inputMode="numeric" placeholder="Min $" value={p.min || ""} onChange={(e) => set({ min: num(e.target.value) })} className="h-9 rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
-            <input aria-label="Maximum value" inputMode="numeric" placeholder="Max $" value={p.max || ""} onChange={(e) => set({ max: num(e.target.value) })} className="h-9 rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
+            <input aria-label="Minimum value" inputMode="numeric" placeholder="Min $" value={p.min || ""} onChange={(e) => set({ min: num(e.target.value) })} className="h-11 rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
+            <input aria-label="Maximum value" inputMode="numeric" placeholder="Max $" value={p.max || ""} onChange={(e) => set({ max: num(e.target.value) })} className="h-11 rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
           </div>
         ) : <p className="mt-1 text-xs text-muted">{chosen.length ? "Not available: these county records don't include property values." : "Pick a metro first."}</p>}
       </div>
 
       <label className="block"><span className={label}>Neighborhoods</span>
         <input value={p.places} onChange={(e) => set({ places: e.target.value })} placeholder="ZIPs or street/city words, comma-separated (optional)"
-          className="mt-1.5 h-9 w-full rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
+          className="mt-1.5 h-11 w-full rounded-lg border border-line-strong bg-surface px-3 text-sm focus:border-accent focus:outline-none" />
       </label>
 
       <div>
         <div className={label}>Frequency</div>
         <div className="mt-1.5 flex gap-2">
-          {(["daily", "weekly"] as const).map((f) => <button key={f} type="button" aria-pressed={p.freq === f} onClick={() => set({ freq: f })} className={`h-8 flex-1 rounded-lg border text-xs font-semibold capitalize ${p.freq === f ? "border-accent bg-accent-soft text-accent" : "border-line-strong text-muted"}`}>{f}</button>)}
+          {(["daily", "weekly"] as const).map((f) => <button key={f} type="button" aria-pressed={p.freq === f} onClick={() => set({ freq: f })} className={`h-11 flex-1 rounded-lg border text-xs font-semibold capitalize ${p.freq === f ? "border-accent bg-accent-soft text-accent" : "border-line-strong text-muted"}`}>{f}</button>)}
         </div>
       </div>
 
