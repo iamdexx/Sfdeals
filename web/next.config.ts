@@ -8,7 +8,10 @@ const config: NextConfig = {
   async headers() {
     return [
       { source: "/d/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=300, stale-while-revalidate=86400" }] },
-      { source: "/data/:path*", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+      // Raw lead files and the old classic pages stay public but out of search results.
+      { source: "/data/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-cache" }] },
+      { source: "/classic", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      { source: "/home-classic", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }, { key: "Service-Worker-Allowed", value: "/" }] },
     ];
   },

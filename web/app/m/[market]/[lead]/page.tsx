@@ -17,7 +17,8 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { market, lead } = await params, d = getDeal(market, lead), m = getMarket(market);
-  return d && m ? { title: `${d.addr}, ${m.name} ${m.st}`, description: `Score ${d.score}: ${d.chips.map((c) => c[0]).slice(0, 3).join(", ")}.` } : {};
+  // Deal pages carry a street address in the title and owner/parcel fields in the body: keep them out of search results.
+  return d && m ? { title: `${d.addr}, ${m.name} ${m.st}`, description: `Score ${d.score}: ${d.chips.map((c) => c[0]).slice(0, 3).join(", ")}.`, robots: { index: false, follow: true } } : { robots: { index: false } };
 }
 
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);

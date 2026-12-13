@@ -11,7 +11,10 @@ export const dynamicParams = false;
 export function generateStaticParams() { return getMarkets().map((m) => ({ market: m.key })); }
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const m = getMarket((await params).market);
-  return m ? { title: `${m.name}, ${m.st} distressed property deals`, description: `${m.listed.toLocaleString("en-US")} ranked motivated-seller leads in ${m.name}, ${m.st} from public records.` } : {};
+  if (!m) return {};
+  // Markets with no listed leads are an empty shell: keep them out of search results until they have deals.
+  if (m.listed === 0) return { title: `${m.name}, ${m.st} (coming soon)`, robots: { index: false, follow: true } };
+  return { title: `${m.name}, ${m.st} distressed property deals`, description: `${m.listed.toLocaleString("en-US")} ranked motivated-seller leads in ${m.name}, ${m.st} from public records.` };
 }
 
 export default async function MarketPage({ params }: P) {
