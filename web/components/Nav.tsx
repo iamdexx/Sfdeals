@@ -289,7 +289,7 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
   const iconBtn = "grid size-9 shrink-0 place-items-center rounded-full text-white/75 hover:bg-white/10 hover:text-white";
   return (
     <div className={`${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
-      <header className="ink-panel sticky top-0 z-30 border-b border-white/10 text-white">
+      <header className="ink-panel sticky top-0 z-[45] border-b border-white/10 text-white">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-1.5 px-3 md:px-4">
           {chatty && <button type="button" onClick={() => setHist(true)} aria-label="Your chats" title="Your chats and New chat" className={iconBtn}>☰</button>}
           <Link href="/" onClick={() => newChat()} className="mr-1 flex shrink-0 items-center gap-2 font-display text-[17px] font-extrabold tracking-tight" aria-label="SF Deals home">
