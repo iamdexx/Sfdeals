@@ -30,7 +30,10 @@ const FEED_MIN = 50, FEED_N = 24; // the live feed shows score 50+ events first 
 
 for (const [key, m] of Object.entries(markets)) {
   const file = read(path.join(DATA, key, "leads.json"), { leads: [] });
-  const leads = Array.isArray(file.leads) ? file.leads : [];
+  // A parked market (status.json "blocked", e.g. a bot challenge on the county host) lists no leads and counts toward no totals:
+  // its old leads stay on disk, but they are not shown as live. The market page then uses its normal "not available yet" state.
+  const blocked = (status[key] || {}).status === "blocked";
+  const leads = !blocked && Array.isArray(file.leads) ? file.leads : [];
   const sigLabels = (m.sigs || []).filter((s) => s && s !== "all");
   const ids = new Set(), rows = [], deals = {}, mkRecent = [];
   const srcs = read(path.join(DATA, key, "sources.json"), {});
@@ -80,8 +83,8 @@ for (const [key, m] of Object.entries(markets)) {
   }
   const st = status[key] || {};
   out.push({
-    key, name: human(m.name) || key, st: human(m.st), count: Number(file.count ?? st.count) || 0, hot: Number(file.hot ?? st.hot) || 0, listed: rows.length,
-    updated: file.updated || st.updated || "", fresh: st.status ? st.status === "ok" : !file.stale_since,
+    key, name: human(m.name) || key, st: human(m.st), count: blocked ? 0 : Number(file.count ?? st.count) || 0, hot: blocked ? 0 : Number(file.hot ?? st.hot) || 0, listed: rows.length,
+    updated: file.updated || st.updated || "", fresh: !blocked && (st.status ? st.status === "ok" : !file.stale_since), ...(blocked ? { blocked: true } : {}),
     sigs: sigLabels.map((s, i) => ({ label: shortLabel(s), n: rows.filter((r) => r.f.includes(i)).length })),
     hasValue: rows.some((r) => r.v > 0), hasOwed: rows.some((r) => r.w > 0), sources: String(m.sources || "").trim(),
     top: rows.slice(0, 1).map((r) => ({ ...r, mk: key })),

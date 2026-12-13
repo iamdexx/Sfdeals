@@ -8,6 +8,8 @@ export type Row = {
 export type Market = {
   key: string; name: string; st: string; count: number; hot: number; listed: number;
   updated: string; fresh: boolean; sigs: { label: string; n: number }[];
+  /** Parked market (data/status.json status "blocked"): listed is 0 and it counts toward no totals. */
+  blocked?: boolean;
   hasValue: boolean; hasOwed: boolean;
   /** Where the records come from, in the pipeline's own words (data/markets.json "sources"). */
   sources?: string;
