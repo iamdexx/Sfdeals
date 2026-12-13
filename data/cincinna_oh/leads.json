@@ -1,111 +1,9 @@
 {
  "as_of": "2026-12-13",
- "updated": "2026-12-13T12:52:35Z",
+ "updated": "2026-12-13T13:06:17Z",
  "count": 29751,
  "hot": 3226,
  "leads": [
-  {
-   "tag": "021600440112",
-   "cid": "021600440112",
-   "addr": "3556 EDEN AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "HOMES KEYLAN",
-   "careof": "",
-   "mail": "5636 WILLIAMSBURG WAY",
-   "mail_city": "Fairfield",
-   "mail_state": "OH",
-   "mail_zip": "45014",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 50180,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-12-30",
-   "sale_price": 52600,
-   "home_state": "OH",
-   "mkt": 50180,
-   "score": 100,
-   "why": [
-    "absentee",
-    "vacant foreclosed house (city registry)",
-    "barricaded or ordered kept vacant (city code enforcement)",
-    "on the city demolition list",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "021600440112",
-      "addr": "3556 EDEN AVE",
-      "oid": 268,
-      "case": "VFP2400057",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1699315200000,
-      "date": "2023-11-07"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3556 EDEN AVE",
-      "case": "BAR2600135",
-      "status": "TAX BILL",
-      "opened": "2026-06-22T00:00:00.000",
-      "area": "AVONDALE",
-      "date": "2026-06-22"
-     },
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3556 EDEN AVE",
-      "case": "BAR2600135",
-      "status": "TAX BILL",
-      "opened": "2026-06-22T00:00:00.000",
-      "area": "AVONDALE",
-      "date": "2026-06-22"
-     }
-    ],
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "on the city demolition list",
-      "tag": "3556 EDEN AV",
-      "addr": "3556 EDEN AVE",
-      "oid": 185,
-      "case": "B202400479",
-      "status": "Processing the property for demolition",
-      "city_lien": "     $512.60"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 125
-  },
   {
    "tag": "019400110113",
    "cid": "019400110113",
@@ -266,89 +164,6 @@
       "case": "B202500450",
       "status": "Processing the property for demolition",
       "city_lien": "     $591.80"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 110
-  },
-  {
-   "tag": "005800040057",
-   "cid": "005800040057",
-   "addr": "1832 BREWSTER AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "CP LEGACY HOLDINGS INC",
-   "careof": "",
-   "mail": "56 E SIMPSON ST",
-   "mail_city": "Ventura",
-   "mail_state": "CA",
-   "mail_zip": "93001",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 160710,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-08-14",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 160710,
-   "score": 100,
-   "why": [
-    "absentee",
-    "out of state",
-    "foreclosure filed, still occupied (city registry)",
-    "vacant foreclosed house (city registry)",
-    "barricaded or ordered kept vacant (city code enforcement)",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "005800040057",
-      "addr": "1832 BREWSTER AVE",
-      "oid": 658,
-      "case": "VFP2600180",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1782864000000,
-      "date": "2026-07-01"
-     }
-    ],
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "005800040057",
-      "addr": "1832 BREWSTER AVE",
-      "oid": 489,
-      "case": "VFP2500244",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1764806400000,
-      "date": "2025-12-04"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "1832 BREWSTER AVE",
-      "case": "BAR2600246",
-      "status": "BARRSPEC",
-      "opened": "2026-11-10T00:00:00.000",
-      "area": "EVANSTON",
-      "date": "2026-11-10"
      }
     ]
    },
@@ -929,6 +744,107 @@
    "tags": []
   },
   {
+   "tag": "021600440112",
+   "cid": "021600440112",
+   "addr": "3556 EDEN AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "HOMES KEYLAN",
+   "careof": "",
+   "mail": "5636 WILLIAMSBURG WAY",
+   "mail_city": "Fairfield",
+   "mail_state": "OH",
+   "mail_zip": "45014",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 50180,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-12-30",
+   "sale_price": 52600,
+   "home_state": "OH",
+   "mkt": 50180,
+   "score": 100,
+   "why": [
+    "absentee",
+    "vacant foreclosed house (city registry)",
+    "barricaded or ordered kept vacant (city code enforcement)",
+    "on the city demolition list",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "021600440112",
+      "addr": "3556 EDEN AVE",
+      "oid": 268,
+      "case": "VFP2400057",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1699315200000,
+      "date": "2023-11-07"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3556 EDEN AVE",
+      "case": "BAR2600135",
+      "status": "TAX BILL",
+      "opened": "2026-06-22T00:00:00.000",
+      "area": "AVONDALE",
+      "date": "2026-06-22"
+     },
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3556 EDEN AVE",
+      "case": "BAR2600135",
+      "status": "TAX BILL",
+      "opened": "2026-06-22T00:00:00.000",
+      "area": "AVONDALE",
+      "date": "2026-06-22"
+     }
+    ],
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "on the city demolition list",
+      "tag": "3556 EDEN AV",
+      "addr": "3556 EDEN AVE",
+      "oid": 185,
+      "case": "B202400479",
+      "status": "Processing the property for demolition",
+      "city_lien": "     $512.60"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "003600040128",
    "cid": "003600040128",
    "addr": "4602 WARD ST",
@@ -1055,85 +971,6 @@
       "case": "B202603545",
       "status": "Processing the property for demolition",
       "city_lien": "        $.00"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "011700150055",
-   "cid": "011700150055",
-   "addr": "1888 SUNNYBROOK DR",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "MCCOY EMMA R",
-   "careof": "",
-   "mail": "1888 SUNNYBROOK DR",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45237",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 96460,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-10-04",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 96460,
-   "score": 95,
-   "why": [
-    "foreclosure filed, still occupied (city registry)",
-    "vacant foreclosed house (city registry)",
-    "barricaded or ordered kept vacant (city code enforcement)"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "011700150055",
-      "addr": "1888 SUNNYBROOK DR",
-      "oid": 470,
-      "case": "VFP2500219",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1762732800000,
-      "date": "2025-11-10"
-     }
-    ],
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "011700150055",
-      "addr": "1888 SUNNYBROOK DR",
-      "oid": 501,
-      "case": "VFP2600003",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1762732800000,
-      "date": "2025-11-10"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "1888 SUNNYBROOK DR",
-      "case": "BAR2600131",
-      "status": "TAX BILL",
-      "opened": "2026-06-17T00:00:00.000",
-      "area": "ROSELAWN",
-      "date": "2026-06-17"
      }
     ]
    },
@@ -1553,94 +1390,6 @@
    "tags": []
   },
   {
-   "tag": "005700030036",
-   "cid": "005700030036",
-   "addr": "3556 BEVIS AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "OBB LLC",
-   "careof": "",
-   "mail": "645 MADISON AVE 19TH FL",
-   "mail_city": "New York",
-   "mail_state": "NY",
-   "mail_zip": "10022",
-   "occ": null,
-   "landuse": 520,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 90730,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-23",
-   "sale_price": 50000,
-   "home_state": "OH",
-   "mkt": 90730,
-   "score": 90,
-   "why": [
-    "absentee",
-    "out of state",
-    "vacant foreclosed house (city registry)",
-    "barricaded or ordered kept vacant (city code enforcement)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "005700030036",
-      "addr": "3556 BEVIS AVE",
-      "oid": 524,
-      "case": "VFP2600037",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1766361600000,
-      "date": "2025-12-22"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3556 BEVIS AVE",
-      "case": "BAR2600048",
-      "status": "TAX BILL",
-      "opened": "2026-03-05T00:00:00.000",
-      "area": "EVANSTON",
-      "date": "2026-03-05"
-     },
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3556 BEVIS AVE",
-      "case": "BAR2600141",
-      "status": "TAX BILL",
-      "opened": "2026-06-30T00:00:00.000",
-      "area": "EVANSTON",
-      "date": "2026-06-30"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "017300040112",
    "cid": "017300040112",
    "addr": "1112 ELBERON AVE",
@@ -1770,6 +1519,88 @@
       "case": "B202501571",
       "status": "Processing the property for demolition",
       "city_lien": "        $.00"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "005800040057",
+   "cid": "005800040057",
+   "addr": "1832 BREWSTER AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "CP LEGACY HOLDINGS INC",
+   "careof": "",
+   "mail": "56 E SIMPSON ST",
+   "mail_city": "Ventura",
+   "mail_state": "CA",
+   "mail_zip": "93001",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 160710,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-08-14",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 160710,
+   "score": 85,
+   "why": [
+    "absentee",
+    "out of state",
+    "foreclosure filed, still occupied (city registry)",
+    "vacant foreclosed house (city registry)",
+    "barricaded or ordered kept vacant (city code enforcement)",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "005800040057",
+      "addr": "1832 BREWSTER AVE",
+      "oid": 658,
+      "case": "VFP2600180",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1782864000000,
+      "date": "2026-07-01"
+     }
+    ],
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "005800040057",
+      "addr": "1832 BREWSTER AVE",
+      "oid": 489,
+      "case": "VFP2500244",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1764806400000,
+      "date": "2025-12-04"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "1832 BREWSTER AVE",
+      "case": "BAR2600246",
+      "status": "BARRSPEC",
+      "opened": "2026-11-10T00:00:00.000",
+      "area": "EVANSTON",
+      "date": "2026-11-10"
      }
     ]
    },
@@ -2941,242 +2772,6 @@
    "tags": []
   },
   {
-   "tag": "020800590045",
-   "cid": "020800590045",
-   "addr": "2812 QUEEN CITY AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "TEZERA GETINET",
-   "careof": "",
-   "mail": "4461 GLEN HAVEN",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45238",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 110100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-21",
-   "sale_price": 143000,
-   "home_state": "OH",
-   "mkt": 110100,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "020800590045",
-      "addr": "2812 QUEEN CITY AVE",
-      "oid": 177,
-      "case": "VFP2200422",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1672358400000,
-      "date": "2022-12-30"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "020800600083",
-   "cid": "020800600083",
-   "addr": "3220 VITTMER AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "REINSALU REYMO",
-   "careof": "",
-   "mail": "8888 PENFIELD WAY",
-   "mail_city": "Maineville",
-   "mail_state": "OH",
-   "mail_zip": "45039",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 124700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-05",
-   "sale_price": 121700,
-   "home_state": "OH",
-   "mkt": 124700,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "020800600083",
-      "addr": "3220 VITTMER AVE",
-      "oid": 460,
-      "case": "VFP2500205",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1761696000000,
-      "date": "2025-10-29"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "PS - Private Selling Officer's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "021100700135",
-   "cid": "021100700135",
-   "addr": "3354 MCFADDEN AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "HABTYES",
-   "careof": "",
-   "mail": "2667 WESTBROOK DR",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45211",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 99250,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-09-17",
-   "sale_price": 112700,
-   "home_state": "OH",
-   "mkt": 99250,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "021100700135",
-      "addr": "3354 MCFADDEN AVE",
-      "oid": 322,
-      "case": "VFP2400261",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1727654400000,
-      "date": "2024-09-30"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "011300010049",
-   "cid": "011300010049",
-   "addr": "3485 HARVEY AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "FRANKEL DAVID",
-   "careof": "",
-   "mail": "2400 VERA AVE",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45237",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 85190,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-04",
-   "sale_price": 68500,
-   "home_state": "OH",
-   "mkt": 85190,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "011300010049",
-      "addr": "3485 HARVEY AVE",
-      "oid": 432,
-      "case": "VFP2500170",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1752019200000,
-      "date": "2025-07-09"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "005900060012",
    "cid": "005900060012",
    "addr": "3612 IDLEWILD AVE",
@@ -3234,65 +2829,6 @@
       "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
       "filed": 1629849600000,
       "date": "2021-08-25"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "017900760231",
-   "cid": "017900760231",
-   "addr": "4029 PALOS ST",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "JONES GUNNER",
-   "careof": "",
-   "mail": "3960 RACE RD",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45211",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 82610,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-20",
-   "sale_price": 71501,
-   "home_state": "OH",
-   "mkt": 82610,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "017900760231",
-      "addr": "4029 PALOS ST",
-      "oid": 44,
-      "case": "VFP1900462",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1567036800000,
-      "date": "2019-08-29"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -3422,65 +2958,6 @@
    "tags": []
   },
   {
-   "tag": "016200030052",
-   "cid": "016200030052",
-   "addr": "5474 RIVER RD",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "CAMPBELL STEVEN",
-   "careof": "",
-   "mail": "3286 FIDDLERS GREEN RD",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45248",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 41840,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-11-24",
-   "sale_price": 38800,
-   "home_state": "OH",
-   "mkt": 41840,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "016200030052",
-      "addr": "5474 RIVER RD",
-      "oid": 274,
-      "case": "VFP2400088",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1707955200000,
-      "date": "2024-02-15"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "012100010232",
    "cid": "012100010232",
    "addr": "5742 GLENGATE LN",
@@ -3531,65 +3008,6 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "PC - Probate Court (EX)"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "000900030101",
-   "cid": "000900030101",
-   "addr": "5811 KELLOGG AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "DANIELS TODD & CALLISTA DANIELS",
-   "careof": "",
-   "mail": "5809 KELLOG AVE",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45230",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 109610,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-19",
-   "sale_price": 110300,
-   "home_state": "OH",
-   "mkt": 109610,
-   "score": 80,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "000900030101",
-      "addr": "5811 KELLOGG AVE",
-      "oid": 471,
-      "case": "VFP2500220",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1762819200000,
-      "date": "2025-11-11"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -3761,67 +3179,6 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "FE - Fiduciary Deed (EX)"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "021600390065",
-   "cid": "021600390065",
-   "addr": "11 GLEN ESTE PL",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "ELEGANT VISION LLC",
-   "careof": "",
-   "mail": "3005 SADDLEWOOD DR",
-   "mail_city": "Bonita",
-   "mail_state": "CA",
-   "mail_zip": "91902",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 92520,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-06-09",
-   "sale_price": 100300,
-   "home_state": "OH",
-   "mkt": 92520,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "021600390065",
-      "addr": "11 GLEN ESTE PL",
-      "oid": 302,
-      "case": "VFP2400168",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1719187200000,
-      "date": "2024-06-24"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -4085,67 +3442,6 @@
       "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
       "filed": 1775779200000,
       "date": "2026-04-10"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "020400140049",
-   "cid": "020400140049",
-   "addr": "3636 W LIBERTY ST",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "WESTMARK PROPERTIES LLC",
-   "careof": "",
-   "mail": "10823 OMAHA TRACE",
-   "mail_city": "Union",
-   "mail_state": "KY",
-   "mail_zip": "41091",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 65760,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-06-17",
-   "sale_price": 152100,
-   "home_state": "OH",
-   "mkt": 65760,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "020400140049",
-      "addr": "3636 W LIBERTY ST",
-      "oid": 459,
-      "case": "VFP2500204",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1761264000000,
-      "date": "2025-10-24"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -4952,6 +4248,85 @@
       "weight": 15,
       "label": "quit claim transfer in the last 2 years",
       "value": "QE - Quit Claim Deed (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "011700150055",
+   "cid": "011700150055",
+   "addr": "1888 SUNNYBROOK DR",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "MCCOY EMMA R",
+   "careof": "",
+   "mail": "1888 SUNNYBROOK DR",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45237",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 96460,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-10-04",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 96460,
+   "score": 70,
+   "why": [
+    "foreclosure filed, still occupied (city registry)",
+    "vacant foreclosed house (city registry)",
+    "barricaded or ordered kept vacant (city code enforcement)"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "011700150055",
+      "addr": "1888 SUNNYBROOK DR",
+      "oid": 470,
+      "case": "VFP2500219",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1762732800000,
+      "date": "2025-11-10"
+     }
+    ],
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "011700150055",
+      "addr": "1888 SUNNYBROOK DR",
+      "oid": 501,
+      "case": "VFP2600003",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1762732800000,
+      "date": "2025-11-10"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "1888 SUNNYBROOK DR",
+      "case": "BAR2600131",
+      "status": "TAX BILL",
+      "opened": "2026-06-17T00:00:00.000",
+      "area": "ROSELAWN",
+      "date": "2026-06-17"
      }
     ]
    },
@@ -7067,66 +6442,6 @@
    "tags": []
   },
   {
-   "tag": "004600100070",
-   "cid": "004600100070",
-   "addr": "2883 ALPINE TE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "2883 ALPINE LLC",
-   "careof": "",
-   "mail": "250 E FIFTH ST",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45202",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 734310,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-10-26",
-   "sale_price": 1025000,
-   "home_state": "OH",
-   "mkt": 734310,
-   "score": 65,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "004600100070",
-      "addr": "2883 ALPINE TER",
-      "oid": 153,
-      "case": "VFP2200256",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1654473600000,
-      "date": "2022-06-06"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "PS - Private Selling Officer's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "066100020220",
    "cid": "066100020220",
    "addr": "309 MAPLE ST",
@@ -7313,186 +6628,6 @@
    "tags": []
   },
   {
-   "tag": "010300010101",
-   "cid": "010300010101",
-   "addr": "3255 GLENDORA AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "VANTAGE CAPITAL LLC",
-   "careof": "",
-   "mail": "8322 ARBORCREST DR",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45236",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 189320,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-03-06",
-   "sale_price": 193820,
-   "home_state": "OH",
-   "mkt": 189320,
-   "score": 65,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "010300010101",
-      "addr": "3255 GLENDORA AVE",
-      "oid": 282,
-      "case": "VFP2400115",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1711324800000,
-      "date": "2024-03-25"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "024800050013",
-   "cid": "024800050013",
-   "addr": "3276 BRATER AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "JOHAN LLC",
-   "careof": "",
-   "mail": "1141 OLIVIA LN",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45238",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 104770,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-19",
-   "sale_price": 128700,
-   "home_state": "OH",
-   "mkt": 104770,
-   "score": 65,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "024800050013",
-      "addr": "3276 BRATER AVE",
-      "oid": 579,
-      "case": "VFP2600098",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1775088000000,
-      "date": "2026-04-02"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "010600030003",
-   "cid": "010600030003",
-   "addr": "3404 HARVEY AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "VANTAGE CAPITAL LLC",
-   "careof": "",
-   "mail": "119 W CENTRAL PKWY",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45202",
-   "occ": null,
-   "landuse": 530,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 90000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-04-04",
-   "sale_price": 151000,
-   "home_state": "OH",
-   "mkt": 90000,
-   "score": 65,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "010600030003",
-      "addr": "3404 HARVEY AVE",
-      "oid": 239,
-      "case": "VFP2300235",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1692662400000,
-      "date": "2023-08-22"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "020900030373",
    "cid": "020900030373",
    "addr": "3420 TINAVIEW CT",
@@ -7602,6 +6737,94 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "FD - Fiduciary Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "005700030036",
+   "cid": "005700030036",
+   "addr": "3556 BEVIS AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "OBB LLC",
+   "careof": "",
+   "mail": "645 MADISON AVE 19TH FL",
+   "mail_city": "New York",
+   "mail_state": "NY",
+   "mail_zip": "10022",
+   "occ": null,
+   "landuse": 520,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 90730,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-23",
+   "sale_price": 50000,
+   "home_state": "OH",
+   "mkt": 90730,
+   "score": 65,
+   "why": [
+    "absentee",
+    "out of state",
+    "vacant foreclosed house (city registry)",
+    "barricaded or ordered kept vacant (city code enforcement)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "005700030036",
+      "addr": "3556 BEVIS AVE",
+      "oid": 524,
+      "case": "VFP2600037",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1766361600000,
+      "date": "2025-12-22"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3556 BEVIS AVE",
+      "case": "BAR2600048",
+      "status": "TAX BILL",
+      "opened": "2026-03-05T00:00:00.000",
+      "area": "EVANSTON",
+      "date": "2026-03-05"
+     },
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3556 BEVIS AVE",
+      "case": "BAR2600141",
+      "status": "TAX BILL",
+      "opened": "2026-06-30T00:00:00.000",
+      "area": "EVANSTON",
+      "date": "2026-06-30"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -8359,66 +7582,6 @@
       "owed": 3465.21,
       "paid": 0.0,
       "yearly_tax": 1384.98
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "024100020107",
-   "cid": "024100020107",
-   "addr": "6611 VINE ST",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "HD PROPERTIES LLC",
-   "careof": "",
-   "mail": "6338 SNIDER RD",
-   "mail_city": "Mason",
-   "mail_state": "OH",
-   "mail_zip": "45040",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 119900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-02-06",
-   "sale_price": 86800,
-   "home_state": "OH",
-   "mkt": 119900,
-   "score": 65,
-   "why": [
-    "absentee",
-    "foreclosure filed, still occupied (city registry)",
-    "foreclosure sale deed in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "foreclosure_filed": [
-     {
-      "sig": "foreclosure_filed",
-      "weight": 40,
-      "label": "foreclosure filed, still occupied (city registry)",
-      "tag": "024100020107",
-      "addr": "6611 VINE ST",
-      "oid": 341,
-      "case": "VFP2400307",
-      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
-      "filed": 1732492800000,
-      "date": "2024-11-25"
-     }
-    ],
-    "foreclosure_deed": [
-     {
-      "sig": "foreclosure_deed",
-      "weight": 20,
-      "label": "foreclosure sale deed in the last 2 years",
-      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -10141,6 +9304,65 @@
    "tags": []
   },
   {
+   "tag": "020800590045",
+   "cid": "020800590045",
+   "addr": "2812 QUEEN CITY AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "TEZERA GETINET",
+   "careof": "",
+   "mail": "4461 GLEN HAVEN",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45238",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 110100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-05-21",
+   "sale_price": 143000,
+   "home_state": "OH",
+   "mkt": 110100,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "020800590045",
+      "addr": "2812 QUEEN CITY AVE",
+      "oid": 177,
+      "case": "VFP2200422",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1672358400000,
+      "date": "2022-12-30"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "024800010221",
    "cid": "024800010221",
    "addr": "3017 S HEGRY CR",
@@ -10409,6 +9631,65 @@
    "tags": []
   },
   {
+   "tag": "020800600083",
+   "cid": "020800600083",
+   "addr": "3220 VITTMER AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "REINSALU REYMO",
+   "careof": "",
+   "mail": "8888 PENFIELD WAY",
+   "mail_city": "Maineville",
+   "mail_state": "OH",
+   "mail_zip": "45039",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 124700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-05",
+   "sale_price": 121700,
+   "home_state": "OH",
+   "mkt": 124700,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "020800600083",
+      "addr": "3220 VITTMER AVE",
+      "oid": 460,
+      "case": "VFP2500205",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1761696000000,
+      "date": "2025-10-29"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "PS - Private Selling Officer's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "010300020042",
    "cid": "010300020042",
    "addr": "3232 BISHOP ST",
@@ -10659,6 +9940,65 @@
    "tags": []
   },
   {
+   "tag": "021100700135",
+   "cid": "021100700135",
+   "addr": "3354 MCFADDEN AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "HABTYES",
+   "careof": "",
+   "mail": "2667 WESTBROOK DR",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45211",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 99250,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-09-17",
+   "sale_price": 112700,
+   "home_state": "OH",
+   "mkt": 99250,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "021100700135",
+      "addr": "3354 MCFADDEN AVE",
+      "oid": 322,
+      "case": "VFP2400261",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1727654400000,
+      "date": "2024-09-30"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "005800020049",
    "cid": "005800020049",
    "addr": "3436 FERNSIDE PL",
@@ -10752,6 +10092,65 @@
       "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
       "filed": 1697500800000,
       "date": "2023-10-17"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "011300010049",
+   "cid": "011300010049",
+   "addr": "3485 HARVEY AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "FRANKEL DAVID",
+   "careof": "",
+   "mail": "2400 VERA AVE",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45237",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 85190,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-04",
+   "sale_price": 68500,
+   "home_state": "OH",
+   "mkt": 85190,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "011300010049",
+      "addr": "3485 HARVEY AVE",
+      "oid": 432,
+      "case": "VFP2500170",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1752019200000,
+      "date": "2025-07-09"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -10959,84 +10358,6 @@
    "tags": []
   },
   {
-   "tag": "01150A030030",
-   "cid": "01150A030030",
-   "addr": "3918 DICKSON AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "PASSION PROPERTIES LLC",
-   "careof": "",
-   "mail": "12185 HUNTERGREEN DR",
-   "mail_city": "Cincinnati",
-   "mail_state": "OH",
-   "mail_zip": "45251",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 175490,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-07-18",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 175490,
-   "score": 60,
-   "why": [
-    "absentee",
-    "vacant foreclosed house (city registry)",
-    "barricaded or ordered kept vacant (city code enforcement)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "01150A030030",
-      "addr": "3918 DICKSON AVE",
-      "oid": 438,
-      "case": "VFP2500179",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1755475200000,
-      "date": "2025-08-18"
-     }
-    ],
-    "vacant_order": [
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3918 DICKSON AVE",
-      "case": "BAR2500157",
-      "status": "OBILLED",
-      "opened": "2025-08-15T00:00:00.000",
-      "area": "NORTH AVONDALE - PADDOCK HILLS",
-      "date": "2025-08-15"
-     },
-     {
-      "sig": "vacant_order",
-      "weight": 25,
-      "label": "barricaded or ordered kept vacant (city code enforcement)",
-      "tag": "",
-      "addr": "3918 DICKSON AVE",
-      "case": "BAR2600189",
-      "status": "OBILLED",
-      "opened": "2026-09-09T00:00:00.000",
-      "area": "NORTH AVONDALE - PADDOCK HILLS",
-      "date": "2026-09-09"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "011500030055",
    "cid": "011500030055",
    "addr": "3928 DICKSON AVE",
@@ -11186,6 +10507,65 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "PC - Probate Court (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "017900760231",
+   "cid": "017900760231",
+   "addr": "4029 PALOS ST",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "JONES GUNNER",
+   "careof": "",
+   "mail": "3960 RACE RD",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45211",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 82610,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-05-20",
+   "sale_price": 71501,
+   "home_state": "OH",
+   "mkt": 82610,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "017900760231",
+      "addr": "4029 PALOS ST",
+      "oid": 44,
+      "case": "VFP1900462",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1567036800000,
+      "date": "2019-08-29"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -11627,6 +11007,65 @@
    "tags": []
   },
   {
+   "tag": "016200030052",
+   "cid": "016200030052",
+   "addr": "5474 RIVER RD",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "CAMPBELL STEVEN",
+   "careof": "",
+   "mail": "3286 FIDDLERS GREEN RD",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45248",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 41840,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-11-24",
+   "sale_price": 38800,
+   "home_state": "OH",
+   "mkt": 41840,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "016200030052",
+      "addr": "5474 RIVER RD",
+      "oid": 274,
+      "case": "VFP2400088",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1707955200000,
+      "date": "2024-02-15"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "003400050062",
    "cid": "003400050062",
    "addr": "5510 CHANDLER ST",
@@ -11776,6 +11215,65 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "PC - Probate Court (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "000900030101",
+   "cid": "000900030101",
+   "addr": "5811 KELLOGG AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "DANIELS TODD & CALLISTA DANIELS",
+   "careof": "",
+   "mail": "5809 KELLOG AVE",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45230",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 109610,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-19",
+   "sale_price": 110300,
+   "home_state": "OH",
+   "mkt": 109610,
+   "score": 60,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "000900030101",
+      "addr": "5811 KELLOGG AVE",
+      "oid": 471,
+      "case": "VFP2500220",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1762819200000,
+      "date": "2025-11-11"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -13850,6 +13348,67 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "FE - Fiduciary Deed (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "021600390065",
+   "cid": "021600390065",
+   "addr": "11 GLEN ESTE PL",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "ELEGANT VISION LLC",
+   "careof": "",
+   "mail": "3005 SADDLEWOOD DR",
+   "mail_city": "Bonita",
+   "mail_state": "CA",
+   "mail_zip": "91902",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 92520,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-06-09",
+   "sale_price": 100300,
+   "home_state": "OH",
+   "mkt": 92520,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "021600390065",
+      "addr": "11 GLEN ESTE PL",
+      "oid": 302,
+      "case": "VFP2400168",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1719187200000,
+      "date": "2024-06-24"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -16155,84 +15714,6 @@
       "owed": 4525.63,
       "paid": 1060.01,
       "yearly_tax": 1411.96
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "013100060008",
-   "cid": "013100060008",
-   "addr": "1317 RYLAND AVE",
-   "zip": "",
-   "county": "Hamilton County",
-   "muni": "",
-   "owner": "BRISKMAN REAL ESTATE LLC",
-   "careof": "",
-   "mail": "5088 SANDY LN",
-   "mail_city": "Hamilton",
-   "mail_state": "OH",
-   "mail_zip": "45014",
-   "occ": null,
-   "landuse": 510,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 89170,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-05-17",
-   "sale_price": 83200,
-   "home_state": "OH",
-   "mkt": 89170,
-   "score": 55,
-   "why": [
-    "absentee",
-    "vacant foreclosed house (city registry)",
-    "vacant building license (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_foreclosed": [
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "013100060008",
-      "addr": "1317 RYLAND AVE",
-      "oid": 111,
-      "case": "VFP2200066",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1620777600000,
-      "date": "2021-05-12"
-     },
-     {
-      "sig": "vacant_foreclosed",
-      "weight": 30,
-      "label": "vacant foreclosed house (city registry)",
-      "tag": "013100060008",
-      "addr": "1317 RYLAND AVE",
-      "oid": 204,
-      "case": "VFP2300091",
-      "status": "VACANT - REGISTERED VACANT",
-      "filed": 1620777600000,
-      "date": "2021-05-12"
-     }
-    ],
-    "vacant_license": [
-     {
-      "sig": "vacant_license",
-      "weight": 20,
-      "label": "vacant building license (city)",
-      "tag": "",
-      "addr": "1317 RYLAND AVE",
-      "oid": 5,
-      "case": "2025P05627",
-      "status": "APPLIED",
-      "area": "BOND HILL",
-      "date": "2025-06-26"
      }
     ]
    },
@@ -24365,6 +23846,67 @@
       "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
       "filed": 1698278400000,
       "date": "2023-10-26"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "020400140049",
+   "cid": "020400140049",
+   "addr": "3636 W LIBERTY ST",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "WESTMARK PROPERTIES LLC",
+   "careof": "",
+   "mail": "10823 OMAHA TRACE",
+   "mail_city": "Union",
+   "mail_state": "KY",
+   "mail_zip": "41091",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 65760,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-06-17",
+   "sale_price": 152100,
+   "home_state": "OH",
+   "mkt": 65760,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "020400140049",
+      "addr": "3636 W LIBERTY ST",
+      "oid": 459,
+      "case": "VFP2500204",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1761264000000,
+      "date": "2025-10-24"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -40817,6 +40359,66 @@
    "tags": []
   },
   {
+   "tag": "004600100070",
+   "cid": "004600100070",
+   "addr": "2883 ALPINE TE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "2883 ALPINE LLC",
+   "careof": "",
+   "mail": "250 E FIFTH ST",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45202",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 734310,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-26",
+   "sale_price": 1025000,
+   "home_state": "OH",
+   "mkt": 734310,
+   "score": 45,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "004600100070",
+      "addr": "2883 ALPINE TER",
+      "oid": 153,
+      "case": "VFP2200256",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1654473600000,
+      "date": "2022-06-06"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "PS - Private Selling Officer's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "020800550035",
    "cid": "020800550035",
    "addr": "2906 FISCHER PL",
@@ -41300,6 +40902,66 @@
    "tags": []
   },
   {
+   "tag": "010300010101",
+   "cid": "010300010101",
+   "addr": "3255 GLENDORA AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "VANTAGE CAPITAL LLC",
+   "careof": "",
+   "mail": "8322 ARBORCREST DR",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45236",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 189320,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-03-06",
+   "sale_price": 193820,
+   "home_state": "OH",
+   "mkt": 189320,
+   "score": 45,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "010300010101",
+      "addr": "3255 GLENDORA AVE",
+      "oid": 282,
+      "case": "VFP2400115",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1711324800000,
+      "date": "2024-03-25"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "055000800435",
    "cid": "055000800435",
    "addr": "3265 TALLAHASSEE DR",
@@ -41338,6 +41000,66 @@
       "weight": 15,
       "label": "quit claim transfer in the last 2 years",
       "value": "QE - Quit Claim Deed (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "024800050013",
+   "cid": "024800050013",
+   "addr": "3276 BRATER AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "JOHAN LLC",
+   "careof": "",
+   "mail": "1141 OLIVIA LN",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45238",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 104770,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-19",
+   "sale_price": 128700,
+   "home_state": "OH",
+   "mkt": 104770,
+   "score": 45,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "024800050013",
+      "addr": "3276 BRATER AVE",
+      "oid": 579,
+      "case": "VFP2600098",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1775088000000,
+      "date": "2026-04-02"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -41434,6 +41156,66 @@
       "weight": 15,
       "label": "quit claim transfer in the last 2 years",
       "value": "QE - Quit Claim Deed (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "010600030003",
+   "cid": "010600030003",
+   "addr": "3404 HARVEY AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "VANTAGE CAPITAL LLC",
+   "careof": "",
+   "mail": "119 W CENTRAL PKWY",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45202",
+   "occ": null,
+   "landuse": 530,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 90000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-04-04",
+   "sale_price": 151000,
+   "home_state": "OH",
+   "mkt": 90000,
+   "score": 45,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "010600030003",
+      "addr": "3404 HARVEY AVE",
+      "oid": 239,
+      "case": "VFP2300235",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1692662400000,
+      "date": "2023-08-22"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -44184,6 +43966,66 @@
       "weight": 25,
       "label": "estate or probate deed in the last 2 years",
       "value": "FE - Fiduciary Deed (EX)"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "024100020107",
+   "cid": "024100020107",
+   "addr": "6611 VINE ST",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "HD PROPERTIES LLC",
+   "careof": "",
+   "mail": "6338 SNIDER RD",
+   "mail_city": "Mason",
+   "mail_state": "OH",
+   "mail_zip": "45040",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 119900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-02-06",
+   "sale_price": 86800,
+   "home_state": "OH",
+   "mkt": 119900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "foreclosure filed, still occupied (city registry)",
+    "foreclosure sale deed in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_filed": [
+     {
+      "sig": "foreclosure_filed",
+      "weight": 40,
+      "label": "foreclosure filed, still occupied (city registry)",
+      "tag": "024100020107",
+      "addr": "6611 VINE ST",
+      "oid": 341,
+      "case": "VFP2400307",
+      "status": "OCCUPIED - FORECLOSURE FILED - STILL OCCUPIED",
+      "filed": 1732492800000,
+      "date": "2024-11-25"
+     }
+    ],
+    "foreclosure_deed": [
+     {
+      "sig": "foreclosure_deed",
+      "weight": 20,
+      "label": "foreclosure sale deed in the last 2 years",
+      "value": "SD - Sheriff's Deed"
      }
     ]
    },
@@ -78197,6 +78039,84 @@
    "tags": []
   },
   {
+   "tag": "013100060008",
+   "cid": "013100060008",
+   "addr": "1317 RYLAND AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "BRISKMAN REAL ESTATE LLC",
+   "careof": "",
+   "mail": "5088 SANDY LN",
+   "mail_city": "Hamilton",
+   "mail_state": "OH",
+   "mail_zip": "45014",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 89170,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-05-17",
+   "sale_price": 83200,
+   "home_state": "OH",
+   "mkt": 89170,
+   "score": 35,
+   "why": [
+    "absentee",
+    "vacant foreclosed house (city registry)",
+    "vacant building license (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "013100060008",
+      "addr": "1317 RYLAND AVE",
+      "oid": 111,
+      "case": "VFP2200066",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1620777600000,
+      "date": "2021-05-12"
+     },
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "013100060008",
+      "addr": "1317 RYLAND AVE",
+      "oid": 204,
+      "case": "VFP2300091",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1620777600000,
+      "date": "2021-05-12"
+     }
+    ],
+    "vacant_license": [
+     {
+      "sig": "vacant_license",
+      "weight": 20,
+      "label": "vacant building license (city)",
+      "tag": "",
+      "addr": "1317 RYLAND AVE",
+      "oid": 5,
+      "case": "2025P05627",
+      "status": "APPLIED",
+      "area": "BOND HILL",
+      "date": "2025-06-26"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "020400160102",
    "cid": "020400160102",
    "addr": "1320 MANSS AVE",
@@ -101710,6 +101630,84 @@
       "owed": 3219.37,
       "paid": 0.0,
       "yearly_tax": 1478.65
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "01150A030030",
+   "cid": "01150A030030",
+   "addr": "3918 DICKSON AVE",
+   "zip": "",
+   "county": "Hamilton County",
+   "muni": "",
+   "owner": "PASSION PROPERTIES LLC",
+   "careof": "",
+   "mail": "12185 HUNTERGREEN DR",
+   "mail_city": "Cincinnati",
+   "mail_state": "OH",
+   "mail_zip": "45251",
+   "occ": null,
+   "landuse": 510,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 175490,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-07-18",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 175490,
+   "score": 35,
+   "why": [
+    "absentee",
+    "vacant foreclosed house (city registry)",
+    "barricaded or ordered kept vacant (city code enforcement)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_foreclosed": [
+     {
+      "sig": "vacant_foreclosed",
+      "weight": 30,
+      "label": "vacant foreclosed house (city registry)",
+      "tag": "01150A030030",
+      "addr": "3918 DICKSON AVE",
+      "oid": 438,
+      "case": "VFP2500179",
+      "status": "VACANT - REGISTERED VACANT",
+      "filed": 1755475200000,
+      "date": "2025-08-18"
+     }
+    ],
+    "vacant_order": [
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3918 DICKSON AVE",
+      "case": "BAR2500157",
+      "status": "OBILLED",
+      "opened": "2025-08-15T00:00:00.000",
+      "area": "NORTH AVONDALE - PADDOCK HILLS",
+      "date": "2025-08-15"
+     },
+     {
+      "sig": "vacant_order",
+      "weight": 25,
+      "label": "barricaded or ordered kept vacant (city code enforcement)",
+      "tag": "",
+      "addr": "3918 DICKSON AVE",
+      "case": "BAR2600189",
+      "status": "OBILLED",
+      "opened": "2026-09-09T00:00:00.000",
+      "area": "NORTH AVONDALE - PADDOCK HILLS",
+      "date": "2026-09-09"
      }
     ]
    },

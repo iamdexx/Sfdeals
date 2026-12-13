@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-13",
- "updated": "2026-12-13T12:52:18Z",
+ "updated": "2026-12-13T13:08:24Z",
  "count": 22965,
  "hot": 6099,
  "leads": [
@@ -92,41 +92,40 @@
    },
    "as_of": "2026-12-13",
    "tags": [],
-   "score_raw": 190
+   "score_raw": 150
   },
   {
-   "tag": "10583000020220000000",
-   "cid": "10583000020220000000",
-   "addr": "575 SMITH ST",
+   "tag": "10559000020190000000",
+   "cid": "10559000020190000000",
+   "addr": "57 MONTROSE ST",
    "zip": "14608",
    "county": "Monroe County (City of Rochester)",
    "muni": "Rochester",
-   "owner": "Max Master Group LLC",
+   "owner": "State Capital Properties LLC",
    "careof": "",
-   "mail": "186 CENTRAL PARK",
-   "mail_city": "Rochester Ny",
+   "mail": "3 E EVERGREEN RD",
+   "mail_city": "New City Ny",
    "mail_state": "",
-   "mail_zip": "10605",
+   "mail_zip": "10956",
    "occ": null,
-   "landuse": "Multiple Residential",
-   "units": 1,
+   "landuse": "2 Family Residential",
+   "units": 2,
    "sqft": null,
    "res_sqft": null,
-   "year": 1915,
-   "value": 75000,
+   "year": 1920,
+   "value": 81500,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2025-07-14",
-   "sale_price": 1,
+   "sale_date": "2022-03-31",
+   "sale_price": 18000,
    "home_state": "NY",
-   "mkt": 75000,
+   "mkt": 81500,
    "score": 100,
    "why": [
     "absentee",
     "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
     "city taxes past due",
-    "marked dangerous (city inspector)",
+    "fire damage (city inspector)",
     "vacant house (city vacant list)",
     "investor owned"
    ],
@@ -136,27 +135,13 @@
       "sig": "demolish",
       "weight": 45,
       "label": "open demolition case (city code enforcement)",
-      "tag": "10583000020220000000",
+      "tag": "10559000020190000000",
       "addr": "",
-      "case": "678424",
+      "case": "744711",
       "kind": "Demolition",
       "status": "Open - Ticketing",
-      "open_violations": "77",
-      "opened": 1564704000000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10583000020220000000",
-      "addr": "",
-      "case": "CE-853417",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1796947200000
+      "open_violations": "19",
+      "opened": 1660176000000
      }
     ],
     "tax_late": [
@@ -164,17 +149,17 @@
       "sig": "tax_late",
       "weight": 30,
       "label": "city taxes past due",
-      "tag": "10583000020220000000",
+      "tag": "10559000020190000000",
       "addr": "",
-      "owed": 23039.23,
-      "interest": 6574.84
+      "owed": 10860.69,
+      "interest": 632.17
      }
     ],
-    "dangerous": [
+    "fire": [
      {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
+      "sig": "fire",
+      "weight": 30,
+      "label": "fire damage (city inspector)",
       "value": "Yes"
      }
     ],
@@ -189,121 +174,39 @@
    },
    "as_of": "2026-12-13",
    "tags": [],
-   "score_raw": 170
+   "score_raw": 135
   },
   {
-   "tag": "09051000010190000000",
-   "cid": "09051000010190000000",
-   "addr": "236 FLOWER CITY PARK",
-   "zip": "14615",
+   "tag": "10627000020150010000",
+   "cid": "10627000020150010000",
+   "addr": "81 FERNWOOD AVE",
+   "zip": "14621",
    "county": "Monroe County (City of Rochester)",
    "muni": "Rochester",
-   "owner": "McKinney Vanessa",
+   "owner": "Marable Mary",
    "careof": "",
-   "mail": "64 INGLEWOOD DR",
+   "mail": "81 FERNWOOD AVE",
    "mail_city": "Rochester Ny",
    "mail_state": "",
-   "mail_zip": "14619",
-   "occ": null,
-   "landuse": "3 Family Residential",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 125000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-11-12",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 125000,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "09051000010190000000",
-      "addr": "",
-      "case": "438765",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "24",
-      "opened": 1231718400000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "09051000010190000000",
-      "addr": "",
-      "owed": 15139.5,
-      "interest": 709.2
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 160
-  },
-  {
-   "tag": "10579000030490010000",
-   "cid": "10579000030490010000",
-   "addr": "61 BARKER ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Akram Mohammed Z",
-   "careof": "",
-   "mail": "670 JAY ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14611",
+   "mail_zip": "14621",
    "occ": null,
    "landuse": "1 Family Residential",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
-   "year": 1875,
-   "value": 119000,
+   "year": 1856,
+   "value": 80000,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2023-02-03",
-   "sale_price": 1,
+   "sale_date": "2007-01-11",
+   "sale_price": 74200,
    "home_state": "NY",
-   "mkt": 119000,
+   "mkt": 80000,
    "score": 100,
    "why": [
-    "absentee",
     "open demolition case (city code enforcement)",
     "city taxes past due",
-    "marked dangerous (city inspector)",
+    "fire damage (city inspector)",
     "vacant house (city vacant list)"
    ],
    "signals": {
@@ -312,13 +215,13 @@
       "sig": "demolish",
       "weight": 45,
       "label": "open demolition case (city code enforcement)",
-      "tag": "10579000030490010000",
+      "tag": "10627000020150010000",
       "addr": "",
-      "case": "CE-808303",
+      "case": "747214",
       "kind": "Demolition",
       "status": "Open - Ticketing",
-      "open_violations": "16",
-      "opened": 1700438400000
+      "open_violations": "23",
+      "opened": 1664236800000
      }
     ],
     "tax_late": [
@@ -326,17 +229,17 @@
       "sig": "tax_late",
       "weight": 30,
       "label": "city taxes past due",
-      "tag": "10579000030490010000",
+      "tag": "10627000020150010000",
       "addr": "",
-      "owed": 17091.75,
-      "interest": 1615.41
+      "owed": 2921.75,
+      "interest": 116.27
      }
     ],
-    "dangerous": [
+    "fire": [
      {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
+      "sig": "fire",
+      "weight": 30,
+      "label": "fire damage (city inspector)",
       "value": "Yes"
      }
     ],
@@ -351,7 +254,7 @@
    },
    "as_of": "2026-12-13",
    "tags": [],
-   "score_raw": 160
+   "score_raw": 130
   },
   {
    "tag": "12035000040090000000",
@@ -438,7 +341,232 @@
    },
    "as_of": "2026-12-13",
    "tags": [],
-   "score_raw": 145
+   "score_raw": 120
+  },
+  {
+   "tag": "12051000010200000000",
+   "cid": "12051000010200000000",
+   "addr": "136 CLIFTON ST",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Gibson Carol R",
+   "careof": "",
+   "mail": "18 DOVER CT",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14624",
+   "occ": null,
+   "landuse": "3 Family Residential",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1870,
+   "value": 79200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2013-11-08",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 79200,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "12051000010200000000",
+      "addr": "",
+      "case": "719748",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "10",
+      "opened": 1624924800000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12051000010200000000",
+      "addr": "",
+      "owed": 7791.23,
+      "interest": 794.78
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 120
+  },
+  {
+   "tag": "09051000010190000000",
+   "cid": "09051000010190000000",
+   "addr": "236 FLOWER CITY PARK",
+   "zip": "14615",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "McKinney Vanessa",
+   "careof": "",
+   "mail": "64 INGLEWOOD DR",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14619",
+   "occ": null,
+   "landuse": "3 Family Residential",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 125000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-11-12",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 125000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "09051000010190000000",
+      "addr": "",
+      "case": "438765",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "24",
+      "opened": 1231718400000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "09051000010190000000",
+      "addr": "",
+      "owed": 15139.5,
+      "interest": 709.2
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 120
+  },
+  {
+   "tag": "12083000020330000000",
+   "cid": "12083000020330000000",
+   "addr": "269 MAGNOLIA ST",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Smith Julius",
+   "careof": "",
+   "mail": "368 SAWYER ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14619",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 79300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-06-09",
+   "sale_price": 5000,
+   "home_state": "NY",
+   "mkt": 79300,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "12083000020330000000",
+      "addr": "",
+      "case": "576273",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "18",
+      "opened": 1430352000000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12083000020330000000",
+      "addr": "",
+      "owed": 15558.97,
+      "interest": 1625.13
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 120
   },
   {
    "tag": "10660000020710020000",
@@ -524,971 +652,6 @@
       "addr": "",
       "owed": 4825.13,
       "interest": 370.98
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 145
-  },
-  {
-   "tag": "09181000010640000000",
-   "cid": "09181000010640000000",
-   "addr": "104-106 DAYTON ST",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Dixon Frederick",
-   "careof": "",
-   "mail": "125 WAKEFIELD ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14621",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 109100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-02-03",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 109100,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09181000010640000000",
-      "addr": "",
-      "case": "457441",
-      "kind": "Survey",
-      "status": "Open - Ticketing",
-      "open_violations": "12",
-      "opened": 1255564800000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "09181000010640000000",
-      "addr": "",
-      "owed": 6702.88,
-      "interest": 362.92
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 140
-  },
-  {
-   "tag": "12043000020690000000",
-   "cid": "12043000020690000000",
-   "addr": "14 CHURCHLEA PL",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Jones Jayquon",
-   "careof": "",
-   "mail": "14 CHURCHLEA PL",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14611",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 60500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-08-25",
-   "sale_price": 17000,
-   "home_state": "NY",
-   "mkt": 60500,
-   "score": 100,
-   "why": [
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "12043000020690000000",
-      "addr": "",
-      "case": "CE-807160",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "10",
-      "opened": 1697155200000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12043000020690000000",
-      "addr": "",
-      "owed": 2225.03,
-      "interest": 126.11
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 140
-  },
-  {
-   "tag": "12153000010640000000",
-   "cid": "12153000010640000000",
-   "addr": "25 CADY ST",
-   "zip": "14608",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Tisdale James",
-   "careof": "",
-   "mail": "177 THIRD ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14605",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 60600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-05-08",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 60600,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "12153000010640000000",
-      "addr": "",
-      "case": "CE-827418",
-      "kind": "CodeEnf",
-      "status": "Open - Ticketing",
-      "open_violations": "11",
-      "opened": 1744761600000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12153000010640000000",
-      "addr": "",
-      "owed": 4658.42,
-      "interest": 414.59
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 140
-  },
-  {
-   "tag": "10557000010290000000",
-   "cid": "10557000010290000000",
-   "addr": "71 WARNER ST",
-   "zip": "14606",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Mendez Rafael C",
-   "careof": "",
-   "mail": "108 LEDGEWOOD DR",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14615",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1883,
-   "value": 96400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-11-19",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 96400,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10557000010290000000",
-      "addr": "",
-      "case": "728030",
-      "kind": "CodeEnf",
-      "status": "Open-In City Court",
-      "open_violations": "68",
-      "opened": 1634688000000
-     },
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10557000010290000000",
-      "addr": "",
-      "case": "742956",
-      "kind": "Referral",
-      "status": "Open",
-      "open_violations": "2",
-      "opened": 1657584000000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10557000010290000000",
-      "addr": "",
-      "owed": 3462.69,
-      "interest": 168.79
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 140
-  },
-  {
-   "tag": "10559000020190000000",
-   "cid": "10559000020190000000",
-   "addr": "57 MONTROSE ST",
-   "zip": "14608",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "State Capital Properties LLC",
-   "careof": "",
-   "mail": "3 E EVERGREEN RD",
-   "mail_city": "New City Ny",
-   "mail_state": "",
-   "mail_zip": "10956",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 81500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-03-31",
-   "sale_price": 18000,
-   "home_state": "NY",
-   "mkt": 81500,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "fire damage (city inspector)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "10559000020190000000",
-      "addr": "",
-      "case": "744711",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "19",
-      "opened": 1660176000000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10559000020190000000",
-      "addr": "",
-      "owed": 10860.69,
-      "interest": 632.17
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 30,
-      "label": "fire damage (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 135
-  },
-  {
-   "tag": "12033000020350000000",
-   "cid": "12033000020350000000",
-   "addr": "124 COLVIN ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "68 Garfield LLC",
-   "careof": "",
-   "mail": "68 GARFIELD ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14611",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 63000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-10-30",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 63000,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "12033000020350000000",
-      "addr": "",
-      "case": "463597",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "42",
-      "opened": 1265155200000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "12033000020350000000",
-      "addr": "",
-      "case": "CE-853219",
-      "kind": "Get Tough",
-      "status": "Open",
-      "open_violations": "1",
-      "opened": 1796169600000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12033000020350000000",
-      "addr": "",
-      "owed": 8408.26,
-      "interest": 554.97
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 130
-  },
-  {
-   "tag": "10558000020040000000",
-   "cid": "10558000020040000000",
-   "addr": "200-202 SHERMAN ST",
-   "zip": "14606",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Cohen Charmaine",
-   "careof": "",
-   "mail": "PO BOX",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14617",
-   "occ": null,
-   "landuse": "2 Family Residential",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1910,
-   "value": 52600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2006-04-21",
-   "sale_price": 51500,
-   "home_state": "NY",
-   "mkt": 52600,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "10558000020040000000",
-      "addr": "",
-      "case": "CE-826669",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "21",
-      "opened": 1742515200000
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 130
-  },
-  {
-   "tag": "10627000020150010000",
-   "cid": "10627000020150010000",
-   "addr": "81 FERNWOOD AVE",
-   "zip": "14621",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Marable Mary",
-   "careof": "",
-   "mail": "81 FERNWOOD AVE",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14621",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1856,
-   "value": 80000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2007-01-11",
-   "sale_price": 74200,
-   "home_state": "NY",
-   "mkt": 80000,
-   "score": 100,
-   "why": [
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "fire damage (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "10627000020150010000",
-      "addr": "",
-      "case": "747214",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "23",
-      "opened": 1664236800000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10627000020150010000",
-      "addr": "",
-      "owed": 2921.75,
-      "interest": 116.27
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 30,
-      "label": "fire damage (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 130
-  },
-  {
-   "tag": "10578000020090000000",
-   "cid": "10578000020090000000",
-   "addr": "1469 JAY ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Fund 1 LLC",
-   "careof": "",
-   "mail": "1469 JAY ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14611",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 75000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-07-19",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 75000,
-   "score": 100,
-   "why": [
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "10578000020090000000",
-      "addr": "",
-      "case": "732815",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "13",
-      "opened": 1646870400000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "10578000020090000000",
-      "addr": "",
-      "owed": 28963.9,
-      "interest": 4221.7
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 125
-  },
-  {
-   "tag": "13524000010350000000",
-   "cid": "13524000010350000000",
-   "addr": "516 POST AVE",
-   "zip": "14619",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Sparks Josie M",
-   "careof": "",
-   "mail": "516 POST AVE",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14619",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1930,
-   "value": 136200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "NY",
-   "mkt": 136200,
-   "score": 100,
-   "why": [
-    "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)",
-    "city taxes past due",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "13524000010350000000",
-      "addr": "",
-      "case": "CE-827515",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "27",
-      "opened": 1745280000000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "13524000010350000000",
-      "addr": "",
-      "case": "CE-851185",
-      "kind": "Get Tough",
-      "status": "Open - Ticketing",
-      "open_violations": "1",
-      "opened": 1789344000000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "13524000010350000000",
-      "addr": "",
-      "owed": 3298.0,
-      "interest": 147.62
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 125
-  },
-  {
-   "tag": "12051000010200000000",
-   "cid": "12051000010200000000",
-   "addr": "136 CLIFTON ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Gibson Carol R",
-   "careof": "",
-   "mail": "18 DOVER CT",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14624",
-   "occ": null,
-   "landuse": "3 Family Residential",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1870,
-   "value": 79200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2013-11-08",
-   "sale_price": 1,
-   "home_state": "NY",
-   "mkt": 79200,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "12051000010200000000",
-      "addr": "",
-      "case": "719748",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "10",
-      "opened": 1624924800000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12051000010200000000",
-      "addr": "",
-      "owed": 7791.23,
-      "interest": 794.78
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 120
-  },
-  {
-   "tag": "12083000020330000000",
-   "cid": "12083000020330000000",
-   "addr": "269 MAGNOLIA ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Smith Julius",
-   "careof": "",
-   "mail": "368 SAWYER ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14619",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 79300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-06-09",
-   "sale_price": 5000,
-   "home_state": "NY",
-   "mkt": 79300,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open demolition case (city code enforcement)",
-    "city taxes past due",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "12083000020330000000",
-      "addr": "",
-      "case": "576273",
-      "kind": "Demolition",
-      "status": "Open - Ticketing",
-      "open_violations": "18",
-      "opened": 1430352000000
-     }
-    ],
-    "tax_late": [
-     {
-      "sig": "tax_late",
-      "weight": 30,
-      "label": "city taxes past due",
-      "tag": "12083000020330000000",
-      "addr": "",
-      "owed": 15558.97,
-      "interest": 1625.13
      }
     ],
     "vacant": [
@@ -1793,6 +956,168 @@
    "score_raw": 120
   },
   {
+   "tag": "10579000030490010000",
+   "cid": "10579000030490010000",
+   "addr": "61 BARKER ST",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Akram Mohammed Z",
+   "careof": "",
+   "mail": "670 JAY ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14611",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1875,
+   "value": 119000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-02-03",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 119000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10579000030490010000",
+      "addr": "",
+      "case": "CE-808303",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "16",
+      "opened": 1700438400000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "10579000030490010000",
+      "addr": "",
+      "owed": 17091.75,
+      "interest": 1615.41
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 120
+  },
+  {
+   "tag": "09181000010640000000",
+   "cid": "09181000010640000000",
+   "addr": "104-106 DAYTON ST",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Dixon Frederick",
+   "careof": "",
+   "mail": "125 WAKEFIELD ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14621",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1910,
+   "value": 109100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-02-03",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 109100,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "09181000010640000000",
+      "addr": "",
+      "case": "457441",
+      "kind": "Survey",
+      "status": "Open - Ticketing",
+      "open_violations": "12",
+      "opened": 1255564800000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "09181000010640000000",
+      "addr": "",
+      "owed": 6702.88,
+      "interest": 362.92
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 115
+  },
+  {
    "tag": "10657000020400010000",
    "cid": "10657000020400010000",
    "addr": "120 PORTLAND AVE",
@@ -1901,6 +1226,87 @@
       "addr": "",
       "owed": 2968.09,
       "interest": 112.88
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 115
+  },
+  {
+   "tag": "12153000010640000000",
+   "cid": "12153000010640000000",
+   "addr": "25 CADY ST",
+   "zip": "14608",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Tisdale James",
+   "careof": "",
+   "mail": "177 THIRD ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14605",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 60600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2015-05-08",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 60600,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "12153000010640000000",
+      "addr": "",
+      "case": "CE-827418",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "11",
+      "opened": 1744761600000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12153000010640000000",
+      "addr": "",
+      "owed": 4658.42,
+      "interest": 414.59
      }
     ],
     "dangerous": [
@@ -2073,65 +1479,83 @@
    "score_raw": 115
   },
   {
-   "tag": "09163000020030000000",
-   "cid": "09163000020030000000",
-   "addr": "547-549 REMINGTON ST",
-   "zip": "14621",
+   "tag": "10557000010290000000",
+   "cid": "10557000010290000000",
+   "addr": "71 WARNER ST",
+   "zip": "14606",
    "county": "Monroe County (City of Rochester)",
    "muni": "Rochester",
-   "owner": "Palmer Dannie Jasper I",
+   "owner": "Mendez Rafael C",
    "careof": "",
-   "mail": "118 RUGBY AVE",
+   "mail": "108 LEDGEWOOD DR",
    "mail_city": "Rochester Ny",
    "mail_state": "",
-   "mail_zip": "14619",
+   "mail_zip": "14615",
    "occ": null,
    "landuse": "2 Family Residential",
    "units": 2,
    "sqft": null,
    "res_sqft": null,
-   "year": 1920,
-   "value": 60500,
+   "year": 1883,
+   "value": 96400,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2025-10-16",
+   "sale_date": "2025-11-19",
    "sale_price": 1,
    "home_state": "NY",
-   "mkt": 60500,
+   "mkt": 96400,
    "score": 100,
    "why": [
     "absentee",
-    "open demolition case (city code enforcement)",
     "open code case with unfixed violations (city)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
     "vacant house (city vacant list)"
    ],
    "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "09163000020030000000",
-      "addr": "",
-      "case": "705840",
-      "kind": "Demolition",
-      "status": "Open - Default",
-      "open_violations": "48",
-      "opened": 1606780800000
-     }
-    ],
     "code_case": [
      {
       "sig": "code_case",
       "weight": 25,
       "label": "open code case with unfixed violations (city)",
-      "tag": "09163000020030000000",
+      "tag": "10557000010290000000",
       "addr": "",
-      "case": "CE-807366",
+      "case": "728030",
+      "kind": "CodeEnf",
+      "status": "Open-In City Court",
+      "open_violations": "68",
+      "opened": 1634688000000
+     },
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10557000010290000000",
+      "addr": "",
+      "case": "742956",
       "kind": "Referral",
-      "status": "Open - Ticketing",
-      "open_violations": "20",
-      "opened": 1698019200000
+      "status": "Open",
+      "open_violations": "2",
+      "opened": 1657584000000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "10557000010290000000",
+      "addr": "",
+      "owed": 3462.69,
+      "interest": 168.79
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -2148,36 +1572,37 @@
    "score_raw": 115
   },
   {
-   "tag": "10584000020190000000",
-   "cid": "10584000020190000000",
-   "addr": "58-60 WAREHOUSE ST",
-   "zip": "14608",
+   "tag": "12033000020350000000",
+   "cid": "12033000020350000000",
+   "addr": "124 COLVIN ST",
+   "zip": "14611",
    "county": "Monroe County (City of Rochester)",
    "muni": "Rochester",
-   "owner": "Hatira Llc",
+   "owner": "68 Garfield LLC",
    "careof": "",
-   "mail": "104 LILL ST",
+   "mail": "68 GARFIELD ST",
    "mail_city": "Rochester Ny",
    "mail_state": "",
-   "mail_zip": "14621",
+   "mail_zip": "14611",
    "occ": null,
-   "landuse": "Multiple Residential",
+   "landuse": "1 Family Residential",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
-   "year": 1900,
-   "value": 50000,
+   "year": 1910,
+   "value": 63000,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2019-02-01",
-   "sale_price": 23500,
+   "sale_date": "2026-10-30",
+   "sale_price": 1,
    "home_state": "NY",
-   "mkt": 50000,
+   "mkt": 63000,
    "score": 100,
    "why": [
     "absentee",
     "open demolition case (city code enforcement)",
-    "marked dangerous (city inspector)",
+    "open code case with unfixed violations (city)",
+    "city taxes past due",
     "vacant house (city vacant list)",
     "investor owned"
    ],
@@ -2187,90 +1612,38 @@
       "sig": "demolish",
       "weight": 45,
       "label": "open demolition case (city code enforcement)",
-      "tag": "10584000020190000000",
+      "tag": "12033000020350000000",
       "addr": "",
-      "case": "666153",
+      "case": "463597",
       "kind": "Demolition",
       "status": "Open - Ticketing",
-      "open_violations": "13",
-      "opened": 1551830400000
+      "open_violations": "42",
+      "opened": 1265155200000
      }
     ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": [],
-   "score_raw": 115
-  },
-  {
-   "tag": "10778000010860000000",
-   "cid": "10778000010860000000",
-   "addr": "245 BRECK ST",
-   "zip": "14609",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Fuller Vanessa",
-   "careof": "",
-   "mail": "0245 BRECK ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14609",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1900,
-   "value": 105700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2002-07-24",
-   "sale_price": 34900,
-   "home_state": "NY",
-   "mkt": 105700,
-   "score": 100,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
     "code_case": [
      {
       "sig": "code_case",
       "weight": 25,
       "label": "open code case with unfixed violations (city)",
-      "tag": "10778000010860000000",
+      "tag": "12033000020350000000",
       "addr": "",
-      "case": "CE-811264",
-      "kind": "Exterior",
-      "status": "Open - Ticketing",
-      "open_violations": "12",
-      "opened": 1710720000000
+      "case": "CE-853219",
+      "kind": "Get Tough",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1796169600000
      }
     ],
-    "dangerous": [
+    "tax_late": [
      {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12033000020350000000",
+      "addr": "",
+      "owed": 8408.26,
+      "interest": 554.97
      }
     ],
     "vacant": [
@@ -2284,7 +1657,7 @@
    },
    "as_of": "2026-12-13",
    "tags": [],
-   "score_raw": 110
+   "score_raw": 105
   },
   {
    "tag": "09076000010500000000",
@@ -2626,6 +1999,103 @@
       "addr": "",
       "owed": 5526.31,
       "interest": 360.99
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": [],
+   "score_raw": 105
+  },
+  {
+   "tag": "10583000020220000000",
+   "cid": "10583000020220000000",
+   "addr": "575 SMITH ST",
+   "zip": "14608",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Max Master Group LLC",
+   "careof": "",
+   "mail": "186 CENTRAL PARK",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "10605",
+   "occ": null,
+   "landuse": "Multiple Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1915,
+   "value": 75000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-07-14",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 75000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "open code case with unfixed violations (city)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10583000020220000000",
+      "addr": "",
+      "case": "678424",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "77",
+      "opened": 1564704000000
+     }
+    ],
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10583000020220000000",
+      "addr": "",
+      "case": "CE-853417",
+      "kind": "Get Tough",
+      "status": "Open",
+      "open_violations": "1",
+      "opened": 1796947200000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "10583000020220000000",
+      "addr": "",
+      "owed": 23039.23,
+      "interest": 6574.84
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -3793,6 +3263,85 @@
       "addr": "",
       "owed": 30495.75,
       "interest": 2342.15
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "12043000020690000000",
+   "cid": "12043000020690000000",
+   "addr": "14 CHURCHLEA PL",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Jones Jayquon",
+   "careof": "",
+   "mail": "14 CHURCHLEA PL",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14611",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 60500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-08-25",
+   "sale_price": 17000,
+   "home_state": "NY",
+   "mkt": 60500,
+   "score": 100,
+   "why": [
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "12043000020690000000",
+      "addr": "",
+      "case": "CE-807160",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "10",
+      "opened": 1697155200000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "12043000020690000000",
+      "addr": "",
+      "owed": 2225.03,
+      "interest": 126.11
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -6947,6 +6496,91 @@
    "tags": []
   },
   {
+   "tag": "13524000010350000000",
+   "cid": "13524000010350000000",
+   "addr": "516 POST AVE",
+   "zip": "14619",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Sparks Josie M",
+   "careof": "",
+   "mail": "516 POST AVE",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14619",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1930,
+   "value": 136200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "NY",
+   "mkt": 136200,
+   "score": 100,
+   "why": [
+    "open demolition case (city code enforcement)",
+    "open code case with unfixed violations (city)",
+    "city taxes past due",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "13524000010350000000",
+      "addr": "",
+      "case": "CE-827515",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "27",
+      "opened": 1745280000000
+     }
+    ],
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "13524000010350000000",
+      "addr": "",
+      "case": "CE-851185",
+      "kind": "Get Tough",
+      "status": "Open - Ticketing",
+      "open_violations": "1",
+      "opened": 1789344000000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "13524000010350000000",
+      "addr": "",
+      "owed": 3298.0,
+      "interest": 147.62
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "09165000030760000000",
    "cid": "09165000030760000000",
    "addr": "54 KOSCIUSKO ST",
@@ -8327,119 +7961,51 @@
    "tags": []
   },
   {
-   "tag": "09171000020530000000",
-   "cid": "09171000020530000000",
-   "addr": "30 WEAVER ST",
-   "zip": "14621",
+   "tag": "10558000020040000000",
+   "cid": "10558000020040000000",
+   "addr": "200-202 SHERMAN ST",
+   "zip": "14606",
    "county": "Monroe County (City of Rochester)",
    "muni": "Rochester",
-   "owner": "Hatira Llc",
+   "owner": "Cohen Charmaine",
    "careof": "",
-   "mail": "104 LILL ST",
+   "mail": "PO BOX",
    "mail_city": "Rochester Ny",
    "mail_state": "",
-   "mail_zip": "14621",
+   "mail_zip": "14617",
    "occ": null,
    "landuse": "2 Family Residential",
    "units": 2,
    "sqft": null,
    "res_sqft": null,
-   "year": 1920,
-   "value": 56500,
+   "year": 1910,
+   "value": 52600,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2019-04-16",
-   "sale_price": 350000,
+   "sale_date": "2006-04-21",
+   "sale_price": 51500,
    "home_state": "NY",
-   "mkt": 56500,
-   "score": 95,
-   "why": [
-    "absentee",
-    "open code case with unfixed violations (city)",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)",
-    "investor owned"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "09171000020530000000",
-      "addr": "",
-      "case": "CE-823203",
-      "kind": "Referral",
-      "status": "Open - Ticketing",
-      "open_violations": "2",
-      "opened": 1729814400000
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "10555000030610000000",
-   "cid": "10555000030610000000",
-   "addr": "100 ROCKVIEW TER",
-   "zip": "14606",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Reyes Aydan William",
-   "careof": "",
-   "mail": "100 ROCKVIEW TER",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14606",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1926,
-   "value": 103500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-07-07",
-   "sale_price": 180000,
-   "home_state": "NY",
-   "mkt": 103500,
+   "mkt": 52600,
    "score": 90,
    "why": [
-    "open code case with unfixed violations (city)",
+    "absentee",
+    "open demolition case (city code enforcement)",
     "marked dangerous (city inspector)",
     "vacant house (city vacant list)"
    ],
    "signals": {
-    "code_case": [
+    "demolish": [
      {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "10555000030610000000",
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10558000020040000000",
       "addr": "",
-      "case": "727078",
-      "kind": "CodeEnf",
+      "case": "CE-826669",
+      "kind": "Demolition",
       "status": "Open - Ticketing",
-      "open_violations": "2",
-      "opened": 1633305600000
+      "open_violations": "21",
+      "opened": 1742515200000
      }
     ],
     "dangerous": [
@@ -8522,6 +8088,80 @@
    "tags": []
   },
   {
+   "tag": "09163000020030000000",
+   "cid": "09163000020030000000",
+   "addr": "547-549 REMINGTON ST",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Palmer Dannie Jasper I",
+   "careof": "",
+   "mail": "118 RUGBY AVE",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14619",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 60500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-10-16",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 60500,
+   "score": 90,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "open code case with unfixed violations (city)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "09163000020030000000",
+      "addr": "",
+      "case": "705840",
+      "kind": "Demolition",
+      "status": "Open - Default",
+      "open_violations": "48",
+      "opened": 1606780800000
+     }
+    ],
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "09163000020030000000",
+      "addr": "",
+      "case": "CE-807366",
+      "kind": "Referral",
+      "status": "Open - Ticketing",
+      "open_violations": "20",
+      "opened": 1698019200000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "12068000030110000000",
    "cid": "12068000030110000000",
    "addr": "672 JEFFERSON AVE",
@@ -8566,73 +8206,6 @@
       "status": "Open - Ticketing",
       "open_violations": "38",
       "opened": 1551916800000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "vacant house (city vacant list)",
-      "value": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
-   "tag": "13527000010820000000",
-   "cid": "13527000010820000000",
-   "addr": "92 SAWYER ST",
-   "zip": "14619",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Stahlman Landon",
-   "careof": "",
-   "mail": "92 SAWYER ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14619",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1906,
-   "value": 55000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-03-19",
-   "sale_price": 166000,
-   "home_state": "NY",
-   "mkt": 55000,
-   "score": 90,
-   "why": [
-    "open code case with unfixed violations (city)",
-    "marked dangerous (city inspector)",
-    "vacant house (city vacant list)"
-   ],
-   "signals": {
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "13527000010820000000",
-      "addr": "",
-      "case": "754876",
-      "kind": "Complaint",
-      "status": "Open - Ticketing",
-      "open_violations": "7",
-      "opened": 1681344000000
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "marked dangerous (city inspector)",
-      "value": "Yes"
      }
     ],
     "vacant": [
@@ -9065,6 +8638,86 @@
       "addr": "",
       "owed": 5043.66,
       "interest": 204.4
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "10578000020090000000",
+   "cid": "10578000020090000000",
+   "addr": "1469 JAY ST",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Fund 1 LLC",
+   "careof": "",
+   "mail": "1469 JAY ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14611",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 75000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-07-19",
+   "sale_price": 1,
+   "home_state": "NY",
+   "mkt": 75000,
+   "score": 85,
+   "why": [
+    "open demolition case (city code enforcement)",
+    "city taxes past due",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10578000020090000000",
+      "addr": "",
+      "case": "732815",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "13",
+      "opened": 1646870400000
+     }
+    ],
+    "tax_late": [
+     {
+      "sig": "tax_late",
+      "weight": 30,
+      "label": "city taxes past due",
+      "tag": "10578000020090000000",
+      "addr": "",
+      "owed": 28963.9,
+      "interest": 4221.7
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -9650,6 +9303,74 @@
       "addr": "",
       "owed": 6829.84,
       "interest": 815.68
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "10778000010860000000",
+   "cid": "10778000010860000000",
+   "addr": "245 BRECK ST",
+   "zip": "14609",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Fuller Vanessa",
+   "careof": "",
+   "mail": "0245 BRECK ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14609",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 105700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-07-24",
+   "sale_price": 34900,
+   "home_state": "NY",
+   "mkt": 105700,
+   "score": 85,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10778000010860000000",
+      "addr": "",
+      "case": "CE-811264",
+      "kind": "Exterior",
+      "status": "Open - Ticketing",
+      "open_violations": "12",
+      "opened": 1710720000000
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -26459,6 +26180,75 @@
    "tags": []
   },
   {
+   "tag": "10584000020190000000",
+   "cid": "10584000020190000000",
+   "addr": "58-60 WAREHOUSE ST",
+   "zip": "14608",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Hatira Llc",
+   "careof": "",
+   "mail": "104 LILL ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14621",
+   "occ": null,
+   "landuse": "Multiple Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1900,
+   "value": 50000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-02-01",
+   "sale_price": 23500,
+   "home_state": "NY",
+   "mkt": 50000,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open demolition case (city code enforcement)",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "10584000020190000000",
+      "addr": "",
+      "case": "666153",
+      "kind": "Demolition",
+      "status": "Open - Ticketing",
+      "open_violations": "13",
+      "opened": 1551830400000
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "12033000020240000000",
    "cid": "12033000020240000000",
    "addr": "589 MAPLE ST",
@@ -31302,70 +31092,6 @@
    "tags": []
   },
   {
-   "tag": "12051000010230000000",
-   "cid": "12051000010230000000",
-   "addr": "142 CLIFTON ST",
-   "zip": "14611",
-   "county": "Monroe County (City of Rochester)",
-   "muni": "Rochester",
-   "owner": "Green Jasinta",
-   "careof": "",
-   "mail": "142 CLIFTON ST",
-   "mail_city": "Rochester Ny",
-   "mail_state": "",
-   "mail_zip": "14611",
-   "occ": null,
-   "landuse": "1 Family Residential",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1890,
-   "value": 99000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-04-24",
-   "sale_price": 75000,
-   "home_state": "NY",
-   "mkt": 99000,
-   "score": 70,
-   "why": [
-    "open demolition case (city code enforcement)",
-    "open code case with unfixed violations (city)"
-   ],
-   "signals": {
-    "demolish": [
-     {
-      "sig": "demolish",
-      "weight": 45,
-      "label": "open demolition case (city code enforcement)",
-      "tag": "12051000010230000000",
-      "addr": "",
-      "case": "CE-838006",
-      "kind": "Demolition",
-      "status": "Open",
-      "open_violations": "0",
-      "opened": 1761696000000
-     }
-    ],
-    "code_case": [
-     {
-      "sig": "code_case",
-      "weight": 25,
-      "label": "open code case with unfixed violations (city)",
-      "tag": "12051000010230000000",
-      "addr": "",
-      "case": "CE-832616",
-      "kind": "Referral",
-      "status": "Open - Default",
-      "open_violations": "2",
-      "opened": 1750204800000
-     }
-    ]
-   },
-   "as_of": "2026-12-13",
-   "tags": []
-  },
-  {
    "tag": "10756000030570000000",
    "cid": "10756000030570000000",
    "addr": "142 MCKINLEY ST",
@@ -34155,6 +33881,75 @@
       "status": "Open - Ticketing",
       "open_violations": "7",
       "opened": 1642636800000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "09171000020530000000",
+   "cid": "09171000020530000000",
+   "addr": "30 WEAVER ST",
+   "zip": "14621",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Hatira Llc",
+   "careof": "",
+   "mail": "104 LILL ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14621",
+   "occ": null,
+   "landuse": "2 Family Residential",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 56500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-04-16",
+   "sale_price": 350000,
+   "home_state": "NY",
+   "mkt": 56500,
+   "score": 70,
+   "why": [
+    "absentee",
+    "open code case with unfixed violations (city)",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "09171000020530000000",
+      "addr": "",
+      "case": "CE-823203",
+      "kind": "Referral",
+      "status": "Open - Ticketing",
+      "open_violations": "2",
+      "opened": 1729814400000
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -38353,6 +38148,73 @@
    "tags": []
   },
   {
+   "tag": "10555000030610000000",
+   "cid": "10555000030610000000",
+   "addr": "100 ROCKVIEW TER",
+   "zip": "14606",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Reyes Aydan William",
+   "careof": "",
+   "mail": "100 ROCKVIEW TER",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14606",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1926,
+   "value": 103500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-07-07",
+   "sale_price": 180000,
+   "home_state": "NY",
+   "mkt": 103500,
+   "score": 65,
+   "why": [
+    "open code case with unfixed violations (city)",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "10555000030610000000",
+      "addr": "",
+      "case": "727078",
+      "kind": "CodeEnf",
+      "status": "Open - Ticketing",
+      "open_violations": "2",
+      "opened": 1633305600000
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
    "tag": "10534000010510000000",
    "cid": "10534000010510000000",
    "addr": "114 GLENDALE PARK",
@@ -38459,6 +38321,73 @@
       "addr": "",
       "owed": 6244.26,
       "interest": 460.64
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "vacant house (city vacant list)",
+      "value": "Y"
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "13527000010820000000",
+   "cid": "13527000010820000000",
+   "addr": "92 SAWYER ST",
+   "zip": "14619",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Stahlman Landon",
+   "careof": "",
+   "mail": "92 SAWYER ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14619",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1906,
+   "value": 55000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-03-19",
+   "sale_price": 166000,
+   "home_state": "NY",
+   "mkt": 55000,
+   "score": 65,
+   "why": [
+    "open code case with unfixed violations (city)",
+    "marked dangerous (city inspector)",
+    "vacant house (city vacant list)"
+   ],
+   "signals": {
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "13527000010820000000",
+      "addr": "",
+      "case": "754876",
+      "kind": "Complaint",
+      "status": "Open - Ticketing",
+      "open_violations": "7",
+      "opened": 1681344000000
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "marked dangerous (city inspector)",
+      "value": "Yes"
      }
     ],
     "vacant": [
@@ -123480,6 +123409,70 @@
       "status": "Open - Default",
       "open_violations": "8",
       "opened": 1777420800000
+     }
+    ]
+   },
+   "as_of": "2026-12-13",
+   "tags": []
+  },
+  {
+   "tag": "12051000010230000000",
+   "cid": "12051000010230000000",
+   "addr": "142 CLIFTON ST",
+   "zip": "14611",
+   "county": "Monroe County (City of Rochester)",
+   "muni": "Rochester",
+   "owner": "Green Jasinta",
+   "careof": "",
+   "mail": "142 CLIFTON ST",
+   "mail_city": "Rochester Ny",
+   "mail_state": "",
+   "mail_zip": "14611",
+   "occ": null,
+   "landuse": "1 Family Residential",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1890,
+   "value": 99000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-04-24",
+   "sale_price": 75000,
+   "home_state": "NY",
+   "mkt": 99000,
+   "score": 45,
+   "why": [
+    "open demolition case (city code enforcement)",
+    "open code case with unfixed violations (city)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "open demolition case (city code enforcement)",
+      "tag": "12051000010230000000",
+      "addr": "",
+      "case": "CE-838006",
+      "kind": "Demolition",
+      "status": "Open",
+      "open_violations": "0",
+      "opened": 1761696000000
+     }
+    ],
+    "code_case": [
+     {
+      "sig": "code_case",
+      "weight": 25,
+      "label": "open code case with unfixed violations (city)",
+      "tag": "12051000010230000000",
+      "addr": "",
+      "case": "CE-832616",
+      "kind": "Referral",
+      "status": "Open - Default",
+      "open_violations": "2",
+      "opened": 1750204800000
      }
     ]
    },
