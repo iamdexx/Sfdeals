@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { AppShell } from "@/components/Nav.tsx";
 import { getMarkets } from "@/lib/data.ts";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE, SITE_NAME } from "@/lib/site.ts";
 import { DEFAULT_THEME, themeScript } from "@/lib/theme.ts";
 import "./globals.css";
 
@@ -9,8 +10,11 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const display = Bricolage_Grotesque({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display-face", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "SF Deals: distressed property leads from public records", template: "%s · SF Deals" },
-  description: "Motivated-seller leads ranked by distress score: tax defaults, code cases, vacancies and more, refreshed from public records.",
+  metadataBase: new URL(SITE),
+  title: { default: DEFAULT_TITLE, template: "%s · SF Deals" },
+  description: DEFAULT_DESCRIPTION,
+  openGraph: { siteName: SITE_NAME, type: "website", locale: "en_US" },
+  twitter: { card: "summary" },
 };
 export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F6F3EE" }, { media: "(prefers-color-scheme: dark)", color: "#1B1814" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
 

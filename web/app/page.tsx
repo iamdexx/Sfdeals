@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ChatView, type Prompt, type TopDeal } from "@/components/Assistant.tsx";
 import { Feed, Hero, HotFeed, Reveal, type HotItem } from "@/components/Hook.tsx";
 import { getMarkets, getPulse } from "@/lib/data.ts";
 import { TOOLS } from "@/lib/nav.ts";
 import { ASK_TITLE } from "@/lib/pitch.ts";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMeta } from "@/lib/site.ts";
 
 // Home: one first screen with the pitch and the chat window side by side (the chat scrolls inside its own window, so
 // the page never grows); below it a compact "Hottest now | Live from public records" pair, how it works, markets and
@@ -14,6 +16,8 @@ const PHOTOS = [
   { src: "/img/abandoned-mosca.svg", alt: "An abandoned farmhouse on open land", step: "We score the owner", text: () => "Every property gets a seller score. The more signs of distress on record, the higher it ranks." },
   { src: "/img/hero-porch.svg", alt: "An older brick house with a lit porch at night", step: "You make the call", text: () => "Ask in plain English, save the deal, and see what to offer. Real addresses and owners, no sign-up." },
 ];
+
+export const metadata: Metadata = pageMeta({ title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/" });
 
 export default function Home() {
   const markets = getMarkets(), pulse = getPulse();

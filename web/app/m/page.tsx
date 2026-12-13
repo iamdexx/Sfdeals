@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { MarketGrid } from "@/components/ui.tsx";
 import { getMarkets } from "@/lib/data.ts";
+import { pageMeta } from "@/lib/site.ts";
 
-export const metadata: Metadata = { title: "All markets" };
+export function generateMetadata(): Metadata {
+  return { title: "All markets", ...pageMeta({ title: "All markets · SF Deals", path: "/m" }) };
+}
 
 export default function Markets() {
   const markets = getMarkets();
