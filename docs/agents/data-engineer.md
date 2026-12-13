@@ -44,7 +44,6 @@ Snapshot from `data/status.json` on `main` (heartbeat data commit `585492c`, 202
 |-----|------|------------------|--------------------|
 | P1 | Sacramento (`sacramen_ca`) stale since 2026-12-01 | Parcel layer returns 400 "Requested operation is not supported"; config already marks it `nonblocking` | Spec for a working public parcel source with owner/mailing fields, or a written note that it stays a nonblocking known gap. If fixed: Code Engineer pushes, next heartbeat shows `status: ok`, QA confirms live. |
 | P1 | Riverside (`riversid_ca`) stale since 2026-12-11 | County parcel and tax-sale layers answer HTTP 403 to runners; `nonblocking` | Same as Sacramento. No spec that gets around the 403. |
-| P1 | Cleveland (`clevelan_oh`) stale since 2026-12-11 | Parcels layer: 499 "Token Required". **Waiting on Deaven** for the token decision. | Deaven decides. If approved, Deaven stores the token as a GitHub Actions secret and code reads it by env var name only. Until then previous leads stay marked stale. |
 | P1 | Cincinnati (`cincinna_oh`) stale since 2026-12-09 | Hamilton County signals: 400 "Invalid or missing input parameters" | Fix spec handed to Code Engineer; after its commit the next heartbeat shows `status: ok`; QA confirms the market page shows fresh data. |
 | P1 | Tucson (`tucson_az`) stale since 2026-12-10 | Pima County signals: HTTP 307 redirect | Same as Cincinnati. |
 | P2 | Boston (`boston_ma`) stale since 2026-12-11 | Suffolk County signals: 404 "Service not found" | Same as Cincinnati. |
@@ -55,6 +54,12 @@ Snapshot from `data/status.json` on `main` (heartbeat data commit `585492c`, 202
 | P2 | Detroit (`detroit_mi`) stale since 2026-12-12 | Wayne County blight: HTTP 504 gateway timeout (may be transient) | Recheck on the next heartbeat; spec retry or smaller pages if it keeps timing out. |
 | P2 | Branches waiting on Deaven | `feat/metro-sources` (adds Syracuse, Nashville, Tulsa; Socrata reader; ArcGIS paging fix) and `feat/obituary-signal` | Deaven decides the merge. Nobody merges without his decision. After a merge, confirm the heartbeat still refreshes the affected markets. |
 | P3 | Freshness watch | `sfdeals/status.py` marks a market stale if its last good pull is over 6 h behind the newest market | Every 6-hour report lists each market as ok, stale or missing, with the reason. |
+
+### Skipped / deferred indefinitely (not in the active queue)
+
+| Item | Decision | What to do |
+|------|----------|------------|
+| Cleveland county parcels (`clevelan_oh`): Cuyahoga County layer `gis.cuyahogacounty.gov/server/rest/services/Open_Data_Parcels/MapServer/1` | **Skipped and deferred indefinitely** (Deaven, 2026-12-13). The layer returns 499 "Token Required", which means an ArcGIS sign-in. Do not pursue it, do not open an account, do not spend anything. | Cleveland runs on the public City of Cleveland ArcGIS layers only (parcels, violations, condemnations, board-up permits), which stay. If Cleveland still shows stale only because the county layer trips the source guard, spec a change that drops the county layer from the Cleveland config and hand it to Code Engineer. Listed in [`docs/sources-dropped.md`](../sources-dropped.md). |
 
 ## 3. Reporting cadence and format
 
@@ -74,7 +79,7 @@ Waiting on Deaven: <items>
 | Situation | Goes to |
 |-----------|---------|
 | New data source architecture, storage scaling, how freshness is computed | CEO Advisor |
-| Source needs a token, paid feed, account, or has terms-of-use concerns (Cleveland token) | Deaven |
+| Source needs a token, paid feed, account, or has terms-of-use concerns | Deaven (the Cleveland county sign-in is already closed: skipped indefinitely, Dec 13) |
 | Merge decisions for `feat/metro-sources`, `feat/obituary-signal` | Deaven (tracked by PM) |
 | Implementing any fix spec | Code Engineer |
 | Heartbeat workflow failures, alerting, workflow YAML changes | DevOps (Code Engineer) |
