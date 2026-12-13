@@ -1,4 +1,4 @@
-import json, re, socket, ssl, time, urllib.error, urllib.request, urllib.parse, gzip, os
+import json, re, ssl, time, urllib.request, urllib.parse, gzip, os
 from pathlib import Path
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
@@ -11,7 +11,6 @@ def set_market(m):
     """Select which data/<market>/ directory save() and load() use."""
     global MARKET
     MARKET = m
-    reset_host_timeouts(m)  # host skips last for one market run only
 
 
 def market_dir():
@@ -43,51 +42,27 @@ class _PortlessRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, strip_default_port(newurl))
 
 
-# Per-run host skip: once a source on a host ends in a connection or read timeout (after its retries), every later
-# request to that host in the same market run fails at once instead of waiting through the same timeouts again.
-# Kansas City (maps2.kcmo.org) spent ~6 min per source x 6 sources = 37 min this way. HTTP errors (403, 404, 500, 504)
-# are not timeouts and never trigger the skip. Reset when a market run starts (set_market).
-TIMED_OUT_HOSTS = {}  # market -> {host: the timeout error text that triggered the skip}
-
-
-class HostTimedOut(RuntimeError):
-    """A later source on a host that already timed out in this run; recorded as a failed source."""
-
-
-def reset_host_timeouts(market=None):
-    TIMED_OUT_HOSTS.pop(market or MARKET, None)
+# A host that times out twice in a row and has never answered in this process is treated as unreachable (runner
+# IP blocked, server down): every later fetch to it fails at once instead of burning retries x timeout per source.
+# One run is one market, so this cannot spill over to other markets. HTTP errors (4xx/5xx) never count.
+_HOST_TIMEOUTS = {}
+_HOST_OK = set()
+_CIRCUIT_AFTER = 2
 
 
 def _is_timeout(e):
-    if isinstance(e, urllib.error.HTTPError):  # an HTTP answer came back: not a timeout
-        return False
-    if isinstance(e, (TimeoutError, socket.timeout)):
-        return True
-    reason = getattr(e, "reason", None)
-    if isinstance(reason, (TimeoutError, socket.timeout)):
-        return True
-    return "timed out" in str(e).lower()
+    r = getattr(e, "reason", e)
+    return isinstance(r, TimeoutError) or "timed out" in str(r).lower()
 
 
-def _host(url):
-    return (urllib.parse.urlsplit(url).hostname or "").lower()
+def reset_circuit():
+    _HOST_TIMEOUTS.clear(); _HOST_OK.clear()
 
 
 def fetch(url, data=None, headers=None, timeout=60, retries=3):
-    host = _host(url)
-    prior = TIMED_OUT_HOSTS.get(MARKET, {}).get(host)
-    if prior is not None:
-        raise HostTimedOut(f"skipped: host {host} already timed out earlier in this run ({prior}); not retried")
-    try:
-        return _fetch(url, data, headers, timeout, retries)
-    except Exception as e:
-        if _is_timeout(e):
-            TIMED_OUT_HOSTS.setdefault(MARKET, {})[host] = f"{type(e).__name__}: {str(e)[:120]}"
-            print(f"::warning title={MARKET} host timed out::{host}: {str(e)[:120]}; later sources on this host are skipped this run", flush=True)
-        raise
-
-
-def _fetch(url, data=None, headers=None, timeout=60, retries=3):
+    host = urllib.parse.urlsplit(url).hostname or ""
+    if host not in _HOST_OK and _HOST_TIMEOUTS.get(host, 0) >= _CIRCUIT_AFTER:
+        raise TimeoutError(f"{host} unreachable: {_HOST_TIMEOUTS[host]} timeouts and no answer this run (circuit open)")
     h = {"User-Agent": UA, "Accept": "*/*"}
     if headers:
         h.update(headers)
@@ -98,9 +73,15 @@ def _fetch(url, data=None, headers=None, timeout=60, retries=3):
         try:
             req = urllib.request.Request(url, data=body, headers=h)
             with urllib.request.build_opener(_PortlessRedirect, urllib.request.HTTPSHandler(context=ctx)).open(req, timeout=timeout) as r:
-                return r.read()
+                out = r.read()
+            _HOST_OK.add(host); _HOST_TIMEOUTS.pop(host, None)
+            return out
         except Exception as e:  # noqa: BLE001
             last = e
+            if _is_timeout(e) and host not in _HOST_OK:
+                _HOST_TIMEOUTS[host] = _HOST_TIMEOUTS.get(host, 0) + 1
+                if _HOST_TIMEOUTS[host] >= _CIRCUIT_AFTER:
+                    break
             if ctx is None and "CERTIFICATE_VERIFY_FAILED" in str(e) and _cert_lenient(url):
                 # public records behind an expired government cert: read anyway, nothing secret is sent
                 ctx = ssl._create_unverified_context()
