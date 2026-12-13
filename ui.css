@@ -80,3 +80,7 @@ nav button::before{position:relative;z-index:0}
 /* /classic light theme, WCAG AA contrast: the active bottom-nav tab was #0f9d58 on the near-white nav (3.48:1); the stale-data note in the header is inline #f66 on #f4f6fa (2.64:1). Light theme only; dark theme unchanged. */
 [data-theme=light] nav button.on{color:#0c8349}
 [data-theme=light] #sub>span[style]{color:#cc2a1e!important}
+
+/* /classic light theme, WCAG AA contrast on every tab (QA on 50a191d): --acc #0f9d58 was the text of links, summaries and scores (3.5:1 on white cards, 3.24:1 on the page) and the background of primary buttons with white text (3.5:1). #0a7a43 gives white-on-green 5.42:1, green on the page 5.01:1, on cards 5.42:1, on --raise 4.78:1. The stale-data note (inline #f66) also appears inside .mut on the More tab (2.85:1 on white), so the #cc2a1e override now covers every inline #f66 span. Light theme only; dark theme unchanged. */
+[data-theme=light]{--acc:#0a7a43}
+[data-theme=light] span[style*="color:#f66"]{color:#cc2a1e!important}
