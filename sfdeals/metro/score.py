@@ -113,7 +113,10 @@ def run(key):
     tag_rules |= {x["name"] for c in cfg["counties"] for x in c.get("signals", []) if x.get("tag_only")}  # medium layers (311, eviction notices): same
     has_bld = {c["name"]: any(k in c["parcels"]["map"] for k in ("res_sqft", "year")) for c in cfg["counties"]}
     leads = []
+    max_units = cfg.get("max_units", 4)  # SF Deals targets 1-4 unit parcels; a county's "residential" layer can still carry apartments (LA: 'Five or more apartments'). max_units: 0 turns the cap off
     for p in parcels:
+        if max_units and units.get(p["tag"], 0) > max_units:  # raw count: a blank or zero unit count (shown as 1) is kept
+            continue
         s = {n: v for n, v in (sig.get(p["tag"]) or {}).items()
              if not (v[0].get("units_max") and not v[0].get("units_min", 1) <= units.get(p["tag"], 0) <= v[0]["units_max"])}
         p.pop("units_raw", None)
