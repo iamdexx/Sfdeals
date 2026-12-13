@@ -163,7 +163,7 @@ function tags(l){return SFDMetro.chips(l)}
 function card(l){const c=crm(l.tag);return SFDMetro.cardHtml(l,c.status,c.next).replace('<div class="card mt-row"','<div class="card mt-row" onclick="go(\'lead:'+l.tag+'\')"')}
 function todayView(){
   const d=today(),due=leads.filter(l=>{const c=S.crm[l.tag];return c&&c.next&&c.next<=d&&c.status!=='dead'});
-  const held=heldTags(),fresh=leads.filter(l=>held.has(l.tag)&&!touched(S.crm[l.tag]||{status:'new'})).sort((a,b)=>SFDMetro.rawScore(b)-SFDMetro.rawScore(a)).slice(0,25);
+  const held=heldTags(),fresh=leads.filter(l=>held.has(l.tag)&&!touched(S.crm[l.tag]||{status:'new'})).sort(SFDMetro.tieOrder).slice(0,25);
   M.innerHTML=`<h3>Follow-ups due (${due.length})</h3>${due.map(card).join('')||'<div class="mut">Nothing due.</div>'}
   <h3>Next 25 to call</h3><div class="mut">From your held list (since ${S.heldAt||today()}). Each one stays here until you log a call or set a status. Get more on the Leads tab with Refresh list.</div>${fresh.map(card).join('')||'<div class="mut">All held leads touched. Tap Refresh list on the Leads tab for more.</div>'}
   <div class="card mut">Rule: 20 dials a day. Log every call, even no answer, and set a next date. <a href="docs/call-script.md">Call script</a></div>`}
@@ -176,7 +176,7 @@ function holdSync(){
 const heldTags=()=>new Set((S.held||[]).map(h=>h.tag));
 const newSince=()=>{const t=heldTags();return leads.slice(0,HOLD).filter(l=>!t.has(l.tag)).length};
 function refreshList(){S.held=null;holdSync();leadsView()}
-const compareLeads=(a,b)=>SFDMetro.rawScore(b)-SFDMetro.rawScore(a)||a.addr.localeCompare(b.addr);
+const compareLeads=SFDMetro.tieOrder;  // raw score, families, newest signal date, address: same order as the pipeline
 // Leads = the shared metro template (metro-template.js), parameterized only by the metro name and its data path.
 function leadsView(){
   const held=heldTags(),rows=leads.filter(l=>held.has(l.tag)||touched(S.crm[l.tag]||{status:'new'})).sort(compareLeads);

@@ -80,3 +80,12 @@ test('score ties at the published cap of 100 break on score_raw first, then addr
   assert.equal(T.rawScore({score: 100, score_raw: 200}), 200); assert.equal(T.rawScore({score: 80}), 80);
   assert.ok(!/b\.score\s*-\s*a\.score/.test(fs.readFileSync(path.join(root, 'metro-template.js'), 'utf8') + html), 'no sort left on the clamped score alone');
 });
+
+test('lead order matches the pipeline: raw score, families, newest signal date, address; value is not a step',()=>{
+  const L=(addr,o)=>Object.assign({addr:addr,score:60},o);
+  const rows=[L('9 Z ST',{value:9e6}),L('1 A ST',{nfam:1,last_sig:'2026-01-01'}),L('2 B ST',{nfam:2}),L('3 C ST',{nfam:1,last_sig:'2026-11-01'}),L('4 D ST',{nfam:1,last_sig:'2026-11-01'}),L('5 E ST',{score:100,score_raw:145}),L('6 F ST',{score:100,score_raw:130})];
+  assert.deepEqual(rows.slice().sort(T.tieOrder).map(l=>l.addr),['5 E ST','6 F ST','2 B ST','3 C ST','4 D ST','1 A ST','9 Z ST']);
+});
+test('Leads tab sorts with the template tie order (no address-only or score-only comparator left)',()=>{
+  assert.match(html,/const compareLeads=SFDMetro\.tieOrder/);assert.match(html,/\.sort\(SFDMetro\.tieOrder\)\.slice\(0,25\)/);assert.ok(!/SFDMetro\.rawScore\(b\)-SFDMetro\.rawScore\(a\)/.test(html));
+});
