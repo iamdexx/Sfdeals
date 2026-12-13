@@ -15,7 +15,7 @@ const nf = (n: number) => n.toLocaleString("en-US");
 export function DealsTab({ markets }: { markets: Market[] }) {
   const act = activeMarket.use();
   const ready = useSyncExternalStore(() => () => {}, () => true, () => false); // false on the server and first paint, so no flash of the wrong view
-  const [changing, setChanging] = useState(false);
+  const [changing, setChanging] = useState(() => typeof location !== "undefined" && new URLSearchParams(location.search).has("pick")); // /deals?pick=1 opens the chooser
   useEffect(() => {
     const q = new URLSearchParams(location.search).get("m"); // share links: /deals?m=dallas_tx
     if (q && markets.some((x) => x.key === q)) selectMarket(q);

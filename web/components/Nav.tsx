@@ -46,8 +46,8 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const groups = q.trim() ? [] : groupMarkets(markets);
   const flat: M[] = q.trim() ? hits : [...favs.map(byKey), ...recent.filter((k) => !favs.includes(k)).map(byKey)].filter((m): m is M => !!m)
     .concat(groups.flatMap((g) => shut[g.region] ? [] : g.states.flatMap((s) => s.markets)));
-  // On the Deals tab, picking a market just switches it in place (the tab shows the active market's deals).
-  const go = (m?: M) => { if (!m) return; selectMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals") router.push(`/m/${m.key}`); };
+  // On the Deals tab and Cash buyers, picking a market just switches it in place (both follow the active market).
+  const go = (m?: M) => { if (!m) return; selectMarket(m.key); setOpen(false); setQ(""); if (path !== "/deals" && path !== "/tools/buyers") router.push(`/m/${m.key}`); };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
@@ -186,7 +186,7 @@ function History({ onNavigate }: { onNavigate?: () => void }) {
 const PRIMARY = ["/deals", "/assistant", "/tools/pipeline", "/tools/buyers"];
 const SHORT: Record<string, string> = { "/deals": "Deals", "/assistant": "Ask AI", "/tools/pipeline": "Saved", "/tools/buyers": "Cash buyers" };
 const tool = (href: string) => TOOLS.find((t) => t.href === href)!;
-const MORE = TOOLS.filter((t) => !PRIMARY.includes(t.href)); // Offer calculator, Markets
+const MORE = TOOLS.filter((t) => !PRIMARY.includes(t.href)); // Offer calculator. Markets are chosen in the Deals tab, not here.
 const isChat = (path: string) => path === "/" || path === "/assistant";
 
 /** Chat history: a drawer that only exists on the chat surfaces (/ and /assistant), like ChatGPT's collapsible sidebar. */
@@ -236,7 +236,7 @@ function Credits() {
 }
 
 /** Phone: bottom tab bar (Home, Deals, Ask AI, Saved, More). More opens a sheet with the rest. */
-function TabBar({ markets }: { markets: M[] }) {
+function TabBar() {
   const path = usePathname(), [more, setMore] = useState(false);
   const [lp, setLp] = useState(path);
   if (lp !== path) { setLp(path); setMore(false); }
@@ -266,8 +266,7 @@ function TabBar({ markets }: { markets: M[] }) {
                   <span><span className="block font-semibold">{t.label}</span><span className="block text-sm leading-snug text-muted">{t.desc}</span></span></Link></li>
               ))}
             </ul>
-            <div className="mt-3 flex items-center justify-between rounded-2xl bg-hover px-3 py-2"><span className="text-sm text-muted">Market</span><div className="ink-panel rounded-full"><MarketPicker markets={markets} /></div></div>
-            <div className="mt-2 flex items-center justify-between rounded-2xl bg-hover px-3 py-1"><span className="text-sm text-muted">Theme</span><ThemeToggle /></div>
+            <div className="mt-3 flex items-center justify-between rounded-2xl bg-hover px-3 py-1"><span className="text-sm text-muted">Theme</span><ThemeToggle /></div>
           </div>
         </div>
       )}
@@ -317,7 +316,7 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
       <CommandBar markets={markets} />
       <main id="main" className={home ? "@container mx-auto max-w-6xl px-4 pb-28 pt-3 md:pb-10 md:pt-5" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? "pb-[50dvh]" : "pb-28 md:pb-24"}`}>{children}</main>
       <AssistPanel markets={markets} />
-      <TabBar markets={markets} />
+      <TabBar />
     </div>
   );
 }

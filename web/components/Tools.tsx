@@ -10,12 +10,10 @@ const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en
 
 /** Active cash buyers per market, from data/<market>/buyers.json (deed records). */
 export function BuyersList({ markets }: { markets: { key: string; name: string; st: string }[] }) {
-  // Follows the shared active market (the nav switcher or "switch to …" in the chat); ?m= wins on first load.
+  // Follows the shared active market, which is chosen in the Deals tab (or the header switcher); ?m= wins on first load.
   const act = activeMarket.use();
-  const [pick, setPick] = useState("");
   useEffect(() => { const q = new URLSearchParams(location.search).get("m"); if (q && markets.some((x) => x.key === q)) setTimeout(() => selectMarket(q), 0); }, [markets]);
-  const mk = pick && pick === act ? pick : markets.some((x) => x.key === act) ? act : pick;
-  const setMk = (k: string) => { setPick(k); if (k) selectMarket(k); };
+  const mk = markets.some((x) => x.key === act) ? act : "";
   const [data, setData] = useState<{ mk: string; list: Buyer[] } | null>(null);
   useEffect(() => {
     if (!mk) return;
@@ -28,13 +26,12 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
     <div className="mx-auto max-w-3xl">
       <h1 className="text-2xl font-bold tracking-tight">Cash buyers</h1>
       <p className="mt-1 text-muted">Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.</p>
-      <label className="mt-6 block max-w-sm"><span className="text-sm font-medium">Market</span>
-        <select value={mk} onChange={(e) => setMk(e.target.value)} className="mt-1.5 h-11 w-full rounded-xl border border-line-strong bg-surface px-3 text-text focus:border-accent focus:outline-none">
-          <option value="">Choose a market</option>{markets.map((x) => <option key={x.key} value={x.key}>{x.name}, {x.st}</option>)}
-        </select>
-      </label>
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4">
+        <div className="min-w-0"><p className="text-xs font-semibold uppercase tracking-wide text-faint">Market</p><p className="truncate font-semibold">{m ? `${m.name}, ${m.st}` : "No market chosen yet"}</p></div>
+        <ButtonLink href="/deals?pick=1" variant="secondary">{m ? "Change market" : "Choose a market"}</ButtonLink>
+      </div>
       <div className="mt-6">
-        {!mk ? null : !list ? <Skeleton className="h-40" /> : !list.length ? (
+        {!mk ? <EmptyState title="Choose a market first" action={<ButtonLink href="/deals?pick=1">Choose a market</ButtonLink>}>Pick a city in the Deals tab and its cash buyers show up here.</EmptyState> : !list ? <Skeleton className="h-40" /> : !list.length ? (
           <EmptyState title={`No buyer list for ${m?.name} yet`}>We list buyers where the county publishes sale records we can read. Try another market.</EmptyState>
         ) : (
           <Card className="divide-y divide-line">
