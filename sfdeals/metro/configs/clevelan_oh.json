@@ -140,37 +140,6 @@
     }
    ],
    "lookup": "https://myplace.cuyahogacounty.gov/"
-  },
-  {
-   "name": "Cuyahoga County",
-   "parcels": {
-    "url": "https://gis.cuyahogacounty.gov/server/rest/services/Open_Data_Parcels/MapServer/1",
-    "page": 2000,
-    "where": "tax_luc = '5100' AND (mail_state <> 'OH' OR mail_addr_street NOT LIKE CONCAT(par_addr, ' %'))",
-    "map": {
-     "tag": "parcelpin",
-     "addr": [
-      "par_addr",
-      "par_predir",
-      "par_street",
-      "par_suffix"
-     ],
-     "zip": "par_zip",
-     "muni": "par_city",
-     "owner": "deeded_owner",
-     "mail": "mail_addr_street",
-     "mail_city": "mail_city",
-     "mail_state": "mail_state",
-     "mail_zip": "mail_zip",
-     "landuse": "tax_luc_description",
-     "res_sqft": "total_res_liv_area",
-     "value": "gross_certified_total",
-     "sale_date": "transfer_date",
-     "sale_price": "sales_amount"
-    }
-   },
-   "signals": [],
-   "lookup": "https://myplace.cuyahogacounty.gov/"
   }
  ],
  "ui": {
@@ -201,7 +170,7 @@
   "buyers_note": "Companies that bought 2 or more houses in the last 18 months, from the county transfer data, most active first. Skip the big institutions and builders; the 2 to 20 purchase LLCs are the ones who buy wholesale deals. Look up the owner on the Ohio Secretary of State and call.",
   "buyers_empty": "No buyers found in the sale data yet.",
   "repairs": "Repairs, Cleveland rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 9-16k, furnace or boiler 5-10k, basement waterproofing 5-15k, lead paint and old windows 8-20k, full gut 50-90k.",
-  "sources": "City of Cleveland Property Insights parcel layer (owner, mailing address, value, year built, sale, tax balance), City of Cleveland open violations, condemnations and board up permits, Cuyahoga County parcels for the suburbs",
+  "sources": "City of Cleveland Property Insights parcel layer (owner, mailing address, value, year built, sale, tax balance), City of Cleveland open violations, condemnations and board up permits",
   "contracts": "mo"
  }
 }
