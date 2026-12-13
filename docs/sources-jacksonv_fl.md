@@ -25,3 +25,5 @@ Dead ends:
 - Duval Tax Collector delinquent parcel and county held certificate lists (`taxcollector.jacksonville.gov/taxes/data-requests`) are reports by request, not a layer. Tax certificate sale runs on `lienhub.com/duval`.
 
 Next: Tax Collector delinquent list if it can be had as a recurring file; Duval Clerk lis pendens and tax deed sales; a three field sale date in `parcels.py` to turn on the buyer list; St. Johns County (`sjcpa`) and Clay County (`ccpao`) parcel services, not looked at yet.
+
+Update (2026-12-13): the Duval parcel pull failed from 2026-12-11 with 400 "Pagination is not supported." on the heartbeat runner, although offset queries answer from other hosts (intermittent, runner side). It now uses keyset paging (`paging: id`, `order: OBJECTID`, page 2000), which sends no `resultOffset`. Checked 2026-12-13: count with the parcel where clause 73,196; first keyset page and a deep `OBJECTID > 100000` page both returned 2,000 rows. If the heartbeat still fails, pull the run log's failing request to see whether it is the main pull or the by-id backfill.
