@@ -1,4 +1,4 @@
-# New York, NY (newyork_ny) sources
+# Brookhaven (Suffolk County), NY (newyork_ny) sources
 
 Metro: New York-Newark-Jersey City, NY-NJ. Principal county is Kings County (Brooklyn), but no public layer there carries owner
 mailing addresses, so this metro ships on Suffolk County (Town of Brookhaven first, rest of the county second) plus Westchester County.
