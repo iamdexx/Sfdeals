@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PipelineButton } from "@/components/Pipeline.tsx";
 import type { ComponentProps, ReactNode } from "react";
-import { SEV_WORD, compactMoney, type Sev } from "@/lib/labels.ts";
+import { SEV_WORD, compactMoney, scoreBand, BAND_PIN, type Sev } from "@/lib/labels.ts";
 import type { Market, Row } from "@/lib/types.ts";
 
 const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(" ");
@@ -26,11 +26,11 @@ export function Card({ className, ...p }: ComponentProps<"div">) {
 }
 
 const SEV_CLS: Record<Sev, string> = {
-  hot: "text-hot-tag bg-hot-tag-bg border-transparent", strong: "text-strong bg-strong-bg border-transparent",
-  med: "text-med bg-med-bg border-transparent", tag: "text-tag bg-tag-bg border-line",
+  hot: "text-hot-tag bg-hot-tag-bg border-transparent", strong: "text-band-3 bg-band-3-bg border-transparent",
+  med: "text-band-1 bg-band-1-bg border-transparent", tag: "text-tag bg-tag-bg border-line",
 };
 // Severity tags: flat tinted pill in the severity hue (hot, strong, med, tag) with a dot. The ScoreBadge is a flat accent pin.
-const DOT_CLS: Record<Sev, string> = { hot: "bg-hot-tag", strong: "bg-strong", med: "bg-med", tag: "bg-tag" };
+const DOT_CLS: Record<Sev, string> = { hot: "bg-hot-tag", strong: "bg-band-3", med: "bg-band-1", tag: "bg-tag" };
 /** A small ⓘ that explains a term on hover, tap or keyboard focus. */
 export function Tip({ text }: { text: string }) {
   return (
@@ -50,7 +50,7 @@ export function Chip({ sev = "tag", children, className }: { sev?: Sev; children
 }
 export function ScoreBadge({ score, sev, size = "md" }: { score: number; sev: Sev; size?: "md" | "lg" }) {
   return (
-    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border border-transparent bg-accent text-accent-ink num", size === "lg" ? "size-20" : "size-14")}>
+    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border border-transparent num", BAND_PIN[scoreBand(score, sev)], size === "lg" ? "size-20" : "size-14")}>
       <span className={cx("font-bold leading-none", size === "lg" ? "text-3xl" : "text-xl")}>{score}</span>
       <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide opacity-90">{SEV_WORD[sev]}</span>
     </div>

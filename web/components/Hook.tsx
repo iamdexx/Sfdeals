@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { runQuery } from "@/components/Assistant.tsx";
 import { newChat } from "@/lib/history.ts";
-import { ago } from "@/lib/labels.ts";
+import { ago, scoreBand, BAND_PIN } from "@/lib/labels.ts";
 import { CTA, CTA_NOTE, HEADLINE, SUBHEAD, type Stats } from "@/lib/pitch.ts";
 import type { Pulse, PulseItem } from "@/lib/types.ts";
 
@@ -50,7 +50,7 @@ export function HotFeed({ items }: { items: HotItem[] }) {
         {shown.map((x, k) => (
           <li key={x.mk + x.id + (k === 0 ? i : "")} className={k === 0 ? "hk-in" : ""}>
             <Link href={`/m/${x.mk}/${x.id}`} className="flex items-center gap-3 rounded-2xl border border-line bg-raised px-3 py-2.5 transition hover:border-line-strong hover:bg-hover">
-              <span className={`grid size-10 shrink-0 place-items-center rounded-xl text-sm font-bold num bg-accent text-accent-ink`} title="Seller score">{x.s}</span>
+              <span className={`grid size-10 shrink-0 place-items-center rounded-xl text-sm font-bold num ${BAND_PIN[scoreBand(x.s, x.sev)]}`} title="Seller score">{x.s}</span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-sm font-semibold text-text">{x.a || "Address on file"}</span>
                 <span className="block truncate text-xs text-faint">{x.sig ? `${x.sig} · ` : ""}{x.place}</span>
@@ -86,7 +86,7 @@ export function Feed({ items, recent7 }: { items: PulseItem[]; recent7: number }
         {shown.map((x, k) => (
           <li key={x.mk + x.id + (k === 0 ? i : "")} className={k === 0 ? "hk-in" : ""}>
             <Link href={`/m/${x.mk}/${x.id}`} className="flex items-center gap-3 rounded-2xl border border-line bg-raised px-3 py-2.5 transition hover:border-line-strong hover:bg-hover">
-              <span className={`grid size-10 shrink-0 place-items-center rounded-xl text-sm font-bold num bg-accent text-accent-ink`} title="Seller score">{x.s}</span>
+              <span className={`grid size-10 shrink-0 place-items-center rounded-xl text-sm font-bold num ${BAND_PIN[scoreBand(x.s, x.sev)]}`} title="Seller score">{x.s}</span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-sm font-semibold text-text">{x.sig}</span>
                 <span className="block truncate text-xs text-faint">{x.a || "Address on file"} · {x.name}, {x.st}</span>

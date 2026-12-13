@@ -3,6 +3,20 @@
 
 export type Sev = "hot" | "strong" | "med" | "tag";
 export const SEV_ORDER: Record<Sev, number> = { hot: 0, strong: 1, med: 2, tag: 3 };
+/** Score-band color ramp for score pins and badges. The top tier is the app's existing "hot" severity (a hot lead),
+ *  shown in the bright green; every other deal is colored by its score: under 40 stone, 40-59 dusty blue-gray, 60-69 ochre,
+ *  70-79 amber, 80 and up (scores are clamped at 100 for the bands; raw scores can exceed it) brick. */
+export type ScoreBand = "b0" | "b1" | "b2" | "b3" | "b4" | "top";
+export function scoreBand(score: number, sev: string): ScoreBand {
+  if (sev === "hot") return "top";
+  const s = Math.min(100, Math.max(0, Number(score) || 0));
+  return s < 40 ? "b0" : s < 60 ? "b1" : s < 70 ? "b2" : s < 80 ? "b3" : "b4";
+}
+export const BAND_PIN: Record<ScoreBand, string> = {
+  b0: "bg-band-0 text-band-ink", b1: "bg-band-1 text-band-ink", b2: "bg-band-2 text-band-ink",
+  b3: "bg-band-3 text-band-ink", b4: "bg-band-4 text-band-ink", top: "bg-hot-tag-bg text-hot-tag",
+};
+
 export const SEV_WORD: Record<Sev, string> = { hot: "Hot", strong: "Strong", med: "Medium", tag: "Tag only" };
 
 const LABELS: Record<string, string> = {
