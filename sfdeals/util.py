@@ -185,3 +185,17 @@ def keep_previous_leads(reason):
         prev["stale_reason"] = reason[:300]
         save("leads.json", prev)
     raise RuntimeError(f"{MARKET} score: {reason}; kept previous leads.json ({prev.get('hot', 0)} hot), marked stale")
+
+
+SCORE_MAX = 100
+
+
+def publish_scores(leads):
+    """Clamp the published score to 0-100 and keep the raw sum as score_raw (only on leads that were above 100).
+    Call AFTER sorting and capping: ranking, the hot[:N] cut and the KEEP rescue all stay on the raw sum, so the
+    published set does not change; only the number shown does. Mutates and returns leads."""
+    for l in leads:
+        if l["score"] > SCORE_MAX:
+            l["score_raw"] = l["score"]
+            l["score"] = SCORE_MAX
+    return leads

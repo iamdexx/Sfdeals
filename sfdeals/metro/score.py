@@ -5,7 +5,7 @@ import datetime as dt
 import re
 import time
 from collections import defaultdict
-from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads
+from ..util import norm_addr, load, save, GOVBANK, ENTITY, tripped, keep_previous_leads, publish_scores
 from . import metros
 from .irs import norm_name
 
@@ -157,6 +157,7 @@ def run(key):
     leads.sort(key=lambda x: (-x["score"], x["addr"]))
     hot = [l for l in leads if l.pop("hot")]
     top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]
+    publish_scores(top)  # after the sort and the cap: those stay on the raw sum; only the published number is clamped to 100
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
     save("buyers.json", cash_buyers(parcels))
