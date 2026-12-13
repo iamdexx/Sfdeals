@@ -1,4 +1,4 @@
-# San Francisco-Oakland (Alameda County) sources
+# Oakland, CA (Alameda County roll, City of Oakland parcels) (sanfranc_ca) sources
 
 Working, free, unattended:
 - City of Oakland ArcGIS org `services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/AC_Parcels2020/FeatureServer/0`: a copy of the
