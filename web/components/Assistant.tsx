@@ -129,7 +129,9 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
     if (peek || !sc) return;
     if (prev !== undefined && prev === lastId.current) return; // a message changed in place (chip edit): Results handles it
     if (!isAppend(prev, ids)) { // loaded, restored or switched thread: open at the latest message
-      const t0 = window.setTimeout(() => { sc.scrollTop = sc.scrollHeight; setAway(false); }, 30); return () => clearTimeout(t0);
+      // An empty chat opens at its top, so the "Ask AI · preview" header is never scrolled out of view. A reload used to
+      // scroll an empty thread to the bottom here, which hid the top ~16px of that header.
+      const t0 = window.setTimeout(() => { sc.scrollTop = ids.length ? sc.scrollHeight : 0; setAway(false); }, 30); return () => clearTimeout(t0);
     }
     const target = [...msgs].reverse().find((m) => m.role === "assistant"), last = msgs[msgs.length - 1];
     // A reply to something the person just did (typed, a chip, What to offer, Who buys here, Save) is always brought

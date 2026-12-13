@@ -34,8 +34,10 @@ export function useThreadSync(path = "") {
     const id = pickThread(threads.get(), url, activeThread.get(), landing);
     if (id && id !== activeThread.get()) openThread(id);
     else if (!id && landing) newChat(); // the previous chat stays in history, one click away
-    const y = id ? scrolls.get()[id] : undefined;
-    if (y && !location.hash) setTimeout(() => window.scrollTo(0, y), 60);
+    // A fresh load or reload always starts at the top of the page (top bar, hero and the chat header visible).
+    // This used to restore the saved window position for ?c= chats, which reopened the page scrolled down. The thread
+    // itself still opens at its latest message inside the chat window.
+    if (!location.hash) window.scrollTo(0, 0);
   }, [hydrated, chatPage, path]);
   useEffect(() => { // keep the URL in step with the active conversation (no navigation, no re-render)
     if (!hydrated || !chatPage) return;
