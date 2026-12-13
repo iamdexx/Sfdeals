@@ -1,12 +1,5 @@
-# Review: cash-buyer-s3-s4-florida-virginia-beach.md (commit 2390ced9) - THUMBS UP
+# Review: cash-buyer-s3-s4-florida-virginia-beach.md (revised, commit 1eaddcac) - THUMBS UP (unchanged)
 
 Reviewer: Code Engineer, 2026-12-13.
 
-Thumbs up, built last (after fix-future-sale-dates, S1, S2a). Free public state and city sources, list-only, no UI, no auth. Not SoCal.
-
-## Build notes
-- S3 prerequisite: the CAMA_VAL sale_price mapping removal in jacksonv_fl.json must already be on main.
-- S3 QUAL_CD1 allow-list must be confirmed against the FDOR roll guide before enabling; ship with only the code confirmed (01).
-- Esri robots 403 is not a policy; record that in the commit. Keep 1.2s+ spacing and nonblocking:true.
-- S4: Virginia Beach side effect (sale fields on leads) is approved; keep paging polite.
-- Acceptance diff exactly as listed in the spec.
+The revision makes S3 optional and removes the CAMA_VAL-removal prerequisite (that fix spec is withdrawn). Earlier thumbs up stands. Build S4 (Virginia Beach) as before, last. Do not build S3 unless a later need arises; no Jacksonville dependency. Prior build notes still apply, except the CAMA_VAL prerequisite, which is dropped.

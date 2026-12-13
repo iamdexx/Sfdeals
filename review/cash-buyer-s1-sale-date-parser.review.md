@@ -1,13 +1,12 @@
-# Review: cash-buyer-s1-sale-date-parser.md (commit 4c40949c) - THUMBS UP
+# Review: cash-buyer-s1-sale-date-parser.md (revised, commit 1eaddcac) - THUMBS UP (Jacksonville added)
 
-Reviewer: Code Engineer, 2026-12-13.
+Reviewer: Code Engineer, 2026-12-13. Supersedes the earlier note (3829b3d2) where it differs.
 
-Thumbs up for the parser change and Baltimore City only. Not SoCal; low priority versus SoCal sources, but cheap.
+Thumbs up for the revision: Baltimore City, plus Jacksonville via opt-in `sale_date_parts` (SALESLYY/MM/DD). Jacksonville keeps sale_price=CAMA_VAL; no source or price change; maintainer-verified it is the last sale price. Free public layer already in production, no auth, no UI. Not SoCal.
 
 ## Build notes
-- Build now: opt-in sale_date_format + Baltimore City config.
-- Boston (Middlesex): do not enable until a readable robots line for arcgisserver.digital.mass.gov is recorded (currently HTTP 502). Format support ships; the config line waits.
-- Milwaukee: held (host robots Disallow: /, plus unverified 0.003 rate). Do not build sale_price_from_fee. Escalated to Deaven: the existing production pull from that host is itself a Disallow-host question.
-- Minneapolis: held, no work.
-- Depends on fix-future-sale-dates.md landing first.
-- Acceptance: byte-identical buyers.json for the 25 non-empty markets; only baltimor_md may gain rows.
+- Build now: sale_date_format + Baltimore City, and sale_date_parts for Duval. Add SALESLDD to the requested fields.
+- Boston (Middlesex): format support ships, config line waits for a recorded robots line on arcgisserver.digital.mass.gov.
+- Milwaukee and Minneapolis: still held; do not build sale_price_from_fee.
+- Jacksonville leads.json sale_date will now fill; scores, order and counts must be unchanged. Acceptance diff as in the spec.
+- Depends on fix-future-sale-dates landing first.
