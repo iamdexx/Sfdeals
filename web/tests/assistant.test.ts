@@ -28,3 +28,41 @@ test("keyword parser understands the headline query", () => {
   assert.deepEqual(parseQuery("give me the 10 hottest deals in Orange County", M), { market: "orangeco_ca", sort: "score", limit: 10, severity: "hot" });
   assert.equal(parseQuery("what's the weather", M), null);
 });
+
+// Market detection after the Dec 13 relabels: sanfranc_ca is "Oakland", newyork_ny is "Brookhaven (Suffolk County)"; plus sf and stl.
+const R = [
+  { key: "buffalo_ny", name: "Buffalo", st: "NY" }, { key: "rocheste_ny", name: "Rochester", st: "NY" },
+  { key: "newyork_ny", name: "Brookhaven (Suffolk County)", st: "NY" },
+  { key: "sanfranc_ca", name: "Oakland", st: "CA" }, { key: "sanjose_ca", name: "San Jose", st: "CA" },
+  { key: "sf", name: "Sioux Falls", st: "SD" }, { key: "stl", name: "St. Louis", st: "MO" },
+  { key: "losangel_ca", name: "Los Angeles", st: "CA" }, { key: "dallas_tx", name: "Dallas", st: "TX" },
+];
+const mk = (q: string, here?: string) => parseQuery(q, R, here)?.market;
+
+test("assistant parseQuery finds relabeled and new markets by alias, alone", () => {
+  assert.equal(mk("san francisco"), "sanfranc_ca");
+  assert.equal(mk("new york"), "newyork_ny");
+  assert.equal(mk("new york ny"), "newyork_ny");
+  assert.equal(mk("sf"), "sf");
+  assert.equal(mk("sioux falls"), "sf");
+  assert.equal(mk("st louis"), "stl");
+  assert.equal(mk("st. louis"), "stl");
+});
+
+test("assistant parseQuery finds them inside a sentence", () => {
+  assert.equal(mk("deals in san francisco"), "sanfranc_ca");
+  assert.equal(mk("10 hottest deals in new york"), "newyork_ny");
+  assert.equal(mk("vacant houses in new york ny"), "newyork_ny");
+  assert.equal(mk("deals in sf"), "sf");
+  assert.equal(mk("hot deals in sf"), "sf");
+  assert.equal(mk("show me sioux falls deals"), "sf");
+  assert.equal(mk("what's hot in st louis?"), "stl");
+  assert.equal(mk("vacant houses in St. Louis"), "stl");
+});
+
+test("assistant aliases only match whole words, and the current market is not hijacked", () => {
+  assert.equal(mk("transfer the deed"), undefined);
+  assert.equal(mk("deals in dallas"), "dallas_tx");
+  assert.equal(mk("hot only", "dallas_tx"), "dallas_tx");
+  assert.equal(mk("what's the weather"), undefined);
+});

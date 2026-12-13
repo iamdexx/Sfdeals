@@ -1,6 +1,7 @@
 // Assistant core (browser only, no model). parseQuery() turns plain words into a FilterSpec by simple keywords; deals
 // are always picked from our own data by applySpec(), so nothing is invented.
 import type { Row } from "./types.ts";
+import { ALIASES, norm } from "./markets.ts";
 
 export type Severity = "hot" | "strong" | "med";
 export type SortKey = "score" | "owed" | "value";
@@ -72,11 +73,25 @@ export function applySpec(rows: Row[], spec: FilterSpec, sigLabels: string[]): R
 }
 
 export const SIGNAL_WORDS = ["vacant", "tax sale", "tax defaulted", "foreclosure", "code", "estate", "absentee", "out of state", "condemned", "lien"];
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** The market a sentence names, by its display name or by one of the aliases in markets.ts ("san francisco", "new york ny",
+ *  "sf", "st louis"). Same normalization as the header search (periods dropped, so "St." = "st"). A name or alias only
+ *  counts as whole words, so "sf" never matches inside "transfer" and "la" never inside "dallas". The longest match wins. */
+export function findMarket<M extends MarketRef>(text: string, markets: M[]): M | undefined {
+  const t = ` ${norm(text)} `;
+  const phrases: [string, string][] = [
+    ...markets.map((m) => [norm(m.name), m.key] as [string, string]),
+    ...Object.entries(ALIASES).map(([a, key]) => [norm(a), key] as [string, string]),
+  ].filter(([p, key]) => p && markets.some((m) => m.key === key)).sort((a, b) => b[0].length - a[0].length);
+  for (const [p, key] of phrases) if (new RegExp(`(^| )${esc(p)}( |$)`).test(t)) return markets.find((m) => m.key === key);
+  return undefined;
+}
+
 /** Keyword parser: market name, a number (how many), "hot/hottest", a ZIP and common signal words. With no market named,
  *  `here` (the market on screen) is used, but only when the words clearly ask for deals or a filter. */
 export function parseQuery(text: string, markets: MarketRef[], here?: string): FilterSpec | null {
   const t = text.toLowerCase();
-  const named = [...markets].sort((a, b) => b.name.length - a.name.length).find((x) => t.includes(x.name.toLowerCase()));
+  const named = findMarket(text, markets);
   const dealWords = /\b(deals?|leads?|hot(test)?|propert(y|ies)|houses?|homes?|owe[sd]?|owing|top|best|show|find|value|\d{5})\b/.test(t) || SIGNAL_WORDS.some((s) => t.includes(s));
   const m = named ?? (here && dealWords ? markets.find((x) => x.key === here) : undefined);
   if (!m) return null;

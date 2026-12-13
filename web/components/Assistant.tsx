@@ -11,7 +11,7 @@ import { parseSwitch } from "@/lib/markets.ts";
 import { atBottom, countChange, isAppend, revealIn } from "@/lib/reveal.ts";
 import { useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
-import { SIGNAL_WORDS, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
+import { SIGNAL_WORDS, findMarket, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
 import { STARTER_CREDITS, pipeline, wallet } from "@/lib/local.ts";
 import { ASK_PLACEHOLDER } from "@/lib/pitch.ts";
 import type { Row } from "@/lib/types.ts";
@@ -42,7 +42,7 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
   if (t === "/clear") { chat.set([]); return null; }
   const out: Msg[] = [{ id: uid(), role: "user", text: opts.shown ?? q }];
   let go: string | null = null;
-  const named = [...markets].sort((a, b) => b.name.length - a.name.length).find((x) => t.includes(x.name.toLowerCase()));
+  const named = findMarket(q, markets); // display names and aliases, whole words only (lib/assistant.ts)
   const mk = named?.key ?? here, mName = markets.find((x) => x.key === mk)?.name;
   const tool = (kind: ToolKind) => /^\//.test(t) ? t.startsWith("/" + kind) || (kind === "pipeline" && t.startsWith("/add")) : false;
   const want = (re: RegExp) => !t.startsWith("/") && re.test(t);
