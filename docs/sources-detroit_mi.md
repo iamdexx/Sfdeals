@@ -22,3 +22,5 @@ Dead ends:
 - `assessor_property_sales_view` has deed types (`SD` sheriff deed 855 in two years, `QC` quit claim 13.5k) but quit claims are the normal Detroit transfer, so not used as a signal.
 
 Next: Wayne County Treasurer foreclosure auction list (each year's list is a PDF on the auction vendor's site), blight tickets for the other 26k rental/compliance ordinances, the suburbs (Oakland and Macomb counties each have their own GIS; Oakland sells parcel data).
+
+Update (2026-12-13): `blight_tickets` is slow on ordered offset queries with the long IN-list where clause (a 2-row ordered page timed out at 40 s on different slices on different tries; slice 3 returned a 504 on the heartbeat). The eight `blight` slices now use keyset paging (`paging: id`, `order: OBJECTID`, `page: 1000`), as the parcels layer already does. Per-slice probe 2026-12-13 (where-count / keyset first page): 527, 465, 690, 575, 521, 469, 659, 286 rows, each page answered in 15 to 44 s, so the 120 s request timeout has margin but not much. If slice 3 still 504s, split it into 1500-1600 and 1600-1700.
