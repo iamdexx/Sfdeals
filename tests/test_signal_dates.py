@@ -130,7 +130,7 @@ def test_lead_order_is_identical_with_and_without_dates(tmp_path, monkeypatch):
     assert [t for t, _ in plain[0]] == [str(i) for i in range(1, 9)]  # (-score, addr): ties stay in address order
 
 
-def test_ranking_code_does_not_read_dates():
+def test_ranking_reads_dates_only_through_the_tie_break():  # C4 (approved 2026-12-13): raw score, families, newest signal date, address
     src = (dates.__file__.rsplit("/", 1)[0] + "/score.py")
     text = open(src).read()
-    assert "leads.sort(key=lambda x: (-x[\"score\"], x[\"addr\"]))" in text
+    assert "leads.sort(key=rank_key)" in text and "leads.sort(key=lambda x: (-x[" not in text

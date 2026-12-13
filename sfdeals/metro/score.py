@@ -10,6 +10,7 @@ from . import metros
 from .irs import norm_name
 from .dates import parse_date
 from .families import family_of
+from .rank import last_signal_ms, rank_key, iso
 
 W = {"absentee": 20, "out_of_state": 10, "entity": -15}
 KEEP = ("taxsale", "trustee", "recorder", "preforeclosure")
@@ -146,6 +147,7 @@ def run(key):
             f = family_of(name)
             fam_w[f] = max(fam_w.get(f, 0), items[0]["weight"])
         score += sum(fam_w.values())
+        nfam = len(fam_w)  # independent families on this parcel (tie-break 1)
         if ENTITY.search(p["owner"]) and not exempt:
             score += W["entity"]; why.append("investor owned")
         if score <= 0:
@@ -153,7 +155,7 @@ def run(key):
         cheap = (p.get("value") or 0) < cfg.get("min_value", 25000)
         house = p["addr"][:1] not in ("", "0") and (p.get("res_sqft") or p.get("year") or not has_bld.get(p["county"], True))
         ph = phones.get(p["tag"])
-        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "tags": sorted(tags), **({"tag_info": ti} if (ti := {n: v[:3] for n, v in tags.items() if "value" not in v[0]}) else {}), "hot": bool(s and house and not cheap),
+        leads.append({**p, "mkt": p.get("value"), "score": score, "why": why, "signals": signals, "as_of": today, "nfam": nfam, "_last": last_signal_ms((*s.values(), *tags.values()), today_ms), "tags": sorted(tags), **({"tag_info": ti} if (ti := {n: v[:3] for n, v in tags.items() if "value" not in v[0]}) else {}), "hot": bool(s and house and not cheap),
                       **({"phones": ph["phones"], "emails": ph.get("emails", []), "contact": ph.get("name", "")} if ph and ph.get("hit") else {})})
     # derived signals (fields on the parcel record, e.g. Tampa's condition/deed type) get the same row guard as layers
     from ..util import source_check
@@ -165,9 +167,13 @@ def run(key):
     bad = [n for n, v in dhits.items() if source_check(f"derived:{n}", v, allow_empty=any(r.get("allow_empty") for c in cfg["counties"] for r in c.get("derived", []) if r["name"] == n))]
     if bad:
         keep_previous_leads(f"derived signals failed the row guard: {bad}")
-    leads.sort(key=lambda x: (-x["score"], x["addr"]))
+    leads.sort(key=rank_key)  # raw score, then families, then newest signal, then address (cap tie-break)
     hot = [l for l in leads if l.pop("hot")]
     top = hot[:2500] + [l for l in hot[2500:] if any(k in l["signals"] for k in KEEP)]
+    for l in top:
+        l["last_sig"] = iso(l.pop("_last"))
+        if not l["last_sig"]:
+            del l["last_sig"]
     publish_scores(top)  # after the sort and the cap: those stay on the raw sum; only the published number is clamped to 100
     save("leads.json", {"as_of": today, "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(leads),
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
