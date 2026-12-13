@@ -42,7 +42,7 @@ export const ALIASES: Record<string, string> = {
   okc: "oklahoma_ok", nola: "neworlea_la", "the bay": "sanfranc_ca", charlotte: "clt", phoenix: "phx", tampa: "tpa", indy: "indianap_in",
   "san francisco": "sanfranc_ca", "san francisco ca": "sanfranc_ca", "new york": "newyork_ny", "new york ny": "newyork_ny",
   "sioux falls": "sf", "sioux falls sd": "sf", "st louis": "stl", "st louis mo": "stl",
-  "dc": "washingt_va", "d.c.": "washingt_va", jax: "jacksonv_fl", "virginia beach": "virginia_va", "inland empire": "sanberna_ca",
+  "dc": "washingt_va", "d.c.": "washingt_va", "washington dc": "washingt_va", jax: "jacksonv_fl", "virginia beach": "virginia_va", "inland empire": "sanberna_ca",
 };
 
 /** Lowercase, drop accents, drop periods ("St." and "st" are the same word), turn other punctuation into spaces. */

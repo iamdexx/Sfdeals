@@ -100,6 +100,10 @@ test("periods in alias keys still work", () => {
   assert.equal(resolved("d.c."), "washingt_va");
 });
 
+test("washington dc resolves to the DC market", () => {
+  const dc = [{ key: "washingt_va", name: "Washington", st: "DC", listed: 1883 }];
+  assert.equal(resolveMarket("Washington DC", dc).kind, "one");
+});
 test("nearbyMarkets: same state first, same region only, never itself or an empty market", () => {
   const n = nearbyMarkets(M[2], M, 6).map((m) => m.key);
   assert.deepEqual(n.slice(0, 2), ["newyork_ny", "rocheste_ny"]);
