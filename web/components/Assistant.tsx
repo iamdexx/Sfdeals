@@ -197,7 +197,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
           ))}
         </ul>
       )}
-      <div data-composer={home ? "home" : undefined} className={home ? "flex min-h-14 items-end gap-2 rounded-[28px] border-[1.5px] border-[color-mix(in_srgb,var(--muted)_45%,transparent)] bg-raised p-1.5 pl-4 shadow-[0_1px_2px_rgb(8_38_28/0.06),0_10px_28px_-14px_rgb(8_38_28/0.35)] transition-[border-color,box-shadow] focus-within:border-accent focus-within:shadow-[0_0_0_4px_color-mix(in_srgb,var(--accent)_22%,transparent),0_10px_28px_-14px_rgb(8_38_28/0.35)]" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
+      <div data-composer={home ? "home" : undefined} className={home ? "flex min-h-14 items-end gap-2 rounded-[28px] border-[1.5px] border-[color-mix(in_srgb,var(--muted)_45%,transparent)] bg-raised p-1.5 pl-4 shadow-card transition-[border-color,box-shadow] focus-within:border-accent focus-within:shadow-card" : "flex items-end gap-2 rounded-2xl border border-line-strong bg-surface p-1.5 shadow-card focus-within:border-accent"}>
         <label htmlFor={`ask-${variant}`} className="sr-only">Ask the assistant</label>
         <textarea id={`ask-${variant}`} data-ask rows={1} value={text} onChange={(e) => setText(e.target.value)} maxLength={600}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); run(slashOpen && slashOpts.length === 1 ? slashOpts[0].cmd : text); } }}

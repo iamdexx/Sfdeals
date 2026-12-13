@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: { default: "SF Deals: distressed property leads from public records", template: "%s · SF Deals" },
   description: "Motivated-seller leads ranked by distress score: tax defaults, code cases, vacancies and more, refreshed from public records.",
 };
-export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#05140f" }, { media: "(prefers-color-scheme: dark)", color: "#05140f" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F6F3EE" }, { media: "(prefers-color-scheme: dark)", color: "#1B1814" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 
 // The homepage always opens at the top. The browser restores the previous scroll position on reload after our own

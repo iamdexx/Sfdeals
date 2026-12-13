@@ -7,7 +7,7 @@ import type { Market, Row } from "@/lib/types.ts";
 const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(" ");
 
 const BTN = {
-  primary: "bg-accent text-accent-ink hover:brightness-110 shadow-glow",
+  primary: "bg-accent text-accent-ink hover:brightness-110",
   secondary: "bg-raised text-text border border-line-strong hover:bg-hover",
   ghost: "text-muted hover:text-text hover:bg-hover",
 };
@@ -26,11 +26,10 @@ export function Card({ className, ...p }: ComponentProps<"div">) {
 }
 
 const SEV_CLS: Record<Sev, string> = {
-  hot: "text-hot bg-hot/12 border-hot/30", strong: "text-strong bg-strong/12 border-strong/30",
-  med: "text-med bg-med/12 border-med/30", tag: "text-tag bg-tag/10 border-tag/25",
+  hot: "text-hot bg-hot-bg border-transparent", strong: "text-strong bg-strong-bg border-transparent",
+  med: "text-med bg-med-bg border-transparent", tag: "text-tag bg-tag-bg border-line",
 };
-// Severity tags stay quiet: neutral text, hairline border, no fill; only the small dot carries the colour. The big
-// ScoreBadge is the one loud severity signal on a card.
+// Severity tags: flat tinted pill in the severity hue (hot, strong, med, tag) with a dot. The ScoreBadge is a flat accent pin.
 const DOT_CLS: Record<Sev, string> = { hot: "bg-hot", strong: "bg-strong", med: "bg-med", tag: "bg-tag" };
 /** A small ⓘ that explains a term on hover, tap or keyboard focus. */
 export function Tip({ text }: { text: string }) {
@@ -46,12 +45,12 @@ export const OWES_TIP = "Unpaid property taxes or liens on public record. Owners
 
 export function Chip({ sev = "tag", children, className }: { sev?: Sev; children: ReactNode; className?: string }) {
   if (sev === "tag") return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border px-2.5 py-1 text-xs font-medium", SEV_CLS.tag, className)}><span className="truncate">{children}</span></span>;
-  return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border border-line px-2 py-0.5 text-[11px] font-normal text-muted", className)}>
+  return <span className={cx("inline-flex max-w-full items-center gap-1.5 truncate rounded-full border px-2 py-0.5 text-[11px] font-medium", SEV_CLS[sev], className)}>
     <span aria-hidden className={cx("size-1.5 shrink-0 rounded-full", DOT_CLS[sev])} /><span className="truncate">{children}</span></span>;
 }
 export function ScoreBadge({ score, sev, size = "md" }: { score: number; sev: Sev; size?: "md" | "lg" }) {
   return (
-    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border num", SEV_CLS[sev], sev === "hot" && "shadow-[0_0_14px_-8px_currentColor]", size === "lg" ? "size-20" : "size-14")}>
+    <div aria-label={`Score ${score}, ${SEV_WORD[sev]}`} title="Seller score: the more signs on public record that the owner may sell (back taxes, code cases, vacancy), the higher it goes." className={cx("flex shrink-0 flex-col items-center justify-center rounded-2xl border border-transparent bg-accent text-accent-ink num", size === "lg" ? "size-20" : "size-14")}>
       <span className={cx("font-bold leading-none", size === "lg" ? "text-3xl" : "text-xl")}>{score}</span>
       <span className="mt-1 text-[10px] font-semibold uppercase tracking-wide opacity-90">{SEV_WORD[sev]}</span>
     </div>
