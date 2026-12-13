@@ -36,7 +36,7 @@ Hard rules:
 | Pri | Item | Current state | Definition of done |
 |-----|------|---------------|--------------------|
 | P1 | 6-hour digest | Rhythm: 00:00, 06:00, 12:00, 18:00 CT | Each slot, a digest to Deaven with shipped hashes and QA results, broken items, blocked items and pending decisions. |
-| P1 | Roadmap | In flight: palette moss change and score color ramp, Deals chat input, stale market fixes, heartbeat investigation, SEO sitemap/robots | Ordered roadmap kept current, with owner agent per item. |
+| P1 | Roadmap | In flight: palette moss change and score color ramp, stale market fixes, heartbeat investigation, SEO sitemap/robots. Deals chat input shipped in `4d9280d` (QA to confirm live). Cleveland county parcels: **skipped and deferred indefinitely** (Deaven, 2026-12-13); Cleveland runs on the public city layers only, see [`docs/sources-dropped.md`](../sources-dropped.md) | Ordered roadmap kept current, with owner agent per item. |
 | P1 | Track Deaven's pending decisions | See list below | Each decision recorded with date and outcome, and passed to the owning role. |
 | P2 | Architecture review of scoring changes | Scores above 100 in 24 markets | Review recorded for the Data Analyst's spec. |
 | P2 | Deferred roles | Backend, AI, Security deferred | Clearance decision recorded before any of them starts; paid or legal parts go to Deaven. |
@@ -50,11 +50,16 @@ Hard rules:
 | Merge `feat/obituary-signal` | Waiting on Deaven |
 | Merge `feat/ai-enrichment` | Waiting on Deaven |
 | Merge `feat/metro-sources` | Waiting on Deaven |
-| Cleveland parcel token (499 "Token Required") | Waiting on Deaven |
 | Market add-on price, billing period and free trial; rule for changing the included market; whether "home or work area" is one city or a wider metro | Waiting on Deaven |
 | Approval of the auth and billing build | Waiting on Deaven |
 | Palette tweaks (moss/olive accent, score color ramp) | Direction given by Deaven; confirm on the live result |
 | Cleanup of dead Vercel projects `sfdeals-web` and `sfdeals-xija` | Proposal from DevOps, Deaven decides |
+
+### Closed decisions
+
+| Decision | Outcome |
+|----------|---------|
+| Cleveland county sign-in (Cuyahoga County parcels, 499 "Token Required") | **Closed: skipped and deferred indefinitely** (Deaven, 2026-12-13). No account, no spend. Cleveland runs on the public City of Cleveland layers only. |
 
 ## 3. Reporting cadence and format
 
