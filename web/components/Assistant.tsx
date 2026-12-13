@@ -9,7 +9,7 @@ import { AlertCard } from "@/components/Alerts.tsx";
 import { activeMarket, chat, context, loadRows, selectMarket, setMode, setSpec, specs, type Ctx, type DealCtx, type Msg, type ToolKind } from "@/lib/assist.ts";
 import { parseSwitch } from "@/lib/markets.ts";
 import { atBottom, countChange, isAppend, revealIn } from "@/lib/reveal.ts";
-import { useHydrated } from "@/lib/history.ts";
+import { newChat, useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
 import { SIGNAL_WORDS, findMarket, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
 import { STARTER_CREDITS, pipeline, wallet } from "@/lib/local.ts";
@@ -39,7 +39,7 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
   q = q.trim(); if (!q) return null;
   const act = activeMarket.get();
   const t = q.toLowerCase(), here = marketOf(path) ?? (act && (path === "/" || path === "/assistant" || path === "/deals") ? act : undefined), deal = ctx.deal && path.startsWith(`/m/${ctx.deal.mk}/`) ? ctx.deal : undefined;
-  if (t === "/clear") { chat.set([]); return null; }
+  if (t === "/clear") { newChat(); return null; } // starts a new conversation; the previous one stays in history
   const out: Msg[] = [{ id: uid(), role: "user", text: opts.shown ?? q }];
   let go: string | null = null;
   const named = findMarket(q, markets); // display names and aliases, whole words only (lib/assistant.ts)
@@ -215,7 +215,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
   const foot = (
     <div className="mt-1.5 flex items-center justify-between gap-3 px-1 text-[11px] text-faint">
       <span>{home ? <>{PREVIEW}. Searches run on real public records. </> : null}<span className="num font-semibold text-muted">{Math.round(w.balance)}</span> free credits · only Deal Alerts use them</span>
-      {msgs.length > 0 && !peek && <button type="button" onClick={() => chat.set([])} className="shrink-0 hover:text-text">{home ? "New chat" : "Clear chat"}</button>}
+      {msgs.length > 0 && !peek && <button type="button" onClick={() => newChat()} className="shrink-0 hover:text-text">{home ? "New chat" : "Clear chat"}</button>}
     </div>
   );
 
