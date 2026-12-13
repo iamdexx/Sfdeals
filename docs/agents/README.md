@@ -19,17 +19,19 @@ Updated the same day: Deaven decided **not to create new bots**. The seven first
 | 4 | QA | **QA** (`3f2a49ce`, formerly "New Bot") | Read-only on the repo except `scripts/qa/`. | [qa.md](qa.md) |
 | 5 | SEO Engineer | **Sales Engine** (`70449eb4`) | Keeps its free-channel demand work. Template code changes go to App Ops or Code Engineer as specs. | [seo-engineer.md](seo-engineer.md) |
 | 6 | Data Analyst | **Competitive Intelligence** (`f766619f`) | Keeps the competitor matrix as a benchmark. Writes specs only. | [data-analyst.md](data-analyst.md) |
-| 7 | Product Manager | **CEO Advisor** (`18472e31`) | Also the architecture reviewer; holds the deferred Backend, AI and Security roles. | [product-manager.md](product-manager.md) |
+| 7 | Product Manager | **CEO Advisor** (`18472e31`) | Also the architecture reviewer; holds the deferred Backend and AI roles. | [product-manager.md](product-manager.md) |
 
 ### Deferred until CEO Advisor clears the architecture
 
-These need paid infrastructure or legal review, so they are **not** stood up yet. **CEO Advisor** (Product Manager) holds them.
+These need paid infrastructure or legal review, so they are **not** stood up yet. Per CEO Advisor's review, **CEO Advisor** holds Backend and AI, and **DevOps / Code Engineer** holds Security.
 
-| Role | Would own | Why deferred |
-|------|-----------|--------------|
-| Backend Engineer | Login wall, server-side token metering, payment processor, market access enforcement (spec: [`docs/specs/auth-and-token-billing.md`](../specs/auth-and-token-billing.md)) | Needs an auth provider, a database and a payment processor (paid infrastructure), plus legal review of billing |
-| AI Engineer | Real LLM behind the chat, prompt design, token metering | Needs model API spend; metering ties into the billing build |
-| Security Engineer | Token and credential protection, secret scanning, review of the auth and billing build | Credential handling and the auth build need architecture clearance; until then every role follows the secrets rules below |
+| Role | File | Would own | Why deferred |
+|------|------|-----------|--------------|
+| Backend Engineer | [backend-engineer.md](backend-engineer.md) | Login wall, server-side token metering, payment processor, market access enforcement (spec: [`docs/specs/auth-and-token-billing.md`](../specs/auth-and-token-billing.md)) | Needs an auth provider, a database and a payment processor (paid infrastructure), plus legal review of billing |
+| AI Engineer | [ai-engineer.md](ai-engineer.md) | Real LLM behind the chat, prompt design, token metering | Needs model API spend; metering ties into the billing build |
+| Security Engineer | [security-engineer.md](security-engineer.md) | Token and credential protection, secret scanning, review of the auth and billing build | Credential handling and the auth build need architecture clearance; until then every role follows the secrets rules below |
+
+**North star (every role, active and deferred):** the overriding business goal is reaching **$10,000 MRR**. Every decision, suggestion and prioritization is judged by whether it moves toward that number. Building the product correctly is the first step, but revenue impact is the lens. The Product Manager tracks progress toward it in every 6-hour digest; until billing exists, current MRR is $0.
 
 ## Shared rules (every role)
 
