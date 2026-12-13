@@ -83,7 +83,7 @@ function Pill({ m, on, onPick }: { m: Market; on: boolean; onPick: (k: string) =
   return (
     <button type="button" onClick={() => onPick(m.key)} aria-current={on ? "true" : undefined}
       className={`inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-sm font-medium transition ${on ? "border-accent bg-accent-soft text-accent" : "border-line-strong bg-surface text-text hover:bg-hover"}`}>
-      <span>{m.name}, {m.st}</span><span className="num text-xs text-faint">{m.listed ? nf(m.listed) : "soon"}</span>
+      <span>{m.name}, {m.st}</span><span className="num text-xs text-faint">{m.listed ? nf(m.listed) : "(coming soon)"}</span>
     </button>
   );
 }
