@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-13",
- "updated": "2026-12-13T04:27:56Z",
+ "updated": "2026-12-13T12:51:42Z",
  "count": 41244,
  "hot": 4213,
  "leads": [
@@ -30,7 +30,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 91219,
-   "score": 150,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -105,7 +105,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 150
   },
   {
    "tag": "11703",
@@ -133,7 +134,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 516686,
-   "score": 150,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -208,7 +209,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 150
   },
   {
    "tag": "26153",
@@ -236,7 +238,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 9703,
-   "score": 125,
+   "score": 100,
    "why": [
     "absentee",
     "dangerous building case (city)",
@@ -285,7 +287,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 125
   },
   {
    "tag": "47012",
@@ -313,7 +316,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 12734,
-   "score": 125,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -364,7 +367,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 125
   },
   {
    "tag": "11656",
@@ -392,7 +396,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 118693,
-   "score": 125,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -442,7 +446,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 125
   },
   {
    "tag": "66311",
@@ -470,7 +475,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 21696,
-   "score": 120,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -521,7 +526,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 120
   },
   {
    "tag": "19213",
@@ -549,7 +555,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 29382,
-   "score": 110,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
@@ -600,7 +606,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 110
   },
   {
    "tag": "35447",
@@ -628,7 +635,7 @@
    "sale_price": null,
    "home_state": "MO",
    "mkt": 8221,
-   "score": 110,
+   "score": 100,
    "why": [
     "absentee",
     "dangerous building case (city)",
@@ -678,7 +685,8 @@
     ]
    },
    "as_of": "2026-12-13",
-   "tags": []
+   "tags": [],
+   "score_raw": 110
   },
   {
    "tag": "10650",
@@ -99861,6 +99869,17 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1790534387000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "139280",
+      "addr": "4538 TROOST AVE",
+      "case": "NPD-2026-19163",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797136156000
      }
     ]
    },
@@ -125712,7 +125731,5 @@
    "tags": []
   }
  ],
- "absentee_only": 37031,
- "stale_since": "2026-12-13T04:27:56Z",
- "stale_reason": "source guard tripped: signal:Kansas City, MO:dangerous: error: <urlopen error timed out>; signal:Kansas City, MO:fire: error: <urlopen error timed out>; signal:Kansas City, MO:vacant_case: error: <urlopen error timed out>; signal:Kansas City, MO:housing_case: error: <urlopen error timed out>; signal"
+ "absentee_only": 37031
 }
