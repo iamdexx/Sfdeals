@@ -36,6 +36,7 @@
     {
      "name": "demolish",
      "weight": 45,
+     "allow_empty": true,
      "label": "city demolition pending (L&I)",
      "url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/DEMOLITIONS/FeatureServer/0",
      "where": "city_demo = 'YES' AND status NOT IN ('COMPLETED','CANCELLED')",
