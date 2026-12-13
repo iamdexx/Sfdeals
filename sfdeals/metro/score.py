@@ -183,6 +183,11 @@ def run(key):
                         "hot": len(hot), "leads": top, "absentee_only": len(leads) - len(hot)})
     save("buyers.json", cash_buyers(parcels))
     write_future_dates_rejected()
+    try:
+        from . import recency
+        recency.record(key, cfg, parcels)
+    except Exception as e:  # noqa: BLE001  a recency flag must never fail a market
+        print(f"{key} recency check skipped: {str(e)[:200]}", flush=True)
     return len(hot), len(leads)
 
 

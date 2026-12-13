@@ -68,7 +68,12 @@ def build(data=None, configs=None):
 
 def main():
     s = build()
-    (DATA / "status.json").write_text(json.dumps(s, indent=1, sort_keys=True) + "\n")
+    top = json.loads(json.dumps(s))
+    for k, v in top["markets"].items():  # status.json gets the recency state beside status; status values stay as built
+        c = _read(DATA / k / "coverage.json")
+        if isinstance(c, dict) and "recency" in c:
+            v["recency"] = c["recency"]
+    (DATA / "status.json").write_text(json.dumps(top, indent=1, sort_keys=True) + "\n")
     # data/<market>/coverage.json: the same record next to the market's leads, so a page can read freshness
     # without knowing the registry (a page must still render when the file is absent)
     for k, v in s["markets"].items():
@@ -76,6 +81,10 @@ def main():
         prev = _read(DATA / k / "coverage.json")  # keep the engine-written future sale-date count (score step)
         if isinstance(prev, dict) and "future_dates_rejected" in prev:
             rec["future_dates_rejected"] = prev["future_dates_rejected"]
+        if isinstance(prev, dict):  # engine-written data-recency fields (fix-stale-suspect-layers); status itself is unchanged
+            for f in ("newest_sale_date", "layer_edited", "recency", "recency_checked"):
+                if f in prev:
+                    rec[f] = prev[f]
         (DATA / k / "coverage.json").write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
     bad = {k: v for k, v in s["markets"].items() if v["status"] != "ok"}
     for k, v in bad.items():
