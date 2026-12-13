@@ -215,6 +215,17 @@ def write_future_dates_rejected():
     p.write_text(json.dumps(cov, indent=1, sort_keys=True) + "\n")
 
 
+def buyer_key(name):
+    """Normalized grouping key for buyer names: uppercase, punctuation to spaces, whitespace collapsed
+    ('AAIA RML, LLC' and 'AAIA RML LLC' are one buyer)."""
+    return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper())).strip()
+
+
+def display_name(spellings):
+    """Most frequent original spelling; ties go to the spelling that sorts first."""
+    return sorted(spellings.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
 def cash_buyers(parcels, months=18, min_buys=2):
     """Entity owners who bought 2+ houses recently: the cash buyer list, straight from the assessor's sale data."""
     since = (dt.date.today() - dt.timedelta(days=30 * months)).isoformat()
@@ -231,11 +242,18 @@ def cash_buyers(parcels, months=18, min_buys=2):
             continue
         if (p.get("sale_price") or 0) < 10000:      # $0 and $100 transfers are deeds between related entities, not buys
             continue
-        b = by[p["owner"]]
+        b = by[buyer_key(p["owner"]) or p["owner"]]
+        b.setdefault("spellings", defaultdict(int))[p["owner"]] += 1
+        b.setdefault("mails", {})
         b["buys"] += 1; b["prices"].append(p.get("sale_price") or 0); b["last"] = max(b["last"], d)
-        b["mail"] = "%s, %s %s" % (p["mail"], p["mail_city"], p["mail_state"]) if p["mail"] else ""
-    out = [{"name": k, "buys": v["buys"], "typical": sorted(v["prices"])[len(v["prices"]) // 2], "last": v["last"], "mail": v.get("mail", "")}
-           for k, v in by.items() if v["buys"] >= min_buys]
+        b["mails"][p["owner"]] = "%s, %s %s" % (p["mail"], p["mail_city"], p["mail_state"]) if p["mail"] else ""
+    out = []
+    for v in by.values():
+        if v["buys"] < min_buys:
+            continue
+        nm = display_name(v["spellings"])
+        out.append({"name": nm, "buys": v["buys"], "typical": sorted(v["prices"])[len(v["prices"]) // 2], "last": v["last"],
+                    "mail": v["mails"].get(nm) or next((m for m in v["mails"].values() if m), "")})
     out.sort(key=lambda b: (-b["buys"], b["name"]))
     return out[:150]
 
@@ -257,10 +275,17 @@ def recent_entity_buyers(parcels, cfg, months=18, min_buys=2):
             continue
         if not ENTITY.search(p["owner"]) or GOVBANK.search(p["owner"]) or BUILDER.search(p["owner"]):
             continue
-        b = by[p["owner"]]
+        b = by[buyer_key(p["owner"]) or p["owner"]]
+        b.setdefault("spellings", defaultdict(int))[p["owner"]] += 1
+        b.setdefault("mails", {})
         b["buys"] += 1; b["last"] = max(b["last"], d)
-        b["mail"] = "%s, %s %s" % (p["mail"], p["mail_city"], p["mail_state"]) if p["mail"] else ""
-    out = [{"name": k, "buys": v["buys"], "last": v["last"], "mail": v.get("mail", "")} for k, v in by.items() if v["buys"] >= min_buys]
+        b["mails"][p["owner"]] = "%s, %s %s" % (p["mail"], p["mail_city"], p["mail_state"]) if p["mail"] else ""
+    out = []
+    for v in by.values():
+        if v["buys"] < min_buys:
+            continue
+        nm = display_name(v["spellings"])
+        out.append({"name": nm, "buys": v["buys"], "last": v["last"], "mail": v["mails"].get(nm) or next((m for m in v["mails"].values() if m), "")})
     out.sort(key=lambda b: (-b["buys"], b["name"]))
     name = cfg.get("name") or ""
     return {"label": RECENT_LABEL, "as_of": dt.date.today().isoformat(), "window_months": months, "basis": "owner-change date",
