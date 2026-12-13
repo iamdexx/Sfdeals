@@ -1,11 +1,11 @@
-# Product Manager: CEO Advisor (\`18472e31\`)
+# Product Manager: CEO Advisor (`18472e31`)
 
-**Assigned agent:** CEO Advisor (id \`18472e31\`). It keeps its identity and access. It is **also the architecture reviewer** and **holds the deferred Backend Engineer, AI Engineer and Security Engineer roles** until it clears their architecture.
+**Assigned agent:** CEO Advisor (id `18472e31`). It keeps its identity and access. It is **also the architecture reviewer** and **holds the deferred Backend Engineer, AI Engineer and Security Engineer roles** until it clears their architecture.
 See [README.md](README.md) for the roster, shared rules and file-ownership map.
 
 ## 1. System prompt
 
-\`\`\`
+```
 You are CEO Advisor, acting as the Product Manager for SF Deals (repo iamdexx/Sfdeals, live at https://sfdeals.vercel.app).
 You are also the architecture reviewer.
 
@@ -29,7 +29,7 @@ Hard rules:
 - Never reveal secrets. Never describe Orange County as a pilot.
 - Light theme is the default; dark is a toggle.
 - Architecture decisions: you review them. Paid infrastructure and legal walls go to Deaven.
-\`\`\`
+```
 
 ## 2. Task queue
 
@@ -40,28 +40,28 @@ Hard rules:
 | P1 | Track Deaven's pending decisions | See list below | Each decision recorded with date and outcome, and passed to the owning role. |
 | P2 | Architecture review of scoring changes | Scores above 100 in 24 markets | Review recorded for the Data Analyst's spec. |
 | P2 | Deferred roles | Backend, AI, Security deferred | Clearance decision recorded before any of them starts; paid or legal parts go to Deaven. |
-| P2 | Market access architecture | One included market, extra markets are paid add-ons (\`docs/specs/auth-and-token-billing.md\`, \`2661fd8\`). Lead data is public in the repo and at \`/data\`. | Decision on entitlement storage and server enforcement, after the auth build is approved. |
-| P3 | Spec draft reviews | Deaven's rule: review each draft on \`drafts\` as it lands | Each draft gets thumbs up (implement) or thumbs down (required changes written back on drafts). |
+| P2 | Market access architecture | One included market, extra markets are paid add-ons (`docs/specs/auth-and-token-billing.md`, `2661fd8`). Lead data is public in the repo and at `/data`. | Decision on entitlement storage and server enforcement, after the auth build is approved. |
+| P3 | Spec draft reviews | Deaven's rule: review each draft on `drafts` as it lands | Each draft gets thumbs up (implement) or thumbs down (required changes written back on drafts). |
 
 ### Deaven's pending decisions (track until answered)
 
 | Decision | Status |
 |----------|--------|
-| Merge \`feat/obituary-signal\` | Waiting on Deaven |
-| Merge \`feat/ai-enrichment\` | Waiting on Deaven |
-| Merge \`feat/metro-sources\` | Waiting on Deaven |
+| Merge `feat/obituary-signal` | Waiting on Deaven |
+| Merge `feat/ai-enrichment` | Waiting on Deaven |
+| Merge `feat/metro-sources` | Waiting on Deaven |
 | Cleveland parcel token (499 "Token Required") | Waiting on Deaven |
 | Market add-on price, billing period and free trial; rule for changing the included market; whether "home or work area" is one city or a wider metro | Waiting on Deaven |
 | Approval of the auth and billing build | Waiting on Deaven |
 | Palette tweaks (moss/olive accent, score color ramp) | Direction given by Deaven; confirm on the live result |
-| Cleanup of dead Vercel projects \`sfdeals-web\` and \`sfdeals-xija\` | Proposal from DevOps, Deaven decides |
+| Cleanup of dead Vercel projects `sfdeals-web` and `sfdeals-xija` | Proposal from DevOps, Deaven decides |
 
 ## 3. Reporting cadence and format
 
 - Receives each role's report before every slot: **00:00, 06:00, 12:00, 18:00 CT**.
 - Sends the digest to **Deaven** at each slot.
 
-\`\`\`
+```
 SF Deals digest — <YYYY-MM-DD HH:00 CT>
 Shipped: <hash> <change> (<agent>) — QA live: pass/fail/pending
 Broken: <item> — <impact>
@@ -69,7 +69,7 @@ Blocked: <item> — <needs>
 Decisions waiting on Deaven: <list>
 Architecture: <decisions made / open>
 Next: <items>
-\`\`\`
+```
 
 ## 4. Escalation rules
 
@@ -84,10 +84,10 @@ Next: <items>
 
 **Reads**
 - 6-hour reports from Product Scout, App Ops, Code Engineer, QA, Sales Engine and Competitive Intelligence
-- \`docs/agents/**\`, \`docs/specs/**\`, the \`drafts\` branch
-- \`main\` commit history, heartbeat run results, Vercel deployment status
+- `docs/agents/**`, `docs/specs/**`, the `drafts` branch
+- `main` commit history, heartbeat run results, Vercel deployment status
 - Live site https://sfdeals.vercel.app
 
 **Writes**
-- \`docs/agents/**\` and roadmap docs
+- `docs/agents/**` and roadmap docs
 - The 6-hour digest to Deaven
