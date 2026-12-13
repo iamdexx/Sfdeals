@@ -318,6 +318,7 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
       {hist && <HistoryDrawer onClose={() => setHist(false)} />}
       <CommandBar markets={markets} />
       <main id="main" className={home ? "@container mx-auto max-w-6xl px-4 pb-28 pt-3 md:pb-10 md:pt-5" : `@container mx-auto max-w-6xl px-4 pt-6 ${L.open && !L.docked ? (L.full ? "pb-[50dvh]" : "pb-[calc(var(--tabh)+5rem)] md:pb-24") : "pb-28 md:pb-24"}`}>{children}</main>
+      <footer className="mx-auto max-w-6xl px-4 pb-24 md:pb-8"><Link href="/m" className="inline-flex min-h-11 items-center text-sm font-medium text-muted hover:text-text">All markets</Link></footer>
       <AssistPanel markets={markets} />
       <TabBar />
     </div>
