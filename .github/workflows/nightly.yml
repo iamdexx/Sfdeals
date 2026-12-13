@@ -113,7 +113,8 @@ jobs:
     # INTENTIONAL always(): healthy markets still publish when another market fails; failed markets only carry
     # their previous leads.json (stamped stale_since) plus sources.json.
     # A run never reverts what landed on main while it ran: artifacts are applied on top of the latest main
-    # (only data/<market>/), dropped for markets whose config or shared code changed since the run began, and
+    # (only data/<market>/), dropped only for markets whose own config changed since the run began (shared-code
+    # changes no longer drop the run's data: it is published with a warning), and
     # data/markets.json is rebuilt from the registry on main instead of copied from a runner.
     needs: pull
     if: always()

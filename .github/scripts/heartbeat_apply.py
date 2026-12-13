@@ -5,9 +5,10 @@ usage: heartbeat_apply.py <artifact-dir> <base-sha>
 
 - <artifact-dir> holds one sub-directory per matrix job (data-<market>/<market>/..., plus a runner copy of markets.json
   which is ignored: markets.json is rebuilt from the registry on this checkout).
-- <base-sha> is the commit the pull jobs ran on. A market's artifact is dropped (and left to the next run) when the
-  market's own config, or shared code under sfdeals/, changed on main after that commit: a run that started on old
-  code or config must never overwrite data produced under the new one.
+- <base-sha> is the commit the pull jobs ran on. A market's artifact is dropped (and left to the next run) only when
+  that market's own config changed on main after that commit. When shared code under sfdeals/ changed, the run's data
+  is still published, with a warning: it reflects the code the run ran on, and the next run catches up. Dropping all
+  58 markets on every overlapping push (runs 196, 201, 215 and 223) lost more than one run on slightly older code.
 - Conflicts are impossible by construction: the caller resets to the latest origin/main before every attempt,
   so fresh data simply replaces data/<market>/ files."""
 import shutil
@@ -29,15 +30,13 @@ except subprocess.CalledProcessError:  # base not in history (force push): treat
     changed = ["sfdeals/__force__.py"]
 shared = [f for f in changed if (f.startswith("sfdeals/") and not f.startswith(SKIP_CODE)) or f in ("config.json", "requirements.txt")]
 if shared:
-    print(f"::warning title=heartbeat::shared code changed on main since {base[:7]} ({shared[:5]}); this run's data is dropped, the next run republishes")
-    applied = []
-else:
-    applied = None
+    print(f"::warning title=heartbeat::shared code changed on main since {base[:7]} ({shared[:5]}); publishing this run's data anyway (it reflects the code it ran on; the next run catches up)")
+applied = None
 published, dropped = [], []
 for d in sorted(p for p in art.glob("data-*") if p.is_dir()):
     key = d.name[len("data-"):]
     src = d / key if (d / key).is_dir() else d  # artifact root is data/ (with markets.json) or data/<market> alone
-    if applied == [] or not (src / "leads.json").exists():
+    if not (src / "leads.json").exists():
         dropped.append(key)
         continue
     if f"sfdeals/metro/configs/{key}.json" in changed:
