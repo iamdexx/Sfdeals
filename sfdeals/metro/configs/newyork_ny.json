@@ -90,8 +90,8 @@
   {
    "name": "Suffolk County",
    "parcels": {
-    "url": "https://gisservices.its.ny.gov/arcgis/rest/services/NYS_Tax_Parcels_Public/MapServer/1",
-    "page": 10000,
+    "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/FeatureServer/1",
+    "page": 2000,
     "where": "COUNTY_NAME = 'Suffolk' AND CITYTOWN_NAME <> 'Brookhaven' AND PROP_CLASS IN ('210','220','230') AND (MAIL_STATE <> 'NY' OR MAIL_ZIP <> LOC_ZIP OR (LOC_ZIP IS NULL AND MAIL_ADDR <> PARCEL_ADDR))",
     "map": {
      "tag": "SWIS_SBL_ID",
@@ -124,8 +124,8 @@
   {
    "name": "Westchester County",
    "parcels": {
-    "url": "https://gisservices.its.ny.gov/arcgis/rest/services/NYS_Tax_Parcels_Public/MapServer/1",
-    "page": 10000,
+    "url": "https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/FeatureServer/1",
+    "page": 2000,
     "where": "COUNTY_NAME = 'Westchester' AND PROP_CLASS IN ('210','220','230') AND (MAIL_STATE <> 'NY' OR MAIL_ZIP <> LOC_ZIP OR (LOC_ZIP IS NULL AND MAIL_ADDR <> PARCEL_ADDR))",
     "map": {
      "tag": "SWIS_SBL_ID",

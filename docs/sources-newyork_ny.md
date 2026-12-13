@@ -50,3 +50,5 @@ See "Dead ends" for why Kings / NYC and New Jersey are parked.
 - Westchester county GIS (`https://giswww.westchestergov.com/arcgis/rest/services`, `MunicipalTaxParcels`, Yonkers = layer 483) has per-municipality parcel layers with owner mailing address and may carry condition / sale fields; check Yonkers, Mount Vernon, New Rochelle code enforcement.
 - Towns of Islip, Babylon, Huntington, Smithtown: look for their own ArcGIS servers with assessor layers like Brookhaven's.
 - Nassau and Rockland as parcels-only entries from the NYS layer.
+
+Update (2026-12-13): `gisservices.its.ny.gov` stopped answering (TLS handshake, then EOF). The Suffolk and Westchester parcel pulls now use the NYS GIS Program Office host `https://nysgeohub.ny.gov/arcgis/rest/services/Parcels/NYS_Tax_Parcels_Public/FeatureServer/1` ("NYS Tax Parcels Public", layer 1; layer 0 is footprints only), maxRecordCount 2000, so `page` is 2000 (was 10000). Same `map` and `where`. Counts with the existing where clauses on 2026-12-13: Suffolk 91,266, Westchester 70,961. Public, no key.
