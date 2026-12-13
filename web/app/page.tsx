@@ -41,7 +41,7 @@ export default function Home() {
   const below = (
     <div className="space-y-8">
       <section aria-labelledby="mk-h">
-        <div className="mb-3 flex items-end justify-between gap-4"><h3 id="mk-h" className="font-display text-xl font-bold">{pulse.markets} metros and counting</h3><Link href="/m" className="inline-flex min-h-11 items-center text-sm font-medium text-accent hover:underline">All markets →</Link></div>
+        <div className="mb-3 flex items-end justify-between gap-4"><h3 id="mk-h" className="font-display text-xl font-bold">{pulse.markets} metros and counting</h3><Link href="/deals?pick=1" className="inline-flex min-h-11 items-center text-sm font-medium text-accent hover:underline">All markets →</Link></div>
         <div className="flex flex-wrap gap-2">{big.slice(0, 14).map((m) => (
           <Link key={m.key} href={`/m/${m.key}`} className="lift inline-flex items-center gap-2 min-h-11 rounded-full border border-line bg-surface px-3.5 py-2 text-sm font-medium shadow-card">{m.name}, {m.st}<span className="num text-xs text-faint">{m.listed.toLocaleString("en-US")}</span></Link>
         ))}</div>

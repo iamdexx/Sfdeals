@@ -37,7 +37,7 @@ export default async function MarketPage({ params }: P) {
       <div className="mt-6">
         {m.listed > 0 ? <MarketBrowser market={m} initial={getRows(m.key).slice(0, 24)} /> : (
           <EmptyState icon="⌛" title={`County records for ${m.name} aren't available yet`}
-            action={<>{nearby.map((x) => <ButtonLink key={x.key} href={`/m/${x.key}`} variant="secondary">{x.name}</ButtonLink>)}<ButtonLink href="/m" variant="ghost">All markets</ButtonLink></>}>
+            action={<>{nearby.map((x) => <ButtonLink key={x.key} href={`/m/${x.key}`} variant="secondary">{x.name}</ButtonLink>)}<ButtonLink href="/deals?pick=1" variant="ghost">All markets</ButtonLink></>}>
             We&apos;re working on getting the county&apos;s public distress records for {m.name}. Deals will appear here as soon as they&apos;re in.{nearby.length ? " In the meantime, nearby markets have deals today." : ""}
           </EmptyState>
         )}

@@ -79,7 +79,7 @@ export function Feed({ items, recent7 }: { items: PulseItem[]; recent7: number }
           <span aria-hidden className="relative flex size-2"><span className="hk-dot absolute inline-flex size-full rounded-full bg-accent" /><span className="relative inline-flex size-2 rounded-full bg-accent" /></span>
           Live from public records
         </p>
-        <Link href="/m" className="-my-2 inline-flex min-h-11 items-center text-xs text-muted hover:text-text">All markets →</Link>
+        <Link href="/deals?pick=1" className="-my-2 inline-flex min-h-11 items-center text-xs text-muted hover:text-text">All markets →</Link>
       </div>
       <p className="mt-2 min-h-12 text-sm text-muted"><b className="text-lg text-text"><CountUp value={recent7} /></b> new code cases, tax notices and filings hit our records in the last 7 days.</p>
       <ul className="mt-3 space-y-2" aria-live="off">
