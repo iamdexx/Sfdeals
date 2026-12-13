@@ -24,9 +24,27 @@
      "ExCode",
      "ClassCode",
      "TaxDist"
-    ]
+    ],
+    "addr_field": "Address",
+    "res_where": "LUCode = '101'"
    },
-   "signals": [],
+   "signals": [
+    {
+     "name": "alpharetta_code_case",
+     "weight": 20,
+     "tag_only": true,
+     "addr_only": true,
+     "label": "open code enforcement complaint (City of Alpharetta)",
+     "url": "https://alphagis.alpharetta.ga.us/arcgis/rest/services/OpenData/OpenData_PCE_Full/FeatureServer/0",
+     "where": "STATUS_CODE = 'OPEN' AND CASE_TYPE_DESC = 'Code Enforcement-Complaints'",
+     "order": "CA_OBJECT_ID",
+     "map": {
+      "addr": "Location",
+      "case": "CASE_NUMBER",
+      "date": "DATE_ENTERED"
+     }
+    }
+   ],
    "derived": [],
    "lookup": "https://qpublic.schneidercorp.com/Application.aspx?AppID=936&LayerID=18251&PageTypeID=4&PageID=8154&KeyValue={tag}"
   }
@@ -45,13 +63,13 @@
   "title_call": "Campbell and Brannon or McMichael and Gray",
   "law": "Georgia is an attorney-closing state: a licensed Georgia attorney must run the closing, so your title company is a law firm. You can assign a purchase contract; tell the seller in writing that you may assign it and never market the house itself. Foreclosures are non-judicial and sell on the courthouse steps the first Tuesday of the month after four weeks of legal ads.",
   "groups": "\"Atlanta REIA\", \"Georgia Real Estate Investors Association\", \"Atlanta Wholesale Deals\"",
-  "prefc": "<b>Absentee</b> here means the tax bill goes somewhere other than the house. The Fulton homestead exemption code is on each card (HF01 and friends mean the owner claims to live there) but it is not used as the test, because many Fulton owners never file. No code enforcement, tax sale or demolition list is matched yet; the City of Atlanta publishes its cases by street address without a parcel id and the match is parked.",
+  "prefc": "<b>Absentee</b> here means the tax bill goes somewhere other than the house. The Fulton homestead exemption code is on each card (HF01 and friends mean the owner claims to live there) but it is not used as the test, because many Fulton owners never file. Code cases shown are <b>City of Alpharetta</b> open code complaints only. No City of Atlanta code, tax sale or demolition list is matched.",
   "sos": "<a href=\"https://ecorp.sos.ga.gov/BusinessSearch\" target=\"_blank\">Georgia SOS search</a>",
   "buyers_h": "Active cash buyers (assessor sale records)",
   "buyers_note": "The Fulton parcel layer has no sale date or price, so this list stays empty until a sales source is added. Look up any LLC owner on the Georgia Secretary of State and call.",
   "buyers_empty": "No sale data in the Fulton parcel layer yet.",
   "repairs": "Repairs, Atlanta rough numbers per house: cosmetic 15-25k, kitchen+baths 30-50k, roof 12-20k, HVAC 8-14k, crawlspace and moisture 5-15k, full gut 60-100k.",
-  "sources": "Fulton County Tax Parcels 2026 layer (owner, mailing address, homestead exemption code, land use, appraised value). Distress layers parked, see docs/sources-atlanta_ga.md.",
+  "sources": "Fulton County Tax Parcels 2026 layer (owner, mailing address, homestead exemption code, land use, appraised value). Distress layers parked, see docs/sources-atlanta_ga.md. Code cases: City of Alpharetta open code enforcement complaints (Alpharetta only, not City of Atlanta).",
   "contracts": "mo"
  }
 }
