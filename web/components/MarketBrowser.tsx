@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Button, Chip, EmptyState, LeadCard, Skeleton } from "@/components/ui.tsx";
 import { ActiveChips } from "@/components/Assistant.tsx";
 import { setSpec, specs } from "@/lib/assist.ts";
@@ -54,7 +54,17 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
     return sort === "score" ? hit : hit.sort(by[sort]);
   }, [all, sig, sort, q, spec, market.sigs]);
   const sorts = SORTS.filter((s) => !s.need || market[s.need]);
-  const busy = loading && (sig >= 0 || q.trim() !== "" || sort !== "score" || !!spec);
+  const busy = loading && (initial.length === 0 || sig >= 0 || q.trim() !== "" || sort !== "score" || !!spec);
+  // Load the next page when the end of the list nears the screen, so a long market scrolls on instead of stopping at
+  // 24 cards behind a button. The "Show more" button stays as the fallback.
+  const more = useRef<HTMLDivElement>(null), hasMore = n < filtered.length;
+  useEffect(() => {
+    const el = more.current;
+    if (!el || busy || !hasMore || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver((es) => { if (es[0]?.isIntersecting) setN((x) => x + PAGE); }, { rootMargin: "800px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [n, hasMore, busy]);
 
   return (
     <section aria-label="Deals">
@@ -89,7 +99,7 @@ export function MarketBrowser({ market, initial }: { market: Market; initial: Ro
         <>
           <div className="mt-3 grid gap-3 @2xl:grid-cols-2">{filtered.slice(0, n).map((r) => <LeadCard key={r.id} row={r} market={market.key} />)}</div>
           {n < filtered.length && (
-            <div className="mt-6 flex justify-center">
+            <div ref={more} className="mt-6 flex justify-center">
               <Button variant="secondary" onClick={() => setN(n + PAGE)}>Show more <span className="text-muted num">({(filtered.length - n).toLocaleString("en-US")} left)</span></Button>
             </div>
           )}
