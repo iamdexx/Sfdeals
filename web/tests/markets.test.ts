@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { groupMarkets, matchMarkets, parseSwitch, pushRecent, resolveMarket, toggleFav } from "../lib/markets.ts";
+import { aliasKey, groupMarkets, matchMarkets, parseSwitch, pushRecent, resolveMarket, toggleFav } from "../lib/markets.ts";
 
 const M = [
   { key: "birmingh_al", name: "Birmingham", st: "AL", listed: 1093 }, { key: "boston_ma", name: "Boston", st: "MA", listed: 58 },
@@ -50,4 +50,52 @@ test("markets group by region then state", () => {
   const g = groupMarkets(M);
   assert.ok(g.find((r) => r.region === "Northeast")?.states.some((s) => s.st === "NY" && s.markets.length === 3));
   assert.equal(g.flatMap((r) => r.states.flatMap((s) => s.markets)).length, M.length);
+});
+
+// Labels after the Dec 13 relabels: sanfranc_ca is "Oakland", newyork_ny is "Brookhaven (Suffolk County)"; plus the new sf and stl markets.
+const R = [
+  { key: "buffalo_ny", name: "Buffalo", st: "NY", listed: 2500 }, { key: "rocheste_ny", name: "Rochester", st: "NY", listed: 2500 },
+  { key: "newyork_ny", name: "Brookhaven (Suffolk County)", st: "NY", listed: 2500 },
+  { key: "sanfranc_ca", name: "Oakland", st: "CA", listed: 252 }, { key: "sanjose_ca", name: "San Jose", st: "CA", listed: 2500 },
+  { key: "sananton_tx", name: "San Antonio", st: "TX", listed: 1954 }, { key: "sandiego_ca", name: "San Diego", st: "CA", listed: 76 },
+  { key: "sf", name: "Sioux Falls", st: "SD", listed: 1867 }, { key: "stl", name: "St. Louis", st: "MO", listed: 2376 },
+  { key: "losangel_ca", name: "Los Angeles", st: "CA", listed: 2500 }, { key: "washingt_va", name: "Washington", st: "DC", listed: 1883 },
+];
+const first = (q: string) => matchMarkets(q, R)[0]?.key;
+const resolved = (q: string) => { const r = resolveMarket(q, R); return r.kind === "one" ? r.m.key : r.kind; };
+
+test("relabeled markets: old names still find them first in type-ahead", () => {
+  assert.equal(first("san francisco"), "sanfranc_ca");
+  assert.equal(first("San Francisco, CA"), "sanfranc_ca");
+  assert.equal(first("new york"), "newyork_ny");
+  assert.equal(first("new york ny"), "newyork_ny");
+  assert.equal(first("New York, NY"), "newyork_ny");
+});
+
+test("relabeled markets: old names resolve to them in the assistant", () => {
+  assert.equal(resolved("san francisco"), "sanfranc_ca");
+  assert.equal(resolved("new york"), "newyork_ny");
+  assert.equal(resolved("new york ny"), "newyork_ny");
+});
+
+test("sf is Sioux Falls, not Oakland", () => {
+  assert.equal(first("sf"), "sf");
+  assert.equal(resolved("sf"), "sf");
+  assert.equal(first("sioux falls"), "sf");
+  assert.equal(first("Sioux Falls, SD"), "sf");
+  assert.equal(first("san francisco"), "sanfranc_ca");
+  assert.equal(first("san fran"), "sanfranc_ca");
+});
+
+test("st louis matches with or without the period", () => {
+  for (const q of ["st louis", "st. louis", "St. Louis", "ST LOUIS", "st louis mo", "st. louis, mo"]) {
+    assert.equal(first(q), "stl", q);
+    assert.equal(resolved(q), "stl", q);
+  }
+});
+
+test("periods in alias keys still work", () => {
+  assert.equal(aliasKey("la"), "losangel_ca");
+  assert.equal(first("l.a."), "losangel_ca");
+  assert.equal(resolved("d.c."), "washingt_va");
 });

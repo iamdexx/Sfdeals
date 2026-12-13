@@ -26,13 +26,20 @@ export const REGION_ORDER = REGIONS.map(([r]) => r);
 
 /** Nicknames people type for markets we cover. */
 export const ALIASES: Record<string, string> = {
-  philly: "philadel_pa", nyc: "newyork_ny", "new york city": "newyork_ny", la: "losangel_ca", "l.a.": "losangel_ca", sf: "sanfranc_ca",
+  philly: "philadel_pa", nyc: "newyork_ny", "new york city": "newyork_ny", la: "losangel_ca", "l.a.": "losangel_ca", sf: "sf",
   "san fran": "sanfranc_ca", oc: "orangeco_ca", kc: "kansasci_mo", vegas: "lasvegas_nv", slc: "saltlake_ut", "salt lake": "saltlake_ut",
   okc: "oklahoma_ok", nola: "neworlea_la", "the bay": "sanfranc_ca", charlotte: "clt", phoenix: "phx", tampa: "tpa", indy: "indianap_in",
+  "san francisco": "sanfranc_ca", "san francisco ca": "sanfranc_ca", "new york": "newyork_ny", "new york ny": "newyork_ny",
+  "sioux falls": "sf", "sioux falls sd": "sf", "st louis": "stl", "st louis mo": "stl",
   "dc": "washingt_va", "d.c.": "washingt_va", jax: "jacksonv_fl", "virginia beach": "virginia_va", "inland empire": "sanberna_ca",
 };
 
-export const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9. ]+/g, " ").replace(/\s+/g, " ").trim();
+/** Lowercase, drop accents, drop periods ("St." and "st" are the same word), turn other punctuation into spaces. */
+export const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/\./g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+
+/** Alias lookup on an already-normalized query. Alias keys are normalized too, so "l.a." and "la" both hit. */
+const ALIAS_NORM: Record<string, string> = Object.fromEntries(Object.entries(ALIASES).map(([k, v]) => [norm(k), v]));
+export const aliasKey = (t: string) => ALIAS_NORM[t];
 
 /** Type-ahead: city, state name or abbreviation. Best matches first. */
 export function matchMarkets<M extends MarketLite>(q: string, markets: M[]): M[] {
@@ -41,7 +48,7 @@ export function matchMarkets<M extends MarketLite>(q: string, markets: M[]): M[]
   for (const m of markets) {
     const name = norm(m.name), st = m.st.toLowerCase(), stName = norm(STATE_NAMES[m.st.toUpperCase()] ?? "");
     let s = 0;
-    if (name === t || ALIASES[t] === m.key) s = 100;
+    if (name === t || aliasKey(t) === m.key) s = 100;
     else if (name.startsWith(t)) s = 80;
     else if (name.split(" ").some((w) => w.startsWith(t))) s = 70;
     else if (t.length === 2 && st === t) s = 60;
@@ -67,7 +74,8 @@ export type Resolve<M> = { kind: "one"; m: M } | { kind: "many"; list: M[] } | {
 export function resolveMarket<M extends MarketLite>(raw: string, markets: M[]): Resolve<M> {
   let t = norm(raw).replace(/^the /, "").replace(/\b(deals?|leads?|market|area|metro|properties|listings?)$/, "").trim();
   t = t.replace(/,/g, " ").replace(/\s+/g, " ").trim();
-  if (ALIASES[t]) { const m = markets.find((x) => x.key === ALIASES[t]); if (m) return { kind: "one", m }; }
+  const ak = aliasKey(t);
+  if (ak) { const m = markets.find((x) => x.key === ak); if (m) return { kind: "one", m }; }
   // "buffalo ny" / "birmingham alabama": split off a trailing state
   const parts = t.split(" ");
   for (let k = 1; k <= 2 && k < parts.length; k++) {
