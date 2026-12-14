@@ -123,3 +123,9 @@ All six drafts below are **superseded by main — for record**: every buildable 
 3. Terms: City of LA 311 data is CC0 and LADBS permits are CC BY 4.0, but Tyler/Socrata's web terms ban bots on "the Services", and the LAHD foreclosure set and OC TTC layer publish no license. Flagged as attorney/Deaven questions, not conclusions.
 4. Walls (Deaven only): LA County Recorder has no online index (in person or paid LexisNexis copies); OC Recorder bulk access unverified; Socrata app token would need an account. No keys or accounts were requested.
 5. Never extract contractor, lender, property-manager or reporter contact fields that some of these layers publish.
+
+## Data Analyst specs (2026-12-14)
+
+| Spec file (docs/drafts/) | What it covers | Status |
+|---|---|---|
+| atlanta-hot-leads.md | Atlanta (`atlanta_ga`) publishes 0 hot leads. Part 1: Alpharetta code complaints made a real signal (weight 15, 730-day window, street-suffix alias table), verified 62 hot at weight 20 with no alias and 42 hot as recommended. Part 2: DeKalb County open code enforcement cases (official county ArcGIS layer, 2,520 open, newest 2026-12-13) as a second county, simulated at about 1,462 hot DeKalb parcels. Written for the PM request of 2026-12-14. | Draft, awaiting Code Engineer review |
