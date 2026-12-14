@@ -1,9 +1,86 @@
 {
  "as_of": "2026-12-14",
- "updated": "2026-12-14T03:55:48Z",
- "count": 128621,
- "hot": 1884,
+ "updated": "2026-12-14T14:16:30Z",
+ "count": 128622,
+ "hot": 1888,
  "leads": [
+  {
+   "tag": "08245-000-0600",
+   "cid": "08245-000-0600",
+   "addr": "102 FRIDELL ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "DELATORRE ALBERTO  JR",
+   "careof": "",
+   "mail": "3915 MOTES DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78237",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2303,
+   "year": 1945,
+   "value": 160000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 160000,
+   "score": 100,
+   "why": [
+    "absentee",
+    "dangerous premises case (city code enforcement)",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous premises case (city code enforcement)",
+      "tag": "202002858139",
+      "addr": "102 FRIDELL ST SAN ANTONIO TX",
+      "case": 202002858139,
+      "kind": "Dangerous Premise BSB Processed",
+      "status": "OPEN",
+      "date": "2026-11-03"
+     }
+    ],
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "410876",
+      "addr": "102 FRIDELL ST SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3686.99,
+      "date": "2026-12-10"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "410876",
+      "addr": "102 FRIDELL ST SAN ANTONIO TX",
+      "owed": 3686.99
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-10",
+   "score_raw": 120
+  },
   {
    "tag": "08127-004-0190",
    "cid": "08127-004-0190",
@@ -261,83 +338,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2026-11-17",
-   "score_raw": 120
-  },
-  {
-   "tag": "08245-000-0600",
-   "cid": "08245-000-0600",
-   "addr": "102 FRIDELL ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "DELATORRE ALBERTO  JR",
-   "careof": "",
-   "mail": "3915 MOTES DR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78237",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2303,
-   "year": 1945,
-   "value": 160000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 160000,
-   "score": 100,
-   "why": [
-    "absentee",
-    "dangerous premises case (city code enforcement)",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "dangerous premises case (city code enforcement)",
-      "tag": "202002858139",
-      "addr": "102 FRIDELL ST SAN ANTONIO TX",
-      "case": 202002858139,
-      "kind": "Dangerous Premise BSB Processed",
-      "status": "OPEN",
-      "date": "2026-11-03"
-     }
-    ],
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "410876",
-      "addr": "102 FRIDELL ST SAN ANTONIO TX",
-      "status": "Hold",
-      "kind": null,
-      "owed": 3686.99,
-      "date": "2026-11-12"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "410876",
-      "addr": "102 FRIDELL ST SAN ANTONIO TX",
-      "owed": 3686.99
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-11-12",
    "score_raw": 120
   },
   {
@@ -1284,6 +1284,82 @@
    "last_sig": "2026-07-10"
   },
   {
+   "tag": "10997-018-0560",
+   "cid": "10997-018-0560",
+   "addr": "330 NASH BLVD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PHU TIFFANY",
+   "careof": "",
+   "mail": "174 SUNRAY CREEK DR KATY TX",
+   "mail_city": "Katy",
+   "mail_state": "TX",
+   "mail_zip": "77493",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1532,
+   "year": 1957,
+   "value": 137730,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 137730,
+   "score": 90,
+   "why": [
+    "absentee",
+    "city absentee owner registration case",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "absentee_reg": [
+     {
+      "sig": "absentee_reg",
+      "weight": 10,
+      "label": "city absentee owner registration case",
+      "tag": "102002303546",
+      "addr": "330 NASH BLVD SAN ANTONIO TX",
+      "case": 102002303546,
+      "kind": "Absentee Property Owner Registration Required",
+      "status": "OPEN",
+      "date": "2026-06-23"
+     }
+    ],
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "471096",
+      "addr": "330 NASH BLVD SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3416.07,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "471096",
+      "addr": "330 NASH BLVD SAN ANTONIO TX",
+      "owed": 3416.07
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-06-23"
+  },
+  {
    "tag": "02305-001-0070",
    "cid": "02305-001-0070",
    "addr": "110 N RICHTER ST SAN ANTONIO TX",
@@ -2084,6 +2160,268 @@
    "last_sig": "2026-10-13"
   },
   {
+   "tag": "06911-000-0110",
+   "cid": "06911-000-0110",
+   "addr": "1042 CANTON SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "ANDREWS HOYET H & ANDREWS CHRISTOPHER J",
+   "careof": "",
+   "mail": "1202 FONTAINE DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78219",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 616,
+   "year": 1952,
+   "value": 109130,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 109130,
+   "score": 80,
+   "why": [
+    "absentee",
+    "vacant and overgrown property case (city)",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002865605",
+      "addr": "1042 CANTON SAN ANTONIO TX",
+      "case": 202002865605,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN",
+      "date": "2026-11-05"
+     }
+    ],
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "385296",
+      "addr": "1042 CANTON SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 5924.63,
+      "date": "2026-12-11"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "385296",
+      "addr": "1042 CANTON SAN ANTONIO TX",
+      "owed": 5924.63
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
+  {
+   "tag": "01555-005-0040",
+   "cid": "01555-005-0040",
+   "addr": "114 F ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "OLVERA CHRISTOPHER JOHN",
+   "careof": "",
+   "mail": "210 POPPY ST SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78203",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1153,
+   "year": 1946,
+   "value": 109270,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 109270,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "117204",
+      "addr": "114 F ST SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 45060.35,
+      "date": "2026-12-09"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "117204",
+      "addr": "114 F ST SAN ANTONIO TX",
+      "owed": 45060.35
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
+   "tag": "01518-002-0280",
+   "cid": "01518-002-0280",
+   "addr": "155 ANDERSON AVE SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "DAVIS CORNELL & AUDREY MAE",
+   "careof": "",
+   "mail": "1801 WARNER RANCH RD APT 1428 ROUND ROCK TX",
+   "mail_city": "Round Rock",
+   "mail_state": "TX",
+   "mail_zip": "78664",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 702,
+   "year": 1950,
+   "value": 119380,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 119380,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "116618",
+      "addr": "155 ANDERSON AVE SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 45060.35,
+      "date": "2026-12-09"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "116618",
+      "addr": "155 ANDERSON AVE SAN ANTONIO TX",
+      "owed": 45060.35
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
+   "tag": "06516-005-0270",
+   "cid": "06516-005-0270",
+   "addr": "233 WEAVER ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "EPSTEIN SIDNEY MORRIS  ESTATE",
+   "careof": "",
+   "mail": "1325 MENEFEE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78237",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 744,
+   "year": 1938,
+   "value": 106040,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 106040,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "378498",
+      "addr": "233 WEAVER ST SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": "Within 90 day initial notice period",
+      "owed": 15059.55,
+      "date": "2026-12-09"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "378498",
+      "addr": "233 WEAVER ST SAN ANTONIO TX",
+      "owed": 15059.55
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
    "tag": "10162-001-0050",
    "cid": "10162-001-0050",
    "addr": "126 GRECIAN DR SAN ANTONIO TX",
@@ -2140,7 +2478,7 @@
       "status": "Pending",
       "kind": null,
       "owed": 3848.83,
-      "date": "2026-11-06"
+      "date": "2026-12-08"
      }
     ],
     "taxdelq": [
@@ -2157,7 +2495,7 @@
    "as_of": "2026-12-14",
    "nfam": 2,
    "tags": [],
-   "last_sig": "2026-12-02"
+   "last_sig": "2026-12-08"
   },
   {
    "tag": "15283-040-0110",
@@ -2840,206 +3178,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-18"
-  },
-  {
-   "tag": "06911-000-0110",
-   "cid": "06911-000-0110",
-   "addr": "1042 CANTON SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "ANDREWS HOYET H & ANDREWS CHRISTOPHER J",
-   "careof": "",
-   "mail": "1202 FONTAINE DR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78219",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 616,
-   "year": 1952,
-   "value": 109130,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 109130,
-   "score": 80,
-   "why": [
-    "absentee",
-    "vacant and overgrown property case (city)",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002865605",
-      "addr": "1042 CANTON SAN ANTONIO TX",
-      "case": 202002865605,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN",
-      "date": "2026-11-05"
-     }
-    ],
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "385296",
-      "addr": "1042 CANTON SAN ANTONIO TX",
-      "status": "Hold",
-      "kind": null,
-      "owed": 5924.63,
-      "date": "2026-11-12"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "385296",
-      "addr": "1042 CANTON SAN ANTONIO TX",
-      "owed": 5924.63
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-12"
-  },
-  {
-   "tag": "01555-005-0040",
-   "cid": "01555-005-0040",
-   "addr": "114 F ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "OLVERA CHRISTOPHER JOHN",
-   "careof": "",
-   "mail": "210 POPPY ST SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78203",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1153,
-   "year": 1946,
-   "value": 109270,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 109270,
-   "score": 80,
-   "why": [
-    "absentee",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "117204",
-      "addr": "114 F ST SAN ANTONIO TX",
-      "status": "Hold",
-      "kind": null,
-      "owed": 45060.35,
-      "date": "2026-11-12"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "117204",
-      "addr": "114 F ST SAN ANTONIO TX",
-      "owed": 45060.35
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-12"
-  },
-  {
-   "tag": "01518-002-0280",
-   "cid": "01518-002-0280",
-   "addr": "155 ANDERSON AVE SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "DAVIS CORNELL & AUDREY MAE",
-   "careof": "",
-   "mail": "1801 WARNER RANCH RD APT 1428 ROUND ROCK TX",
-   "mail_city": "Round Rock",
-   "mail_state": "TX",
-   "mail_zip": "78664",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 702,
-   "year": 1950,
-   "value": 119380,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 119380,
-   "score": 80,
-   "why": [
-    "absentee",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "116618",
-      "addr": "155 ANDERSON AVE SAN ANTONIO TX",
-      "status": "Hold",
-      "kind": null,
-      "owed": 45060.35,
-      "date": "2026-11-12"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "116618",
-      "addr": "155 ANDERSON AVE SAN ANTONIO TX",
-      "owed": 45060.35
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-12"
   },
   {
    "tag": "01658-001-0190",
@@ -5378,68 +5516,6 @@
    "last_sig": "2026-06-08"
   },
   {
-   "tag": "06516-005-0270",
-   "cid": "06516-005-0270",
-   "addr": "233 WEAVER ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "EPSTEIN SIDNEY MORRIS  ESTATE",
-   "careof": "",
-   "mail": "1325 MENEFEE SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78237",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 744,
-   "year": 1938,
-   "value": 106040,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 106040,
-   "score": 80,
-   "why": [
-    "absentee",
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "378498",
-      "addr": "233 WEAVER ST SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Within 90 day initial notice period",
-      "owed": 15059.55,
-      "date": "2026-04-22"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "378498",
-      "addr": "233 WEAVER ST SAN ANTONIO TX",
-      "owed": 15059.55
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-04-22"
-  },
-  {
    "tag": "08618-000-0100",
    "cid": "08618-000-0100",
    "addr": "613 VFW BLVD SAN ANTONIO TX",
@@ -5998,6 +6074,128 @@
    "last_sig": "2025-08-19"
   },
   {
+   "tag": "10805-011-0230",
+   "cid": "10805-011-0230",
+   "addr": "119 CREATH PL SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PEREZ CHRISTOPHER",
+   "careof": "",
+   "mail": "1614 KOSMAS DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78245",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1479,
+   "year": 1955,
+   "value": 126000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 126000,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "465490",
+      "addr": "119 CREATH PL SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3254.04,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "465490",
+      "addr": "119 CREATH PL SAN ANTONIO TX",
+      "owed": 3254.04
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": []
+  },
+  {
+   "tag": "10997-018-0490",
+   "cid": "10997-018-0490",
+   "addr": "302 NASH BLVD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MENDEZ DAVID & BUHITE MIALISA S",
+   "careof": "",
+   "mail": "7304 LONGING TRL SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78244",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1446,
+   "year": 1956,
+   "value": 184180,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 184180,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "471089",
+      "addr": "302 NASH BLVD SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 4568.16,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "471089",
+      "addr": "302 NASH BLVD SAN ANTONIO TX",
+      "owed": 4568.16
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": []
+  },
+  {
    "tag": "09811-000-0030",
    "cid": "09811-000-0030",
    "addr": "3314 CATO BLVD SAN ANTONIO TX",
@@ -6051,6 +6249,67 @@
       "tag": "445956",
       "addr": "3314 CATO BLVD SAN ANTONIO TX",
       "owed": 4396.27
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": []
+  },
+  {
+   "tag": "02954-005-0320",
+   "cid": "02954-005-0320",
+   "addr": "439 VINE ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "PALMER GRISELDA M & JEROME D",
+   "careof": "",
+   "mail": "941 ARANSAS AVE SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78210",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 773,
+   "year": 1930,
+   "value": 115000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 115000,
+   "score": 80,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "138035",
+      "addr": "439 VINE ST SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 7270.48,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "138035",
+      "addr": "439 VINE ST SAN ANTONIO TX",
+      "owed": 7270.48
      }
     ]
    },
@@ -8667,6 +8926,68 @@
    "last_sig": "2025-09-05"
   },
   {
+   "tag": "10739-000-0350",
+   "cid": "10739-000-0350",
+   "addr": "539 HOLMGREEN RD SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "JACKSON FAMILY REVOCABLE LIVING TRUST",
+   "careof": "",
+   "mail": "6511 EASTON PASS SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78244",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1128,
+   "year": 1950,
+   "value": 140650,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 140650,
+   "score": 65,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "463553",
+      "addr": "539 HOLMGREEN RD SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3488.49,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "463553",
+      "addr": "539 HOLMGREEN RD SAN ANTONIO TX",
+      "owed": 3488.49
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": []
+  },
+  {
    "tag": "07660-000-0060",
    "cid": "07660-000-0060",
    "addr": "3118 MISSION RD SAN ANTONIO TX",
@@ -8733,6 +9054,67 @@
       "tag": "397990",
       "addr": "3118 MISSION RD SAN ANTONIO TX",
       "owed": 18785.11
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
+  {
+   "tag": "16677-006-0160",
+   "cid": "16677-006-0160",
+   "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "VERACRUZ EDWARD & AUDREY",
+   "careof": "",
+   "mail": "5114 CAMPE VERDE DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78233",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1667,
+   "year": 1977,
+   "value": 271990,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 271990,
+   "score": 60,
+   "why": [
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "625599",
+      "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": null,
+      "owed": 6257.03,
+      "date": "2026-12-11"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "625599",
+      "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
+      "owed": 6257.03
      }
     ]
    },
@@ -10144,67 +10526,6 @@
    "last_sig": "2026-10-30"
   },
   {
-   "tag": "16677-006-0160",
-   "cid": "16677-006-0160",
-   "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "VERACRUZ EDWARD & AUDREY",
-   "careof": "",
-   "mail": "5114 CAMPE VERDE DR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78233",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1667,
-   "year": 1977,
-   "value": 271990,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 271990,
-   "score": 60,
-   "why": [
-    "on the city vacant building registry",
-    "owes back taxes (vacant building registry)"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "625599",
-      "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": null,
-      "owed": 6257.03,
-      "date": "2026-10-30"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 30,
-      "label": "owes back taxes (vacant building registry)",
-      "tag": "625599",
-      "addr": "5114 CAMPE VERDE DR SAN ANTONIO TX",
-      "owed": 6257.03
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-10-30"
-  },
-  {
    "tag": "02099-002-0180",
    "cid": "02099-002-0180",
    "addr": "167 MICKLEJOHN ST SAN ANTONIO TX",
@@ -11093,6 +11414,81 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-09-10"
+  },
+  {
+   "tag": "15175-001-0210",
+   "cid": "15175-001-0210",
+   "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "CASTANEDA JAMES ANTHONY",
+   "careof": "",
+   "mail": "402 SPRINGVALE DR SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78227",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1206,
+   "year": 1960,
+   "value": 159710,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 159710,
+   "score": 60,
+   "why": [
+    "vacant and overgrown property case (city)",
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 25,
+      "label": "vacant and overgrown property case (city)",
+      "tag": "202002630919",
+      "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
+      "case": 202002630919,
+      "kind": "Vacant/Overgrown Property",
+      "status": "OPEN",
+      "date": "2026-09-07"
+     }
+    ],
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "570168",
+      "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3721.19,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "570168",
+      "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
+      "owed": 3721.19
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-09-07"
   },
   {
    "tag": "08472-035-0010",
@@ -12337,6 +12733,66 @@
       "tag": "631160",
       "addr": "11756 SPRING CLUB DR SAN ANTONIO TX",
       "owed": 4385.46
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": []
+  },
+  {
+   "tag": "15282-039-0110",
+   "cid": "15282-039-0110",
+   "addr": "142 REEFRIDGE PL SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "MURILLO THOMAS",
+   "careof": "",
+   "mail": "142 REEFRIDGE PL SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78242",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 863,
+   "year": 1973,
+   "value": 127780,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 127780,
+   "score": 60,
+   "why": [
+    "on the city vacant building registry",
+    "owes back taxes (vacant building registry)"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "573721",
+      "addr": "142 REEFRIDGE PL SAN ANTONIO TX",
+      "status": "Hold",
+      "kind": null,
+      "owed": 3069.36,
+      "date": ""
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 30,
+      "label": "owes back taxes (vacant building registry)",
+      "tag": "573721",
+      "addr": "142 REEFRIDGE PL SAN ANTONIO TX",
+      "owed": 3069.36
      }
     ]
    },
@@ -18314,7 +18770,7 @@
       "label": "on the city vacant building registry",
       "tag": "119763",
       "addr": "2611 N SAINT MARYS ST SAN ANTONIO TX",
-      "status": "Pending",
+      "status": "Incomplete",
       "kind": "Within 90 day initial notice period",
       "owed": null,
       "date": "2026-10-12"
@@ -19181,7 +19637,7 @@
       "label": "on the city vacant building registry",
       "tag": "129719",
       "addr": "3103 W HOUSTON ST SAN ANTONIO TX",
-      "status": "Pending",
+      "status": "Incomplete",
       "kind": "Within 90 day initial notice period",
       "owed": null,
       "date": "2026-10-01"
@@ -21146,68 +21602,6 @@
    "last_sig": "2026-08-26"
   },
   {
-   "tag": "00759-004-0031",
-   "cid": "00759-004-0031",
-   "addr": "1108 N FLORES ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "SOLIS AURELIO R  JR & BLANCA M",
-   "careof": "",
-   "mail": "1108 N FLORES SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78212",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3630,
-   "year": 1913,
-   "value": 320000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 320000,
-   "score": 50,
-   "why": [
-    "absentee",
-    "on the city vacant building registry"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "108613",
-      "addr": "1108 N FLORES ST SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Prior Municpal court cases filed",
-      "owed": null,
-      "date": "2026-03-17"
-     },
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "133251",
-      "addr": "1108 S FLORES ST SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Within 90 day initial notice period",
-      "owed": null,
-      "date": "2026-08-21"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-08-21"
-  },
-  {
    "tag": "01644-023-0050",
    "cid": "01644-023-0050",
    "addr": "940 ESSEX ST SAN ANTONIO TX",
@@ -22164,7 +22558,7 @@
       "label": "on the city vacant building registry",
       "tag": "108591",
       "addr": "812 W POPLAR ST SAN ANTONIO TX",
-      "status": "Incomplete",
+      "status": "Registered",
       "kind": "In VBP Inventory more than 3 months",
       "owed": null,
       "date": "2026-07-15"
@@ -23262,6 +23656,57 @@
    "last_sig": "2026-03-18"
   },
   {
+   "tag": "00759-004-0031",
+   "cid": "00759-004-0031",
+   "addr": "1108 N FLORES ST SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "SOLIS AURELIO R  JR & BLANCA M",
+   "careof": "",
+   "mail": "1108 N FLORES SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78212",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3630,
+   "year": 1913,
+   "value": 320000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 320000,
+   "score": 50,
+   "why": [
+    "absentee",
+    "on the city vacant building registry"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "108613",
+      "addr": "1108 N FLORES ST SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": "Prior Municpal court cases filed",
+      "owed": null,
+      "date": "2026-03-17"
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-03-17"
+  },
+  {
    "tag": "01330-010-0100",
    "cid": "01330-010-0100",
    "addr": "1911 BURNET ST SAN ANTONIO TX",
@@ -23719,57 +24164,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-01-23"
-  },
-  {
-   "tag": "06611-003-0020",
-   "cid": "06611-003-0020",
-   "addr": "2303 N FLORES ST SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "SOLIS AURELIO JR & BLANCA M",
-   "careof": "",
-   "mail": "1563 ROLLING CRK SPRING BRANCH TX",
-   "mail_city": "Spring Branch",
-   "mail_state": "TX",
-   "mail_zip": "78070",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1752,
-   "year": 1930,
-   "value": 270000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 270000,
-   "score": 50,
-   "why": [
-    "absentee",
-    "on the city vacant building registry"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "380009",
-      "addr": "2303 N FLORES ST SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "Within 90 day initial notice period",
-      "owed": null,
-      "date": "2026-01-16"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-16"
   },
   {
    "tag": "06405-006-0070",
@@ -41825,6 +42219,58 @@
    "last_sig": "2026-12-10"
   },
   {
+   "tag": "06917-000-0270",
+   "cid": "06917-000-0270",
+   "addr": "209 PARKVIEW DR SAN ANTONIO TX",
+   "zip": "",
+   "county": "Bexar County",
+   "muni": "",
+   "owner": "TEXAS FAJARDO CORP LLC",
+   "careof": "",
+   "mail": "3215 ANNAROSE LN SAN ANTONIO TX",
+   "mail_city": "San Antonio",
+   "mail_state": "TX",
+   "mail_zip": "78211",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 608,
+   "year": 1945,
+   "value": 106650,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 106650,
+   "score": 35,
+   "why": [
+    "absentee",
+    "on the city vacant building registry",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant_registry": [
+     {
+      "sig": "vacant_registry",
+      "weight": 30,
+      "label": "on the city vacant building registry",
+      "tag": "385387",
+      "addr": "209 PARKVIEW DR SAN ANTONIO TX",
+      "status": "Pending",
+      "kind": "In VBP Inventory more than 3 months",
+      "owed": null,
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
    "tag": "11169-000-0052",
    "cid": "11169-000-0052",
    "addr": "9243 ESPADA RD SAN ANTONIO TX",
@@ -51795,7 +52241,7 @@
       "label": "on the city vacant building registry",
       "tag": "137211",
       "addr": "501 E GLENN AVE SAN ANTONIO TX",
-      "status": "Pending",
+      "status": "Incomplete",
       "kind": "In VBP Inventory more than 3 months",
       "owed": null,
       "date": "2026-09-11"
@@ -56526,7 +56972,7 @@
       "label": "on the city vacant building registry",
       "tag": "476207",
       "addr": "9536 ESPADA RD SAN ANTONIO TX",
-      "status": "Incomplete",
+      "status": "Registered",
       "kind": "In VBP Inventory more than 3 months",
       "owed": null,
       "date": "2026-06-01"
@@ -58226,58 +58672,6 @@
       "case": 102002000156,
       "kind": "Overgrown Yard/Trash",
       "status": "OPEN",
-      "date": "2026-04-22"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-04-22"
-  },
-  {
-   "tag": "06917-000-0270",
-   "cid": "06917-000-0270",
-   "addr": "209 PARKVIEW DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "TEXAS FAJARDO CORP LLC",
-   "careof": "",
-   "mail": "3215 ANNAROSE LN SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78211",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 608,
-   "year": 1945,
-   "value": 106650,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 106650,
-   "score": 35,
-   "why": [
-    "absentee",
-    "on the city vacant building registry",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_registry": [
-     {
-      "sig": "vacant_registry",
-      "weight": 30,
-      "label": "on the city vacant building registry",
-      "tag": "385387",
-      "addr": "209 PARKVIEW DR SAN ANTONIO TX",
-      "status": "Pending",
-      "kind": "In VBP Inventory more than 3 months",
-      "owed": null,
       "date": "2026-04-22"
      }
     ]
@@ -69259,57 +69653,6 @@
    "last_sig": "2026-06-23"
   },
   {
-   "tag": "10997-018-0560",
-   "cid": "10997-018-0560",
-   "addr": "330 NASH BLVD SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "PHU TIFFANY",
-   "careof": "",
-   "mail": "174 SUNRAY CREEK DR KATY TX",
-   "mail_city": "Katy",
-   "mail_state": "TX",
-   "mail_zip": "77493",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1532,
-   "year": 1957,
-   "value": 137730,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 137730,
-   "score": 30,
-   "why": [
-    "absentee",
-    "city absentee owner registration case"
-   ],
-   "signals": {
-    "absentee_reg": [
-     {
-      "sig": "absentee_reg",
-      "weight": 10,
-      "label": "city absentee owner registration case",
-      "tag": "102002303546",
-      "addr": "330 NASH BLVD SAN ANTONIO TX",
-      "case": 102002303546,
-      "kind": "Absentee Property Owner Registration Required",
-      "status": "OPEN",
-      "date": "2026-06-23"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-06-23"
-  },
-  {
    "tag": "16611-019-0040",
    "cid": "16611-019-0040",
    "addr": "4214 SUNRISE COVE DR SAN ANTONIO TX",
@@ -77494,56 +77837,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-08"
-  },
-  {
-   "tag": "15175-001-0210",
-   "cid": "15175-001-0210",
-   "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
-   "zip": "",
-   "county": "Bexar County",
-   "muni": "",
-   "owner": "CASTANEDA JAMES ANTHONY",
-   "careof": "",
-   "mail": "402 SPRINGVALE DR SAN ANTONIO TX",
-   "mail_city": "San Antonio",
-   "mail_state": "TX",
-   "mail_zip": "78227",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1206,
-   "year": 1960,
-   "value": 159710,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 159710,
-   "score": 25,
-   "why": [
-    "vacant and overgrown property case (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 25,
-      "label": "vacant and overgrown property case (city)",
-      "tag": "202002630919",
-      "addr": "402 SPRINGVALE DR SAN ANTONIO TX",
-      "case": 202002630919,
-      "kind": "Vacant/Overgrown Property",
-      "status": "OPEN",
-      "date": "2026-09-07"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-07"
   },
   {
    "tag": "07243-008-0310",
@@ -90945,7 +91238,7 @@
       "label": "on the city vacant building registry",
       "tag": "115295",
       "addr": "638 BELMONT SAN ANTONIO TX",
-      "status": "Incomplete",
+      "status": "Extension",
       "kind": "In VBP Inventory more than 3 months",
       "owed": null,
       "date": "2026-10-29"
@@ -102563,5 +102856,5 @@
    "last_sig": "2026-03-02"
   }
  ],
- "absentee_only": 126737
+ "absentee_only": 126734
 }

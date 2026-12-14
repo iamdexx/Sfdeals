@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-14",
- "updated": "2026-12-14T03:50:46Z",
- "count": 72259,
- "hot": 2578,
+ "updated": "2026-12-14T14:14:47Z",
+ "count": 72273,
+ "hot": 2603,
  "leads": [
   {
    "tag": "00000446701000000",
@@ -207,6 +207,96 @@
    "last_sig": "2026-09-25"
   },
   {
+   "tag": "00000309610000000",
+   "cid": "00000309610000000",
+   "addr": "2647 ARIZONA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "CHAPA ELEAZAR JR",
+   "careof": "",
+   "mail": "2745 W CLARENDON DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 173430,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 173430,
+   "score": 50,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)",
+    "open code complaint (311, last 90 days)",
+    "unregistered single family rental (city)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00528244",
+      "addr": "2647 ARIZONA AVE",
+      "case": "26-00528244",
+      "kind": "Heavy Clean Request  - CCS",
+      "status": "New",
+      "opened": 1796653031000
+     },
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00528256",
+      "addr": "2647 ARIZONA AVE",
+      "case": "26-00528256",
+      "kind": "Mow Clean Request - CCS",
+      "status": "Closed",
+      "opened": 1796653424000
+     }
+    ],
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537294",
+      "addr": "2647 ARIZONA AVE",
+      "case": "26-00537294",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797216277000
+     }
+    ],
+    "rental_reg": [
+     {
+      "sig": "rental_reg",
+      "weight": 10,
+      "label": "unregistered single family rental (city)",
+      "tag": "26-00442847",
+      "addr": "2647 ARIZONA AVE",
+      "case": "26-00442847",
+      "kind": "Single Family Rental Needs Registration - CCS",
+      "status": "Closed",
+      "opened": 1791372538000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
    "tag": "00000757816000000",
    "cid": "00000757816000000",
    "addr": "12504 HALLUM ST",
@@ -284,82 +374,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-08"
-  },
-  {
-   "tag": "00000309610000000",
-   "cid": "00000309610000000",
-   "addr": "2647 ARIZONA AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "CHAPA ELEAZAR JR",
-   "careof": "",
-   "mail": "2745 W CLARENDON DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75211",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 173430,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 173430,
-   "score": 50,
-   "why": [
-    "absentee",
-    "city mow or clean-up order, last 90 days (lien)",
-    "unregistered single family rental (city)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00528244",
-      "addr": "2647 ARIZONA AVE",
-      "case": "26-00528244",
-      "kind": "Heavy Clean Request  - CCS",
-      "status": "New",
-      "opened": 1796653031000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00528256",
-      "addr": "2647 ARIZONA AVE",
-      "case": "26-00528256",
-      "kind": "Mow Clean Request - CCS",
-      "status": "Closed",
-      "opened": 1796653424000
-     }
-    ],
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00442847",
-      "addr": "2647 ARIZONA AVE",
-      "case": "26-00442847",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "Closed",
-      "opened": 1791372538000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-07"
   },
   {
    "tag": "00000750815480000",
@@ -1146,7 +1160,7 @@
       "case": "26-00438059",
       "kind": "Mow Clean Request - CCS",
       "status": "Closed",
-      "opened": 1791053923000
+      "opened": 1791057523000
      },
      {
       "sig": "nuisance",
@@ -1872,57 +1886,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00000732088000000",
-   "cid": "00000732088000000",
-   "addr": "14109 BROOKRIDGE CIR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "HUMPHREY TOMMY GALE & CAROL DIANE",
-   "careof": "",
-   "mail": "913 FERNWOOD DR",
-   "mail_city": "Richardson",
-   "mail_state": "TX",
-   "mail_zip": "75080",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 776270,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 776270,
-   "score": 50,
-   "why": [
-    "absentee",
-    "chronic problem property, intensive code case (city)"
-   ],
-   "signals": {
-    "chronic": [
-     {
-      "sig": "chronic",
-      "weight": 30,
-      "label": "chronic problem property, intensive code case (city)",
-      "tag": "26-00408479",
-      "addr": "14109 BROOKRIDGE CIR",
-      "case": "26-00408479",
-      "kind": "Intensive Case Resolution - CCS",
-      "status": "In Progress",
-      "opened": 1789407119000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
   },
   {
    "tag": "00000649885000000",
@@ -3320,6 +3283,385 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-26"
+  },
+  {
+   "tag": "00000253801000000",
+   "cid": "00000253801000000",
+   "addr": "1223 N ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "ROMERO JOEL &",
+   "careof": "",
+   "mail": "595 TRAIL RIDGE DR",
+   "mail_city": "Duncanville",
+   "mail_state": "TX",
+   "mail_zip": "75116",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 139800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 139800,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537312",
+      "addr": "1223 N ST",
+      "case": "26-00537312",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217872000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000253807000000",
+   "cid": "00000253807000000",
+   "addr": "1227 N ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MEDINA SANJUANA RODRIGUEZ  ETAL",
+   "careof": "",
+   "mail": "508 PHINNEY AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 114600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 114600,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537309",
+      "addr": "1227 N ST",
+      "case": "26-00537309",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217558000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000253909000000",
+   "cid": "00000253909000000",
+   "addr": "202 S CLIFF ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "TOYNES TAYLOR",
+   "careof": "",
+   "mail": "1410 ACAPULCO DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75232",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 158030,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 158030,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00452321",
+      "addr": "202 S CLIFF ST",
+      "case": "26-00452321",
+      "kind": "Litter Removal Request - CCS",
+      "status": "Closed",
+      "opened": 1791918943000
+     },
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537305",
+      "addr": "202 S CLIFF ST",
+      "case": "26-00537305",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217298000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000254260000000",
+   "cid": "00000254260000000",
+   "addr": "1117 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "TOPLETZ INVESTMENTS",
+   "careof": "",
+   "mail": "7509 INWOOD RD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75209",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 213500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 213500,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537303",
+      "addr": "1117 BETTERTON CIR",
+      "case": "26-00537303",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217018000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000254254000000",
+   "cid": "00000254254000000",
+   "addr": "1125 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MEDRANO ROSA",
+   "careof": "",
+   "mail": "1129 BETTERTON CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 123180,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 123180,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537301",
+      "addr": "1125 BETTERTON CIR",
+      "case": "26-00537301",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797216887000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000252442000000",
+   "cid": "00000252442000000",
+   "addr": "1132 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "PEREZ NAYELI",
+   "careof": "",
+   "mail": "1129 BETTERTON CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 117470,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 117470,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537298",
+      "addr": "1132 BETTERTON CIR",
+      "case": "26-00537298",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797216560000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000510265000000",
+   "cid": "00000510265000000",
+   "addr": "3120 PROSPERITY AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "CARR IOLA",
+   "careof": "",
+   "mail": "3127 PROSPERITY AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75216",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 158100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 158100,
+   "score": 40,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537155",
+      "addr": "3120 PROSPERITY AVE",
+      "case": "26-00537155",
+      "kind": "Heavy Clean Request  - CCS",
+      "status": "New",
+      "opened": 1797197431000
+     },
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537158",
+      "addr": "3120 PROSPERITY AVE",
+      "case": "26-00537158",
+      "kind": "Mow Clean Request - CCS",
+      "status": "New",
+      "opened": 1797197586000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
   },
   {
    "tag": "00690900130130000",
@@ -9357,17 +9699,6 @@
       "sig": "nuisance",
       "weight": 20,
       "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408400",
-      "addr": "2330 MARYLAND AVE",
-      "case": "26-00408400",
-      "kind": "Mow Clean Tire Removal - CCS",
-      "status": "Closed",
-      "opened": 1789405145000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
       "tag": "26-00493144",
       "addr": "2330 MARYLAND AVE",
       "case": "26-00493144",
@@ -9930,7 +10261,7 @@
       "case": "26-00472828",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1793048606000
+      "opened": 1793045006000
      }
     ]
    },
@@ -10383,7 +10714,7 @@
       "case": "26-00466302",
       "kind": "Mow Clean Request - CCS",
       "status": "Closed",
-      "opened": 1792681034000
+      "opened": 1792677434000
      },
      {
       "sig": "nuisance",
@@ -10965,34 +11296,12 @@
       "sig": "nuisance",
       "weight": 20,
       "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00407574",
-      "addr": "3675 CORAL GABLES DR",
-      "case": "26-00407574",
-      "kind": "Heavy Clean Request  - CCS",
-      "status": "Closed",
-      "opened": 1789389265000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
       "tag": "26-00479790",
       "addr": "3675 CORAL GABLES DR",
       "case": "26-00479790",
       "kind": "Heavy Clean Request  - CCS",
       "status": "Closed",
       "opened": 1793387582000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00407584",
-      "addr": "3675 CORAL GABLES DR",
-      "case": "26-00407584",
-      "kind": "Mow Clean Request - CCS",
-      "status": "Closed",
-      "opened": 1789389551000
      },
      {
       "sig": "nuisance",
@@ -14029,57 +14338,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-10-14"
-  },
-  {
-   "tag": "00000253909000000",
-   "cid": "00000253909000000",
-   "addr": "202 S CLIFF ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "TOYNES TAYLOR",
-   "careof": "",
-   "mail": "1410 ACAPULCO DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75232",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 158030,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 158030,
-   "score": 40,
-   "why": [
-    "absentee",
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00452321",
-      "addr": "202 S CLIFF ST",
-      "case": "26-00452321",
-      "kind": "Litter Removal Request - CCS",
-      "status": "Closed",
-      "opened": 1791918943000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-13"
   },
   {
    "tag": "00000482908000000",
@@ -17615,108 +17873,6 @@
    "last_sig": "2026-09-15"
   },
   {
-   "tag": "00000126418000000",
-   "cid": "00000126418000000",
-   "addr": "315 S FITZHUGH AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "SOLIS GERARDO",
-   "careof": "",
-   "mail": "4832 E SIDE AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75226",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 245220,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 245220,
-   "score": 40,
-   "why": [
-    "absentee",
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408672",
-      "addr": "315 S FITZHUGH AVE",
-      "case": "26-00408672",
-      "kind": "Heavy Clean Request  - CCS",
-      "status": "Closed",
-      "opened": 1789411550000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "00000302911000000",
-   "cid": "00000302911000000",
-   "addr": "1727 MARFA AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "WILLIAMS DARLENE &",
-   "careof": "",
-   "mail": "1824 MATAGORDA DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75232",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 165680,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 165680,
-   "score": 40,
-   "why": [
-    "absentee",
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408411",
-      "addr": "1727 MARFA AVE",
-      "case": "26-00408411",
-      "kind": "Mow Clean Tire Removal - CCS",
-      "status": "Closed",
-      "opened": 1789405339000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
    "tag": "00672100070140000",
    "cid": "00672100070140000",
    "addr": "10627 OAK GATE LN",
@@ -17926,6 +18082,476 @@
    "last_sig": "2026-09-30"
   },
   {
+   "tag": "00000503890000000",
+   "cid": "00000503890000000",
+   "addr": "1527 CAPE COD DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "WATSON STEPHANIE",
+   "careof": "",
+   "mail": "1700 CHESTERFIELD DR",
+   "mail_city": "Carrollton",
+   "mail_state": "TX",
+   "mail_zip": "75007",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 233950,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 233950,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00520337",
+      "addr": "1527 CAPE COD DR",
+      "case": "26-00520337",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1796085360000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537286",
+      "addr": "1527 CAPE COD DR",
+      "case": "26-00537286",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797214814000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00871100040170000",
+   "cid": "00871100040170000",
+   "addr": "5506 PLEASANT RIDGE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "SUTTON ALLEN MARSHALL &",
+   "careof": "",
+   "mail": "5506 PLEASANT RIDGE RD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75236",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 287650,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 287650,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537223",
+      "addr": "5506 PLEASANT RIDGE DR",
+      "case": "26-00537223",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797204297000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000389869000000",
+   "cid": "00000389869000000",
+   "addr": "2205 TEALFORD DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MYERS JEFFREY & PEGGY JOAN",
+   "careof": "",
+   "mail": "264 STONEWALL DR",
+   "mail_city": "Streetman",
+   "mail_state": "TX",
+   "mail_zip": "75859",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 240210,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 240210,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537207",
+      "addr": "2205 TEALFORD DR",
+      "case": "26-00537207",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797202899000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000277744000000",
+   "cid": "00000277744000000",
+   "addr": "2715 GLADSTONE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "VU THERESA",
+   "careof": "",
+   "mail": "2605 LAKE CV",
+   "mail_city": "Highland Vlg",
+   "mail_state": "TX",
+   "mail_zip": "75077",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 150000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 150000,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537078",
+      "addr": "2715 GLADSTONE DR",
+      "case": "26-00537078",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797190205000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000510013000000",
+   "cid": "00000510013000000",
+   "addr": "3102 BEAUCHAMP ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "ALFAROARRIAGA JOSE MARINO & ADRIANA MARTINEZALFARO",
+   "careof": "",
+   "mail": "1555 E ILLINOIS AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75216",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 181730,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 181730,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537077",
+      "addr": "3102 BEAUCHAMP ST",
+      "case": "26-00537077",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797190135000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000265063000000",
+   "cid": "00000265063000000",
+   "addr": "1231 GRANT ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "ALLEN DORIS A",
+   "careof": "",
+   "mail": "402 E MAIN ST",
+   "mail_city": "Lancaster",
+   "mail_state": "TX",
+   "mail_zip": "75146",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 118040,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 118040,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536972",
+      "addr": "1231 GRANT ST",
+      "case": "26-00536972",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797181024000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000227365000000",
+   "cid": "00000227365000000",
+   "addr": "7018 LINDSLEY AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MANICCHIA CHARLES P JR",
+   "careof": "",
+   "mail": "1515 WATERSIDE CT",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75218",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 614970,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 614970,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536919",
+      "addr": "7018 LINDSLEY AVE",
+      "case": "26-00536919",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797176982000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228982000000",
+   "cid": "00000228982000000",
+   "addr": "6842 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "CLAYBROOK DEE B & BRENDA H",
+   "careof": "",
+   "mail": "PO BOX 1",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1925570,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1925570,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536860",
+      "addr": "6842 CASA LOMA AVE",
+      "case": "26-00536860",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171834000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000227977000000",
+   "cid": "00000227977000000",
+   "addr": "7106 LA VISTA DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "LONG BRETT & MOLLY",
+   "careof": "",
+   "mail": "5519 LINDENSHIRE LN",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75230",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1649290,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1649290,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536829",
+      "addr": "7106 LA VISTA DR",
+      "case": "26-00536829",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797168247000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
    "tag": "00000509224000000",
    "cid": "00000509224000000",
    "addr": "2735 EAGLE DR",
@@ -18068,7 +18694,7 @@
       "addr": "2212 N MASTERS DR",
       "case": "26-00536607",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1797117714000
      }
     ]
@@ -20633,68 +21259,6 @@
    "last_sig": "2026-12-09"
   },
   {
-   "tag": "00000488848000000",
-   "cid": "00000488848000000",
-   "addr": "1803 GLENFIELD AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "RODRIGUEZ J JESUS",
-   "careof": "",
-   "mail": "538 W 8TH ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75208",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 206410,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 206410,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00528900",
-      "addr": "1803 GLENFIELD AVE",
-      "case": "26-00528900",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796669513000
-     },
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00532362",
-      "addr": "1803 GLENFIELD AVE",
-      "case": "26-00532362",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1796846805000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "00000348457000000",
    "cid": "00000348457000000",
    "addr": "3927 ORLANDO CT",
@@ -21892,6 +22456,57 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1796677034000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-07"
+  },
+  {
+   "tag": "00000488848000000",
+   "cid": "00000488848000000",
+   "addr": "1803 GLENFIELD AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "RODRIGUEZ J JESUS",
+   "careof": "",
+   "mail": "538 W 8TH ST",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75208",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 206410,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 206410,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00528900",
+      "addr": "1803 GLENFIELD AVE",
+      "case": "26-00528900",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1796669513000
      }
     ]
    },
@@ -23839,57 +24454,6 @@
    "last_sig": "2026-12-01"
   },
   {
-   "tag": "00000503890000000",
-   "cid": "00000503890000000",
-   "addr": "1527 CAPE COD DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "WATSON STEPHANIE",
-   "careof": "",
-   "mail": "1700 CHESTERFIELD DR",
-   "mail_city": "Carrollton",
-   "mail_state": "TX",
-   "mail_zip": "75007",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 233950,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 233950,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00520337",
-      "addr": "1527 CAPE COD DR",
-      "case": "26-00520337",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1796085360000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-01"
-  },
-  {
    "tag": "00000170158000000",
    "cid": "00000170158000000",
    "addr": "2607 TANNER ST",
@@ -25559,57 +26123,6 @@
    "last_sig": "2026-11-16"
   },
   {
-   "tag": "00000551788000000",
-   "cid": "00000551788000000",
-   "addr": "6332 GODFREY AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MARES GRACCIELA",
-   "careof": "",
-   "mail": "3418 SUMMER SOLSTICE",
-   "mail_city": "Rowlett",
-   "mail_state": "TX",
-   "mail_zip": "75088",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 176350,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 176350,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00502377",
-      "addr": "6332 GODFREY AVE",
-      "case": "26-00502377",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1794814135000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-16"
-  },
-  {
    "tag": "00000639715000000",
    "cid": "00000639715000000",
    "addr": "5730 BON AIR DR",
@@ -25959,7 +26472,7 @@
       "case": "26-00498242",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1794510681000
+      "opened": 1794507081000
      }
     ]
    },
@@ -36807,7 +37320,7 @@
       "case": "26-00488131",
       "kind": "Single Family Rental Needs Registration - CCS",
       "status": "Closed",
-      "opened": 1793904577000
+      "opened": 1793908177000
      }
     ]
    },
@@ -37018,6 +37531,58 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-10-19"
+  },
+  {
+   "tag": "00000253921000000",
+   "cid": "00000253921000000",
+   "addr": "212 S CLIFF ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "BLUE PORCH HOMES LLC",
+   "careof": "",
+   "mail": "3839 MCKINNEY AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75204",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 261090,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 261090,
+   "score": 25,
+   "why": [
+    "absentee",
+    "city mow or clean-up order, last 90 days (lien)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537308",
+      "addr": "212 S CLIFF ST",
+      "case": "26-00537308",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217463000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
   },
   {
    "tag": "00000174760000000",
@@ -39257,17 +39822,6 @@
       "sig": "nuisance",
       "weight": 20,
       "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408309",
-      "addr": "3610 FRANK ST",
-      "case": "26-00408309",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789403184000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
       "tag": "26-00446790",
       "addr": "3610 FRANK ST",
       "case": "26-00446790",
@@ -40996,7 +41550,7 @@
       "case": "26-00461183",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1792433345000
+      "opened": 1792436945000
      }
     ]
    },
@@ -44967,15 +45521,67 @@
    "last_sig": "2026-09-16"
   },
   {
-   "tag": "00000640462000000",
-   "cid": "00000640462000000",
-   "addr": "2809 GOOCH ST",
+   "tag": "00000402358000000",
+   "cid": "00000402358000000",
+   "addr": "7543 COLGATE AVE",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "PRIME BUILD HOMES LLC",
+   "owner": "BDB CAPITAL LLC",
    "careof": "",
-   "mail": "706 N LANCASTER AVE",
+   "mail": "8604 TURTLE CREEK BLVD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75225",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 957880,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 957880,
+   "score": 20,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537363",
+      "addr": "7543 COLGATE AVE",
+      "case": "26-00537363",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797229747000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000252436000000",
+   "cid": "00000252436000000",
+   "addr": "1116 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GONZALEZ ABEL A",
+   "careof": "",
+   "mail": "1116 BETTERTON CIR",
    "mail_city": "Dallas",
    "mail_state": "TX",
    "mail_zip": "75203",
@@ -44985,18 +45591,16 @@
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 266900,
+   "value": 129570,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 266900,
-   "score": 25,
+   "mkt": 129570,
+   "score": 20,
    "why": [
-    "absentee",
-    "city mow or clean-up order, last 90 days (lien)",
-    "investor owned"
+    "city mow or clean-up order, last 90 days (lien)"
    ],
    "signals": {
     "nuisance": [
@@ -45004,19 +45608,513 @@
       "sig": "nuisance",
       "weight": 20,
       "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00407926",
-      "addr": "2809 GOOCH ST",
-      "case": "26-00407926",
+      "tag": "26-00537319",
+      "addr": "1116 BETTERTON CIR",
+      "case": "26-00537319",
       "kind": "Nuisance Abatement Tracking - CCS",
       "status": "Closed",
-      "opened": 1789395981000
+      "opened": 1797218916000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000254263000000",
+   "cid": "00000254263000000",
+   "addr": "1113 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "CASAREZ JUAN RAMON JR &",
+   "careof": "",
+   "mail": "1113 BETTERTON CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 180320,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 180320,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537317",
+      "addr": "1113 BETTERTON CIR",
+      "case": "26-00537317",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797218788000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000253798000000",
+   "cid": "00000253798000000",
+   "addr": "1217 N ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "HAMPTON ROBERT III",
+   "careof": "",
+   "mail": "1217 N ST",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 192250,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 192250,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537313",
+      "addr": "1217 N ST",
+      "case": "26-00537313",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797218450000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000253912000000",
+   "cid": "00000253912000000",
+   "addr": "206 S CLIFF ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "RUIZ OLGA EST OF",
+   "careof": "",
+   "mail": "206 S CLIFF ST",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 132470,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 132470,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537306",
+      "addr": "206 S CLIFF ST",
+      "case": "26-00537306",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217385000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000252445000000",
+   "cid": "00000252445000000",
+   "addr": "1120 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GARCIA ARNULFO RAMOS &",
+   "careof": "",
+   "mail": "1120 BETTERTON CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 202630,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 202630,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537304",
+      "addr": "1120 BETTERTON CIR",
+      "case": "26-00537304",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797217201000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000254251000000",
+   "cid": "00000254251000000",
+   "addr": "1129 BETTERTON CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "RODRIGUEZ CIRILO TORRES EST OF &",
+   "careof": "",
+   "mail": "1129 BETTERTON CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75203",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 220660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 220660,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)",
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00537299",
+      "addr": "1129 BETTERTON CIR",
+      "case": "26-00537299",
+      "kind": "Nuisance Abatement Tracking - CCS",
+      "status": "Closed",
+      "opened": 1797216681000
+     }
+    ],
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00452343",
+      "addr": "1129 BETTERTON CIR",
+      "case": "26-00452343",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1791919508000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "00000618802000000",
+   "cid": "00000618802000000",
+   "addr": "7120 WILCOX DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "TIMOTHY PROPERTIES LLC",
+   "careof": "",
+   "mail": "6510 ABRAMS RD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75231",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 177870,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 177870,
+   "score": 20,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536985",
+      "addr": "7120 WILCOX DR",
+      "case": "26-00536985",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797182304000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000200020000000",
+   "cid": "00000200020000000",
+   "addr": "6157 PROSPECT AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "QC LAND PARTNERS LLC",
+   "careof": "",
+   "mail": "4422 MEADOW HAWK DR",
+   "mail_city": "Arlington",
+   "mail_state": "TX",
+   "mail_zip": "76005",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 625000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 625000,
+   "score": 20,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536878",
+      "addr": "6157 PROSPECT AVE",
+      "case": "26-00536878",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797173320000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536965",
+      "addr": "6157 PROSPECT AVE",
+      "case": "26-00536965",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797180773000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228277000000",
+   "cid": "00000228277000000",
+   "addr": "7115 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "7115 CASA LOMA LLC",
+   "careof": "",
+   "mail": "7019 SAN MATEO BLVD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75223",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1694000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1694000,
+   "score": 20,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536836",
+      "addr": "7115 CASA LOMA AVE",
+      "case": "26-00536836",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797169678000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228007000000",
+   "cid": "00000228007000000",
+   "addr": "7115 LA VISTA DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "7115 LA VISTA LLC",
+   "careof": "",
+   "mail": "6517 MALCOLM DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 750100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 750100,
+   "score": 20,
+   "why": [
+    "absentee",
+    "open code complaint (311, last 90 days)",
+    "investor owned"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536831",
+      "addr": "7115 LA VISTA DR",
+      "case": "26-00536831",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797168700000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00511747",
+      "addr": "7115 LA VISTA DR",
+      "case": "26-00511747",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1795374945000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
   },
   {
    "tag": "00000311380000000",
@@ -54909,58 +56007,6 @@
    "last_sig": "2026-11-29"
   },
   {
-   "tag": "00000356788000000",
-   "cid": "00000356788000000",
-   "addr": "6615 PROSPER ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "JC LEASING LLP",
-   "careof": "",
-   "mail": "PO BOX 4219",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75208",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 303340,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 303340,
-   "score": 20,
-   "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)",
-    "investor owned"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00518197",
-      "addr": "6615 PROSPER ST",
-      "case": "26-00518197",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1795970625000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-29"
-  },
-  {
    "tag": "00000330721000000",
    "cid": "00000330721000000",
    "addr": "2807 CAIN BLVD",
@@ -56835,58 +57881,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-11-23"
-  },
-  {
-   "tag": "00000228007000000",
-   "cid": "00000228007000000",
-   "addr": "7115 LA VISTA DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "7115 LA VISTA LLC",
-   "careof": "",
-   "mail": "6517 MALCOLM DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75214",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 750100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 750100,
-   "score": 20,
-   "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)",
-    "investor owned"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00511747",
-      "addr": "7115 LA VISTA DR",
-      "case": "26-00511747",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1795374945000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-22"
   },
   {
    "tag": "00000290026000000",
@@ -64823,67 +65817,6 @@
    "last_sig": "2026-11-10"
   },
   {
-   "tag": "0058230A00112B000",
-   "cid": "0058230A00112B000",
-   "addr": "4118 TOLBERT ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "GARCIA ARTHUR C &",
-   "careof": "",
-   "mail": "4118 TOLBERT ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75227",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 231530,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 231530,
-   "score": 20,
-   "why": [
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00494793",
-      "addr": "4118 TOLBERT ST",
-      "case": "26-00494793",
-      "kind": "Litter Removal Request - CCS",
-      "status": "Closed",
-      "opened": 1794325053000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00494776",
-      "addr": "4118 TOLBERT ST",
-      "case": "26-00494776",
-      "kind": "Mow Clean Request - CCS",
-      "status": "Closed",
-      "opened": 1794328363000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-10"
-  },
-  {
    "tag": "00000193855000000",
    "cid": "00000193855000000",
    "addr": "4630 MANETT ST",
@@ -64989,6 +65922,67 @@
       "kind": "Nuisance Abatement Tracking - CCS",
       "status": "Closed",
       "opened": 1794327280000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-11-10"
+  },
+  {
+   "tag": "0058230A00112B000",
+   "cid": "0058230A00112B000",
+   "addr": "4118 TOLBERT ST",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GARCIA ARTHUR C &",
+   "careof": "",
+   "mail": "4118 TOLBERT ST",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75227",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 231530,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 231530,
+   "score": 20,
+   "why": [
+    "city mow or clean-up order, last 90 days (lien)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00494793",
+      "addr": "4118 TOLBERT ST",
+      "case": "26-00494793",
+      "kind": "Litter Removal Request - CCS",
+      "status": "Closed",
+      "opened": 1794325053000
+     },
+     {
+      "sig": "nuisance",
+      "weight": 20,
+      "label": "city mow or clean-up order, last 90 days (lien)",
+      "tag": "26-00494776",
+      "addr": "4118 TOLBERT ST",
+      "case": "26-00494776",
+      "kind": "Mow Clean Request - CCS",
+      "status": "Closed",
+      "opened": 1794324763000
      }
     ]
    },
@@ -67090,17 +68084,6 @@
       "kind": "Mow Clean Request - CCS",
       "status": "Closed",
       "opened": 1794001167000
-     },
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00407615",
-      "addr": "9315 BLUECREST DR",
-      "case": "26-00407615",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789390010000
      }
     ]
    },
@@ -92946,36 +93929,34 @@
    "last_sig": "2026-09-15"
   },
   {
-   "tag": "00000415621000000",
-   "cid": "00000415621000000",
-   "addr": "5528 MEADERS LN",
+   "tag": "00000797729520000",
+   "cid": "00000797729520000",
+   "addr": "6636 FIREFLAME DR",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "WIGLEY FAMILY TRUST",
+   "owner": "HAWKINS HERMAN &",
    "careof": "",
-   "mail": "PO BOX 6",
+   "mail": "6636 FIREFLAME DR",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75360",
+   "mail_zip": "75248",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 3770090,
+   "value": 592120,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 3770090,
-   "score": 20,
+   "mkt": 592120,
+   "score": 15,
    "why": [
-    "absentee",
-    "open code complaint (311, last 90 days)",
-    "investor owned"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
     "code_open": [
@@ -92983,480 +93964,1846 @@
       "sig": "code_open",
       "weight": 15,
       "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00408923",
-      "addr": "5528 MEADERS LN",
-      "case": "26-00408923",
+      "tag": "26-00537278",
+      "addr": "6636 FIREFLAME DR",
+      "case": "26-00537278",
       "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1789417429000
+      "status": "New",
+      "opened": 1797212961000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
   },
   {
-   "tag": "00000146011000000",
-   "cid": "00000146011000000",
-   "addr": "5118 GARLAND AVE",
+   "tag": "00000229189000000",
+   "cid": "00000229189000000",
+   "addr": "7003 CASA LOMA AVE",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "VALDEZ HECTOR &",
+   "owner": "SHAFER CHRISTOPHER W",
    "careof": "",
-   "mail": "5118 GARLAND AVE",
+   "mail": "7003 CASA LOMA AVE",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75223",
+   "mail_zip": "75214",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 358300,
+   "value": 890000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 358300,
-   "score": 20,
+   "mkt": 890000,
+   "score": 15,
    "why": [
-    "city mow or clean-up order, last 90 days (lien)"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
-    "nuisance": [
+    "code_open": [
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408707",
-      "addr": "5118 GARLAND AVE",
-      "case": "26-00408707",
-      "kind": "Mow Clean Tire Removal - CCS",
-      "status": "Closed",
-      "opened": 1789412051000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537274",
+      "addr": "7003 CASA LOMA AVE",
+      "case": "26-00537274",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797212141000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
   },
   {
-   "tag": "00000144730000000",
-   "cid": "00000144730000000",
-   "addr": "3425 EDGEWOOD ST",
+   "tag": "00000703582000000",
+   "cid": "00000703582000000",
+   "addr": "1123 BAYONNE ST",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "ORTIZ JOSE LUIS & GLADIS Y LOMELI",
+   "owner": "ALVARADO RUBEN &",
    "careof": "",
-   "mail": "3425 EDGEWOOD ST",
+   "mail": "1123 BAYONNE ST",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75215",
+   "mail_zip": "75212",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 125750,
+   "value": 280860,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 125750,
-   "score": 20,
+   "mkt": 280860,
+   "score": 15,
    "why": [
-    "city mow or clean-up order, last 90 days (lien)"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
-    "nuisance": [
+    "code_open": [
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408168",
-      "addr": "3425 EDGEWOOD ST",
-      "case": "26-00408168",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789400499000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537270",
+      "addr": "1123 BAYONNE ST",
+      "case": "26-00537270",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797211268000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
   },
   {
-   "tag": "00000160195000000",
-   "cid": "00000160195000000",
-   "addr": "3414 EDGEWOOD ST",
+   "tag": "00000281305000000",
+   "cid": "00000281305000000",
+   "addr": "318 E WOODIN BLVD",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "SABBATH REGINA F",
+   "owner": "VILLELA LORENA",
    "careof": "",
-   "mail": "3414 EDGEWOOD ST",
+   "mail": "318 E WOODIN BLVD",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75215",
+   "mail_zip": "75216",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 170000,
+   "value": 193040,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 170000,
-   "score": 20,
+   "mkt": 193040,
+   "score": 15,
    "why": [
-    "city mow or clean-up order, last 90 days (lien)"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
-    "nuisance": [
+    "code_open": [
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408162",
-      "addr": "3414 EDGEWOOD ST",
-      "case": "26-00408162",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789400386000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537258",
+      "addr": "318 E WOODIN BLVD",
+      "case": "26-00537258",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797208907000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
   },
   {
-   "tag": "00000144724000000",
-   "cid": "00000144724000000",
-   "addr": "3415 EDGEWOOD ST",
+   "tag": "00000438559000000",
+   "cid": "00000438559000000",
+   "addr": "6612 HOWARD AVE",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "MCKNIGHT ARTHUR R JR & TOI",
+   "owner": "ESPARZA JUAN",
    "careof": "",
-   "mail": "3415 EDGEWOOD ST",
+   "mail": "6612 HOWARD AVE",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75215",
+   "mail_zip": "75227",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 90000,
+   "value": 212370,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 90000,
-   "score": 20,
+   "mkt": 212370,
+   "score": 15,
    "why": [
-    "city mow or clean-up order, last 90 days (lien)"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
-    "nuisance": [
+    "code_open": [
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408157",
-      "addr": "3415 EDGEWOOD ST",
-      "case": "26-00408157",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789400286000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "00000160192000000",
-   "cid": "00000160192000000",
-   "addr": "3412 EDGEWOOD ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "CRUZ CARLOS MAURICIO SIBRIAN &",
-   "careof": "",
-   "mail": "3412 EDGEWOOD ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75215",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 121690,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 121690,
-   "score": 20,
-   "why": [
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408155",
-      "addr": "3412 EDGEWOOD ST",
-      "case": "26-00408155",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789400260000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "00000160189000000",
-   "cid": "00000160189000000",
-   "addr": "3410 EDGEWOOD ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "WATTS JESSICA",
-   "careof": "",
-   "mail": "3410 EDGEWOOD ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75215",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 320000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 320000,
-   "score": 20,
-   "why": [
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408148",
-      "addr": "3410 EDGEWOOD ST",
-      "case": "26-00408148",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789400133000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "00000160183000000",
-   "cid": "00000160183000000",
-   "addr": "3406 EDGEWOOD ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "CRUZ SAMUEL SIBRIAN &",
-   "careof": "",
-   "mail": "3406 EDGEWOOD ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75215",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 122200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 122200,
-   "score": 20,
-   "why": [
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408143",
-      "addr": "3406 EDGEWOOD ST",
-      "case": "26-00408143",
-      "kind": "Nuisance Abatement Tracking - CCS",
-      "status": "Closed",
-      "opened": 1789399996000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "00000743662000000",
-   "cid": "00000743662000000",
-   "addr": "8412 BIRCHCROFT DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "BOYD KYANDUS & NATASHA",
-   "careof": "",
-   "mail": "8412 BIRCHCROFT DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75243",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 413520,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 413520,
-   "score": 20,
-   "why": [
-    "city mow or clean-up order, last 90 days (lien)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408079",
-      "addr": "8412 BIRCHCROFT DR",
-      "case": "26-00408079",
-      "kind": "Mow Clean Request - CCS",
-      "status": "Closed",
-      "opened": 1789398801000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537245",
+      "addr": "6612 HOWARD AVE",
+      "case": "26-00537245",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797207948000
      },
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00408071",
-      "addr": "8412 BIRCHCROFT DR",
-      "case": "26-00408071",
-      "kind": "Vegetation Removal Request - CCS",
-      "status": "Closed",
-      "opened": 1789398608000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537256",
+      "addr": "6612 HOWARD AVE",
+      "case": "26-00537256",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797208796000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-14"
   },
   {
-   "tag": "00000745543000000",
-   "cid": "00000745543000000",
-   "addr": "9303 BOUNDBROOK AVE",
+   "tag": "00871100090010000",
+   "cid": "00871100090010000",
+   "addr": "6447 SHADOW LN",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "VALDEZ MARTIN EST OF",
+   "owner": "HERNANDEZAVILA BARCLAY H &",
    "careof": "",
-   "mail": "9303 BOUNDBROOK AVE",
+   "mail": "6447 SHADOW LN",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75243",
+   "mail_zip": "75236",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 465370,
+   "value": 308000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 465370,
-   "score": 20,
+   "mkt": 308000,
+   "score": 15,
    "why": [
-    "city mow or clean-up order, last 90 days (lien)"
+    "open code complaint (311, last 90 days)"
    ],
    "signals": {
-    "nuisance": [
+    "code_open": [
      {
-      "sig": "nuisance",
-      "weight": 20,
-      "label": "city mow or clean-up order, last 90 days (lien)",
-      "tag": "26-00407929",
-      "addr": "9303 BOUNDBROOK AVE",
-      "case": "26-00407929",
-      "kind": "Vegetation Removal Request - CCS",
-      "status": "Closed",
-      "opened": 1789396084000
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537217",
+      "addr": "6447 SHADOW LN",
+      "case": "26-00537217",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797204004000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-09-14"
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000541993000000",
+   "cid": "00000541993000000",
+   "addr": "7323 RAVEHILL LN",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "LOPEZ CARMEN RANGEL",
+   "careof": "",
+   "mail": "7323 RAVEHILL LN",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75227",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 254000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 254000,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536544",
+      "addr": "7323 RAVEHILL LN",
+      "case": "26-00536544",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797112410000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537170",
+      "addr": "7323 RAVEHILL LN",
+      "case": "26-00537170",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797199193000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000397840000000",
+   "cid": "00000397840000000",
+   "addr": "6733 HIALEAH DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MCCULLOUGH MACK PATRICK &",
+   "careof": "",
+   "mail": "6733 HIALEAH DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 820830,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 820830,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00531423",
+      "addr": "6733 HIALEAH DR",
+      "case": "26-00531423",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1796824132000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537115",
+      "addr": "6733 HIALEAH DR",
+      "case": "26-00537115",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797192949000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "008682000M0150000",
+   "cid": "008682000M0150000",
+   "addr": "7938 GREENGATE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "NANSOUTHA SENGTHIENE S &",
+   "careof": "",
+   "mail": "7938 GREENGATE DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75249",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 371200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 371200,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537104",
+      "addr": "7938 GREENGATE DR",
+      "case": "26-00537104",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797192381000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "008682000L0430000",
+   "cid": "008682000L0430000",
+   "addr": "7921 GREENGATE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "HURTADO SASHA CARINA & JESUS",
+   "careof": "",
+   "mail": "7921 GREENGATE DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75249",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 411310,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 411310,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537100",
+      "addr": "7921 GREENGATE DR",
+      "case": "26-00537100",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797192182000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000509896000000",
+   "cid": "00000509896000000",
+   "addr": "3115 PROSPERITY AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "FLORES IVAN BLAS &",
+   "careof": "",
+   "mail": "3115 PROSPERITY AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75216",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 255660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 255660,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537095",
+      "addr": "3115 PROSPERITY AVE",
+      "case": "26-00537095",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797191882000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "003549000I0110000",
+   "cid": "003549000I0110000",
+   "addr": "2722 GLADSTONE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "OLVERA ALBERTO",
+   "careof": "",
+   "mail": "2722 GLADSTONE DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 147200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 147200,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537079",
+      "addr": "2722 GLADSTONE DR",
+      "case": "26-00537079",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797190418000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000527932000000",
+   "cid": "00000527932000000",
+   "addr": "2905 TANGIERS DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "ALBA MARIA E",
+   "careof": "",
+   "mail": "2905 TANGIERS DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 328930,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 328930,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537013",
+      "addr": "2905 TANGIERS DR",
+      "case": "26-00537013",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797184880000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000248750060000",
+   "cid": "00000248750060000",
+   "addr": "7310 BRENNANS DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MUELLER LINDA JANE",
+   "careof": "",
+   "mail": "7310 BRENNANS DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 841630,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 841630,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536847",
+      "addr": "7310 BRENNANS DR",
+      "case": "26-00536847",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171138000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00537009",
+      "addr": "7310 BRENNANS DR",
+      "case": "26-00537009",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797184400000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000733564000000",
+   "cid": "00000733564000000",
+   "addr": "6410 TURNER WAY",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "SCOTT CAROL",
+   "careof": "",
+   "mail": "6410 TURNER WAY",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75230",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 886990,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 886990,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536993",
+      "addr": "6410 TURNER WAY",
+      "case": "26-00536993",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797182960000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000692179000000",
+   "cid": "00000692179000000",
+   "addr": "4015 TUMALO TRL",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "PETERSON MASON &",
+   "careof": "",
+   "mail": "4015 TUMALO TRL",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75212",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 349950,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 349950,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536967",
+      "addr": "4015 TUMALO TRL",
+      "case": "26-00536967",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797180862000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000503170000000",
+   "cid": "00000503170000000",
+   "addr": "1105 WESTMOUNT AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MIRANDA WENDY & FLORENCIO R",
+   "careof": "",
+   "mail": "1105 WESTMOUNT AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 255940,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 255940,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536966",
+      "addr": "1105 WESTMOUNT AVE",
+      "case": "26-00536966",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797180816000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000361261000000",
+   "cid": "00000361261000000",
+   "addr": "2719 SAN JOSE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "WISE LINDA F",
+   "careof": "",
+   "mail": "2719 SAN JOSE DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 288510,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 288510,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536941",
+      "addr": "2719 SAN JOSE DR",
+      "case": "26-00536941",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797179286000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000361159000000",
+   "cid": "00000361159000000",
+   "addr": "926 CLIFFDALE AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MARQUEZ ROSALINDA",
+   "careof": "",
+   "mail": "926 CLIFFDALE AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75211",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 261900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 261900,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536932",
+      "addr": "926 CLIFFDALE AVE",
+      "case": "26-00536932",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797178188000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000797724800000",
+   "cid": "00000797724800000",
+   "addr": "6902 BRENTFIELD DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "RODRIGUEZ NICHOLAS AARON &",
+   "careof": "",
+   "mail": "6902 BRENTFIELD DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75248",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 700000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 700000,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536901",
+      "addr": "6902 BRENTFIELD DR",
+      "case": "26-00536901",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797175516000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000797724240000",
+   "cid": "00000797724240000",
+   "addr": "6926 WINDY RIDGE DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "ZACCAGNINI ASHLEY JO &",
+   "careof": "",
+   "mail": "6926 WINDY RIDGE DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75248",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 747020,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 747020,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536880",
+      "addr": "6926 WINDY RIDGE DR",
+      "case": "26-00536880",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797173813000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000654198400000",
+   "cid": "00000654198400000",
+   "addr": "6604 MARYIBEL CIR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "CASTILLO MARIA I",
+   "careof": "",
+   "mail": "6604 MARYIBEL CIR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75237",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 226030,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 226030,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536877",
+      "addr": "6604 MARYIBEL CIR",
+      "case": "26-00536877",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1797173210000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000493996000000",
+   "cid": "00000493996000000",
+   "addr": "2411 SOUTHWOOD DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "VARGAS PASCUAL &",
+   "careof": "",
+   "mail": "2411 SOUTHWOOD DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75233",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 283570,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 283570,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00535889",
+      "addr": "2411 SOUTHWOOD DR",
+      "case": "26-00535889",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797027966000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536867",
+      "addr": "2411 SOUTHWOOD DR",
+      "case": "26-00536867",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797172207000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000487795000000",
+   "cid": "00000487795000000",
+   "addr": "3111 GRAYSON DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GARCIA JESUS L",
+   "careof": "",
+   "mail": "3111 GRAYSON DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75224",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 196210,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 196210,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536865",
+      "addr": "3111 GRAYSON DR",
+      "case": "26-00536865",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797172140000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000396904000000",
+   "cid": "00000396904000000",
+   "addr": "7215 LEHIGH DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "HIMELFARB MATTHEW M &",
+   "careof": "",
+   "mail": "7215 LEHIGH DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1475000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1475000,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536859",
+      "addr": "7215 LEHIGH DR",
+      "case": "26-00536859",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171803000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228922000000",
+   "cid": "00000228922000000",
+   "addr": "6823 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "TUBBS STANLEY I III &",
+   "careof": "",
+   "mail": "6823 CASA LOMA AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 723470,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 723470,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536855",
+      "addr": "6823 CASA LOMA AVE",
+      "case": "26-00536855",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171713000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000396868000000",
+   "cid": "00000396868000000",
+   "addr": "7339 LEHIGH DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "VERA MATILDE",
+   "careof": "",
+   "mail": "7339 LEHIGH DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 628640,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 628640,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536854",
+      "addr": "7339 LEHIGH DR",
+      "case": "26-00536854",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171656000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228919000000",
+   "cid": "00000228919000000",
+   "addr": "6819 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "WINTON BONNIE MARIE &",
+   "careof": "",
+   "mail": "6819 CASA LOMA AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 802960,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 802960,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00531406",
+      "addr": "6819 CASA LOMA AVE",
+      "case": "26-00531406",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1796823109000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536849",
+      "addr": "6819 CASA LOMA AVE",
+      "case": "26-00536849",
+      "kind": "Code Concern - CCS",
+      "status": "New (Duplicate)",
+      "opened": 1797171242000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228961000000",
+   "cid": "00000228961000000",
+   "addr": "6816 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "BENSON JEFFREY & BRITTANY M",
+   "careof": "",
+   "mail": "6816 CASA LOMA AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 906870,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 906870,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536846",
+      "addr": "6816 CASA LOMA AVE",
+      "case": "26-00536846",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171116000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228958000000",
+   "cid": "00000228958000000",
+   "addr": "6812 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "PEDIGO DUSTIN CRAIG &",
+   "careof": "",
+   "mail": "6812 CASA LOMA AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 910000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 910000,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536844",
+      "addr": "6812 CASA LOMA AVE",
+      "case": "26-00536844",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797171041000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228952000000",
+   "cid": "00000228952000000",
+   "addr": "6804 CASA LOMA AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "FORCE AMY M",
+   "careof": "",
+   "mail": "6804 CASA LOMA AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1082660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1082660,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536822",
+      "addr": "6804 CASA LOMA AVE",
+      "case": "26-00536822",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797166990000
+     },
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536841",
+      "addr": "6804 CASA LOMA AVE",
+      "case": "26-00536841",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797170776000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000228868000000",
+   "cid": "00000228868000000",
+   "addr": "6818 CLAYTON AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MERRY JULIA M",
+   "careof": "",
+   "mail": "6818 CLAYTON AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 980000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 980000,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536839",
+      "addr": "6818 CLAYTON AVE",
+      "case": "26-00536839",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797170556000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000229171000000",
+   "cid": "00000229171000000",
+   "addr": "7030 CLAYTON AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GOTT JEREMY MCCLAIN &",
+   "careof": "",
+   "mail": "7030 CLAYTON AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 2000710,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 2000710,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536838",
+      "addr": "7030 CLAYTON AVE",
+      "case": "26-00536838",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797170218000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000227980000000",
+   "cid": "00000227980000000",
+   "addr": "1810 LOVING AVE",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "MENZIES CHRISTOPHER G",
+   "careof": "",
+   "mail": "1810 LOVING AVE",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1916200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1916200,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536830",
+      "addr": "1810 LOVING AVE",
+      "case": "26-00536830",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797168562000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000229474000000",
+   "cid": "00000229474000000",
+   "addr": "7058 LA VISTA DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "TUCKER PRYCE G & LOURDES",
+   "careof": "",
+   "mail": "7058 LA VISTA DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1030130,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1030130,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536828",
+      "addr": "7058 LA VISTA DR",
+      "case": "26-00536828",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797168082000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "00000229516000000",
+   "cid": "00000229516000000",
+   "addr": "7012 LA VISTA DR",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GOLZ CHRISTOPHER E & COLLEEEN A",
+   "careof": "",
+   "mail": "7012 LA VISTA DR",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75214",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1773510,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 1773510,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00536824",
+      "addr": "7012 LA VISTA DR",
+      "case": "26-00536824",
+      "kind": "Code Concern - CCS",
+      "status": "New",
+      "opened": 1797167801000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
   },
   {
    "tag": "00000199921000000",
@@ -93609,106 +95956,6 @@
    "last_sig": "2026-12-13"
   },
   {
-   "tag": "0067720D000870000",
-   "cid": "0067720D000870000",
-   "addr": "2132 N MASTERS DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "VASQUEZ JOSE L",
-   "careof": "",
-   "mail": "2132 N MASTERS DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75227",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 236330,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 236330,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00536624",
-      "addr": "2132 N MASTERS DR",
-      "case": "26-00536624",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1797119738000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-12"
-  },
-  {
-   "tag": "0067720D000910000",
-   "cid": "0067720D000910000",
-   "addr": "2116 N MASTERS DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "RAMIREZ RAUL",
-   "careof": "",
-   "mail": "2116 N MASTERS DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75227",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 328920,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 328920,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00536606",
-      "addr": "2116 N MASTERS DR",
-      "case": "26-00536606",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1797117661000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-12"
-  },
-  {
    "tag": "00000328597000000",
    "cid": "00000328597000000",
    "addr": "315 N MONTREAL AVE",
@@ -93750,56 +95997,6 @@
       "kind": "Code Concern - CCS",
       "status": "New",
       "opened": 1797113917000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-12"
-  },
-  {
-   "tag": "00000541993000000",
-   "cid": "00000541993000000",
-   "addr": "7323 RAVEHILL LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "LOPEZ CARMEN RANGEL",
-   "careof": "",
-   "mail": "7323 RAVEHILL LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75227",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 254000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 254000,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00536544",
-      "addr": "7323 RAVEHILL LN",
-      "case": "26-00536544",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1797112410000
      }
     ]
    },
@@ -93950,56 +96147,6 @@
       "kind": "Code Concern - CCS",
       "status": "New",
       "opened": 1797095735000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-12"
-  },
-  {
-   "tag": "00000618781000000",
-   "cid": "00000618781000000",
-   "addr": "411 BLUEWOOD DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MENA MERCEDES & ROBERTO JR",
-   "careof": "",
-   "mail": "411 BLUEWOOD DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75232",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 266770,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 266770,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00536315",
-      "addr": "411 BLUEWOOD DR",
-      "case": "26-00536315",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1797094337000
      }
     ]
    },
@@ -94300,56 +96447,6 @@
       "kind": "Code Concern - CCS",
       "status": "New",
       "opened": 1797030996000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-11"
-  },
-  {
-   "tag": "00000493996000000",
-   "cid": "00000493996000000",
-   "addr": "2411 SOUTHWOOD DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "VARGAS PASCUAL &",
-   "careof": "",
-   "mail": "2411 SOUTHWOOD DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75233",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 283570,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 283570,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00535889",
-      "addr": "2411 SOUTHWOOD DR",
-      "case": "26-00535889",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1797027966000
      }
     ]
    },
@@ -98716,7 +100813,7 @@
       "addr": "2215 GILFORD ST",
       "case": "26-00534266",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796939250000
      }
     ]
@@ -99751,106 +101848,6 @@
    "last_sig": "2026-12-10"
   },
   {
-   "tag": "00000250606000000",
-   "cid": "00000250606000000",
-   "addr": "415 N MARSALIS AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "ALONSO JUAN ANTONIO &",
-   "careof": "",
-   "mail": "415 N MARSALIS AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75203",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 376240,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 376240,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00533630",
-      "addr": "415 N MARSALIS AVE",
-      "case": "26-00533630",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796922086000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-10"
-  },
-  {
-   "tag": "00000677359000000",
-   "cid": "00000677359000000",
-   "addr": "1623 BICKERS ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "WOLDEMARIAM SAMUEL &",
-   "careof": "",
-   "mail": "1623 BICKERS ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75212",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 296400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 296400,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00533473",
-      "addr": "1623 BICKERS ST",
-      "case": "26-00533473",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796921912000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-10"
-  },
-  {
    "tag": "00000315043000000",
    "cid": "00000315043000000",
    "addr": "1318 MENTOR AVE",
@@ -99901,31 +101898,31 @@
    "last_sig": "2026-12-10"
   },
   {
-   "tag": "00000250918000000",
-   "cid": "00000250918000000",
-   "addr": "407 LANSING ST",
+   "tag": "00000677359000000",
+   "cid": "00000677359000000",
+   "addr": "1623 BICKERS ST",
    "zip": "",
    "county": "Dallas County",
    "muni": "Dallas",
-   "owner": "BARAJAS ADELAIDA",
+   "owner": "WOLDEMARIAM SAMUEL &",
    "careof": "",
-   "mail": "407 LANSING ST",
+   "mail": "1623 BICKERS ST",
    "mail_city": "Dallas",
    "mail_state": "TX",
-   "mail_zip": "75203",
+   "mail_zip": "75212",
    "occ": null,
    "landuse": "SINGLE FAMILY RESIDENCES",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 393310,
+   "value": 296400,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "TX",
-   "mkt": 393310,
+   "mkt": 296400,
    "score": 15,
    "why": [
     "open code complaint (311, last 90 days)"
@@ -99936,12 +101933,12 @@
       "sig": "code_open",
       "weight": 15,
       "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00533539",
-      "addr": "407 LANSING ST",
-      "case": "26-00533539",
+      "tag": "26-00533473",
+      "addr": "1623 BICKERS ST",
+      "case": "26-00533473",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1796919865000
+      "opened": 1796918312000
      }
     ]
    },
@@ -101890,7 +103887,7 @@
       "addr": "2518 SALERNO DR",
       "case": "26-00532294",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796845293000
      }
     ]
@@ -101940,7 +103937,7 @@
       "addr": "2610 SALERNO DR",
       "case": "26-00532292",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796845204000
      }
     ]
@@ -102040,7 +104037,7 @@
       "addr": "2515 SALERNO DR",
       "case": "26-00532286",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796845144000
      }
     ]
@@ -102090,7 +104087,7 @@
       "addr": "2404 SALERNO DR",
       "case": "26-00532284",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796845054000
      }
     ]
@@ -102140,7 +104137,7 @@
       "addr": "2323 SALERNO DR",
       "case": "26-00532280",
       "kind": "Code Concern - CCS",
-      "status": "New",
+      "status": "In Progress",
       "opened": 1796844970000
      }
     ]
@@ -103553,106 +105550,6 @@
    "last_sig": "2026-12-09"
   },
   {
-   "tag": "00000397840000000",
-   "cid": "00000397840000000",
-   "addr": "6733 HIALEAH DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MCCULLOUGH MACK PATRICK &",
-   "careof": "",
-   "mail": "6733 HIALEAH DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75214",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 820830,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 820830,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00531423",
-      "addr": "6733 HIALEAH DR",
-      "case": "26-00531423",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796824132000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-09"
-  },
-  {
-   "tag": "00000228919000000",
-   "cid": "00000228919000000",
-   "addr": "6819 CASA LOMA AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "WINTON BONNIE MARIE &",
-   "careof": "",
-   "mail": "6819 CASA LOMA AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75214",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 802960,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 802960,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00531406",
-      "addr": "6819 CASA LOMA AVE",
-      "case": "26-00531406",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1796823109000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "00000297778000000",
    "cid": "00000297778000000",
    "addr": "640 S MOORE ST",
@@ -103844,67 +105741,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1796772137000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-08"
-  },
-  {
-   "tag": "0069490D000050000",
-   "cid": "0069490D000050000",
-   "addr": "4728 NEEDLE LEAF LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "THOMAS BETTY R",
-   "careof": "",
-   "mail": "4728 NEEDLE LEAF LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75236",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 267480,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 267480,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00522825",
-      "addr": "4728 NEEDLE LEAF LN",
-      "case": "26-00522825",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796237675000
-     },
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00531114",
-      "addr": "4728 NEEDLE LEAF LN",
-      "case": "26-00531114",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796771355000
      }
     ]
    },
@@ -110814,106 +112650,6 @@
    "last_sig": "2026-12-03"
   },
   {
-   "tag": "00000494632000000",
-   "cid": "00000494632000000",
-   "addr": "2536 DELMAC DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "ROMERO WILFREDO & DIANA",
-   "careof": "",
-   "mail": "2536 DELMAC DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75233",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 371230,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 371230,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00523809",
-      "addr": "2536 DELMAC DR",
-      "case": "26-00523809",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796311081000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-03"
-  },
-  {
-   "tag": "00000494638000000",
-   "cid": "00000494638000000",
-   "addr": "2524 DELMAC DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "BUMPERS JERRY G &",
-   "careof": "",
-   "mail": "2524 DELMAC DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75233",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 331900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 331900,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00523765",
-      "addr": "2524 DELMAC DR",
-      "case": "26-00523765",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796309861000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-03"
-  },
-  {
    "tag": "00000450868000000",
    "cid": "00000450868000000",
    "addr": "2145 KATHLEEN AVE",
@@ -111477,6 +113213,56 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1796238497000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-02"
+  },
+  {
+   "tag": "0069490D000050000",
+   "cid": "0069490D000050000",
+   "addr": "4728 NEEDLE LEAF LN",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "THOMAS BETTY R",
+   "careof": "",
+   "mail": "4728 NEEDLE LEAF LN",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75236",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 267480,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 267480,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00522825",
+      "addr": "4728 NEEDLE LEAF LN",
+      "case": "26-00522825",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1796237675000
      }
     ]
    },
@@ -112090,56 +113876,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1796150496000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-01"
-  },
-  {
-   "tag": "00000654199200000",
-   "cid": "00000654199200000",
-   "addr": "6537 MARYIBEL CIR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "ARMSTEAD CHARLES &",
-   "careof": "",
-   "mail": "6537 MARYIBEL CIR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75237",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 257180,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 257180,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00521167",
-      "addr": "6537 MARYIBEL CIR",
-      "case": "26-00521167",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1796149490000
      }
     ]
    },
@@ -113342,56 +115078,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1795985651000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-29"
-  },
-  {
-   "tag": "00000427075000000",
-   "cid": "00000427075000000",
-   "addr": "6535 STARLING CIR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "SNEDEGER MARK",
-   "careof": "",
-   "mail": "6535 STARLING CIR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75209",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 683490,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 683490,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00518340",
-      "addr": "6535 STARLING CIR",
-      "case": "26-00518340",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1795982119000
      }
     ]
    },
@@ -118798,14 +120484,14 @@
       "case": "26-00500762",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1794611439000
+      "opened": 1794615039000
      }
     ]
    },
    "as_of": "2026-12-14",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-11-13"
+   "last_sig": "2026-11-14"
   },
   {
    "tag": "00000725617000000",
@@ -118909,7 +120595,7 @@
       "case": "26-00500623",
       "kind": "Code Concern - CCS",
       "status": "In Progress",
-      "opened": 1794606925000
+      "opened": 1794610525000
      },
      {
       "sig": "code_open",
@@ -119645,6 +121331,56 @@
    "last_sig": "2026-11-12"
   },
   {
+   "tag": "00000647416000000",
+   "cid": "00000647416000000",
+   "addr": "806 OXBOW LN",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "BERKINS ALBERT JR",
+   "careof": "",
+   "mail": "806 OXBOW LN",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75241",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 264020,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 264020,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00497958",
+      "addr": "806 OXBOW LN",
+      "case": "26-00497958",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1794503880000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-11-12"
+  },
+  {
    "tag": "008292000P0010000",
    "cid": "008292000P0010000",
    "addr": "3326 TIOGA ST",
@@ -119697,56 +121433,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1794500502000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-12"
-  },
-  {
-   "tag": "00000647416000000",
-   "cid": "00000647416000000",
-   "addr": "806 OXBOW LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "BERKINS ALBERT JR",
-   "careof": "",
-   "mail": "806 OXBOW LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75241",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 264020,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 264020,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00497958",
-      "addr": "806 OXBOW LN",
-      "case": "26-00497958",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1794500280000
      }
     ]
    },
@@ -121377,56 +123063,6 @@
    "last_sig": "2026-11-06"
   },
   {
-   "tag": "00000425119000000",
-   "cid": "00000425119000000",
-   "addr": "5246 FARQUHAR LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "DOWD ROBERT K & MARGARET",
-   "careof": "",
-   "mail": "5246 FARQUHAR LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75209",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 1748170,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 1748170,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00489864",
-      "addr": "5246 FARQUHAR LN",
-      "case": "26-00489864",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1793988461000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-06"
-  },
-  {
    "tag": "00000768397000000",
    "cid": "00000768397000000",
    "addr": "13831 WATERFALL PL",
@@ -122849,17 +124485,6 @@
       "sig": "code_open",
       "weight": 15,
       "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00408345",
-      "addr": "7302 AMY ST",
-      "case": "26-00408345",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1789403878000
-     },
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
       "tag": "26-00482694",
       "addr": "7302 AMY ST",
       "case": "26-00482694",
@@ -123116,56 +124741,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1793500283000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-01"
-  },
-  {
-   "tag": "00000740821000000",
-   "cid": "00000740821000000",
-   "addr": "13559 WILLOW BEND RD",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "RAMIREZ BALTAZAR &",
-   "careof": "",
-   "mail": "13559 WILLOW BEND RD",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75240",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 410000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 410000,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00481008",
-      "addr": "13559 WILLOW BEND RD",
-      "case": "26-00481008",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1793499738000
      }
     ]
    },
@@ -125648,6 +127223,56 @@
    "last_sig": "2026-10-26"
   },
   {
+   "tag": "00000811618000000",
+   "cid": "00000811618000000",
+   "addr": "8060 WOODHUE RD",
+   "zip": "",
+   "county": "Dallas County",
+   "muni": "Dallas",
+   "owner": "GOLDEN EMILY & MERCEDRIC JR",
+   "careof": "",
+   "mail": "8060 WOODHUE RD",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75228",
+   "occ": null,
+   "landuse": "SINGLE FAMILY RESIDENCES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 383540,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 383540,
+   "score": 15,
+   "why": [
+    "open code complaint (311, last 90 days)"
+   ],
+   "signals": {
+    "code_open": [
+     {
+      "sig": "code_open",
+      "weight": 15,
+      "label": "open code complaint (311, last 90 days)",
+      "tag": "26-00471115",
+      "addr": "8060 WOODHUE RD",
+      "case": "26-00471115",
+      "kind": "Code Concern - CCS",
+      "status": "In Progress",
+      "opened": 1792972529000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-10-25"
+  },
+  {
    "tag": "00000801827500000",
    "cid": "00000801827500000",
    "addr": "3523 SILVERHILL DR",
@@ -125689,56 +127314,6 @@
       "kind": "Code Concern - CCS",
       "status": "In Progress",
       "opened": 1792972082000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-25"
-  },
-  {
-   "tag": "00000811618000000",
-   "cid": "00000811618000000",
-   "addr": "8060 WOODHUE RD",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "GOLDEN EMILY & MERCEDRIC JR",
-   "careof": "",
-   "mail": "8060 WOODHUE RD",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75228",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 383540,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 383540,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00471115",
-      "addr": "8060 WOODHUE RD",
-      "case": "26-00471115",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1792968929000
      }
     ]
    },
@@ -128512,56 +130087,6 @@
    "last_sig": "2026-10-13"
   },
   {
-   "tag": "00000254251000000",
-   "cid": "00000254251000000",
-   "addr": "1129 BETTERTON CIR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "RODRIGUEZ CIRILO TORRES EST OF &",
-   "careof": "",
-   "mail": "1129 BETTERTON CIR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75203",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 220660,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 220660,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00452343",
-      "addr": "1129 BETTERTON CIR",
-      "case": "26-00452343",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1791919508000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-13"
-  },
-  {
    "tag": "00000741406000000",
    "cid": "00000741406000000",
    "addr": "13135 COIT RD",
@@ -130302,1472 +131827,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-30"
-  },
-  {
-   "tag": "00000282454000000",
-   "cid": "00000282454000000",
-   "addr": "514 E WOODIN BLVD",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "B & W TEXAS HOLDINGS COMPANY LLC",
-   "careof": "",
-   "mail": "PO BOX",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75229",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 237500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 237500,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00431951",
-      "addr": "514 E WOODIN BLVD",
-      "case": "26-00431951",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "Closed",
-      "opened": 1790711842000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-29"
-  },
-  {
-   "tag": "00000395923000000",
-   "cid": "00000395923000000",
-   "addr": "5220 REXTON LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "FARHA CHRISTINE L",
-   "careof": "",
-   "mail": "5220 REXTON LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75214",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 784510,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 784510,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00428480",
-      "addr": "5220 REXTON LN",
-      "case": "26-00428480",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1790455308000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000355696000000",
-   "cid": "00000355696000000",
-   "addr": "2911 WILTON AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "GUAJARDO ELIUD & SONIA",
-   "careof": "",
-   "mail": "2911 WILTON AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75211",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 280990,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 280990,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00428233",
-      "addr": "2911 WILTON AVE",
-      "case": "26-00428233",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790442913000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000630643000000",
-   "cid": "00000630643000000",
-   "addr": "9608 BLUFFCREEK DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "BRIGHT WOODLAND LLC",
-   "careof": "",
-   "mail": "661 CLEARWATER DR",
-   "mail_city": "Irving",
-   "mail_state": "TX",
-   "mail_zip": "75039",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 223350,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 223350,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00427983",
-      "addr": "9608 BLUFFCREEK DR",
-      "case": "26-00427983",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "Closed",
-      "opened": 1790428463000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000219610000000",
-   "cid": "00000219610000000",
-   "addr": "5618 BEXAR ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "LUKA LLC",
-   "careof": "",
-   "mail": "PO BOX7",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75379",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 108840,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 108840,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00427893",
-      "addr": "5618 BEXAR ST",
-      "case": "26-00427893",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "Closed",
-      "opened": 1790422630000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000646945000000",
-   "cid": "00000646945000000",
-   "addr": "5747 TRIO LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "GAV  REAL ESTATE LLC",
-   "careof": "",
-   "mail": "123 S MAIN ST",
-   "mail_city": "Crandall",
-   "mail_state": "TX",
-   "mail_zip": "75114",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 193670,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 193670,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00427758",
-      "addr": "5747 TRIO LN",
-      "case": "26-00427758",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "In Progress (Duplicate)",
-      "opened": 1790388030000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000646942000000",
-   "cid": "00000646942000000",
-   "addr": "5743 TRIO LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "CALVARY FAMILY PROPERTY LLC",
-   "careof": "",
-   "mail": "990 HIGHWAY 287 N",
-   "mail_city": "Mansfield",
-   "mail_state": "TX",
-   "mail_zip": "76063",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 200100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 200100,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00427736",
-      "addr": "5743 TRIO LN",
-      "case": "26-00427736",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "In Progress",
-      "opened": 1790386072000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-26"
-  },
-  {
-   "tag": "00000794079600000",
-   "cid": "00000794079600000",
-   "addr": "7203 CROFTON DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "RANDAL GEORGE L III &",
-   "careof": "",
-   "mail": "7203 CROFTON DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75231",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 769980,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 769980,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00427415",
-      "addr": "7203 CROFTON DR",
-      "case": "26-00427415",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790367194000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-25"
-  },
-  {
-   "tag": "00000794308810000",
-   "cid": "00000794308810000",
-   "addr": "9046 WOODHURST DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "SMITH CHRISTINA D",
-   "careof": "",
-   "mail": "9046 WOODHURST DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75243",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 675000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 675000,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00426811",
-      "addr": "9046 WOODHURST DR",
-      "case": "26-00426811",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790352401000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-25"
-  },
-  {
-   "tag": "00000323854000000",
-   "cid": "00000323854000000",
-   "addr": "4915 WELLINGTON ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "JOHNSON CLAUDETTE",
-   "careof": "",
-   "mail": "4915 WELLINGTON ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75210",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 176090,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 176090,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425921",
-      "addr": "4915 WELLINGTON ST",
-      "case": "26-00425921",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790298398000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-25"
-  },
-  {
-   "tag": "00000636367000000",
-   "cid": "00000636367000000",
-   "addr": "5168 IVY LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "JONES ANNIE SUE EST OF",
-   "careof": "",
-   "mail": "5168 IVY LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75241",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 170320,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 170320,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425486",
-      "addr": "5168 IVY LN",
-      "case": "26-00425486",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790278528000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000378250000000",
-   "cid": "00000378250000000",
-   "addr": "10415 SAN FELIPE DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "LUMMUS JOSEPH DAVID &",
-   "careof": "",
-   "mail": "10415 SAN FELIPE DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75218",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 275740,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 275740,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425438",
-      "addr": "10415 SAN FELIPE DR",
-      "case": "26-00425438",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790277477000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000323756000000",
-   "cid": "00000323756000000",
-   "addr": "3517 REESE DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "PAXTON MILDRED EST OF",
-   "careof": "",
-   "mail": "3517 REESE DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75210",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 170090,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 170090,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425326",
-      "addr": "3517 REESE DR",
-      "case": "26-00425326",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790275116000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000324583000000",
-   "cid": "00000324583000000",
-   "addr": "3716 GARDEN LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "JOHNSON MARCUS",
-   "careof": "",
-   "mail": "3716 GARDEN LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75210",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 138250,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 138250,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425286",
-      "addr": "3716 GARDEN LN",
-      "case": "26-00425286",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790274385000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000324595000000",
-   "cid": "00000324595000000",
-   "addr": "3726 GARDEN LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MEADOWS JACQUELINE H &",
-   "careof": "",
-   "mail": "3726 GARDEN LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75210",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 150400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 150400,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425277",
-      "addr": "3726 GARDEN LN",
-      "case": "26-00425277",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790274259000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000324619000000",
-   "cid": "00000324619000000",
-   "addr": "3812 GARDEN LN",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MUNDO EUSEBIO SANTANA &",
-   "careof": "",
-   "mail": "3812 GARDEN LN",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75210",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 158120,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 158120,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00425167",
-      "addr": "3812 GARDEN LN",
-      "case": "26-00425167",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790272037000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000326200000000",
-   "cid": "00000326200000000",
-   "addr": "2628 ROANOKE AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "ARANDA GREGORIO H ETAL",
-   "careof": "",
-   "mail": "2628 ROANOKE AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75235",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 366250,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 366250,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00424219",
-      "addr": "2628 ROANOKE AVE",
-      "case": "26-00424219",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790249181000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-24"
-  },
-  {
-   "tag": "00000681814000000",
-   "cid": "00000681814000000",
-   "addr": "1831 BAYSIDE ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "COMBS PATRICK ONEAL",
-   "careof": "",
-   "mail": "1831 BAYSIDE ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75212",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 238690,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 238690,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00423822",
-      "addr": "1831 BAYSIDE ST",
-      "case": "26-00423822",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790197503000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-23"
-  },
-  {
-   "tag": "008019000D0260000",
-   "cid": "008019000D0260000",
-   "addr": "2526 LAS VILLAS AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "LG CUSTOM LLC",
-   "careof": "",
-   "mail": "2325 TIAGO DR",
-   "mail_city": "Grand Prairie",
-   "mail_state": "TX",
-   "mail_zip": "75050",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 327120,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 327120,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00423424",
-      "addr": "2526 LAS VILLAS AVE",
-      "case": "26-00423424",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "In Progress",
-      "opened": 1790189719000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-23"
-  },
-  {
-   "tag": "00000755695000000",
-   "cid": "00000755695000000",
-   "addr": "3028 NANDINA DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "FLEMMING ELAINE LIFE ESTATE",
-   "careof": "",
-   "mail": "3028 NANDINA DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75241",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 204250,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 204250,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00422867",
-      "addr": "3028 NANDINA DR",
-      "case": "26-00422867",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790177675000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-23"
-  },
-  {
-   "tag": "00000147115000000",
-   "cid": "00000147115000000",
-   "addr": "2323 S BLVD",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "JOHSAM INC",
-   "careof": "",
-   "mail": "2323 S BLVD",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75215",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 430090,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 430090,
-   "score": 15,
-   "why": [
-    "chronic problem property, intensive code case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "chronic": [
-     {
-      "sig": "chronic",
-      "weight": 30,
-      "label": "chronic problem property, intensive code case (city)",
-      "tag": "26-00421695",
-      "addr": "2323 S BLVD",
-      "case": "26-00421695",
-      "kind": "Intensive Case Resolution - CCS",
-      "status": "In Progress",
-      "opened": 1790108165000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00000278707000000",
-   "cid": "00000278707000000",
-   "addr": "1439 GLEN AVE",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "SOTELO JOSE E EST OF",
-   "careof": "",
-   "mail": "1439 GLEN AVE",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75216",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 200630,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 200630,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00421061",
-      "addr": "1439 GLEN AVE",
-      "case": "26-00421061",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790093154000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00000616537000000",
-   "cid": "00000616537000000",
-   "addr": "720 FAIRWOOD DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "SANCHEZ PPTY MGMT INC",
-   "careof": "",
-   "mail": "7947 WOODSHIRE DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75232",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 206640,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 206640,
-   "score": 15,
-   "why": [
-    "absentee",
-    "unregistered single family rental (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "rental_reg": [
-     {
-      "sig": "rental_reg",
-      "weight": 10,
-      "label": "unregistered single family rental (city)",
-      "tag": "26-00420941",
-      "addr": "720 FAIRWOOD DR",
-      "case": "26-00420941",
-      "kind": "Single Family Rental Needs Registration - CCS",
-      "status": "Closed",
-      "opened": 1790090047000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00000389986000000",
-   "cid": "00000389986000000",
-   "addr": "2326 NORWOOD DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "HERNANDEZ JOSE L &",
-   "careof": "",
-   "mail": "2326 NORWOOD DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75228",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 229020,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 229020,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00420297",
-      "addr": "2326 NORWOOD DR",
-      "case": "26-00420297",
-      "kind": "Code Concern - CCS",
-      "status": "New",
-      "opened": 1790067724000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00000641200000000",
-   "cid": "00000641200000000",
-   "addr": "2434 WILMA ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "VARGAS RENE",
-   "careof": "",
-   "mail": "2434 WILMA ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75241",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 218620,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 218620,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00420178",
-      "addr": "2434 WILMA ST",
-      "case": "26-00420178",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790037196000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-22"
-  },
-  {
-   "tag": "00694900020810000",
-   "cid": "00694900020810000",
-   "addr": "4802 NUEVO LAREDO CT",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "NGWAKWE JUSTIN NNAMEREZE &",
-   "careof": "",
-   "mail": "4802 NUEVO LAREDO CT",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75236",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 290330,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 290330,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00419563",
-      "addr": "4802 NUEVO LAREDO CT",
-      "case": "26-00419563",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1790015594000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-21"
-  },
-  {
-   "tag": "005955000G0110000",
-   "cid": "005955000G0110000",
-   "addr": "4545 TIERRA DR",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "MONJARAS ALEJANDRINA",
-   "careof": "",
-   "mail": "4545 TIERRA DR",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75211",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 339070,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 339070,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00417124",
-      "addr": "4545 TIERRA DR",
-      "case": "26-00417124",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1789835831000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-19"
-  },
-  {
-   "tag": "00000224890000000",
-   "cid": "00000224890000000",
-   "addr": "3335 BEALL ST",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "CHACON JOSE JR & KATHERINE",
-   "careof": "",
-   "mail": "3335 BEALL ST",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75223",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 253630,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 253630,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00417008",
-      "addr": "3335 BEALL ST",
-      "case": "26-00417008",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1789831049000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-19"
-  },
-  {
-   "tag": "00000506422000000",
-   "cid": "00000506422000000",
-   "addr": "2776 E OVERTON RD",
-   "zip": "",
-   "county": "Dallas County",
-   "muni": "Dallas",
-   "owner": "DUREN MICHAEL T JR &",
-   "careof": "",
-   "mail": "2776 E OVERTON RD",
-   "mail_city": "Dallas",
-   "mail_state": "TX",
-   "mail_zip": "75216",
-   "occ": null,
-   "landuse": "SINGLE FAMILY RESIDENCES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 164650,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 164650,
-   "score": 15,
-   "why": [
-    "open code complaint (311, last 90 days)"
-   ],
-   "signals": {
-    "code_open": [
-     {
-      "sig": "code_open",
-      "weight": 15,
-      "label": "open code complaint (311, last 90 days)",
-      "tag": "26-00416806",
-      "addr": "2776 E OVERTON RD",
-      "case": "26-00416806",
-      "kind": "Code Concern - CCS",
-      "status": "In Progress",
-      "opened": 1789818857000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-19"
   }
  ],
- "absentee_only": 69681
+ "absentee_only": 69670
 }

@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-14",
- "updated": "2026-12-14T03:47:09Z",
- "count": 41249,
- "hot": 4217,
+ "updated": "2026-12-14T14:15:49Z",
+ "count": 41250,
+ "hot": 4219,
  "leads": [
   {
    "tag": "47012",
@@ -41964,6 +41964,58 @@
    "last_sig": "2021-05-03"
   },
   {
+   "tag": "114500",
+   "cid": "114500",
+   "addr": "7233 LYDIA AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Superior Properties LLC",
+   "careof": "",
+   "mail": "31500 E HARRIS POTTS RD",
+   "mail_city": "Oak Grove",
+   "mail_state": "MO",
+   "mail_zip": "64075",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 11123,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 11123,
+   "score": 40,
+   "why": [
+    "absentee",
+    "fire damage case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "114500",
+      "addr": "7233 LYDIA AVE",
+      "case": "CPIN-FD-2026-00408",
+      "kind": "CPIN - Fire Damage",
+      "status": "In-Violation",
+      "opened": 1797198439000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
    "tag": "100363",
    "cid": "100363",
    "addr": "307 NE 115TH ST",
@@ -81447,10 +81499,10 @@
       "label": "open nuisance case: weeds, trash or junk (city)",
       "tag": "137175",
       "addr": "4444 OLIVE ST",
-      "case": "NPD-2026-13679",
+      "case": "NPD-2026-19166",
       "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1786701326000
+      "status": "Case Pending",
+      "opened": 1797184077000
      },
      {
       "sig": "nuisance_case",
@@ -81458,10 +81510,10 @@
       "label": "open nuisance case: weeds, trash or junk (city)",
       "tag": "137175",
       "addr": "4444 OLIVE ST",
-      "case": "NPD-2026-19166",
+      "case": "NPD-2026-13679",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797184077000
+      "status": "In-Violation",
+      "opened": 1786701326000
      }
     ]
    },
@@ -119399,6 +119451,56 @@
    "last_sig": "2021-05-20"
   },
   {
+   "tag": "118033",
+   "cid": "118033",
+   "addr": "7530 GRAND AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Joyce Mary & Dubois William",
+   "careof": "",
+   "mail": "7530 GRAND AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64114",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 46446,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 46446,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "118033",
+      "addr": "7530 GRAND AVE",
+      "case": "NPD-2026-19173",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797220841000
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
    "tag": "91830",
    "cid": "91830",
    "addr": "1350 NE 88TH ST",
@@ -130647,107 +130749,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-07-16"
-  },
-  {
-   "tag": "240178",
-   "cid": "240178",
-   "addr": "8218 GRAND AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Freeman Brian",
-   "careof": "",
-   "mail": "8218 GRAND AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64114",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 22422,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 22422,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "240178",
-      "addr": "8218 GRAND AVE",
-      "case": "NPD-2026-11308",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1784218778000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-16"
-  },
-  {
-   "tag": "60273",
-   "cid": "60273",
-   "addr": "11107 WINCHESTER AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Contreras Maria Margarita",
-   "careof": "",
-   "mail": "11107 WINCHESTER AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64131",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 8957,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 8957,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "60273",
-      "addr": "11107 WINCHESTER AVE",
-      "case": "NPD-2026-11341",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1784205014000
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-16"
   }
  ],
- "absentee_only": 37032
+ "absentee_only": 37031
 }

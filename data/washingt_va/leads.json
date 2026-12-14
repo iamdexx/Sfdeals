@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-14",
- "updated": "2026-12-14T03:50:41Z",
- "count": 13953,
- "hot": 1883,
+ "updated": "2026-12-14T14:15:53Z",
+ "count": 13950,
+ "hot": 1877,
  "leads": [
   {
    "tag": "5802    0904",
@@ -11246,6 +11246,54 @@
       "tag": "3383    0809",
       "addr": "33 NICHOLSON ST NW WASHINGTON DC",
       "owed": 3425.88,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-14",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "6003    0007",
+   "cid": "6003    0007",
+   "addr": "3363 BROTHERS PL SE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "ABADI, REZA",
+   "careof": "",
+   "mail": "8895 WHITE ORCHID PL",
+   "mail_city": "Lorton Va 22079-5696",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Det",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 394480,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-09",
+   "sale_price": 244900,
+   "home_state": "DC",
+   "mkt": 394480,
+   "score": 65,
+   "why": [
+    "absentee",
+    "tax sale flag on the tax record"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax sale flag on the tax record",
+      "tag": "6003    0007",
+      "addr": "3363 BROTHERS PL SE WASHINGTON DC",
+      "owed": 1676.54,
       "tax_class": "1B"
      }
     ]
@@ -26373,55 +26421,6 @@
    "tags": []
   },
   {
-   "tag": "4561    0151",
-   "cid": "4561    0151",
-   "addr": "323 17TH PL NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "METMAR LLC",
-   "careof": "",
-   "mail": "6039 BURNETT ST",
-   "mail_city": "Alexandria Va 22310-2633",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 680390,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-12-19",
-   "sale_price": 438000,
-   "home_state": "DC",
-   "mkt": 680390,
-   "score": 50,
-   "why": [
-    "absentee",
-    "tax sale flag on the tax record",
-    "investor owned"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "tax sale flag on the tax record",
-      "tag": "4561    0151",
-      "addr": "323 17TH PL NE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "0820    0820",
    "cid": "0820    0820",
    "addr": "330 4TH ST SE",
@@ -26701,54 +26700,6 @@
       "tag": "5417    0079",
       "addr": "3340 CROFFUT PL SE WASHINGTON DC",
       "owed": 578.47,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "6003    0007",
-   "cid": "6003    0007",
-   "addr": "3363 BROTHERS PL SE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "ABADI, REZA",
-   "careof": "",
-   "mail": "8895 WHITE ORCHID PL",
-   "mail_city": "Lorton Va 22079-5696",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Det",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 394480,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-09",
-   "sale_price": 244900,
-   "home_state": "DC",
-   "mkt": 394480,
-   "score": 50,
-   "why": [
-    "absentee",
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "6003    0007",
-      "addr": "3363 BROTHERS PL SE WASHINGTON DC",
-      "owed": 11291.99,
       "tax_class": "3"
      }
     ]
@@ -39795,8 +39746,7 @@
    "mkt": 1144260,
    "score": 45,
    "why": [
-    "tax sale flag on the tax record",
-    "back taxes owed from last year"
+    "tax sale flag on the tax record"
    ],
    "signals": {
     "taxsale": [
@@ -39806,18 +39756,7 @@
       "label": "tax sale flag on the tax record",
       "tag": "1817    0042",
       "addr": "3234 38TH ST NW WASHINGTON DC",
-      "owed": 473538.49,
-      "tax_class": "1B"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "1817    0042",
-      "addr": "3234 38TH ST NW WASHINGTON DC",
-      "owed": 473538.49,
+      "owed": 0.0,
       "tax_class": "1B"
      }
     ]
@@ -40290,8 +40229,7 @@
    "mkt": 1839950,
    "score": 45,
    "why": [
-    "tax sale flag on the tax record",
-    "back taxes owed from last year"
+    "tax sale flag on the tax record"
    ],
    "signals": {
     "taxsale": [
@@ -40301,18 +40239,7 @@
       "label": "tax sale flag on the tax record",
       "tag": "2075    0069",
       "addr": "3429 34TH ST NW WASHINGTON DC",
-      "owed": 28881.87,
-      "tax_class": "1B"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "2075    0069",
-      "addr": "3429 34TH ST NW WASHINGTON DC",
-      "owed": 28881.87,
+      "owed": 9318.29,
       "tax_class": "1B"
      }
     ]
@@ -64696,53 +64623,6 @@
    "tags": []
   },
   {
-   "tag": "4470    0108",
-   "cid": "4470    0108",
-   "addr": "1742 L ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "COLVIN, JESSICA B",
-   "careof": "",
-   "mail": "1742 L ST NE",
-   "mail_city": "Washington Dc 20002-3010",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 486940,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-09-25",
-   "sale_price": 535000,
-   "home_state": "DC",
-   "mkt": 486940,
-   "score": 30,
-   "why": [
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "4470    0108",
-      "addr": "1742 L ST NE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "2580    0482",
    "cid": "2580    0482",
    "addr": "1764 LANIER PL NW",
@@ -68932,53 +68812,6 @@
       "addr": "2236 CHESTER ST SE WASHINGTON DC",
       "owed": 6.25,
       "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "5998    0813",
-   "cid": "5998    0813",
-   "addr": "224 NEWCOMB ST SE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "PRICE, SHIRLEY M",
-   "careof": "",
-   "mail": "224 NEWCOMB ST SE",
-   "mail_city": "Washington Dc 20032-1709",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 295620,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 295620,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "5998    0813",
-      "addr": "224 NEWCOMB ST SE WASHINGTON DC",
-      "owed": 4296.62,
-      "tax_class": "1B"
      }
     ]
    },
@@ -74116,7 +73949,7 @@
       "label": "back taxes owed from last year",
       "tag": "3309    0069",
       "addr": "325 WEBSTER ST NW WASHINGTON DC",
-      "owed": 4482.38,
+      "owed": 4232.38,
       "tax_class": "1B"
      }
     ]
@@ -74647,53 +74480,6 @@
       "tag": "5002    0093",
       "addr": "3329 CLAY PL NE WASHINGTON DC",
       "owed": 12454.9,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "5444    0066",
-   "cid": "5444    0066",
-   "addr": "3338 ELY PL SE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "WILLIAMS, MARY E",
-   "careof": "",
-   "mail": "3338 ELY PL SE",
-   "mail_city": "Washington Dc 20019-2344",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Sem",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 323540,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 323540,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "5444    0066",
-      "addr": "3338 ELY PL SE WASHINGTON DC",
-      "owed": 5253.21,
       "tax_class": "1B"
      }
     ]
@@ -75257,53 +75043,6 @@
       "label": "vacant building (city tax class 3)",
       "tag": "5724W   0063",
       "addr": "3423 25TH ST SE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "5017    0064",
-   "cid": "5017    0064",
-   "addr": "3424 EADS ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "NELSON, JOSEPH",
-   "careof": "",
-   "mail": "3424 EADS ST NE",
-   "mail_city": "Washington Dc 20019-1427",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 448620,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-01-23",
-   "sale_price": 435000,
-   "home_state": "DC",
-   "mkt": 448620,
-   "score": 30,
-   "why": [
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "5017    0064",
-      "addr": "3424 EADS ST NE WASHINGTON DC",
       "owed": 0.0,
       "tax_class": "3"
      }
@@ -79958,7 +79697,7 @@
       "label": "vacant building (city tax class 3)",
       "tag": "3810    0104",
       "addr": "4362 VARNUM PL NE WASHINGTON DC",
-      "owed": 15225.96,
+      "owed": 0.0,
       "tax_class": "3"
      }
     ]
@@ -89806,53 +89545,6 @@
    "tags": []
   },
   {
-   "tag": "3742    0025",
-   "cid": "3742    0025",
-   "addr": "716 KENNEDY ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "WILLIAMS, LOLA",
-   "careof": "",
-   "mail": "716 KENNEDY ST NE",
-   "mail_city": "Washington Dc 20011-2729",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Sem",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 457200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2005-01-06",
-   "sale_price": 275900,
-   "home_state": "DC",
-   "mkt": 457200,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "3742    0025",
-      "addr": "716 KENNEDY ST NE WASHINGTON DC",
-      "owed": 4518.64,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-14",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "3158    0050",
    "cid": "3158    0050",
    "addr": "716 PEABODY ST NW",
@@ -94442,5 +94134,5 @@
    "tags": []
   }
  ],
- "absentee_only": 12070
+ "absentee_only": 12073
 }
