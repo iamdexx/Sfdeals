@@ -2,8 +2,8 @@
  "derived:estate": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:36:29Z",
-  "last_nonzero_at": "2026-12-13T13:36:29Z",
+  "fetched_at": "2026-12-14T03:47:58Z",
+  "last_nonzero_at": "2026-12-14T03:47:58Z",
   "last_nonzero_rows": 206,
   "rows": 206,
   "status": "ok"
@@ -11,8 +11,8 @@
  "derived:foreclosure_deed": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:36:29Z",
-  "last_nonzero_at": "2026-12-13T13:36:29Z",
+  "fetched_at": "2026-12-14T03:47:58Z",
+  "last_nonzero_at": "2026-12-14T03:47:58Z",
   "last_nonzero_rows": 49,
   "rows": 49,
   "status": "ok"
@@ -20,25 +20,25 @@
  "derived:quitclaim": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:36:29Z",
-  "last_nonzero_at": "2026-12-13T13:36:29Z",
+  "fetched_at": "2026-12-14T03:47:58Z",
+  "last_nonzero_at": "2026-12-14T03:47:58Z",
   "last_nonzero_rows": 700,
   "rows": 700,
   "status": "ok"
  },
  "parcels:Hamilton County": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:47:53Z",
-  "last_nonzero_at": "2026-12-13T13:36:25Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:47:55Z",
+  "last_nonzero_at": "2026-12-14T03:47:55Z",
   "last_nonzero_rows": 30052,
-  "rows": 0,
-  "status": "failed"
+  "rows": 30052,
+  "status": "ok"
  },
  "signal:Hamilton County:condemned": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:47:16Z",
+  "error": "{'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []}",
+  "fetched_at": "2026-12-14T03:47:01Z",
   "last_nonzero_at": "2026-12-12T14:52:25Z",
   "last_nonzero_rows": 384,
   "rows": 0,
@@ -46,63 +46,63 @@
  },
  "signal:Hamilton County:demolish": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:47:41Z",
-  "last_nonzero_at": "2026-12-13T13:35:42Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:47:04Z",
+  "last_nonzero_at": "2026-12-14T03:47:04Z",
   "last_nonzero_rows": 205,
-  "rows": 0,
-  "status": "failed"
+  "rows": 205,
+  "status": "ok"
  },
  "signal:Hamilton County:foreclosure_filed": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:46:51Z",
-  "last_nonzero_at": "2026-12-13T13:35:09Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:46:29Z",
+  "last_nonzero_at": "2026-12-14T03:46:29Z",
   "last_nonzero_rows": 548,
-  "rows": 0,
-  "status": "failed"
+  "rows": 548,
+  "status": "ok"
  },
  "signal:Hamilton County:tax_delinquent": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:46:39Z",
-  "last_nonzero_at": "2026-12-13T13:35:09Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:46:28Z",
+  "last_nonzero_at": "2026-12-14T03:46:28Z",
   "last_nonzero_rows": 1998,
-  "rows": 0,
-  "status": "failed"
+  "rows": 1998,
+  "status": "ok"
  },
  "signal:Hamilton County:vacant_foreclosed": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:47:03Z",
-  "last_nonzero_at": "2026-12-13T13:35:09Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:46:29Z",
+  "last_nonzero_at": "2026-12-14T03:46:29Z",
   "last_nonzero_rows": 188,
-  "rows": 0,
-  "status": "failed"
+  "rows": 188,
+  "status": "ok"
  },
  "signal:Hamilton County:vacant_license": {
   "allow_empty": false,
-  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cagisonline.hamilton-co.org'. (_ssl.c:1011)>",
-  "fetched_at": "2026-12-13T15:47:29Z",
-  "last_nonzero_at": "2026-12-13T13:35:41Z",
+  "error": null,
+  "fetched_at": "2026-12-14T03:47:02Z",
+  "last_nonzero_at": "2026-12-14T03:47:02Z",
   "last_nonzero_rows": 43,
-  "rows": 0,
-  "status": "failed"
+  "rows": 43,
+  "status": "ok"
  },
  "signal:Hamilton County:vacant_order": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T15:47:16Z",
-  "last_nonzero_at": "2026-12-13T15:47:16Z",
-  "last_nonzero_rows": 338,
-  "rows": 338,
+  "fetched_at": "2026-12-14T03:47:02Z",
+  "last_nonzero_at": "2026-12-14T03:47:02Z",
+  "last_nonzero_rows": 337,
+  "rows": 337,
   "status": "ok"
  },
  "step:parcels": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:36:27Z",
-  "last_nonzero_at": "2026-12-13T13:36:27Z",
+  "fetched_at": "2026-12-14T03:47:57Z",
+  "last_nonzero_at": "2026-12-14T03:47:57Z",
   "last_nonzero_rows": 30052,
   "rows": 30052,
   "status": "ok"
@@ -110,8 +110,8 @@
  "step:score": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:36:29Z",
-  "last_nonzero_at": "2026-12-13T13:36:29Z",
+  "fetched_at": "2026-12-14T03:47:59Z",
+  "last_nonzero_at": "2026-12-14T03:47:59Z",
   "last_nonzero_rows": 32977,
   "rows": 32977,
   "status": "ok"
@@ -119,10 +119,10 @@
  "step:signals": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-13T13:35:42Z",
-  "last_nonzero_at": "2026-12-13T13:35:42Z",
-  "last_nonzero_rows": 3320,
-  "rows": 3320,
+  "fetched_at": "2026-12-14T03:47:04Z",
+  "last_nonzero_at": "2026-12-14T03:47:04Z",
+  "last_nonzero_rows": 3319,
+  "rows": 3319,
   "status": "ok"
  }
 }
