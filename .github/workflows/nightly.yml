@@ -3,8 +3,13 @@ on:
   schedule:
     # every 2 hours, 6am to 10pm Central (UTC-6; an hour earlier in summer). Minute 17, not :00: GitHub delays
     # and drops top-of-hour schedules, which is why only ~2 of 9 daily runs happened.
+    # Backup slots at :47, same hours. GitHub's scheduler drops many scheduled runs (run 226 at 9:45 PM CT on Dec 13
+    # was followed by a missed 10:17 PM slot), so every slot gets a second chance 30 minutes later. If the :17 run
+    # fired, the :47 run just queues behind it: the concurrency group below keeps one running and one pending.
     - cron: "17 12,14,16,18,20,22 * * *"
     - cron: "17 0,2,4 * * *"
+    - cron: "47 12,14,16,18,20,22 * * *"
+    - cron: "47 0,2,4 * * *"
   workflow_dispatch:
   # No push trigger: every push to sfdeals/** started a run, and GitHub keeps only one waiting run per
   # concurrency group, so each new push cancelled the waiting one (runs 197-219 lost most of their queue).
