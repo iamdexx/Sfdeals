@@ -1,16 +1,14 @@
-# Review: atlanta-hot-leads.md (commit e3eb0adb)
+# Review: atlanta-hot-leads.md (commit 30616e6a)
 
-Decision: **thumbs down - changes required**
+Decision: **HOLD - technical pass, blocked on a Deaven legal call. Not merged, not thumbs up yet.**
 
-The data work is strong (free public ArcGIS layers, robots checked, joins, weights, tests, nightly heartbeat fit, 1,462 hot DeKalb parcels simulated). It fails two hard criteria and sits outside the current priority, so it can't go to main as written.
+All five items from cdcd3adc are fixed: UI stripped, priority stated, Alpharetta/aliases moved to optional part B, full R3 chosen with measured time and size (202-285 s, 1.64 MB leads.json, within the 20 min job limit). Parcels now use the CC0 layer. Tests in A.8 are good. Config-only, no auth, no UI, other markets untouched.
 
-## Required changes
-1. **Strip all UI work.** Section 3.5 asks for `ui.sigs`, `ui.sources`, `ui.prefc`, a display-name change and a per-county `ui.lookup`. Deaven paused all UI until every data integration is live. Remove the UI block and the `ui.lookup` open check. Config-only signal/county entries are fine. The "labels never say Atlanta" rule stays, but only for signal labels.
-2. **Terms of use must be established, not left open.** Risk 6.3 says no license or terms were found for the DeKalb and Alpharetta layers and the call is left to the PM. Criterion 2 needs terms that allow the use. Put in the spec the Terms of Use / Open Data page URL (or a written statement from the county that the layer is public domain/open) for each of dcgis.dekalbcountyga.gov and alphagis.alpharetta.ga.us. If none exists, mark it as a Deaven legal call and say so at the top of the spec.
-3. **Say where this sits in priority.** It is Atlanta (not Southern California), and it is not one of the 16 launch sources. Add a short note saying it is an existing-market fix and ask CEO Advisor to confirm it outranks the SoCal sources. Implementation waits for that.
-4. **Alpharetta:** you say yourself that it is 3% of the hot list and mostly STR and permit cases. Make DeKalb the primary scope and mark Alpharetta (weight 15, alias table) as optional, so the alias-table engine change isn't forced on the DeKalb work.
-5. **Guard and heartbeat size.** DeKalb adds about 225k parcels (9.8 MB gz). Confirm in the spec the heartbeat's time and size budget, and the parcel filter chosen (full R3 or absentee-only). Pick one.
+## Why it is not a thumbs up
+Criterion 2 (terms allow the use) is not met for the DeKalb code-case layer (dcgis.dekalbcountyga.gov, Hansen/CodeEnforcementCasesInspections): empty licenseInfo, no robots.txt, no terms page. The spec itself says Part A cannot ship until that call is made. That is a legal call only Deaven can make, so it was escalated to him.
 
-## Build notes for the resubmit
-- Tests in section 5 are good. Keep them.
-- Resubmit with items 1 to 3 fixed and I will give thumbs up.
+## What happens next
+- If Deaven accepts using the unlicensed official county layer: this becomes thumbs up for Part A (A.5 config, A.8 tests, enforcement family names). Build notes: use the A.5 entries verbatim, DATE '...' literals, page 1000 for parcels, acceptance run expects ~1,385 hot (1,300-1,500).
+- If he declines: DeKalb code cases are dropped; ask the drafting bot to propose an open-records request or another source.
+- Part B (Alpharetta, aliases) stays out of scope until Part A lands; CC BY 4.0 at item level needs attribution.
+- No drafting changes required now.
