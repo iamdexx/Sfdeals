@@ -72,6 +72,13 @@ export function applySpec(rows: Row[], spec: FilterSpec, sigLabels: string[]): R
   return out.slice(0, spec.limit ?? 25);
 }
 
+/** Buyer-list questions: "buyers in Houston", "cash buyers Houston", "who buys houses in Houston?", "who's buying in Houston",
+ *  "who buys here". Deal searches such as "houses in Houston" or "deals in Houston under 200k" do not match. */
+export function isBuyerQuestion(text: string): boolean {
+  const t = text.toLowerCase().replace(/[\u2019\u02bc`]/g, "'");
+  return /\bbuyers?\b/.test(t) || /\bwho(?:'s| is| are)?\s+(?:buys|buying|bought)\b/.test(t) || /\bwho\s+bought\b/.test(t);
+}
+
 export const SIGNAL_WORDS = ["vacant", "tax sale", "tax defaulted", "foreclosure", "code", "estate", "absentee", "out of state", "condemned", "lien"];
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 /** The market a sentence names, by its display name or by one of the aliases in markets.ts ("san francisco", "new york ny",

@@ -11,7 +11,7 @@ import { marketSuggestions, parseSwitch, suggestionLabel } from "@/lib/markets.t
 import { atBottom, countChange, isAppend, revealIn } from "@/lib/reveal.ts";
 import { newChat, useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
-import { SIGNAL_WORDS, findMarket, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
+import { SIGNAL_WORDS, isBuyerQuestion, findMarket, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
 import { STARTER_CREDITS, pipeline, wallet } from "@/lib/local.ts";
 import { buyerReplyText, useBuyerSource } from "@/lib/buyers.ts";
 import { ASK_PLACEHOLDER } from "@/lib/pitch.ts";
@@ -72,7 +72,7 @@ export function runQuery(q: string, markets: AMarket[], path: string, ctx: Ctx, 
     } else { setMode("alerts"); out.push(say("Set your Deal Alerts preferences in the Alerts tab: metros, signals, price, neighborhoods and how often.")); }
   } else if (tool("offer") || want(/\b(offer|calculat|max(imum)? offer|arv)\b/)) {
     out.push(say(deal ? `Here's the offer calculator for ${deal.addr}. I started from the county's value estimate${deal.value ? ` ($${deal.value.toLocaleString("en-US")})` : ""}, which is usually below market, so treat this as a safe first offer.` : "Here's what you could offer on a typical $250,000 house. Tap “What to offer” on any deal to use that property's numbers.", { tool: { kind: "offer", deal } }));
-  } else if (tool("buyers") || want(/\bbuyers?\b/)) {
+  } else if (tool("buyers") || (!t.startsWith("/") && isBuyerQuestion(q))) {
     out.push(mk ? say(`Here are the most active cash buyers in ${mName}, from public deed records. Switch markets and this list follows.`, { tool: { kind: "buyers", mk, follow: true } })
       : say("Which market? Try “buyers in Phoenix”, or open a market and ask again."));
   } else if (tool("pipeline") || want(/\b(pipeline|add (this|it)|save (this|it))\b/)) {

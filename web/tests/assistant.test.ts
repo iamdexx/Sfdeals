@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applySpec, chipsFor, parseQuery, removeChip, sanitizeSpec } from "../lib/assistant.ts";
+import { applySpec, chipsFor, isBuyerQuestion, parseQuery, removeChip, sanitizeSpec } from "../lib/assistant.ts";
 import type { Row } from "../lib/types.ts";
 
 const M = [{ key: "orangeco_ca", name: "Orange County", st: "CA" }, { key: "losangel_ca", name: "Los Angeles", st: "CA" }];
@@ -65,4 +65,18 @@ test("assistant aliases only match whole words, and the current market is not hi
   assert.equal(mk("deals in dallas"), "dallas_tx");
   assert.equal(mk("hot only", "dallas_tx"), "dallas_tx");
   assert.equal(mk("what's the weather"), undefined);
+});
+
+test("buyer questions are recognised as buyer-list requests", () => {
+  for (const q of ["Who buys houses in Houston?", "who buys houses in Baltimore?", "who's buying in Houston", "who’s buying in Houston", "who is buying in Austin", "buyers in Houston", "cash buyers Houston", "who buys here", "Who buys here?", "who bought in Houston"]) {
+    assert.equal(isBuyerQuestion(q), true, q);
+  }
+});
+
+test("deal questions are not buyer-list requests", () => {
+  for (const q of ["houses in Houston", "deals in Houston under 200k", "10 hottest deals in Houston", "vacant houses in Houston", "what should I offer", "Houston"]) {
+    assert.equal(isBuyerQuestion(q), false, q);
+  }
+  assert.equal(parseQuery("houses in Houston", [{ key: "houston_tx", name: "Houston", st: "TX" }])?.market, "houston_tx");
+  assert.equal(parseQuery("deals in Houston under 200k", [{ key: "houston_tx", name: "Houston", st: "TX" }])?.market, "houston_tx");
 });
