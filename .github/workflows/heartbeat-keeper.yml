@@ -1,0 +1,71 @@
+# heartbeat-keeper: backstop for GitHub's unreliable scheduler.
+#
+# GitHub drops or delays many scheduled runs (nightly.yml run 226 ran at 9:45 PM CT on Dec 13, then the 10:17 PM
+# slot never started). This small workflow ticks every 15 minutes inside the heartbeat window and starts a
+# nightly.yml run by workflow_dispatch only when the heartbeat has clearly missed its turn. Its own schedule
+# is also unreliable, which is why it ticks every 15 minutes: one dropped tick does not matter.
+#
+# Window: the heartbeat runs 6 AM to 10 PM Central (UTC-6), which is 12:00-04:59 UTC (hours 12-23 and 0-4).
+#
+# It dispatches only if ALL of these hold (otherwise it skips and writes why to the step summary):
+#   1. no nightly.yml run is queued, in progress, waiting, requested or pending;
+#   2. the newest nightly.yml run (any trigger) was created at least 100 minutes ago;
+#   3. fewer than 12 nightly.yml runs created today (UTC day) were started by this keeper
+#      (event workflow_dispatch, triggering actor github-actions[bot]): hard cap of 12 a day.
+#
+# Cadence: the heartbeat's own crons stay every 2 hours (:17 plus :47 backups). The 100-minute guard means the
+# keeper never fires within 100 minutes of any run, so a missed slot is covered by the first keeper tick after
+# 100 minutes of silence (100 to 115 minutes after the last run), which keeps the overall rhythm at about
+# every 2 hours. When a scheduled run does arrive on time the keeper stays out of its way.
+#
+# Security: uses only the built-in GITHUB_TOKEN with actions: write (no checkout, no PAT, no other secrets),
+# and runs only on main. No money, no external services.
+name: heartbeat-keeper
+on:
+  schedule:
+    - cron: "*/15 12-23 * * *"
+    - cron: "*/15 0-4 * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: heartbeat-keeper
+  cancel-in-progress: true
+jobs:
+  keep:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: dispatch heartbeat if it missed its turn
+        run: |
+          set -euo pipefail
+          runs=$(gh api "repos/$GH_REPO/actions/workflows/nightly.yml/runs?per_page=100")
+          now=$(date -u +%s)
+          today=$(date -u +%F)
+
+          busy=$(echo "$runs" | jq '[.workflow_runs[] | select(.status == "queued" or .status == "in_progress" or .status == "waiting" or .status == "requested" or .status == "pending")] | length')
+          latest=$(echo "$runs" | jq -r '[.workflow_runs[].created_at] | sort | last // empty')
+          dispatched_today=$(echo "$runs" | jq --arg d "$today" '[.workflow_runs[] | select(.event == "workflow_dispatch" and ((.triggering_actor.login // .actor.login) == "github-actions[bot]") and (.created_at | startswith($d)))] | length')
+
+          if [ -n "$latest" ]; then
+            age_min=$(( (now - $(date -u -d "$latest" +%s)) / 60 ))
+          else
+            age_min=100000
+          fi
+
+          if [ "$busy" -gt 0 ]; then
+            reason="SKIP: $busy heartbeat run(s) queued or in progress"
+          elif [ "$age_min" -lt 100 ]; then
+            reason="SKIP: newest heartbeat run was created $age_min min ago (under 100)"
+          elif [ "$dispatched_today" -ge 12 ]; then
+            reason="SKIP: keeper already dispatched $dispatched_today runs on $today UTC (cap 12 a day)"
+          else
+            gh workflow run nightly.yml --ref main
+            reason="DISPATCHED: no run queued or in progress, newest run created $age_min min ago (100 or more), keeper dispatches today (UTC) before this one: $dispatched_today of 12"
+          fi
+          echo "$reason"
+          echo "$(date -u +%FT%TZ) $reason" >> "$GITHUB_STEP_SUMMARY"
