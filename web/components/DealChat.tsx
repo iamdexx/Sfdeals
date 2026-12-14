@@ -5,6 +5,7 @@ import { useHydrated } from "@/lib/history.ts";
 import { localStore } from "@/lib/local.ts";
 import { DEAL_PROMPTS, dossierRows, routeDeal, signalDate, signalWord, situation, type Dossier } from "@/lib/dealchat.ts";
 import { atBottom, isAppend, revealIn } from "@/lib/reveal.ts";
+import { buyerReplyText, useBuyerSource } from "@/lib/buyers.ts";
 
 // A chat scoped to one property. Own thread per deal (sfd_deal_chats, keyed market/lead), separate from homepage chats.
 type DMsg = { id: string; role: "user" | "assistant"; text: string; card?: "dossier" | "offer" | "buyers" | "situation" };
@@ -34,6 +35,12 @@ function Dossier({ d }: { d: Dossier }) {
       )}
     </div>
   );
+}
+
+/** Deal chat message text; a buyers reply uses no-price wording when the market's list comes from recent_buyers.json. */
+function DealMsgText({ m, mk, market }: { m: DMsg; mk: string; market: AMarket }) {
+  const src = useBuyerSource(m.card === "buyers" ? mk : undefined);
+  return <p className="whitespace-pre-wrap">{m.card === "buyers" ? buyerReplyText(m.text, src, mk, [market]) : m.text}</p>;
 }
 
 export function DealChat({ d, market }: { d: Dossier; market: AMarket }) {
@@ -82,7 +89,7 @@ export function DealChat({ d, market }: { d: Dossier; market: AMarket }) {
             <div key={m.id} data-mid={m.id} className="space-y-2">
               <div className="rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm">
                 <p className="mb-0.5 text-[11px] font-semibold uppercase tracking-wide text-med">{PREVIEW}</p>
-                <p className="whitespace-pre-wrap">{m.text}</p>
+                <DealMsgText m={m} mk={d.mk} market={market} />
               </div>
               {m.card === "dossier" && <Dossier d={d} />}
               {m.card === "offer" && <ToolCard tool={{ kind: "offer", deal: ctx }} markets={[market]} />}

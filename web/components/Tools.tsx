@@ -5,6 +5,9 @@ import { ButtonLink, Card, EmptyState, Skeleton } from "@/components/ui.tsx";
 import { STAGES, pipeline, type Stage } from "@/lib/local.ts";
 import { activeMarket, selectMarket } from "@/lib/assist.ts";
 
+const CASH_SUB = "Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.";
+const RECENT_SUB = "Entities with the most recent owner changes, from county records. No sale price is published for this market, and a change can be a transfer rather than a purchase. If you wholesale, these are the people to sell your contracts to.";
+
 type Buyer = { name?: string; buys?: number; typical?: number; last?: string; mail?: string };
 type Recent = { label?: string; note?: string; buyers: Buyer[] };
 const usd = (x?: number) => (x && x > 0 ? "$" + Math.round(x).toLocaleString("en-US") : "");
@@ -35,7 +38,7 @@ export function BuyersList({ markets }: { markets: { key: string; name: string; 
   return (
     <div className="mx-auto max-w-3xl pb-20 md:pb-0">
       <h1 className="text-2xl font-bold tracking-tight">{recent?.label || "Cash buyers"}</h1>
-      <p className="mt-1 text-muted">Investors who bought the most houses in a city, from public deed records. If you wholesale, these are the people to sell your contracts to.</p>
+      <p className="mt-1 text-muted">{recent ? RECENT_SUB : CASH_SUB}</p>
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4">
         <div className="min-w-0"><p className="text-xs font-semibold uppercase tracking-wide text-faint">Market</p><p className="truncate font-semibold">{m ? `${m.name}, ${m.st}` : "No market chosen yet"}</p></div>
         <ButtonLink href="/deals?pick=1" variant="secondary">{m ? "Change market" : "Choose a market"}</ButtonLink>

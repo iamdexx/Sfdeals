@@ -13,6 +13,7 @@ import { newChat, useHydrated } from "@/lib/history.ts";
 import { CAP, prefs } from "@/lib/alerts.ts";
 import { SIGNAL_WORDS, findMarket, applySpec, chipsFor, parseQuery, refineSpec, removeChip, type ChipKey, type FilterSpec } from "@/lib/assistant.ts";
 import { STARTER_CREDITS, pipeline, wallet } from "@/lib/local.ts";
+import { buyerReplyText, useBuyerSource } from "@/lib/buyers.ts";
 import { ASK_PLACEHOLDER } from "@/lib/pitch.ts";
 import type { Row } from "@/lib/types.ts";
 
@@ -174,7 +175,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
       <div className="min-w-0 flex-1 space-y-3">
         <div className={home ? "text-[15px] leading-relaxed" : "max-w-[95%] rounded-2xl rounded-bl-md border border-line bg-surface px-3.5 py-2.5 text-sm"}>
           <p className="mb-0.5 text-[11px] font-semibold uppercase tracking-wide text-med">{PREVIEW}</p>
-          <p className={peek ? "line-clamp-2" : "whitespace-pre-wrap"}>{m.text}</p>
+          <BuyerText m={m} markets={markets} peek={peek} />
         </div>
         {!peek && m.switched && <SwitchCard mk={m.switched} markets={markets} />}
         {!peek && !!m.pick?.length && (
@@ -323,6 +324,16 @@ function SwitchCard({ mk, markets }: { mk: string; markets: AMarket[] }) {
       <Link href={`/m/${m.key}`} className="ml-auto text-xs font-semibold text-accent hover:underline">Open market →</Link>
     </div>
   );
+}
+
+/** Assistant reply text. A buyer reply follows the market its list is for, so a market whose list comes from
+ *  recent_buyers.json (no public price) is not described as cash buyers. */
+function BuyerText({ m, markets, peek }: { m: Msg; markets: AMarket[]; peek: boolean }) {
+  const live = activeMarket.use();
+  const tool = m.tool?.kind === "buyers" ? m.tool : undefined;
+  const mk = tool ? (tool.follow && live ? live : tool.mk ?? tool.deal?.mk) : undefined;
+  const src = useBuyerSource(mk);
+  return <p className={peek ? "line-clamp-2" : "whitespace-pre-wrap"}>{tool ? buyerReplyText(m.text, src, mk, markets) : m.text}</p>;
 }
 
 export function ToolCard({ tool, markets, top }: { tool: NonNullable<Msg["tool"]>; markets: AMarket[]; top?: TopDeal[] }) {
