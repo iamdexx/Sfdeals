@@ -42,20 +42,39 @@ Hard rules:
 
 ## 2. Task queue
 
-Checked against `main` at `375db0e` on 2026-12-13.
+Last synced at `375db0e` on 2026-12-13. Refreshed on 2026-12-14 against `main` at `19ac1cb`. "QA-passed" means QA verified it on live prod at 375, 390 and 1440 in light and dark, unless a row says otherwise.
 
-| Pri | Item | Current state | Definition of done |
-|-----|------|---------------|--------------------|
-| P1 | AssistPanel auto-opens and covers about 46% of the screen on phone market pages | `19a518d` made the collapsed sheet a slim one-line bar (45px) on phones; `ce83556` kept it | QA confirms on the live market pages at 375 and 390 that the assistant starts collapsed as the slim bar and does not cover the list. Close if confirmed; otherwise fix. |
-| P1 | Palette: moss/olive accent and score color ramp | Deaven asked to desaturate the green toward moss/olive for buttons, links, focus, score badges and non-hot tags, keep brighter green only for hot-lead tags, then restore a multi-color severity ramp from low to high scores with bright green only for the top tier. `web/app/globals.css` still has `--accent: #55C28A` on `main`, and no moss or ramp commit is on `main` yet. | Moss commit and ramp commit each on `main`, each checked live at 375, 390 and 1440 in light and dark, AA contrast kept. |
-| P1 | Deals tab chat input | Shipped in `4d9280d` (small ChatGPT-style composer under the market header, labeled as a preview). Deals search shipped in `c05dfbe`. | QA live check at 375, 390 and 1440 in light and dark; page stays compact. Close if it passes. |
-| P2 | Tap targets under 44px | Reported in earlier audits; not re-measured for this doc | QA's tap-target check finds no interactive control under 44px on `/`, `/deals`, `/m/<market>`, a deal page and Tools, at 375 and 390. |
-| P2 | Hero stat "3,519,009 properties" clipped at 1440 | Still visible on desktop after the Warm paper change (`web/components/Hook.tsx` renders the "properties scanned" stat) | Full number visible at 1440 in light and dark, confirmed live by QA. |
-| P2 | "All markets" links should point at `/deals?pick=1` | Still `href="/m"` in `web/app/page.tsx` (line 44), `web/components/Hook.tsx` (line 82), `web/app/m/[market]/page.tsx` (line 40). The `/m` index page itself stays (SEO). | In-app "All markets" links open the Deals picker; `/m` still exists and is reachable for search engines; QA confirms live. |
-| P2 | Floating Ask AI button overlaps the market chooser on phones | Open | At 375 and 390 the chooser is fully usable with the floating button present; QA confirms live. |
-| P3 | 8px gap under the header above the sticky filter bar | Open | No gap; the sticky filter bar sits flush under the header while scrolling; QA confirms live. |
-| P3 | Favicon still mint green | `web/app/icon.svg` still uses `fill="#2ee6a6"` | Favicon matches the current palette; QA confirms live. |
-| P3 | Implement SEO metadata specs from Sales Engine | Sales Engine writes specs only for template changes | Each spec implemented as its own commit and checked live by QA. |
+### Done and QA-passed
+
+| Item | Commits | Status |
+|------|---------|--------|
+| Palette: moss accent and score color ramp | `a3c10d3` (score ramp), `2b533ad` (favicon) | Done, QA-passed. Favicon PNGs followed in Code Engineer's `cf32f32`. |
+| Tap targets under 44px | `c102812`, `38edf95`, `837142d`, `0a5361a`, `33b916c`, `7fbe739`, `df010c5` | Done, QA-passed (no non-header targets under 44px). Header controls were raised to 44px separately; QA reports header and tab-bar controls now measure 44px or more. |
+| Hero stat "3,519,009" clipped | `638b8b4` | Done, QA-passed at 375, 390, 768, 1024, 1280 and 1440. |
+| "All markets" links point at `/deals?pick=1` | `1860183` | Done, QA-passed. The `/m` index stays for SEO; the footer link to it is now labeled "Market index" (`94abcef`). |
+| Gap under the header above the sticky filter bar | `e7e657b` | Done, QA-passed (gap is 0 on `/deals` and `/m/dallas_tx`). |
+| Floating Ask AI button overlaps the market chooser on phones | `d2c6ecc` (Code Engineer, from the App Ops diff) | Done. |
+| Market search aliases after the relabels | `6a04cba` (header type-ahead, `markets.ts`), `25ebb33` (assistant `parseQuery`) | Done. `6a04cba` first failed QA on the assistant path; `25ebb33` fixed it and QA passed it (23 of 23). |
+| Header picker label cut off ("Brookhaven (Su...") at 375 | `77b2e69` (short label), `9830a70` (Code Engineer, picker uses it) | Done. QA reads "Brookhaven, NY" in full at 375. |
+| Deals tab chat input | `4d9280d` | Shipped. |
+| SEO specs A1-A7 and follow-ups | `8aa3871`, `3537fcc`, `10ff388`, `c2d65bb`, `3846670`, `8c57d3b`, `9cc3c78`, `f9a42ae`, `f53b84f`, `e521ffb` | Done, QA-passed. |
+| Footer link label and "(coming soon)" labels | `94abcef`, `0443835` (Code Engineer) | Done. |
+
+### Shipped, waiting on QA
+
+| Item | Commits | Status |
+|------|---------|--------|
+| Assistant bar collapsed state on phone market pages | `19a518d`, kept by `ce83556` | Shipped: the collapsed sheet is a slim one-line bar (45px). QA should confirm on the live market pages at 375 and 390 that the assistant starts collapsed and does not cover the list, unless a pass is recorded. |
+| Buyer copy for markets with no public prices (Houston, Austin) | `19ac1cb` | Done in code, QA live check pending. When the list comes from `recent_buyers.json`, the `/tools/buyers` subhead, the assistant buyer reply and the lead-card chat reply say "entities with the most recent owner changes, from county records" instead of cash-buyer wording. Markets that publish prices keep the cash-buyer wording. |
+
+### Open
+
+| Pri | Item | Notes |
+|-----|------|-------|
+| P3 | "brookhaven" typed alone has no alias | The market is labeled "Brookhaven (Suffolk County)"; the header search finds it by name prefix, but there is no alias entry. Check the assistant path too. |
+| P3 | Alerts path in `Assistant.tsx` matches market names only | It uses `t.includes(x.name.toLowerCase())` and ignores the aliases in `markets.ts`. |
+| P3 | `DealChat.tsx` uses a hard-coded `sticky top-20` | Does not follow the measured header height (`--hdr`) used by the sticky filter bar (`e7e657b`). |
+| - | manifest.json dark colors | Listed earlier as using `#0f1115`. Already changed to `#F6F3EE` in `0532901`, and live `/manifest.json` serves `#F6F3EE` for both colors. Nothing to do unless QA finds otherwise. |
 
 ## 3. Reporting cadence and format
 
