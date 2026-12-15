@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-15",
- "updated": "2026-12-15T10:27:56Z",
- "count": 79285,
+ "updated": "2026-12-15T18:23:42Z",
+ "count": 79288,
  "hot": 43351,
  "leads": [
   {
@@ -6087,6 +6087,91 @@
    "as_of": "2026-12-15",
    "nfam": 2,
    "tags": []
+  },
+  {
+   "tag": "5062011003",
+   "cid": "5062011003",
+   "addr": "2110 ALSACE AVE",
+   "zip": "90016",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1392,
+   "year": 1949,
+   "value": 200000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 200000,
+   "score": 93,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "5062011003",
+      "addr": "",
+      "owed": 45384.01,
+      "since": "2025",
+      "defaults": "006"
+     }
+    ],
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+      "tag": "5062011003",
+      "addr": "2110 1/2 S ALSACE AVE",
+      "zip": "90016",
+      "since": "2026-04-16T00:00:00.000",
+      "kind": "Single Family",
+      "lender": "Mortgage Funding 04 LLC",
+      "units_max": 4,
+      "units_min": 0
+     }
+    ]
+   },
+   "as_of": "2026-12-15",
+   "nfam": 3,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "2110 ALSACE AVE",
+      "zip": "90016",
+      "request": "Animal Complaint/Violation",
+      "opened": "2026-12-15T09:10:24.000",
+      "case": "05946390",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-15"
   },
   {
    "tag": "6039018074",
@@ -17029,72 +17114,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-04-20"
-  },
-  {
-   "tag": "5062011003",
-   "cid": "5062011003",
-   "addr": "2110 ALSACE AVE",
-   "zip": "90016",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1392,
-   "year": 1949,
-   "value": 200000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 200000,
-   "score": 85,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5062011003",
-      "addr": "",
-      "owed": 45384.01,
-      "since": "2025",
-      "defaults": "006"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "5062011003",
-      "addr": "2110 1/2 S ALSACE AVE",
-      "zip": "90016",
-      "since": "2026-04-16T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "Mortgage Funding 04 LLC",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-15",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-04-16"
   },
   {
    "tag": "4388016030",
@@ -160128,5 +160147,5 @@
    "last_sig": "2026-01-01"
   }
  ],
- "absentee_only": 35934
+ "absentee_only": 35937
 }
