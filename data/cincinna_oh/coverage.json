@@ -1,6 +1,10 @@
 {
  "count": 29955,
- "failed_sources": [],
+ "failed_sources": [
+  "signal:Hamilton County:foreclosure_filed",
+  "signal:Hamilton County:vacant_foreclosed",
+  "signal:Hamilton County:vacant_license"
+ ],
  "future_dates_rejected": 0,
  "hot": 3393,
  "layer_edited": null,
@@ -8,8 +12,8 @@
  "newest_sale_date": "2026-12-10",
  "recency": "ok",
  "recency_checked": "2026-12-14",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Hamilton County:foreclosure_filed: error: {'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []}; signal:Hamilton County:vacant_foreclosed: error: {'code': 400, 'message': 'Invalid or missing input parameters.', 'details': []}; signal:Hamilton Co",
+ "stale_since": "2026-12-14T14:12:07Z",
+ "status": "stale",
  "updated": "2026-12-14T14:12:07Z"
 }
