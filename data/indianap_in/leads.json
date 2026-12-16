@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-16",
- "updated": "2026-12-16T06:26:00Z",
- "count": 74224,
- "hot": 7975,
+ "updated": "2026-12-16T11:08:08Z",
+ "count": 74223,
+ "hot": 7974,
  "leads": [
   {
    "tag": "1016424",
@@ -91480,56 +91480,6 @@
    "last_sig": "2026-07-07"
   },
   {
-   "tag": "7001506",
-   "cid": "7001506",
-   "addr": "2115 S EMERSON AVE",
-   "zip": "46203",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "WALLACE, SEAN A, , ,",
-   "careof": "",
-   "mail": "2115 S EMERSON AVE",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46203",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 82200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 82200,
-   "score": 45,
-   "why": [
-    "at county tax sale, owner can still redeem"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "at county tax sale, owner can still redeem",
-      "tag": "7001506",
-      "addr": "",
-      "status": "Sold",
-      "tax_year": "2025 PAYABLE 2026",
-      "min_bid": 1637,
-      "status_date": 1783382400000
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-07"
-  },
-  {
    "tag": "1015764",
    "cid": "1015764",
    "addr": "2118 WEBB ST",
@@ -138075,6 +138025,53 @@
       "tag": "1056661",
       "addr": "2816 E 16TH ST",
       "status": "Vacant"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "1042260",
+   "cid": "1042260",
+   "addr": "2816 N DEARBORN ST",
+   "zip": "46218",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "BONNSTEIN, KEVIN, , ,",
+   "careof": "",
+   "mail": "2362 N RURAL ST",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46218",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 103900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 103900,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "1042260",
+      "addr": "2816 N DEARBORN ST",
+      "status": "Abandoned"
      }
     ]
    },

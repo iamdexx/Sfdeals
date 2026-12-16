@@ -1,6 +1,9 @@
 {
  "count": 13946,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:District of Columbia",
+  "signal:District of Columbia:tax_delinquent"
+ ],
  "future_dates_rejected": 0,
  "hot": 1872,
  "layer_edited": null,
@@ -8,8 +11,8 @@
  "newest_sale_date": "2026-12-08",
  "recency": "ok",
  "recency_checked": "2026-12-16",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:District of Columbia:tax_delinquent: error: HTTP Error 500: Internal Server Error; parcels:District of Columbia: error: HTTP Error 500: Internal Server Error",
+ "stale_since": "2026-12-16T06:22:39Z",
+ "status": "stale",
  "updated": "2026-12-16T06:22:39Z"
 }

@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-16",
- "updated": "2026-12-16T06:23:24Z",
- "count": 149792,
- "hot": 22728,
+ "updated": "2026-12-16T11:03:50Z",
+ "count": 149796,
+ "hot": 22731,
  "leads": [
   {
    "tag": "252456300",
@@ -2386,9 +2386,9 @@
       "label": "unsafe structure, open L&I case",
       "tag": "401125400",
       "addr": "5929 KINGSESSING AVE",
-      "case": "CF-2024-102594",
+      "case": "CF-2026-109468",
       "kind": "UNSAFE STRUCTURE",
-      "date": "2024-09-17"
+      "date": "2026-08-18"
      },
      {
       "sig": "unsafe",
@@ -2396,9 +2396,9 @@
       "label": "unsafe structure, open L&I case",
       "tag": "401125400",
       "addr": "5929 KINGSESSING AVE",
-      "case": "CF-2026-109468",
+      "case": "CF-2024-102594",
       "kind": "UNSAFE STRUCTURE",
-      "date": "2026-08-18"
+      "date": "2024-09-17"
      }
     ],
     "vacant_viol": [
@@ -6656,6 +6656,79 @@
       "tag": "232263800",
       "addr": "4636 HEDGE ST",
       "kind": "DET 2.5 STY FRAME",
+      "date": "2026-12-15"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 125
+  },
+  {
+   "tag": "882000647",
+   "cid": "882000647",
+   "addr": "4682-86 DARRAH ST",
+   "zip": "19124",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "BONAPARTE RICHARD",
+   "careof": "",
+   "mail": "64 S 10TH ST",
+   "mail_city": "Brooklyn Ny",
+   "mail_state": "NY",
+   "mail_zip": "11249",
+   "occ": null,
+   "landuse": "WAREHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3110,
+   "year": 1926,
+   "value": 155500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-08-05",
+   "sale_price": 149000,
+   "home_state": "PA",
+   "mkt": 155500,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "882000647",
+      "addr": "4682-86 DARRAH ST",
+      "case": "CF-2024-005203",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2024-01-22"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884344610",
+      "addr": "4682-86 DARRAH ST",
+      "kind": null,
       "date": "2026-12-15"
      }
     ],
@@ -12304,6 +12377,109 @@
    "score_raw": 120
   },
   {
+   "tag": "381236300",
+   "cid": "381236300",
+   "addr": "3114 N MARSTON ST",
+   "zip": "19132",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "GEORGE LENDER",
+   "careof": "",
+   "mail": "725 FULTON ST",
+   "mail_city": "Brooklyn Ny",
+   "mail_state": "NY",
+   "mail_zip": "11217",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 726,
+   "year": 1925,
+   "value": 69400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-05-15",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 69400,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "city demolition pending (L&I)",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "381236300",
+      "addr": "3114 N MARSTON ST",
+      "case": "DP-2026-001305",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED",
+      "date": "2026-12-15"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "381236300",
+      "addr": "3114 N MARSTON ST",
+      "case": "CF-2025-132435",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=943020881&hash=B476CBC16B0C096801B04F4B6EB5AD20B77C64226316058155444FE3CDEA8E20",
+      "date": "2025-12-10"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "381236300",
+      "addr": "3114 N MARSTON ST",
+      "case": "CF-2025-132435",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=943020881&hash=B476CBC16B0C096801B04F4B6EB5AD20B77C64226316058155444FE3CDEA8E20",
+      "date": "2025-12-10"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "381236300",
+      "addr": "3114 N MARSTON ST",
+      "owed": 326.13,
+      "years": 3,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "381236300",
+      "addr": "3114 N MARSTON ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 120
+  },
+  {
    "tag": "331300100",
    "cid": "331300100",
    "addr": "3115 WEYMOUTH ST",
@@ -17366,6 +17542,81 @@
       "tag": "871145750",
       "addr": "3039 RIDGE AVE",
       "kind": "ROW W-OFF/STR 3STY MASONR",
+      "date": "2026-12-15"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 115
+  },
+  {
+   "tag": "323020500",
+   "cid": "323020500",
+   "addr": "3109 EUCLID AVE",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "3109 EUCLID AVE LLC",
+   "careof": "",
+   "mail": "304 SOMMERVILLE PL",
+   "mail_city": "Yonkers Ny",
+   "mail_state": "NY",
+   "mail_zip": "10703",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1640,
+   "year": 1915,
+   "value": 89400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-12-09",
+   "sale_price": 52000,
+   "home_state": "PA",
+   "mkt": 89400,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "city demolition pending (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)",
+    "investor owned"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "323020500",
+      "addr": "3109 EUCLID AVE",
+      "case": "DP-2026-001309",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED",
+      "date": "2026-12-15"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "323020500",
+      "addr": "3109 EUCLID AVE",
+      "kind": "ROW 3 STY MASONRY",
       "date": "2026-12-15"
      }
     ],
@@ -40282,7 +40533,6 @@
    "score": 100,
    "why": [
     "city demolition pending (L&I)",
-    "unsafe structure, open L&I case",
     "likely vacant building (city vacancy indicators)",
     "sealed or structurally compromised (assessor exterior condition)"
    ],
@@ -40298,18 +40548,6 @@
       "kind": "CITY DEMOLITION",
       "status": "ISSUED",
       "date": "2026-12-01"
-     }
-    ],
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "372123100",
-      "addr": "2756 N DARIEN ST",
-      "case": "CF-2025-010089",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2025-02-17"
      }
     ],
     "vacant_bldg": [
@@ -40626,103 +40864,6 @@
       "addr": "2827 N ORKNEY ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "884000207",
-   "cid": "884000207",
-   "addr": "2836 KENSINGTON AVE",
-   "zip": "19134",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "METROPOLY LLC",
-   "careof": "",
-   "mail": "1626 FITZWATER ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19146",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 900,
-   "year": 1935,
-   "value": 58500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-10-25",
-   "sale_price": 27500,
-   "home_state": "PA",
-   "mkt": 58500,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884000207",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2022-12-27"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "EXTERIOR WALLS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "kind": null,
-      "date": "2026-12-15"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
      }
     ]
    },
@@ -43573,6 +43714,16 @@
       "case": "CF-2026-160845",
       "kind": "UNSAFE STRUCTURE",
       "date": "2026-12-02"
+     },
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "882929040",
+      "addr": "4001 MARKET ST",
+      "case": "CF-2026-166219",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-15"
      }
     ],
     "vacant_bldg": [
@@ -59397,6 +59548,141 @@
    "last_sig": "2026-12-15"
   },
   {
+   "tag": "772214550",
+   "cid": "772214550",
+   "addr": "2942 RIDGE AVE",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "STARLIGHT HOLINESS",
+   "careof": "",
+   "mail": "PO BOX 654",
+   "mail_city": "Pennsauken Nj",
+   "mail_state": "NJ",
+   "mail_zip": "08110",
+   "occ": null,
+   "landuse": "RELIGIOUS",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2096,
+   "year": 1915,
+   "value": 49400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1984-06-24",
+   "sale_price": 4000,
+   "home_state": "PA",
+   "mkt": 49400,
+   "score": 95,
+   "why": [
+    "absentee",
+    "out of state",
+    "city demolition pending (L&I)",
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "DP-2026-001307",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED",
+      "date": "2026-12-15"
+     }
+    ],
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2024-01-17"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "STRUCTURAL REPAIR",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
+      "date": "2024-01-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
+      "date": "2024-01-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "ARCHITECT/ENGINEER SERVICES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
+      "date": "2024-01-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "ROOF DEFICIENCIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
+      "date": "2024-01-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "case": "CF-2024-004149",
+      "kind": "INTERIOR UNSAFE GENERAL",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
+      "date": "2024-01-17"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "772214550",
+      "addr": "2942 RIDGE AVE",
+      "kind": "HSE WORSHIP ALL3STY MASON",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
    "tag": "073082500",
    "cid": "073082500",
    "addr": "3549 ELLA ST",
@@ -65581,127 +65867,6 @@
       "tag": "192261200",
       "addr": "2903 N FAIRHILL ST",
       "kind": "ROW 3 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "772214550",
-   "cid": "772214550",
-   "addr": "2942 RIDGE AVE",
-   "zip": "19121",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "STARLIGHT HOLINESS",
-   "careof": "",
-   "mail": "PO BOX 654",
-   "mail_city": "Pennsauken Nj",
-   "mail_state": "NJ",
-   "mail_zip": "08110",
-   "occ": null,
-   "landuse": "RELIGIOUS",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2096,
-   "year": 1915,
-   "value": 49400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1984-06-24",
-   "sale_price": 4000,
-   "home_state": "PA",
-   "mkt": 49400,
-   "score": 90,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2024-01-17"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "STRUCTURAL REPAIR",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
-      "date": "2024-01-17"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
-      "date": "2024-01-17"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "ARCHITECT/ENGINEER SERVICES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
-      "date": "2024-01-17"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "ROOF DEFICIENCIES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
-      "date": "2024-01-17"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "case": "CF-2024-004149",
-      "kind": "INTERIOR UNSAFE GENERAL",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947271180&hash=B4463439DC088E66424AEB5BD8E4187F87EC2F79DBC046A0F65BBEC466E870A9",
-      "date": "2024-01-17"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "772214550",
-      "addr": "2942 RIDGE AVE",
-      "kind": "HSE WORSHIP ALL3STY MASON",
       "date": "2026-12-15"
      }
     ]
@@ -82537,6 +82702,69 @@
    "last_sig": "2026-12-15"
   },
   {
+   "tag": "162252400",
+   "cid": "162252400",
+   "addr": "2219 W DAUPHIN ST",
+   "zip": "19132",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "BROWN TERRELL",
+   "careof": "",
+   "mail": "2223 W DAUPHIN ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19132",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1170,
+   "year": 1915,
+   "value": 83300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-03-17",
+   "sale_price": 15000,
+   "home_state": "PA",
+   "mkt": 83300,
+   "score": 85,
+   "why": [
+    "absentee",
+    "city demolition pending (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "162252400",
+      "addr": "2219 W DAUPHIN ST",
+      "case": "DP-2026-001306",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED",
+      "date": "2026-12-15"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "162252400",
+      "addr": "2219 W DAUPHIN ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
    "tag": "162353500",
    "cid": "162353500",
    "addr": "2236 W LEHIGH AVE",
@@ -87267,6 +87495,126 @@
       "weight": 25,
       "label": "vacant (assessor exterior condition)",
       "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
+   "tag": "774064000",
+   "cid": "774064000",
+   "addr": "5001 BALTIMORE AVE",
+   "zip": "19143",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "PHILA ANNUAL",
+   "careof": "",
+   "mail": "336 PELHAM RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19119",
+   "occ": null,
+   "landuse": "RELIGIOUS",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 14814,
+   "year": 1904,
+   "value": 801300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1922-09-12",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 801300,
+   "score": 85,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2026-166090",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-15"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2026-154417",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1031914923&hash=198958BB649ECB3DA37A856855EB67D242AA267C3BD957BFF4FC19C9E876DE8A",
+      "date": "2026-11-16"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2026-154466",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1031915708&hash=495C1BB534A3D85479D3F6EE08312EB34817A658886D716EFE405C3C2B8FB5E7",
+      "date": "2026-11-16"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2026-154466",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1031915708&hash=495C1BB534A3D85479D3F6EE08312EB34817A658886D716EFE405C3C2B8FB5E7",
+      "date": "2026-11-16"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2024-043683",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855436408&hash=199F02ED0D0FF0793F98ED7FD958B3A3EFE6FFD36351D903B8EB56E9B0BE3B97",
+      "date": "2024-05-10"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "case": "CF-2024-043683",
+      "kind": "VACANT PROPERTIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855436408&hash=199F02ED0D0FF0793F98ED7FD958B3A3EFE6FFD36351D903B8EB56E9B0BE3B97",
+      "date": "2024-05-10"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "774064000",
+      "addr": "5001 BALTIMORE AVE",
+      "kind": "HSE WORSHIP ALL 1 STY MAS",
+      "date": "2026-12-15"
      }
     ]
    },
@@ -150764,94 +151112,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "381236300",
-   "cid": "381236300",
-   "addr": "3114 N MARSTON ST",
-   "zip": "19132",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "GEORGE LENDER",
-   "careof": "",
-   "mail": "725 FULTON ST",
-   "mail_city": "Brooklyn Ny",
-   "mail_state": "NY",
-   "mail_zip": "11217",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 726,
-   "year": 1925,
-   "value": 69400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-05-15",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 69400,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "open vacant property violation (L&I)",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "381236300",
-      "addr": "3114 N MARSTON ST",
-      "case": "CF-2025-132435",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=943020881&hash=B476CBC16B0C096801B04F4B6EB5AD20B77C64226316058155444FE3CDEA8E20",
-      "date": "2025-12-10"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "381236300",
-      "addr": "3114 N MARSTON ST",
-      "case": "CF-2025-132435",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=943020881&hash=B476CBC16B0C096801B04F4B6EB5AD20B77C64226316058155444FE3CDEA8E20",
-      "date": "2025-12-10"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "381236300",
-      "addr": "3114 N MARSTON ST",
-      "owed": 326.13,
-      "years": 3,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "381236300",
-      "addr": "3114 N MARSTON ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "323104500",
    "cid": "323104500",
    "addr": "3124 FONTAIN ST",
@@ -174720,66 +174980,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "323020500",
-   "cid": "323020500",
-   "addr": "3109 EUCLID AVE",
-   "zip": "19121",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "3109 EUCLID AVE LLC",
-   "careof": "",
-   "mail": "304 SOMMERVILLE PL",
-   "mail_city": "Yonkers Ny",
-   "mail_state": "NY",
-   "mail_zip": "10703",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1640,
-   "year": 1915,
-   "value": 89400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-12-09",
-   "sale_price": 52000,
-   "home_state": "PA",
-   "mkt": 89400,
-   "score": 70,
-   "why": [
-    "absentee",
-    "out of state",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "323020500",
-      "addr": "3109 EUCLID AVE",
-      "kind": "ROW 3 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "422229800",
    "cid": "422229800",
    "addr": "318 W WELLENS ST",
@@ -176378,150 +176578,6 @@
       "tag": "433220900",
       "addr": "4132 N 5TH ST",
       "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ],
-    "vacant_cond": [
-     {
-      "sig": "vacant_cond",
-      "weight": 25,
-      "label": "vacant (assessor exterior condition)",
-      "value": "6"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "871529490",
-   "cid": "871529490",
-   "addr": "4203 FRANKFORD AVE",
-   "zip": "19124",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BLACK SEA GROUP LLC",
-   "careof": "",
-   "mail": "PO BOX 447",
-   "mail_city": "Hatboro Pa",
-   "mail_state": "PA",
-   "mail_zip": "19040",
-   "occ": null,
-   "landuse": "ROW MIXED-COM/RES-BLT AS COM",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1744,
-   "year": 1935,
-   "value": 83700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2011-11-27",
-   "sale_price": 30000,
-   "home_state": "PA",
-   "mkt": 83700,
-   "score": 70,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "vacant (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "871529490",
-      "addr": "4203 FRANKFORD AVE",
-      "case": "CF-2025-121105",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2025-11-04"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871529490",
-      "addr": "4203 FRANKFORD AVE",
-      "kind": "ROW W-OFF/STR 2STY MASONR",
-      "date": "2026-12-15"
-     }
-    ],
-    "vacant_cond": [
-     {
-      "sig": "vacant_cond",
-      "weight": 25,
-      "label": "vacant (assessor exterior condition)",
-      "value": "6"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "884344830",
-   "cid": "884344830",
-   "addr": "4209 FRANKFORD AVE",
-   "zip": "19124",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BLACK SEA GROUP LLC",
-   "careof": "",
-   "mail": "PO BOX 447",
-   "mail_city": "Hatboro Pa",
-   "mail_state": "PA",
-   "mail_zip": "19040",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2766,
-   "year": 1930,
-   "value": 107800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2011-11-27",
-   "sale_price": 27400,
-   "home_state": "PA",
-   "mkt": 107800,
-   "score": 70,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "vacant (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884344830",
-      "addr": "4209 FRANKFORD AVE",
-      "case": "CF-2025-121107",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2025-11-04"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884344830",
-      "addr": "4209 FRANKFORD AVE",
-      "kind": "IND.WHSE MASONRY",
       "date": "2026-12-15"
      }
     ],
@@ -185624,6 +185680,57 @@
    "as_of": "2026-12-16",
    "nfam": 2,
    "tags": []
+  },
+  {
+   "tag": "871569170",
+   "cid": "871569170",
+   "addr": "240 N 52ND ST",
+   "zip": "19139",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "UDDIN MD S",
+   "careof": "",
+   "mail": "490 MCDONALD AVE",
+   "mail_city": "Brooklyn Ny",
+   "mail_state": "NY",
+   "mail_zip": "11218",
+   "occ": null,
+   "landuse": "TWIN MIXED-COM/RES-BLT AS RES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2240,
+   "year": 1903,
+   "value": 176900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2018-04-11",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 176900,
+   "score": 70,
+   "why": [
+    "absentee",
+    "out of state",
+    "unsafe structure, open L&I case"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "871569170",
+      "addr": "240 N 52ND ST",
+      "case": "CF-2026-166485",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-15"
   },
   {
    "tag": "023162705",
@@ -205852,6 +205959,128 @@
    "last_sig": "2026-12-15"
   },
   {
+   "tag": "772214600",
+   "cid": "772214600",
+   "addr": "2944 RIDGE AVE",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "STARLIGHT HOLINESS",
+   "careof": "",
+   "mail": "2944 RIDGE AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19121",
+   "occ": null,
+   "landuse": "RELIGIOUS",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2496,
+   "year": 1915,
+   "value": 59700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1984-06-07",
+   "sale_price": 1000,
+   "home_state": "PA",
+   "mkt": 59700,
+   "score": 65,
+   "why": [
+    "city demolition pending (L&I)",
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "demolish": [
+     {
+      "sig": "demolish",
+      "weight": 45,
+      "label": "city demolition pending (L&I)",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "DP-2026-001308",
+      "kind": "CITY DEMOLITION",
+      "status": "ISSUED",
+      "date": "2026-12-15"
+     }
+    ],
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "CF-2026-135948",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-10-06"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "CF-2026-135948",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1024106803&hash=9E6F9BB6856E91EE90C97C94373616CF2B256AE0D94FB75DFF9FC6AD67F84964",
+      "date": "2026-10-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "CF-2026-135948",
+      "kind": "ARCHITECT/ENGINEER SERVICES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1024106803&hash=9E6F9BB6856E91EE90C97C94373616CF2B256AE0D94FB75DFF9FC6AD67F84964",
+      "date": "2026-10-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "CF-2026-135948",
+      "kind": "INTERIOR UNSAFE GENERAL",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1024106803&hash=9E6F9BB6856E91EE90C97C94373616CF2B256AE0D94FB75DFF9FC6AD67F84964",
+      "date": "2026-10-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "case": "CF-2026-135948",
+      "kind": "ROOF DEFICIENCIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1024106803&hash=9E6F9BB6856E91EE90C97C94373616CF2B256AE0D94FB75DFF9FC6AD67F84964",
+      "date": "2026-10-06"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "772214600",
+      "addr": "2944 RIDGE AVE",
+      "kind": "HSE WORSHIP ALL3STY MASON",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
    "tag": "071433200",
    "cid": "071433200",
    "addr": "2945 RUTLEDGE ST",
@@ -223410,221 +223639,7 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "034063500",
-   "cid": "034063500",
-   "addr": "5853 PENTRIDGE ST",
-   "zip": "19143",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "WATSON WILBERT SR",
-   "careof": "",
-   "mail": "5853 PENTRIDGE ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19143",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1230,
-   "year": 1920,
-   "value": 82000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1987-10-13",
-   "sale_price": 7000,
-   "home_state": "PA",
-   "mkt": 82000,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "vacant (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "034063500",
-      "addr": "5853 PENTRIDGE ST",
-      "case": "CF-2024-025551",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2024-04-01"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "034063500",
-      "addr": "5853 PENTRIDGE ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ],
-    "vacant_cond": [
-     {
-      "sig": "vacant_cond",
-      "weight": 25,
-      "label": "vacant (assessor exterior condition)",
-      "value": "6"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "033074600",
-   "cid": "033074600",
-   "addr": "5855 MONTROSE ST",
-   "zip": "19143",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "WAYMOND WHITERS",
-   "careof": "",
-   "mail": "5855 MONTROSE ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19143",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 998,
-   "year": 1925,
-   "value": 125600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1959-07-15",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 125600,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2022-092566",
-      "kind": "VACANT & OPEN",
-      "date": "2022-09-08"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "EXTERIOR STRUCTURE HANDRAILS GUARDRAILS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "DOOR AND WINDOW VACANT",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "EXTERIOR STRUCTURE ROOF DRAINAGE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "case": "CF-2023-005494",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855376265&hash=FEEB080F29C8A62EEAA1EACEC5D8E275355E5B6DC701FA3B5053AE877A65F065",
-      "date": "2023-01-20"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "033074600",
-      "addr": "5855 MONTROSE ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
   }
  ],
- "absentee_only": 127064
+ "absentee_only": 127065
 }
