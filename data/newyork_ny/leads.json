@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-16",
- "updated": "2026-12-16T06:23:41Z",
+ "updated": "2026-12-16T11:49:27Z",
  "count": 127564,
  "hot": 4349,
  "leads": [
@@ -16383,51 +16383,6 @@
    "sale_price": null,
    "home_state": "NY",
    "mkt": 500000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "property taxes in arrears (town)"
-   ],
-   "signals": {
-    "arrears": [
-     {
-      "sig": "arrears",
-      "weight": 35,
-      "label": "property taxes in arrears (town)",
-      "value": "ARREARS"
-     }
-    ]
-   },
-   "as_of": "2026-12-16",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0200615000200013000",
-   "cid": "0200615000200013000",
-   "addr": "105 CARLETON E DR",
-   "zip": "11967",
-   "county": "Suffolk County (Brookhaven)",
-   "muni": "Shirley",
-   "owner": "TURPIN ABRAHAM L &",
-   "careof": "",
-   "mail": "105 CARLETON DR E",
-   "mail_city": "East Yaphank",
-   "mail_state": "NY",
-   "mail_zip": "11967",
-   "occ": null,
-   "landuse": "210",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 531111,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2000-11-17",
-   "sale_price": 570,
-   "home_state": "NY",
-   "mkt": 531111,
    "score": 55,
    "why": [
     "absentee",
@@ -39171,8 +39126,8 @@
    "value": 438889,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2016-11-01",
-   "sale_price": 70000,
+   "sale_date": "2026-04-01",
+   "sale_price": null,
    "home_state": "NY",
    "mkt": 438889,
    "score": 45,
@@ -42594,6 +42549,52 @@
    "tags": []
   },
   {
+   "tag": "0200615000200013000",
+   "cid": "0200615000200013000",
+   "addr": "105 CARLETON E DR",
+   "zip": "11967",
+   "county": "Suffolk County (Brookhaven)",
+   "muni": "Shirley",
+   "owner": "MANUFACTURERS & TRADERS TRUST COMPANY",
+   "careof": "",
+   "mail": "1 FOUNTAIN PLZ FLOOR 10TH",
+   "mail_city": "Buffalo",
+   "mail_state": "NY",
+   "mail_zip": "14203",
+   "occ": null,
+   "landuse": "210",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 531111,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2000-11-17",
+   "sale_price": 570,
+   "home_state": "NY",
+   "mkt": 531111,
+   "score": 40,
+   "why": [
+    "absentee",
+    "property taxes in arrears (town)",
+    "investor owned"
+   ],
+   "signals": {
+    "arrears": [
+     {
+      "sig": "arrears",
+      "weight": 35,
+      "label": "property taxes in arrears (town)",
+      "value": "ARREARS"
+     }
+    ]
+   },
+   "as_of": "2026-12-16",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "0200980601200049000",
    "cid": "0200980601200049000",
    "addr": "105 DOGWOOD RD",
@@ -44557,8 +44558,8 @@
    "value": 622223,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "1983-05-31",
-   "sale_price": 4000,
+   "sale_date": "2026-06-11",
+   "sale_price": 515000,
    "home_state": "NY",
    "mkt": 622223,
    "score": 40,
@@ -83883,8 +83884,8 @@
    "value": 496667,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2023-04-26",
-   "sale_price": 360000,
+   "sale_date": "2026-01-08",
+   "sale_price": null,
    "home_state": "NY",
    "mkt": 496667,
    "score": 40,
@@ -114385,7 +114386,5 @@
    "tags": []
   }
  ],
- "absentee_only": 123215,
- "stale_since": "2026-12-16T06:23:41Z",
- "stale_reason": "source guard tripped: parcels:Suffolk County: error: <urlopen error timed out>; parcels:Westchester County: error: skipped: host nysgeohub.ny.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried"
+ "absentee_only": 123215
 }
