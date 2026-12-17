@@ -1,9 +1,74 @@
 {
  "as_of": "2026-12-17",
- "updated": "2026-12-17T18:16:43Z",
- "count": 125052,
- "hot": 720,
+ "updated": "2026-12-17T21:36:54Z",
+ "count": 125062,
+ "hot": 732,
  "leads": [
+  {
+   "tag": "6690001380",
+   "cid": "6690001380",
+   "addr": "426 S 57TH ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "6690001380",
+   "careof": "",
+   "mail": "1111 S PUGET SOUND AVE",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98405",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 427700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 427700,
+   "score": 60,
+   "why": [
+    "absentee",
+    "derelict building case (Tacoma code enforcement)",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "derelict": [
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "6690001380",
+      "addr": "426 S 57TH ST",
+      "case": "60000308214",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Complaint Received",
+      "date": "2026-12-11"
+     }
+    ],
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "6690001380",
+      "addr": "426 S 57TH ST",
+      "case": "60000302395",
+      "kind": "Nuisance",
+      "status": "Citation Issued ",
+      "date": "2025-08-18"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
   {
    "tag": "4645252680",
    "cid": "4645252680",
@@ -968,6 +1033,17 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "2890000261",
       "addr": "4005 S WARNER ST",
+      "case": "60000302789",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Notice Sent",
+      "date": "2026-05-08"
+     },
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "2890000261",
+      "addr": "4005 S WARNER ST",
       "case": "60000302788",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
@@ -990,17 +1066,6 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "2890000261",
       "addr": "4005 S WARNER ST",
-      "case": "60000302800",
-      "kind": "Derelict Building  - 2.01.060 (D)",
-      "status": "Notice Sent",
-      "date": "2026-07-31"
-     },
-     {
-      "sig": "derelict",
-      "weight": 40,
-      "label": "derelict building case (Tacoma code enforcement)",
-      "tag": "2890000261",
-      "addr": "4005 S WARNER ST",
       "case": "60000302810",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
@@ -1012,10 +1077,10 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "2890000261",
       "addr": "4005 S WARNER ST",
-      "case": "60000302789",
+      "case": "60000302800",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
-      "date": "2026-05-08"
+      "date": "2026-07-31"
      }
     ]
    },
@@ -1459,29 +1524,7 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "3975000041",
       "addr": "6409 S 12TH ST",
-      "case": "60000300965",
-      "kind": "Derelict Building  - 2.01.060 (D)",
-      "status": "Notice Sent",
-      "date": "2026-06-28"
-     },
-     {
-      "sig": "derelict",
-      "weight": 40,
-      "label": "derelict building case (Tacoma code enforcement)",
-      "tag": "3975000041",
-      "addr": "6409 S 12TH ST",
       "case": "60000300963",
-      "kind": "Derelict Building  - 2.01.060 (D)",
-      "status": "Notice Sent",
-      "date": "2026-06-28"
-     },
-     {
-      "sig": "derelict",
-      "weight": 40,
-      "label": "derelict building case (Tacoma code enforcement)",
-      "tag": "3975000041",
-      "addr": "6409 S 12TH ST",
-      "case": "60000300981",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
       "date": "2026-06-28"
@@ -1503,7 +1546,7 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "3975000041",
       "addr": "6409 S 12TH ST",
-      "case": "60000300982",
+      "case": "60000300965",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
       "date": "2026-06-28"
@@ -1514,7 +1557,7 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "3975000041",
       "addr": "6409 S 12TH ST",
-      "case": "60000300973",
+      "case": "60000300966",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
       "date": "2026-06-28"
@@ -1547,6 +1590,17 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "3975000041",
       "addr": "6409 S 12TH ST",
+      "case": "60000300973",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Notice Sent",
+      "date": "2026-06-28"
+     },
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "3975000041",
+      "addr": "6409 S 12TH ST",
       "case": "60000300974",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
@@ -1569,7 +1623,18 @@
       "label": "derelict building case (Tacoma code enforcement)",
       "tag": "3975000041",
       "addr": "6409 S 12TH ST",
-      "case": "60000300966",
+      "case": "60000300981",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Notice Sent",
+      "date": "2026-06-28"
+     },
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "3975000041",
+      "addr": "6409 S 12TH ST",
+      "case": "60000300982",
       "kind": "Derelict Building  - 2.01.060 (D)",
       "status": "Notice Sent",
       "date": "2026-06-28"
@@ -5055,6 +5120,122 @@
    "as_of": "2026-12-17",
    "nfam": 1,
    "tags": []
+  },
+  {
+   "tag": "2013080022",
+   "cid": "2013080022",
+   "addr": "1328 MARKET ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "VILLAGGIO II APARTMENTS 2013080022",
+   "careof": "",
+   "mail": "219 E GARFIELD ST",
+   "mail_city": "Seattle, Wa",
+   "mail_state": "",
+   "mail_zip": "98102",
+   "occ": null,
+   "landuse": "MULTI FAM HIGH RISE 5 UNITS OR MORE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 25151300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 25151300,
+   "score": 55,
+   "why": [
+    "absentee",
+    "unfit or substandard building case (Tacoma)"
+   ],
+   "signals": {
+    "unfit": [
+     {
+      "sig": "unfit",
+      "weight": 35,
+      "label": "unfit or substandard building case (Tacoma)",
+      "tag": "2013080022",
+      "addr": "1328 MARKET ST",
+      "case": "60000308216",
+      "kind": "Substandard Building - 2.01.060 (D)",
+      "status": "Complaint Received",
+      "date": "2026-12-14"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
+   "tag": "2300003390",
+   "cid": "2300003390",
+   "addr": "1311 N ALDER ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "2300003390",
+   "careof": "",
+   "mail": "13875 SE 2ND ST",
+   "mail_city": "Bellevue, Wa",
+   "mail_state": "",
+   "mail_zip": "98005",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 583200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 583200,
+   "score": 55,
+   "why": [
+    "absentee",
+    "unfit or substandard building case (Tacoma)",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "unfit": [
+     {
+      "sig": "unfit",
+      "weight": 35,
+      "label": "unfit or substandard building case (Tacoma)",
+      "tag": "2300003390",
+      "addr": "1311 N ALDER ST",
+      "case": "60000308212",
+      "kind": "Substandard Building - 2.01.060 (D)",
+      "status": "Complaint Received",
+      "date": "2026-12-11"
+     }
+    ],
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "2300003390",
+      "addr": "1311 N ALDER ST",
+      "case": "60000305625",
+      "kind": "Nuisance",
+      "status": "Notice Sent ",
+      "date": "2026-06-11"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-11"
   },
   {
    "tag": "2007110130",
@@ -8737,6 +8918,156 @@
    "tags": []
   },
   {
+   "tag": "7430000278",
+   "cid": "7430000278",
+   "addr": "6144 BAYVIEW DR NE",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "7430000278",
+   "careof": "",
+   "mail": "6144 BAYVIEW DR NE",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98422",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 348520,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 348520,
+   "score": 40,
+   "why": [
+    "derelict building case (Tacoma code enforcement)"
+   ],
+   "signals": {
+    "derelict": [
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "7430000278",
+      "addr": "6144 BAYVIEW DR NE",
+      "case": "60000308217",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Complaint Received",
+      "date": "2026-12-13"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-13"
+  },
+  {
+   "tag": "7795000653",
+   "cid": "7795000653",
+   "addr": "134 E BISMARK ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "7795000653",
+   "careof": "",
+   "mail": "134 E BISMARK ST",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98404",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 381300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 381300,
+   "score": 40,
+   "why": [
+    "derelict building case (Tacoma code enforcement)"
+   ],
+   "signals": {
+    "derelict": [
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "7795000653",
+      "addr": "134 E BISMARK ST",
+      "case": "60000308215",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Complaint Received",
+      "date": "2026-12-11"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
+  {
+   "tag": "5915000260",
+   "cid": "5915000260",
+   "addr": "1014 S TYLER ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "5915000260",
+   "careof": "",
+   "mail": "1014 S TYLER ST",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98405",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 480500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 480500,
+   "score": 40,
+   "why": [
+    "derelict building case (Tacoma code enforcement)"
+   ],
+   "signals": {
+    "derelict": [
+     {
+      "sig": "derelict",
+      "weight": 40,
+      "label": "derelict building case (Tacoma code enforcement)",
+      "tag": "5915000260",
+      "addr": "1014 S TYLER ST",
+      "case": "60000308211",
+      "kind": "Derelict Building  - 2.01.060 (D)",
+      "status": "Complaint Received ",
+      "date": "2026-12-10"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-10"
+  },
+  {
    "tag": "2300000240",
    "cid": "2300000240",
    "addr": "1603 N ALDER ST",
@@ -10217,7 +10548,7 @@
       "addr": "811 S 25TH ST",
       "case": "60000291436",
       "kind": "Derelict Building  - 2.01.060 (D)",
-      "status": "Citation Issued",
+      "status": "Certificate of Complaint Filed",
       "date": "2025-12-01"
      }
     ],
@@ -11270,6 +11601,312 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2020-10-30"
+  },
+  {
+   "tag": "8935026400",
+   "cid": "8935026400",
+   "addr": "4322 S M ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "8935026400",
+   "careof": "",
+   "mail": "4334 S K ST",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98418",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 325500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 325500,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "8935026400",
+      "addr": "4322 S M ST",
+      "case": "60000308213",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-11"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
+  {
+   "tag": "2032190050",
+   "cid": "2032190050",
+   "addr": "919 N 2ND ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "GRAVITY/BLUSH SALON 2032190050",
+   "careof": "",
+   "mail": "1420 S G ST",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98405",
+   "occ": null,
+   "landuse": "GEN MERCHANDISE RETAIL TRADE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 303600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 303600,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "2032190050",
+      "addr": "919 N 2ND ST",
+      "case": "60000308207",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-11"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-11"
+  },
+  {
+   "tag": "0320305019",
+   "cid": "0320305019",
+   "addr": "7000 S TRAFTON",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "0320305019",
+   "careof": "",
+   "mail": "PO BOX 1",
+   "mail_city": "Atlanta, Ga",
+   "mail_state": "",
+   "mail_zip": "30348",
+   "occ": null,
+   "landuse": "VACANT LAND UNDEVELOPED",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 68400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 68400,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "0320305019",
+      "addr": "7025 S TRAFTON ST",
+      "case": "60000308171",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
+   "tag": "0320305020",
+   "cid": "0320305020",
+   "addr": "7000 S TRAFTON",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "0320305020",
+   "careof": "",
+   "mail": "PO BOX 1",
+   "mail_city": "Atlanta, Ga",
+   "mail_state": "",
+   "mail_zip": "30348",
+   "occ": null,
+   "landuse": "VACANT LAND UNDEVELOPED",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 72900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 72900,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "0320305020",
+      "addr": "7021 S TRAFTON ST",
+      "case": "60000308172",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
+   "tag": "0320305023",
+   "cid": "0320305023",
+   "addr": "7009 S TRAFTON ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "0320305023",
+   "careof": "",
+   "mail": "PO BOX 1",
+   "mail_city": "Atlanta, Ga",
+   "mail_state": "",
+   "mail_zip": "30348",
+   "occ": null,
+   "landuse": "VACANT LAND UNDEVELOPED",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 71700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 71700,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "0320305023",
+      "addr": "7009 S TRAFTON ST",
+      "case": "60000308173",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-09"
+  },
+  {
+   "tag": "0320305024",
+   "cid": "0320305024",
+   "addr": "7011 S TRAFTON ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "0320305024",
+   "careof": "",
+   "mail": "PO BOX 1",
+   "mail_city": "Atlanta, Ga",
+   "mail_state": "",
+   "mail_zip": "30348",
+   "occ": null,
+   "landuse": "VACANT LAND UNDEVELOPED",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 68300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 68300,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "0320305024",
+      "addr": "7007 S TRAFTON ST",
+      "case": "60000308194",
+      "kind": "Nuisance",
+      "status": "Complaint Received",
+      "date": "2026-12-09"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-09"
   },
   {
    "tag": "7470033120",
@@ -13503,57 +14140,6 @@
    "last_sig": "2026-07-10"
   },
   {
-   "tag": "2008340020",
-   "cid": "2008340020",
-   "addr": "801 S SPRAGUE AVE",
-   "zip": "",
-   "county": "Pierce County",
-   "muni": "",
-   "owner": "2008340020",
-   "careof": "",
-   "mail": "2323 N 28TH ST",
-   "mail_city": "Tacoma, Wa",
-   "mail_state": "",
-   "mail_zip": "98403",
-   "occ": null,
-   "landuse": "COMM LND WITH IMPROV  LAND VAL ONLY",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 151000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "WA",
-   "mkt": 151000,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case (Tacoma)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "open nuisance case (Tacoma)",
-      "tag": "2008340020",
-      "addr": "801 S SPRAGUE AVE",
-      "case": "60000307099",
-      "kind": "Nuisance",
-      "status": "Notice Sent ",
-      "date": "2026-07-10"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-10"
-  },
-  {
    "tag": "2745003050",
    "cid": "2745003050",
    "addr": "1729 N OAKES ST",
@@ -14166,6 +14752,57 @@
    "last_sig": "2026-06-26"
   },
   {
+   "tag": "6350001406",
+   "cid": "6350001406",
+   "addr": "2723 53RD AVE NE",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "6350001406",
+   "careof": "",
+   "mail": "3812 S 344TH ST",
+   "mail_city": "Auburn, Wa",
+   "mail_state": "",
+   "mail_zip": "98001",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 557700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 557700,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "6350001406",
+      "addr": "2723 53RD AVE NE",
+      "case": "60000308225",
+      "kind": "Nuisance",
+      "status": "Complaint Received ",
+      "date": "2026-06-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-25"
+  },
+  {
    "tag": "6805001060",
    "cid": "6805001060",
    "addr": "4820 S C ST",
@@ -14206,6 +14843,57 @@
       "case": "60000306517",
       "kind": "Substandard Building - 2.01.060 (D)",
       "status": "Notice Sent ",
+      "date": "2026-06-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-25"
+  },
+  {
+   "tag": "5840001684",
+   "cid": "5840001684",
+   "addr": "6826 S J ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "5840001684",
+   "careof": "",
+   "mail": "17219 NE 22ND CT",
+   "mail_city": "Redmond, Wa",
+   "mail_state": "",
+   "mail_zip": "98052",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 524600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 524600,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "5840001684",
+      "addr": "6826 S J ST",
+      "case": "60000308222",
+      "kind": "Nuisance",
+      "status": "Complaint Received ",
       "date": "2026-06-25"
      }
     ]
@@ -14991,57 +15679,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-06-12"
-  },
-  {
-   "tag": "2300003390",
-   "cid": "2300003390",
-   "addr": "1311 N ALDER ST",
-   "zip": "",
-   "county": "Pierce County",
-   "muni": "",
-   "owner": "2300003390",
-   "careof": "",
-   "mail": "13875 SE 2ND ST",
-   "mail_city": "Bellevue, Wa",
-   "mail_state": "",
-   "mail_zip": "98005",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 583200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "WA",
-   "mkt": 583200,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case (Tacoma)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "open nuisance case (Tacoma)",
-      "tag": "2300003390",
-      "addr": "1311 N ALDER ST",
-      "case": "60000305625",
-      "kind": "Nuisance",
-      "status": "Notice Sent ",
-      "date": "2026-06-11"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-06-11"
   },
   {
    "tag": "0320151184",
@@ -19388,57 +20025,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-08-19"
-  },
-  {
-   "tag": "6690001380",
-   "cid": "6690001380",
-   "addr": "426 S 57TH ST",
-   "zip": "",
-   "county": "Pierce County",
-   "muni": "",
-   "owner": "6690001380",
-   "careof": "",
-   "mail": "1111 S PUGET SOUND AVE",
-   "mail_city": "Tacoma, Wa",
-   "mail_state": "",
-   "mail_zip": "98405",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 427700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "WA",
-   "mkt": 427700,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case (Tacoma)"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "open nuisance case (Tacoma)",
-      "tag": "6690001380",
-      "addr": "426 S 57TH ST",
-      "case": "60000302395",
-      "kind": "Nuisance",
-      "status": "Citation Issued ",
-      "date": "2025-08-18"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-08-18"
   },
   {
    "tag": "2745002980",
@@ -27476,6 +28062,56 @@
    "last_sig": "2026-06-25"
   },
   {
+   "tag": "4165000310",
+   "cid": "4165000310",
+   "addr": "1320 E 64TH ST",
+   "zip": "",
+   "county": "Pierce County",
+   "muni": "",
+   "owner": "4165000310",
+   "careof": "",
+   "mail": "1320 E 64TH ST",
+   "mail_city": "Tacoma, Wa",
+   "mail_state": "",
+   "mail_zip": "98404",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 276000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "WA",
+   "mkt": 276000,
+   "score": 15,
+   "why": [
+    "open nuisance case (Tacoma)"
+   ],
+   "signals": {
+    "nuisance": [
+     {
+      "sig": "nuisance",
+      "weight": 15,
+      "label": "open nuisance case (Tacoma)",
+      "tag": "4165000310",
+      "addr": "1320 E 64TH ST",
+      "case": "60000308241",
+      "kind": "Nuisance",
+      "status": "Complaint Received ",
+      "date": "2026-06-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-25"
+  },
+  {
    "tag": "5690000430",
    "cid": "5690000430",
    "addr": "3615 S 15TH ST",
@@ -34387,7 +35023,7 @@
       "addr": "6139 S THOMPSON AVE",
       "case": "60000285444",
       "kind": "Nuisance",
-      "status": "Citation Issued ",
+      "status": "Certificate of Complaint Filed ",
       "date": "2025-06-09"
      }
     ]
@@ -37298,5 +37934,5 @@
    "last_sig": "2014-08-21"
   }
  ],
- "absentee_only": 124332
+ "absentee_only": 124330
 }
