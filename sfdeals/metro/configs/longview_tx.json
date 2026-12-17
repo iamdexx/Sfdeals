@@ -1,0 +1,256 @@
+{
+ "name": "Longview-Tyler, TX",
+ "short": "East Texas",
+ "state": "TX",
+ "min_value": 40000,
+ "counties": [
+  {
+   "name": "Gregg County",
+   "parcels": {
+    "url": "https://services7.arcgis.com/GGLRLGImTaR7VQAH/arcgis/rest/services/GreggCADWebService/FeatureServer/0",
+    "page": 2000,
+    "order": "ObjectID_1",
+    "where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20) AND situs_num IS NOT NULL AND situs_num <> '0' AND (addr_line2 NOT LIKE CONCAT(situs_num, ' %') OR addr_state <> 'TX' OR (file_as_name LIKE '% EST%' OR file_as_name LIKE 'EST%' OR file_as_name LIKE '%HEIR%'))",
+    "res_where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20)",
+    "map": {
+     "tag": "prop_id_text",
+     "addr": [
+      "situs_num",
+      "situs_street_prefx",
+      "situs_street",
+      "situs_street_sufix"
+     ],
+     "owner": "file_as_name",
+     "mail": "addr_line2",
+     "mail_city": "addr_city",
+     "mail_state": "addr_state",
+     "mail_zip": "zip",
+     "value": "market",
+     "sale_date": "Deed_Date",
+     "zip": "situs_zip",
+     "muni": "situs_city"
+    },
+    "extra": [
+     "file_as_name"
+    ]
+   },
+   "signals": [
+    {
+     "name": "lien",
+     "weight": 30,
+     "label": "City of Longview lien on the property (mowing, clean-up or demolition)",
+     "url": "https://services2.arcgis.com/L4ywDaHbEfVZyfpl/ArcGIS/rest/services/Parcels_With_Liens/FeatureServer/27",
+     "where": "COUNTY = 'GREGG' AND PROP_ID IS NOT NULL",
+     "map": {
+      "tag": "PROP_ID",
+      "case": "LF_LIEN_EID",
+      "doc": "LF_LIEN_LINK"
+     },
+     "date_fallback": "first_seen"
+    },
+    {
+     "name": "abatement_lien",
+     "weight": 30,
+     "label": "unpaid City of Longview lien account (city list, Jan 2026)",
+     "url": "https://services2.arcgis.com/L4ywDaHbEfVZyfpl/ArcGIS/rest/services/Delinquent_Accounts_Gregg_County/FeatureServer/20",
+     "where": "COUNTY = 'GREGG' AND PROP_ID IS NOT NULL",
+     "map": {
+      "tag": "PROP_ID",
+      "case": "LF_LIEN_EID",
+      "doc": "LF_LIEN_LINK"
+     },
+     "date_fallback": "edit"
+    }
+   ],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate or heirs of someone who died",
+     "field": "file_as_name",
+     "match": "(^|[ ,&])(EST|ESTATE|HEIRS?)( OF)?([ ,&]|$)",
+     "not_match": "\\bLIFE EST|\\bLLC\\b|\\bL ?P\\b|\\bINC\\b|\\bLTD\\b|\\bTRUST\\b|REAL ESTATE|\\bESTATES\\b"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "file_as_name",
+     "match": "\\bLIFE EST(ATE)?\\b"
+    }
+   ]
+  },
+  {
+   "name": "Upshur County",
+   "parcels": {
+    "url": "https://services5.arcgis.com/uTQe835Qm04W5Cjr/arcgis/rest/services/UpshurCADWebService/FeatureServer/0",
+    "page": 2000,
+    "order": "ObjectID_1",
+    "where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20) AND situs_num IS NOT NULL AND situs_num <> '0' AND geo_id IS NOT NULL AND geo_id <> '' AND (addr_line2 NOT LIKE CONCAT(situs_num, ' %') OR addr_state <> 'TX' OR (file_as_name LIKE '% EST%' OR file_as_name LIKE 'EST%' OR file_as_name LIKE '%HEIR%'))",
+    "res_where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20)",
+    "map": {
+     "tag": "geo_id",
+     "addr": [
+      "situs_num",
+      "situs_street_prefx",
+      "situs_street",
+      "situs_street_sufix"
+     ],
+     "owner": "file_as_name",
+     "mail": "addr_line2",
+     "mail_city": "addr_city",
+     "mail_state": "addr_state",
+     "mail_zip": "zip",
+     "value": "market",
+     "sale_date": "Deed_Date",
+     "muni": "situs_city"
+    },
+    "addr_strip": "\\s+[NSEW]/SID$",
+    "extra": [
+     "file_as_name"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate or heirs of someone who died",
+     "field": "file_as_name",
+     "match": "(^|[ ,&])(EST|ESTATE|HEIRS?)( OF)?([ ,&]|$)",
+     "not_match": "\\bLIFE EST|\\bLLC\\b|\\bL ?P\\b|\\bINC\\b|\\bLTD\\b|\\bTRUST\\b|REAL ESTATE|\\bESTATES\\b"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "file_as_name",
+     "match": "\\bLIFE EST(ATE)?\\b"
+    }
+   ]
+  },
+  {
+   "name": "Harrison County",
+   "parcels": {
+    "url": "https://services5.arcgis.com/9EzFuq4pvjRgSIO3/arcgis/rest/services/HarrisonCADWebService/FeatureServer/0",
+    "page": 2000,
+    "order": "ObjectID_1",
+    "where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20) AND situs_num IS NOT NULL AND situs_num <> '0' AND geo_id IS NOT NULL AND geo_id <> '' AND (addr_line1 NOT LIKE CONCAT(situs_num, ' %') OR addr_state <> 'TX' OR (file_as_name LIKE '% EST%' OR file_as_name LIKE 'EST%' OR file_as_name LIKE '%HEIR%'))",
+    "res_where": "imprv_val > 0 AND (legal_acreage IS NULL OR legal_acreage <= 20)",
+    "map": {
+     "tag": "geo_id",
+     "addr": [
+      "situs_num",
+      "situs_street_prefx",
+      "situs_street",
+      "situs_street_sufix"
+     ],
+     "owner": "file_as_name",
+     "mail": "addr_line1",
+     "mail_city": "addr_city",
+     "mail_state": "addr_state",
+     "mail_zip": "zip",
+     "value": "market",
+     "sale_date": "Deed_Date"
+    },
+    "addr_strip": "\\s+(MAR|HALL?|LGVW?|KAR|WAS|HARL?|EF|DIA|JEFF?|OC)$",
+    "extra": [
+     "file_as_name"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate or heirs of someone who died",
+     "field": "file_as_name",
+     "match": "(^|[ ,&])(EST|ESTATE|HEIRS?)( OF)?([ ,&]|$)",
+     "not_match": "\\bLIFE EST|\\bLLC\\b|\\bL ?P\\b|\\bINC\\b|\\bLTD\\b|\\bTRUST\\b|REAL ESTATE|\\bESTATES\\b"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "file_as_name",
+     "match": "\\bLIFE EST(ATE)?\\b"
+    }
+   ]
+  },
+  {
+   "name": "Rusk County",
+   "parcels": {
+    "url": "https://gisdata.pandai.com/pamaps03/rest/services/Rusk/RuskCADPublic/MapServer/0",
+    "page": 2000,
+    "order": "DBO.TaxParcels.OBJECTID",
+    "where": "DBO.Accounts.Primary_Category_Code IN ('A1', 'A2') AND DBO.Accounts.Prop_Street_Number IS NOT NULL AND DBO.Accounts.Prop_Street_Number <> '0' AND (DBO.Accounts.Mailing_Address_Zip5 <> DBO.Accounts.Prop_Zip5 OR DBO.Accounts.Mailing_Address_State <> 'TX' OR DBO.Accounts.Owner_Name LIKE '% EST%' OR DBO.Accounts.Owner_Name LIKE '%HEIR%')",
+    "res_where": "DBO.Accounts.Primary_Category_Code IN ('A1', 'A2')",
+    "map": {
+     "tag": "DBO.Accounts.Account",
+     "addr": [
+      "DBO.Accounts.Prop_Street_Number",
+      "DBO.Accounts.Prop_Street",
+      "DBO.Accounts.Prop_Street_Dir",
+      "DBO.Accounts.Prop_Street_Suffix"
+     ],
+     "zip": "DBO.Accounts.Prop_Zip5",
+     "muni": "DBO.Accounts.Prop_City",
+     "owner": "DBO.Accounts.Owner_Name",
+     "mail": "DBO.Accounts.Mailing_Address_Street",
+     "mail_city": "DBO.Accounts.Mailing_Address_City",
+     "mail_state": "DBO.Accounts.Mailing_Address_State",
+     "mail_zip": "DBO.Accounts.Mailing_Address_Zip5",
+     "landuse": "DBO.Accounts.Primary_Category_Code",
+     "value": "DBO.Accounts.Market_Value"
+    },
+    "extra": [
+     "DBO.Accounts.Owner_Name"
+    ]
+   },
+   "signals": [],
+   "derived": [
+    {
+     "name": "estate",
+     "weight": 25,
+     "label": "owner of record is an estate or heirs of someone who died",
+     "field": "DBO.Accounts.Owner_Name",
+     "match": "(^|[ ,&])(EST|ESTATE|HEIRS?)( OF)?([ ,&]|$)",
+     "not_match": "\\bLIFE EST|\\bLLC\\b|\\bL ?P\\b|\\bINC\\b|\\bLTD\\b|\\bTRUST\\b|REAL ESTATE|\\bESTATES\\b"
+    },
+    {
+     "name": "life_estate",
+     "weight": 15,
+     "label": "life estate, tax mail goes to another address",
+     "field": "DBO.Accounts.Owner_Name",
+     "match": "\\bLIFE EST(ATE)?\\b"
+    }
+   ]
+  }
+ ],
+ "ui": {
+  "name": "East Texas (Longview)",
+  "st": "TX",
+  "q": " TX",
+  "sigs": [
+   "all",
+   "lien",
+   "estate",
+   "life estate",
+   "absentee",
+   "out of state"
+  ],
+  "lookup": "<a href=\"https://esearch.greggcad.org/\" target=\"_blank\">Gregg CAD</a> \u00b7 <a href=\"https://esearch.harrisoncad.net/\" target=\"_blank\">Harrison CAD</a> \u00b7 <a href=\"https://upshur-cad.org/\" target=\"_blank\">Upshur CAD</a> \u00b7 <a href=\"https://www.ruskcad.org/\" target=\"_blank\">Rusk CAD</a>",
+  "title_cos": "Longview Title, Gregg County Abstract, Texas Pioneer Title, all in Longview",
+  "title_call": "Longview Title or Gregg County Abstract",
+  "law": "Texas lets you assign a purchase contract, but you must tell the seller and your buyer in writing that you are selling your contract, not the house (Occupations Code 1101.0045). Texas foreclosures are non-judicial: houses sell at the courthouse on the first Tuesday of the month, about 21 days after notice.",
+  "groups": "\"East Texas Real Estate Investors\", \"Longview Tyler Real Estate Investors\", \"Texas Wholesale Deals\"",
+  "prefc": "<b>City lien</b>: the City of Longview put a lien on the property for mowing, clean-up or demolition it paid for. <b>Estate</b>: the appraisal district lists the owner as the estate or heirs of someone who died. <b>Life estate</b>: an older owner kept the right to live there. Every other lead is absentee: the tax bill is mailed to a different address than the house. Smith County (Tyler) is not loaded yet.",
+  "sos": "<a href=\"https://comptroller.texas.gov/taxes/franchise/account-status/search\" target=\"_blank\">Texas Comptroller entity search</a>",
+  "buyers_h": "Active cash buyers",
+  "buyers_note": "Texas does not make sale prices public, so the county data cannot rank buyers by purchases. Look up any company owner on the Texas Comptroller search and call.",
+  "buyers_empty": "Texas does not make sale prices public, so the county data cannot show who is buying. Ask your title company who is closing cash deals.",
+  "repairs": "Repairs, East Texas rough numbers per house: cosmetic 12-20k, kitchen+baths 25-40k, roof 9-16k, AC 7-12k, foundation 6-20k (clay soil), full gut 55-90k.",
+  "sources": "Gregg, Upshur and Harrison appraisal district parcel layers (BIS Consultants hosted; owner, mailing address, market value, deed date), Rusk CAD parcel layer (Pritchard & Abbott hosted; owner, mailing address, no market value), City of Longview parcels with liens and unpaid lien accounts",
+  "contracts": "mo"
+ }
+}
