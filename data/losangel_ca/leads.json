@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-17",
- "updated": "2026-12-17T11:25:17Z",
- "count": 79237,
+ "updated": "2026-12-17T17:56:08Z",
+ "count": 79238,
  "hot": 43351,
  "leads": [
   {
@@ -31285,6 +31285,89 @@
    "last_sig": "2026-07-02"
   },
   {
+   "tag": "4309025019",
+   "cid": "4309025019",
+   "addr": "9601 CATTARAUGUS AVE",
+   "zip": "90034",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1941,
+   "year": 1962,
+   "value": 166464,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 166464,
+   "score": 80,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "open LADBS code case (City of LA)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "4309025019",
+      "addr": "",
+      "owed": 28746.54,
+      "since": "2026",
+      "defaults": "007"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "9601 W CATTARAUGUS AVE",
+      "case": "997777",
+      "case_type": "GENERAL",
+      "opened": "2024-02-07T00:00:00.000",
+      "zip": "90034-"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "9601 CATTARAUGUS AVE",
+      "zip": "90034",
+      "request": "Private Property Violation",
+      "opened": "2026-12-17T07:26:55.000",
+      "case": "05966838",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-17"
+  },
+  {
    "tag": "6018032018",
    "cid": "6018032018",
    "addr": "7807 S HOBART BLVD",
@@ -49996,70 +50079,6 @@
       "case_type": "GENERAL",
       "opened": "2024-09-05T00:00:00.000",
       "zip": "90059-"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "4309025019",
-   "cid": "4309025019",
-   "addr": "9601 CATTARAUGUS AVE",
-   "zip": "90034",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1941,
-   "year": 1962,
-   "value": 166464,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 166464,
-   "score": 80,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "open LADBS code case (City of LA)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "4309025019",
-      "addr": "",
-      "owed": 28746.54,
-      "since": "2026",
-      "defaults": "007"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "9601 W CATTARAUGUS AVE",
-      "case": "997777",
-      "case_type": "GENERAL",
-      "opened": "2024-02-07T00:00:00.000",
-      "zip": "90034-"
      }
     ]
    },
@@ -160025,5 +160044,5 @@
    "last_sig": "2026-01-01"
   }
  ],
- "absentee_only": 35886
+ "absentee_only": 35887
 }
