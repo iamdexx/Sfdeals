@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useId, useState, useSyncExternalStore } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { MarketBrowser } from "@/components/MarketBrowser.tsx";
 import { Button, Card, EmptyState, Input, Skeleton } from "@/components/ui.tsx";
 import { activeMarket, favMarkets, recentMarkets, selectMarket } from "@/lib/assist.ts";
@@ -21,14 +21,30 @@ const nf = (n: number) => n.toLocaleString("en-US");
 export function DealsTab({ markets }: { markets: Market[] }) {
   const act = activeMarket.use();
   const ready = useSyncExternalStore(() => () => {}, () => true, () => false); // false on the server and first paint, so no flash of the wrong view
-  const [changing, setChanging] = useState(() => typeof location !== "undefined" && new URLSearchParams(location.search).has("pick")); // /deals?pick=1 opens the chooser
+  // /deals?pick=1 opens the chooser. Read it from the router, not window.location: on a client-side navigation (Cash buyers
+  // "Change market", the homepage "All markets" links) Next renders this page before the address bar updates, so the
+  // location still showed the previous page and the chooser never opened; the list then dropped ?pick=1 from the URL.
+  const sp = useSearchParams();
+  const wantsPick = sp.has("pick");
+  // Share links (/deals?m=dallas_tx): remember m from the first render that has it. When useSearchParams resolves on the
+  // client, this page renders in one commit with the deal list, whose URL sync drops ?m= before the effect below runs.
+  const [shareM, setShareM] = useState<string | null>(sp.get("m"));
+  if (sp.get("m") && sp.get("m") !== shareM) setShareM(sp.get("m"));
+  const [changing, setChanging] = useState(wantsPick);
+  const [seenPick, setSeenPick] = useState(wantsPick);
+  if (wantsPick !== seenPick) { setSeenPick(wantsPick); if (wantsPick) setChanging(true); }
+  const closeChooser = () => {
+    setChanging(false);
+    const u = new URL(location.href);
+    if (u.searchParams.has("pick")) { u.searchParams.delete("pick"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); }
+  };
   useEffect(() => {
-    const q = new URLSearchParams(location.search).get("m"); // share links: /deals?m=dallas_tx
+    const q = shareM ?? new URLSearchParams(location.search).get("m"); // share links: /deals?m=dallas_tx
     if (q && markets.some((x) => x.key === q)) selectMarket(q);
-  }, [markets]);
+  }, [markets, shareM]);
   const inc = includedMarket.use(), interest = addonInterest.use(), dismissed = addonDismissed.use();
   const m = markets.find((x) => x.key === act), incM = markets.find((x) => x.key === inc);
-  const pick = (key: string) => { pickMarket(key); setChanging(false); window.scrollTo(0, 0); }; // the first market picked becomes the included one
+  const pick = (key: string) => { pickMarket(key); closeChooser(); window.scrollTo(0, 0); }; // the first market picked becomes the included one
   const isInc = !!m && m.key === inc, extra = !!m && !!incM && !isInc; // extra: browsing a market that is not the included one
 
   if (!ready) return <div aria-busy="true"><Skeleton className="h-24" /><Skeleton className="mt-4 h-40" /></div>;
@@ -38,7 +54,7 @@ export function DealsTab({ markets }: { markets: Market[] }) {
       <h1 className="text-2xl font-bold tracking-tight">{m ? "Change market" : "Pick a market"}</h1>
       <p className="mt-1 text-muted">{m ? `You're looking at ${m.name}, ${m.st}.` : "Choose a city and you'll see that market's deals, best first."}</p>
       <Chooser markets={markets} current={m?.key} onPick={pick} />
-      {m && <div className="mt-6"><Button variant="ghost" onClick={() => setChanging(false)}>Back to {m.name} deals</Button></div>}
+      {m && <div className="mt-6"><Button variant="ghost" onClick={closeChooser}>Back to {m.name} deals</Button></div>}
     </div>
   );
 
