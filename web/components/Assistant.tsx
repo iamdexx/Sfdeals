@@ -257,7 +257,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
   return (
     <div className={page ? "mx-auto flex h-[calc(100dvh-11rem)] min-h-[24rem] max-w-3xl flex-col max-md:h-[calc(100dvh-var(--tabh)-10rem)]" : "flex min-h-0 flex-1 flex-col"}>
       <div className="relative min-h-0 flex-1">
-      <div ref={scroller} onScroll={onScroll} data-scroller className={`h-full space-y-4 ${peek && !shown.length ? "" : "overflow-y-auto overscroll-contain"} ${page ? "px-1 pb-3" : peek && !shown.length ? "" : "px-4 py-3"}`} aria-live="polite">
+      <div ref={scroller} onScroll={onScroll} data-scroller className={`h-full space-y-4 ${peek && !shown.length ? "" : "overflow-y-auto overscroll-contain"} ${page ? "px-1 pb-3" : peek && !shown.length ? "" : "px-5 py-4 max-md:px-4 max-md:py-3"}`} aria-live="polite">
         {empty && !peek && (
           <div className="rounded-2xl border border-line bg-surface p-5 text-center">
             <div aria-hidden className="mx-auto mb-2 grid size-10 place-items-center rounded-2xl bg-accent-soft text-lg text-accent">✦</div>
@@ -270,7 +270,7 @@ export function ChatView({ markets, variant, peek = false, hero, prompts, top }:
       </div>
       {jump}
       </div>
-      <div className={page ? "shrink-0 border-t border-line pb-2 pt-3" : "border-t border-line px-3 pb-3 pt-2"}>
+      <div className={page ? "shrink-0 border-t border-line pb-2 pt-3" : "border-t border-line px-5 pb-4 pt-3 max-md:px-3 max-md:pb-3 max-md:pt-2"}>
         {chipRow}{composer}{foot}
       </div>
     </div>

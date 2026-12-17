@@ -36,7 +36,7 @@ export type Msg = { id: string; role: "user" | "assistant"; text: string; spec?:
 export const chat = localStore<Msg[]>("sfd_chat", []);
 
 /** Panel: open is null until the person chooses, so market and deal pages can open it by default. */
-export const panel = localStore<{ open: boolean | null; w: number; full: boolean; mode?: "chat" | "alerts" }>("sfd_panel", { open: null, w: 400, full: false, mode: "chat" });
+export const panel = localStore<{ open: boolean | null; w: number; full: boolean; mode?: "chat" | "alerts" }>("sfd_panel", { open: null, w: 480, full: false, mode: "chat" });
 export const setMode = (mode: "chat" | "alerts") => panel.set((p) => ({ ...p, mode }));
 
 /** Ask the assistant from anywhere (command bar, deal page buttons). */

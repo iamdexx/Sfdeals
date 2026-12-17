@@ -78,9 +78,9 @@ export function AssistPanel({ markets }: { markets: AMarket[] }) {
 
   if (L.docked) return (
     <aside aria-label="Assistant" data-panel="docked" className="fixed inset-y-0 right-0 z-30 flex w-[var(--ap)] flex-col border-l border-line bg-surface">
-      <div role="separator" aria-orientation="vertical" aria-label="Resize assistant" onPointerDown={drag} onDoubleClick={() => setP({ w: 400 })}
+      <div role="separator" aria-orientation="vertical" aria-label="Resize assistant" onPointerDown={drag} onDoubleClick={() => setP({ w: 480 })}
         className="absolute inset-y-0 -left-1 z-10 w-2 cursor-col-resize hover:bg-accent/20" />
-      <div className="flex h-16 shrink-0 items-center justify-between border-b border-line px-4">
+      <div className="flex h-16 shrink-0 items-center justify-between border-b border-line px-5">
         {title}
         <div className="flex items-center gap-1"><ModeTabs /><button type="button" onClick={() => setP({ open: false })} aria-label="Collapse assistant" className={iconBtn}>»</button></div>
       </div>
