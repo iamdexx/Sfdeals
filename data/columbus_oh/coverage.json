@@ -1,6 +1,13 @@
 {
  "count": 78620,
- "failed_sources": [],
+ "failed_sources": [
+  "signal:Franklin County:emergency",
+  "signal:Franklin County:housing_case",
+  "signal:Franklin County:nuisance_case",
+  "signal:Franklin County:unsafe",
+  "signal:Franklin County:vacant",
+  "signal:Franklin County:vacant#2"
+ ],
  "future_dates_rejected": 0,
  "hot": 7417,
  "layer_edited": null,
@@ -8,8 +15,8 @@
  "newest_sale_date": "2026-12-16",
  "recency": "ok",
  "recency_checked": "2026-12-17",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Franklin County:unsafe: error: HTTP Error 500: Internal Server Error; signal:Franklin County:emergency: error: HTTP Error 500: Internal Server Error; signal:Franklin County:housing_case: error: HTTP Error 500: Internal Server Error; signal:Franklin County:vacant: error: ",
+ "stale_since": "2026-12-17T05:58:24Z",
+ "status": "stale",
  "updated": "2026-12-17T05:58:24Z"
 }
