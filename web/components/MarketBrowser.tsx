@@ -82,9 +82,9 @@ export function MarketBrowser({ market, initial, slot, searchable = false }: { m
               className="h-11 w-full rounded-xl border border-line-strong bg-surface pl-10 pr-3 text-base text-text placeholder:text-faint focus:border-accent focus:outline-none" />
           </label>
         )}
-        {/* xl and up (the docked assistant panel narrows the list): the signal chips wrap onto more lines instead of scrolling under the sort, so every chip stays fully visible and clickable. */}
-        <div className="flex flex-col gap-2 md:flex-row md:items-center xl:items-start">
-          <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none] xl:flex-wrap xl:overflow-x-visible">
+        {/* md and up, where the sort shares a row with the signal chips (and at xl the docked assistant panel narrows the list): the chips wrap onto more lines instead of scrolling under the sort, so every chip stays fully visible and clickable. Phones keep the sideways-scrolling row. */}
+        <div className="flex flex-col gap-2 md:flex-row md:items-start">
+          <div role="group" aria-label="Filter by signal" className="-my-1 flex min-w-0 flex-1 gap-2 overflow-x-auto py-1 [scrollbar-width:none] md:flex-wrap md:overflow-x-visible">
             <FilterChip on={sig < 0} onClick={() => { setSig(-1); setN(PAGE); }} label="All" n={market.listed} />
             {market.sigs.map((s, i) => s.n > 0 && <FilterChip key={s.label} on={sig === i} onClick={() => { setSig(sig === i ? -1 : i); setN(PAGE); }} label={s.label} n={s.n} />)}
           </div>
