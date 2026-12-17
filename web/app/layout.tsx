@@ -26,11 +26,16 @@ export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme
 // reset runs, so turn that restoration off for / before it happens (a URL hash still jumps to its target).
 const scrollScript = `try{if(location.pathname==="/"&&!location.hash&&"scrollRestoration" in history){history.scrollRestoration="manual";scrollTo(0,0);addEventListener("pageshow",function(){if(!location.hash)scrollTo(0,0)})}}catch(e){}`;
 
+
+// Returning visitors: the assistant panel's saved width (localStorage sfd_panel, clamped to the 320-640 drag range) is set
+// before first paint, so the docked panel and the page do not first draw at the 480px default and then jump to the saved width.
+const panelWidthScript = `try{var p=JSON.parse(localStorage.getItem("sfd_panel")||"null");if(p&&typeof p.w==="number"&&isFinite(p.w)){document.documentElement.style.setProperty("--apw-saved",Math.round(Math.max(320,Math.min(640,p.w)))+"px")}}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const markets = withShortLabels(getMarkets().map((m) => ({ key: m.key, name: m.name, st: m.st, listed: m.listed, sigs: m.sigs.map((s) => s.label), val: m.hasValue })));
   return (
     <html lang="en" data-theme={DEFAULT_THEME === "dark" ? "dark" : "light"} className={`${inter.variable} ${display.variable}`} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: themeScript() }} /><script dangerouslySetInnerHTML={{ __html: scrollScript }} /></head>
+      <head><script dangerouslySetInnerHTML={{ __html: themeScript() }} /><script dangerouslySetInnerHTML={{ __html: scrollScript }} /><script dangerouslySetInnerHTML={{ __html: panelWidthScript }} /></head>
       <body className="font-sans antialiased">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-ink">Skip to content</a>
         <AppShell markets={markets}>{children}</AppShell>

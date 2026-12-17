@@ -311,9 +311,11 @@ export function AppShell({ markets, children }: { markets: MS[]; children: React
   useThreadSync(path);
   const pageMk = currentMarket(path);
   useEffect(() => { if (pageMk && markets.some((m) => m.key === pageMk)) selectMarket(pageMk); }, [pageMk, markets]);
+  // Keep the width variable the head script set (layout.tsx) in sync when the panel is resized, reset or restored.
+  useEffect(() => { document.documentElement.style.setProperty("--apw-saved", `${L.w}px`); }, [L.w]);
   const iconBtn = "grid size-11 shrink-0 place-items-center rounded-full text-muted hover:bg-hover hover:text-text";
   return (
-    <div className={`${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": `${L.w}px` } as React.CSSProperties}>
+    <div className={`${home ? "chat-home" : ""} ${L.docked ? "ap-docked" : ""}`} style={{ "--apw": "var(--apw-saved, 480px)" } as React.CSSProperties}>
       <header className="sticky top-0 z-[45] border-b border-line bg-surface text-text">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-1.5 px-3 md:px-4">
           {chatty && <button type="button" onClick={() => setHist(true)} aria-label="Your chats" title="Your chats and New chat" className={iconBtn}>☰</button>}
