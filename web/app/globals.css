@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
-/* Warm paper palette with a muted MOSS accent (desaturated from the eticahub green, which stays only on HOT severity tags).
-   Light: accent fill #5E6B3F with paper-colored text #F6F3EE; moss text/links #4A5530. Dark: sage accent fill #A3AE7E with #1B1814 text;
-   sage text/links #BCC79C. Accent TEXT renders in --link (see the rule at the end). Severity: hot = bright #55C28A fill with #0B1F17 text;
+/* Warm paper palette with a warm terracotta accent pulled from the hero artwork (web/public/img/hero-porch.svg, the lit brick
+   porch wall, sampled #AD6851 / #C37659). The moss/sage accent is gone from UI chrome. Light: accent fill #994D34 (the sampled
+   brick hue, more saturated, darkened for AA) with paper text #F6F3EE; links and accent text #7A3E2A. Dark: accent fill #F2825C
+   with #1B1814 text; links and accent text #FFB399. Accent TEXT renders in --link (see the rule at the end). Listing greens stay:
+   hot leads = bright #55C28A fill with #0B1F17 text (--hot-tag-bg / --hot-tag) on HOT severity tags and hot score pins.
    strong = terracotta, med = ochre, tag = warm stone. Light is the default; dark is a toggle. */
 :root, [data-theme="light"] {
   --bg: #F6F3EE; --surface: #FFFFFF; --raised: #EFEAE2; --hover: #E6DFD3;
   --line: #E3DCD1; --line-strong: #CFC6B8;
   --text: #1F1B16; --muted: #5C554C; --faint: #6F675D;
-  --accent: #5E6B3F; --accent-ink: #F6F3EE; --accent-soft: rgb(94 107 63 / 0.16); --link: #4A5530; --ring: #5E6B3F;
+  --accent: #994D34; --accent-ink: #F6F3EE; --accent-soft: rgb(153 77 52 / 0.16); --link: #7A3E2A; --ring: #994D34;
   --hot: #B3261E; --strong: #7A4A2E; --med: #6B5320; --tag: #55504A;
   --hot-bg: #F9E7E4; --strong-bg: #F3E7DD; --med-bg: #F1EAD3; --tag-bg: #EAE6DF;
   --hot-tag: #0B1F17; --hot-tag-bg: #55C28A;
@@ -21,7 +23,7 @@
   --bg: #1B1814; --surface: #24201B; --raised: #2E2922; --hover: #38322A;
   --line: #3A342C; --line-strong: #4E463B;
   --text: #F3EEE6; --muted: #C2B9AC; --faint: #A3998B;
-  --accent: #A3AE7E; --accent-ink: #1B1814; --accent-soft: rgb(163 174 126 / 0.20); --link: #BCC79C; --ring: #A3AE7E;
+  --accent: #F2825C; --accent-ink: #1B1814; --accent-soft: rgb(242 130 92 / 0.20); --link: #FFB399; --ring: #F2825C;
   --hot: #F28B82; --strong: #E3A98A; --med: #D9C27E; --tag: #C4BEB4;
   --hot-bg: #3A2320; --strong-bg: #3A2A22; --med-bg: #34301F; --tag-bg: #322E29;
   --hot-tag: #0B1F17; --hot-tag-bg: #55C28A;

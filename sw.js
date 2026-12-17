@@ -46,7 +46,7 @@ async function dataFirst(req) {
 const OFFLINE_HTML = '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
   '<title>Offline</title><body style="margin:0;background:#0f1115;color:#f2f4f8;font:17px system-ui;padding:40px 24px;text-align:center">' +
   '<h1 style="font-size:22px">You\'re offline</h1><p style="color:#9aa3b2">Reconnect to load fresh lead data.</p>' +
-  '<button onclick="location.reload()" style="min-height:48px;padding:12px 24px;border:0;border-radius:10px;background:#3ddc84;font-size:17px">Try again</button>';
+  '<button onclick="location.reload()" style="min-height:48px;padding:12px 24px;border:0;border-radius:10px;background:#F2825C;color:#1B1814;font-size:17px">Try again</button>';
 async function offlinePage(req) {
   const cache = await caches.open(SHELL);
   const path = new URL(req.url).pathname;

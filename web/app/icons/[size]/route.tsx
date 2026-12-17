@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
-// PNG app icons rendered at build time from app/icon.svg (the moss tile with the paper "SF"), so the manifest and the
+// PNG app icons rendered at build time from app/icon.svg (the terracotta tile with the paper "SF"), so the manifest and the
 // apple-touch icon get PNGs without committing binary files. The old root icon-192.png / icon-512.png stay unreferenced.
 // /icons/192 and /icons/512 keep the SVG's rounded tile; /icons/180 (apple-touch) is full-bleed, because iOS rounds it itself.
 const SIZES: Record<string, { px: number; square: boolean }> = {

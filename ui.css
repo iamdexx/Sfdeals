@@ -1,10 +1,10 @@
 /* SF Deals UI v2 design system. Spec: docs/ui-redesign-v2-spec.md.
  * Dark by default (Goliath dark UI), light toggle (DealMachine / PropertyRadar / REsimpli light apps). Loaded after the inline
  * styles, so it re-skins them through tokens without touching their selectors. */
-:root,[data-theme=dark]{--bg:#0b0d12;--card:#151922;--raise:#1d2230;--chip:#232a38;--fg:#f2f4f8;--mut:#9aa3b2;--line:#283041;--acc:#3ddc84;--acc-ink:#04130a;--accbg:#10261a;--accline:#1f4a30;
+:root,[data-theme=dark]{--bg:#0b0d12;--card:#151922;--raise:#1d2230;--chip:#232a38;--fg:#f2f4f8;--mut:#9aa3b2;--line:#283041;--acc:#F2825C;--acc-ink:#1B1814;--accbg:#3A2A22;--accline:#6B4636;
   --hot:#ff5a5f;--hotbg:#3a1518;--strong:#ff8a3d;--strongbg:#3a2112;--med:#ffc233;--medbg:#3a2f10;--tagc:#c9d0dc;--tagbg:#252b37;
   --hero1:#16243a;--hero2:#1a1630;--heroline:#2c3b5c;--shadow:0 8px 24px rgba(0,0,0,.35);--tilefilter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9);color-scheme:dark}
-[data-theme=light]{--bg:#f4f6fa;--card:#ffffff;--raise:#eef1f6;--chip:#e9edf3;--fg:#111827;--mut:#5b6474;--line:#dde2ea;--acc:#0f9d58;--acc-ink:#fff;--accbg:#e6f6ee;--accline:#b7e3cb;
+[data-theme=light]{--bg:#f4f6fa;--card:#ffffff;--raise:#eef1f6;--chip:#e9edf3;--fg:#111827;--mut:#5b6474;--line:#dde2ea;--acc:#994D34;--acc-ink:#F6F3EE;--accbg:#F1E3DC;--accline:#DCBFB1;
   --hot:#d92d20;--hotbg:#fde8e7;--strong:#c4410c;--strongbg:#ffeedd;--med:#946200;--medbg:#fff4d6;--tagc:#374151;--tagbg:#eef0f4;
   --hero1:#eaf1ff;--hero2:#f3edff;--heroline:#cdd9f5;--shadow:0 6px 18px rgba(17,24,39,.08);--tilefilter:none;color-scheme:light}
 body{background:var(--bg);color:var(--fg)}
@@ -74,13 +74,13 @@ nav button::before{position:relative;z-index:0}
 @media (min-width:1000px){main{max-width:1120px}.mt-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}}
 
 /* /classic light theme, WCAG AA contrast (QA on 5bf005a): the selected "All" chip was #0f9d58 on #e6f6ee (3.13:1); hot chips #d92d20 on #fde8e7 (4.11:1) and the hot score label #d92d20 on #eef1f6 (4.26:1). Light theme only; dark theme unchanged. */
-[data-theme=light] .mt-chip[aria-pressed=true],[data-theme=light] .mt-chip[aria-pressed=true] b{color:#0b7d45}
+[data-theme=light] .mt-chip[aria-pressed=true],[data-theme=light] .mt-chip[aria-pressed=true] b{color:#7A3E2A}
 [data-theme=light] .tag.sev-hot,[data-theme=light] .mt-score.sev-hot{color:#c6281c}
 
 /* /classic light theme, WCAG AA contrast: the active bottom-nav tab was #0f9d58 on the near-white nav (3.48:1); the stale-data note in the header is inline #f66 on #f4f6fa (2.64:1). Light theme only; dark theme unchanged. */
-[data-theme=light] nav button.on{color:#0c8349}
+[data-theme=light] nav button.on{color:#7A3E2A}
 [data-theme=light] #sub>span[style]{color:#cc2a1e!important}
 
-/* /classic light theme, WCAG AA contrast on every tab (QA on 50a191d): --acc #0f9d58 was the text of links, summaries and scores (3.5:1 on white cards, 3.24:1 on the page) and the background of primary buttons with white text (3.5:1). #0a7a43 gives white-on-green 5.42:1, green on the page 5.01:1, on cards 5.42:1, on --raise 4.78:1. The stale-data note (inline #f66) also appears inside .mut on the More tab (2.85:1 on white), so the #cc2a1e override now covers every inline #f66 span. Light theme only; dark theme unchanged. */
-[data-theme=light]{--acc:#0a7a43}
+/* /classic light theme, WCAG AA contrast on every tab (QA on 50a191d): --acc #0f9d58 was the text of links, summaries and scores (3.5:1 on white cards, 3.24:1 on the page) and the background of primary buttons with white text (3.5:1). (#0a7a43 before this change) gave white-on-green 5.42:1, green on the page 5.01:1, on cards 5.42:1, on --raise 4.78:1. The stale-data note (inline #f66) also appears inside .mut on the More tab (2.85:1 on white), so the #cc2a1e override now covers every inline #f66 span. Light theme only; dark theme unchanged. */
+[data-theme=light]{--acc:#7A3E2A}
 [data-theme=light] span[style*="color:#f66"]{color:#cc2a1e!important}
