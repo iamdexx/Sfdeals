@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-17",
- "updated": "2026-12-17T05:58:24Z",
- "count": 78620,
- "hot": 7417,
+ "updated": "2026-12-17T11:19:58Z",
+ "count": 78613,
+ "hot": 7403,
  "leads": [
   {
    "tag": "010-112861",
@@ -4203,60 +4203,49 @@
    "last_sig": "2026-12-10"
   },
   {
-   "tag": "010-093646",
-   "cid": "010-093646",
-   "addr": "1400 AVEN DR",
-   "zip": "43227",
+   "tag": "010-128029",
+   "cid": "010-128029",
+   "addr": "1722 NEWFIELD RD",
+   "zip": "43209",
    "county": "Franklin County",
    "muni": "City Of Columbus",
-   "owner": "GARDNER RONALD GARDNER SHIRREA L",
+   "owner": "WOODFORD ERIC P",
    "careof": "",
-   "mail": "1400 AVEN DR",
-   "mail_city": "Columbus, Oh 43227",
+   "mail": "4270 E MAIN ST",
+   "mail_city": "Whitehall, Oh 43213",
    "mail_state": "",
    "mail_zip": "",
    "occ": null,
    "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
    "units": 1,
    "sqft": null,
-   "res_sqft": 1258,
-   "year": 1956,
-   "value": 168000,
+   "res_sqft": 1510,
+   "year": 1962,
+   "value": 66200,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2006-09-05",
-   "sale_price": 76000,
+   "sale_date": "2024-12-30",
+   "sale_price": null,
    "home_state": "OH",
-   "mkt": 168000,
+   "mkt": 66200,
    "score": 85,
    "why": [
-    "behind on property taxes (county)",
-    "open housing code case (city)",
+    "absentee",
+    "unsafe building order (city)",
     "on the city vacant house list"
    ],
    "signals": {
-    "tax_delinquent": [
+    "unsafe": [
      {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-093646",
-      "addr": "1400 AVEN DR",
-      "since": 2023,
-      "owed": 6728.21
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010093646",
-      "addr": "1400 AVEN DR",
-      "case": "26440-01822",
-      "kind": "Structure",
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe building order (city)",
+      "tag": "010128029",
+      "addr": "1722 NEWFIELD RD",
+      "case": "UNSF2600371",
+      "kind": "Unsafe Building",
       "status": "Active",
-      "opened": 1773979200000
+      "opened": 1797397200000
      }
     ],
     "vacant": [
@@ -4264,18 +4253,18 @@
       "sig": "vacant",
       "weight": 25,
       "label": "on the city vacant house list",
-      "tag": "010093646",
-      "addr": "1400 AVEN DR",
+      "tag": "010128029",
+      "addr": "1722 NEWFIELD RD",
       "status": "Vacant - No Placard",
-      "condition": "Fair",
-      "inspected": 1763581440000
+      "condition": "Good",
+      "inspected": 1763585160000
      }
     ]
    },
    "as_of": "2026-12-17",
-   "nfam": 3,
+   "nfam": 2,
    "tags": [],
-   "last_sig": "2026-03-20"
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "010-049916",
@@ -7900,83 +7889,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-10-15"
-  },
-  {
-   "tag": "010-018157",
-   "cid": "010-018157",
-   "addr": "282 WHITETHORNE AVE",
-   "zip": "43223",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "SOSA CARLA",
-   "careof": "",
-   "mail": "149 S WARREN AVE",
-   "mail_city": "Columbus, Oh 43204",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "TWO FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2084,
-   "year": 1920,
-   "value": 191500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2013-09-24",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 191500,
-   "score": 80,
-   "why": [
-    "absentee",
-    "behind on property taxes (county)",
-    "open housing code case (city)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-018157",
-      "addr": "282 WHITETHORNE AVE",
-      "since": 2024,
-      "owed": 4490.85
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010018157",
-      "addr": "282 WHITETHORNE AVE",
-      "case": "26440-08772",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1791432000000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010018157",
-      "addr": "282 WHITETHORNE AVE",
-      "case": "26475-17469",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1791345600000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-10-08"
   },
   {
    "tag": "010-112558",
@@ -12424,7 +12336,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121780",
+      "tag": "010121783",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -12435,7 +12347,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121783",
+      "tag": "010121780",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -12448,7 +12360,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010121783",
+      "tag": "010121780",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25475-05319",
       "kind": "Other",
@@ -14756,36 +14668,37 @@
    "last_sig": "2023-06-29"
   },
   {
-   "tag": "010-091256",
-   "cid": "010-091256",
-   "addr": "884 S JAMES RD",
-   "zip": "43227",
+   "tag": "010-004871",
+   "cid": "010-004871",
+   "addr": "893 LOCKBOURNE RD",
+   "zip": "43206",
    "county": "Franklin County",
    "muni": "City Of Columbus",
-   "owner": "ARADA LLC",
+   "owner": "KARISHMA HOLDING COMPANY LLC",
    "careof": "",
-   "mail": "",
-   "mail_city": "Lewis Center, Oh 43035",
+   "mail": "1577 GENESSEE AVE",
+   "mail_city": "Columbus, Oh 43211",
    "mail_state": "",
    "mail_zip": "",
    "occ": null,
    "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
    "units": 1,
    "sqft": null,
-   "res_sqft": 864,
-   "year": 1951,
-   "value": 127500,
+   "res_sqft": 1710,
+   "year": 1918,
+   "value": 223200,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2026-09-15",
-   "sale_price": 63000,
+   "sale_date": "2026-11-09",
+   "sale_price": null,
    "home_state": "OH",
-   "mkt": 127500,
+   "mkt": 223200,
    "score": 70,
    "why": [
+    "absentee",
     "behind on property taxes (county)",
+    "emergency code order (city)",
     "open housing code case (city)",
-    "on the city vacant house list",
     "open trash or weeds case (city)",
     "investor owned"
    ],
@@ -14795,10 +14708,23 @@
       "sig": "tax_delinquent",
       "weight": 35,
       "label": "behind on property taxes (county)",
-      "tag": "010-091256",
-      "addr": "884 S JAMES RD",
-      "since": 2023,
-      "owed": 5463.73
+      "tag": "010-004871",
+      "addr": "893 LOCKBOURNE RD",
+      "since": 2024,
+      "owed": 1778.6
+     }
+    ],
+    "emergency": [
+     {
+      "sig": "emergency",
+      "weight": 30,
+      "label": "emergency code order (city)",
+      "tag": "010004871",
+      "addr": "893 LOCKBOURNE RD",
+      "case": "26441-01523",
+      "kind": "Interior",
+      "status": "Active",
+      "opened": 1797397200000
      }
     ],
     "housing_case": [
@@ -14806,35 +14732,12 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010091256",
-      "addr": "884 S JAMES RD",
-      "case": "24440-05633",
+      "tag": "010004871",
+      "addr": "893 LOCKBOURNE RD",
+      "case": "26440-10375",
       "kind": "Exterior",
       "status": "Active",
-      "opened": 1725595200000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010091256",
-      "addr": "884 S JAMES RD",
-      "status": "Vacant - No Placard",
-      "condition": "Fair",
-      "inspected": 1795196100000
-     },
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "open vacant structure case (city)",
-      "tag": "010091256",
-      "addr": "884 S JAMES RD",
-      "case": "26450-01307",
-      "kind": "Residential",
-      "status": "Active",
-      "opened": 1784520000000
+      "opened": 1797397200000
      }
     ],
     "nuisance_case": [
@@ -14842,19 +14745,19 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010091256",
-      "addr": "884 S JAMES RD",
-      "case": "24475-12093",
-      "kind": "Unoccupied Structure",
+      "tag": "010004871",
+      "addr": "893 LOCKBOURNE RD",
+      "case": "26475-19721",
+      "kind": "Other",
       "status": "Active",
-      "opened": 1725595200000
+      "opened": 1797310800000
      }
     ]
    },
    "as_of": "2026-12-17",
-   "nfam": 3,
+   "nfam": 2,
    "tags": [],
-   "last_sig": "2026-11-20"
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "010-138866",
@@ -15045,98 +14948,6 @@
       "addr": "131 W PARK AVE",
       "case": "26451-02137",
       "kind": "Residential",
-      "status": "Active",
-      "opened": 1797310800000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "010-004871",
-   "cid": "010-004871",
-   "addr": "893 LOCKBOURNE RD",
-   "zip": "43206",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "KARISHMA HOLDING COMPANY LLC",
-   "careof": "",
-   "mail": "1577 GENESSEE AVE",
-   "mail_city": "Columbus, Oh 43211",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1710,
-   "year": 1918,
-   "value": 223200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-09",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 223200,
-   "score": 70,
-   "why": [
-    "absentee",
-    "behind on property taxes (county)",
-    "emergency code order (city)",
-    "open housing code case (city)",
-    "open trash or weeds case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-004871",
-      "addr": "893 LOCKBOURNE RD",
-      "since": 2024,
-      "owed": 1778.6
-     }
-    ],
-    "emergency": [
-     {
-      "sig": "emergency",
-      "weight": 30,
-      "label": "emergency code order (city)",
-      "tag": "010004871",
-      "addr": "893 LOCKBOURNE RD",
-      "case": "26441-01207",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1792468800000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010004871",
-      "addr": "893 LOCKBOURNE RD",
-      "case": "26440-09086",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1792468800000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010004871",
-      "addr": "893 LOCKBOURNE RD",
-      "case": "26475-19721",
-      "kind": "Other",
       "status": "Active",
       "opened": 1797310800000
      }
@@ -16376,6 +16187,69 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-10-09"
+  },
+  {
+   "tag": "010-018157",
+   "cid": "010-018157",
+   "addr": "282 WHITETHORNE AVE",
+   "zip": "43223",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "SOSA CARLA",
+   "careof": "",
+   "mail": "149 S WARREN AVE",
+   "mail_city": "Columbus, Oh 43204",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "TWO FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2084,
+   "year": 1920,
+   "value": 191500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2013-09-24",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 191500,
+   "score": 70,
+   "why": [
+    "absentee",
+    "behind on property taxes (county)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-018157",
+      "addr": "282 WHITETHORNE AVE",
+      "since": 2024,
+      "owed": 4490.85
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010018157",
+      "addr": "282 WHITETHORNE AVE",
+      "case": "26475-17469",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1791345600000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-10-07"
   },
   {
    "tag": "010-074821",
@@ -25453,6 +25327,223 @@
    "last_sig": "2026-11-27"
   },
   {
+   "tag": "010-091256",
+   "cid": "010-091256",
+   "addr": "884 S JAMES RD",
+   "zip": "43227",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "ARADA LLC",
+   "careof": "",
+   "mail": "",
+   "mail_city": "Lewis Center, Oh 43035",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 864,
+   "year": 1951,
+   "value": 127500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-15",
+   "sale_price": 63000,
+   "home_state": "OH",
+   "mkt": 127500,
+   "score": 60,
+   "why": [
+    "behind on property taxes (county)",
+    "on the city vacant house list",
+    "open trash or weeds case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-091256",
+      "addr": "884 S JAMES RD",
+      "since": 2023,
+      "owed": 5463.73
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010091256",
+      "addr": "884 S JAMES RD",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1795196100000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010091256",
+      "addr": "884 S JAMES RD",
+      "case": "24475-12093",
+      "kind": "Unoccupied Structure",
+      "status": "Active",
+      "opened": 1725595200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-11-20"
+  },
+  {
+   "tag": "010-059146",
+   "cid": "010-059146",
+   "addr": "1351 ABERDEEN AVE",
+   "zip": "43211",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "MATZINGER POLLY",
+   "careof": "",
+   "mail": "4810 ELMER DERR RD",
+   "mail_city": "Frederick, Md 21703",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1018,
+   "year": 1927,
+   "value": 142100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2015-05-22",
+   "sale_price": 88000,
+   "home_state": "OH",
+   "mkt": 142100,
+   "score": 60,
+   "why": [
+    "absentee",
+    "open vacant structure case (city)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010059146",
+      "addr": "1351 ABERDEEN AVE",
+      "case": "26451-02149",
+      "kind": "Residential",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010059146",
+      "addr": "1351 ABERDEEN AVE",
+      "case": "26475-16526",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1789790400000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
+   "tag": "010-122771",
+   "cid": "010-122771",
+   "addr": "807 LYMAN AVE",
+   "zip": "43205",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "BRACKEN ANNIE BRACKEN SPENCER",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1110,
+   "year": 1947,
+   "value": 120400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1969-04-30",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 120400,
+   "score": 60,
+   "why": [
+    "behind on property taxes (county)",
+    "open housing code case (city)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-122771",
+      "addr": "807 LYMAN AVE",
+      "since": 2023,
+      "owed": 3942.32
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010122771",
+      "addr": "807 LYMAN AVE",
+      "case": "26440-10387",
+      "kind": "Exterior",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010122771",
+      "addr": "807 LYMAN AVE",
+      "case": "26475-19755",
+      "kind": "Occupied",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
    "tag": "010-080955",
    "cid": "010-080955",
    "addr": "1199 GEERS AVE",
@@ -25580,70 +25671,6 @@
       "status": "Vacant - No Placard",
       "condition": "Good",
       "inspected": 1797360900000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "010-211117",
-   "cid": "010-211117",
-   "addr": "437 N CHAMPION AVE",
-   "zip": "43203",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "CASTILLO REYNA DEL ORBE JAIME MANUEL",
-   "careof": "",
-   "mail": "4001 RICKENBACKER AVE",
-   "mail_city": "Whitehall, Oh 43213",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1020,
-   "year": 1912,
-   "value": 78500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-07-14",
-   "sale_price": 60000,
-   "home_state": "OH",
-   "mkt": 78500,
-   "score": 60,
-   "why": [
-    "absentee",
-    "on the city vacant house list",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010211117",
-      "addr": "437 N CHAMPION AVE",
-      "status": "Vacant - No Placard",
-      "condition": "Fair",
-      "inspected": 1796222040000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010211117",
-      "addr": "437 N CHAMPION AVE",
-      "case": "26475-19712",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1797310800000
      }
     ]
    },
@@ -29124,68 +29151,6 @@
    "last_sig": "2026-08-04"
   },
   {
-   "tag": "010-044531",
-   "cid": "010-044531",
-   "addr": "405 S HARRIS AVE",
-   "zip": "43204",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "BAAS JASON ALLEN",
-   "careof": "",
-   "mail": "405 S HARRIS AVE",
-   "mail_city": "Columbus, Oh 43224",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1120,
-   "year": 1910,
-   "value": 105000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-08-09",
-   "sale_price": 40000,
-   "home_state": "OH",
-   "mkt": 105000,
-   "score": 60,
-   "why": [
-    "behind on property taxes (county)",
-    "open housing code case (city)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-044531",
-      "addr": "405 S HARRIS AVE",
-      "since": 2024,
-      "owed": 2508.22
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010044531",
-      "addr": "405 S HARRIS AVE",
-      "case": "26440-06160",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1785470400000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-07-31"
-  },
-  {
    "tag": "010-010101",
    "cid": "010-010101",
    "addr": "3342 WILSON AVE",
@@ -31495,6 +31460,67 @@
    "last_sig": "2025-11-20"
   },
   {
+   "tag": "010-093646",
+   "cid": "010-093646",
+   "addr": "1400 AVEN DR",
+   "zip": "43227",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "GARDNER RONALD GARDNER SHIRREA L",
+   "careof": "",
+   "mail": "1400 AVEN DR",
+   "mail_city": "Columbus, Oh 43227",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1258,
+   "year": 1956,
+   "value": 168000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2006-09-05",
+   "sale_price": 76000,
+   "home_state": "OH",
+   "mkt": 168000,
+   "score": 60,
+   "why": [
+    "behind on property taxes (county)",
+    "on the city vacant house list"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-093646",
+      "addr": "1400 AVEN DR",
+      "since": 2023,
+      "owed": 6728.21
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010093646",
+      "addr": "1400 AVEN DR",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1763581440000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2025-11-19"
+  },
+  {
    "tag": "010-075010",
    "cid": "010-075010",
    "addr": "2311 MCGUFFEY RD",
@@ -33537,7 +33563,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010114229",
+      "tag": "010114230",
       "addr": "552 LOCK AVE",
       "case": "25440-00227",
       "kind": "Exterior",
@@ -34633,6 +34659,71 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2024-01-05"
+  },
+  {
+   "tag": "010-079676",
+   "cid": "010-079676",
+   "addr": "2413 MCGUFFEY RD",
+   "zip": "43211",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "ROGERS ANTONY EUGENE TYRONE",
+   "careof": "",
+   "mail": "424 LILLEY AVE",
+   "mail_city": "Columbus, Oh 43205",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 979,
+   "year": 1949,
+   "value": 117800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-12-02",
+   "sale_price": 15000,
+   "home_state": "OH",
+   "mkt": 117800,
+   "score": 60,
+   "why": [
+    "absentee",
+    "unsafe building order (city)",
+    "open housing code case (city)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe building order (city)",
+      "tag": "010079676",
+      "addr": "2413 MCGUFFEY RD",
+      "case": "UNSF2400269",
+      "kind": "Unsafe Building",
+      "status": "Active",
+      "opened": 1729051200000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010079676",
+      "addr": "2413 MCGUFFEY RD",
+      "case": "26440-10373",
+      "kind": "Exterior",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "010-007388",
@@ -36309,57 +36400,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-02-11"
-  },
-  {
-   "tag": "010-079676",
-   "cid": "010-079676",
-   "addr": "2413 MCGUFFEY RD",
-   "zip": "43211",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "ROGERS ANTONY EUGENE TYRONE",
-   "careof": "",
-   "mail": "424 LILLEY AVE",
-   "mail_city": "Columbus, Oh 43205",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 979,
-   "year": 1949,
-   "value": 117800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-12-02",
-   "sale_price": 15000,
-   "home_state": "OH",
-   "mkt": 117800,
-   "score": 60,
-   "why": [
-    "absentee",
-    "unsafe building order (city)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe building order (city)",
-      "tag": "010079676",
-      "addr": "2413 MCGUFFEY RD",
-      "case": "UNSF2400269",
-      "kind": "Unsafe Building",
-      "status": "Active",
-      "opened": 1729051200000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2024-10-16"
   },
   {
    "tag": "010-023312",
@@ -118269,7 +118309,8 @@
    "score": 50,
    "why": [
     "absentee",
-    "emergency code order (city)"
+    "emergency code order (city)",
+    "open housing code case (city)"
    ],
    "signals": {
     "emergency": [
@@ -118279,17 +118320,30 @@
       "label": "emergency code order (city)",
       "tag": "010075093",
       "addr": "2350 GRASMERE AVE",
-      "case": "26441-01520",
+      "case": "26441-01522",
       "kind": "Interior",
       "status": "Active",
-      "opened": 1797310800000
+      "opened": 1797397200000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010075093",
+      "addr": "2350 GRASMERE AVE",
+      "case": "26440-10374",
+      "kind": "Interior",
+      "status": "Active",
+      "opened": 1797397200000
      }
     ]
    },
    "as_of": "2026-12-17",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-15"
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "010-070131",
@@ -118756,6 +118810,147 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2024-02-07"
+  },
+  {
+   "tag": "010-046159",
+   "cid": "010-046159",
+   "addr": "311 YALE AVE",
+   "zip": "43223",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "DEW REALTY LLC",
+   "careof": "",
+   "mail": "3751 BROADWAY",
+   "mail_city": "Grove City, Oh 43123",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 864,
+   "year": 1920,
+   "value": 116300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-08-23",
+   "sale_price": 11000,
+   "home_state": "OH",
+   "mkt": 116300,
+   "score": 45,
+   "why": [
+    "absentee",
+    "on the city vacant house list",
+    "open trash or weeds case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010046159",
+      "addr": "311 S YALE AVE",
+      "status": "Vacant - No Placard",
+      "condition": "Good",
+      "inspected": 1764962880000
+     },
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010046159",
+      "addr": "311 S YALE AVE",
+      "case": "26450-02129",
+      "kind": "Residential",
+      "status": "Active",
+      "opened": 1797138000000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010046159",
+      "addr": "311 S YALE AVE",
+      "case": "26475-19747",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
+   "tag": "530-170764",
+   "cid": "530-170764",
+   "addr": "3930 COLORADO AVE",
+   "zip": "43125",
+   "county": "Franklin County",
+   "muni": "Columbus-Groveport Madison Lsd",
+   "owner": "CHERRY TREE PROPERTIES LLC",
+   "careof": "",
+   "mail": "PO BOX 3",
+   "mail_city": "Solon, Oh 44139-8694",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1502,
+   "year": 1978,
+   "value": 228000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-01-26",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 228000,
+   "score": 45,
+   "why": [
+    "absentee",
+    "on the city vacant house list",
+    "open trash or weeds case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "530170764",
+      "addr": "3930 COLORADO AVE",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1796148420000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "530170764",
+      "addr": "3930 COLORADO AVE",
+      "case": "26475-19761",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "010-030947",
@@ -120467,6 +120662,108 @@
    "last_sig": "2026-04-22"
   },
   {
+   "tag": "010-013192",
+   "cid": "010-013192",
+   "addr": "2278 SUMMIT ST",
+   "zip": "43202",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "XU SONGHZE CHOI JIN",
+   "careof": "",
+   "mail": "6956 PERRY DR",
+   "mail_city": "Worthington, Oh 43085",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2100,
+   "year": 1900,
+   "value": 362900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-06-07",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 362900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open housing code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010013192",
+      "addr": "2278 SUMMIT ST",
+      "case": "26440-10400",
+      "kind": "Structure",
+      "status": "Active",
+      "opened": 1797483600000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-17"
+  },
+  {
+   "tag": "010-123916",
+   "cid": "010-123916",
+   "addr": "263 CULLMAN RD",
+   "zip": "43207",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "PATEL BHARGAVI",
+   "careof": "",
+   "mail": "1475 SILVER LEAK DR",
+   "mail_city": "Lakeland, Fl 33813-2969",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 948,
+   "year": 1960,
+   "value": 171400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-01-26",
+   "sale_price": 85500,
+   "home_state": "OH",
+   "mkt": 171400,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open housing code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010123916",
+      "addr": "263 CULLMAN RD",
+      "case": "26440-10386",
+      "kind": "Interior",
+      "status": "Active",
+      "opened": 1797397200000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
    "tag": "010-022530",
    "cid": "010-022530",
    "addr": "134 CHICAGO AVE",
@@ -120997,57 +121294,6 @@
       "addr": "2523 OSCEOLA AVE",
       "case": "UNSF2600368",
       "kind": "Unsafe Building",
-      "status": "Active",
-      "opened": 1797310800000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "010-083533",
-   "cid": "010-083533",
-   "addr": "3166 HOWEY RD",
-   "zip": "43224",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "DAVILA ROSARIO DAVILA JAVIER JR",
-   "careof": "",
-   "mail": "2245 TRENT RD",
-   "mail_city": "Columbus, Oh 43229",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1048,
-   "year": 1947,
-   "value": 148300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-09-11",
-   "sale_price": 119000,
-   "home_state": "OH",
-   "mkt": 148300,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open housing code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010083533",
-      "addr": "3166 HOWEY RD",
-      "case": "26440-10360",
-      "kind": "Structure",
       "status": "Active",
       "opened": 1797310800000
      }
@@ -121801,7 +122047,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010112998",
+      "tag": "010112999",
       "addr": "213 BENFIELD AVE",
       "case": "26450-00307",
       "kind": "Residential",
@@ -122631,6 +122877,56 @@
    "last_sig": "2026-12-03"
   },
   {
+   "tag": "010-211117",
+   "cid": "010-211117",
+   "addr": "437 N CHAMPION AVE",
+   "zip": "43203",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "CASTILLO REYNA DEL ORBE JAIME MANUEL",
+   "careof": "",
+   "mail": "4001 RICKENBACKER AVE",
+   "mail_city": "Whitehall, Oh 43213",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1020,
+   "year": 1912,
+   "value": 78500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-07-14",
+   "sale_price": 60000,
+   "home_state": "OH",
+   "mkt": 78500,
+   "score": 45,
+   "why": [
+    "absentee",
+    "on the city vacant house list"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "on the city vacant house list",
+      "tag": "010211117",
+      "addr": "437 N CHAMPION AVE",
+      "status": "Vacant - No Placard",
+      "condition": "Fair",
+      "inspected": 1796222040000
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-02"
+  },
+  {
    "tag": "010-035268",
    "cid": "010-035268",
    "addr": "225 MONROE AVE",
@@ -123444,72 +123740,6 @@
    "last_sig": "2026-11-23"
   },
   {
-   "tag": "560-251269",
-   "cid": "560-251269",
-   "addr": "3251 ANDREW JAMES DR",
-   "zip": "43026",
-   "county": "Franklin County",
-   "muni": "Columbus-Hilliard Csd",
-   "owner": "AMH 2014-2 BORROWER LLC",
-   "careof": "",
-   "mail": "23975 PARK SORRENTO",
-   "mail_city": "Calabasas, Ca 91302",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1916,
-   "year": 2001,
-   "value": 372500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-02-17",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 372500,
-   "score": 45,
-   "why": [
-    "absentee",
-    "unsafe building order (city)",
-    "open trash or weeds case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe building order (city)",
-      "tag": "560251269",
-      "addr": "3251 ANDREW JAMES DR",
-      "case": "UNSF2600147",
-      "kind": "Unsafe Building",
-      "status": "Active",
-      "opened": 1779336000000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "560251269",
-      "addr": "3251 ANDREW JAMES DR",
-      "case": "26475-19126",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1795323600000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-22"
-  },
-  {
    "tag": "545-234119",
    "cid": "545-234119",
    "addr": "5076 TURNER CLOSE",
@@ -124072,57 +124302,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-11-17"
-  },
-  {
-   "tag": "010-076871",
-   "cid": "010-076871",
-   "addr": "2942 FREMONT ST",
-   "zip": "43204",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "STATON EDWIN V",
-   "careof": "",
-   "mail": "3474 N HIGH ST",
-   "mail_city": "Columbus, Oh 43204",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1848,
-   "year": 1928,
-   "value": 255800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-06-28",
-   "sale_price": 315500,
-   "home_state": "OH",
-   "mkt": 255800,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open housing code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010076871",
-      "addr": "2942 FREMONT ST",
-      "case": "26440-09696",
-      "kind": "Structure",
-      "status": "Active",
-      "opened": 1794805200000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-16"
   },
   {
    "tag": "010-112018",
@@ -126983,7 +127162,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -126994,7 +127173,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -127007,7 +127186,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15346",
       "kind": "Occupied",
@@ -127018,7 +127197,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15800",
       "kind": "Occupied",
@@ -132520,7 +132699,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010083728",
+      "tag": "010083729",
       "addr": "2873 MCGUFFEY RD",
       "case": "25440-06483",
       "kind": "Exterior",
@@ -132531,7 +132710,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010083729",
+      "tag": "010083728",
       "addr": "2873 MCGUFFEY RD",
       "case": "25440-06483",
       "kind": "Exterior",
@@ -132555,7 +132734,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010083729",
+      "tag": "010083728",
       "addr": "2873 MCGUFFEY RD",
       "case": "25475-15260",
       "kind": "Occupied",
@@ -132566,7 +132745,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010083728",
+      "tag": "010083729",
       "addr": "2873 MCGUFFEY RD",
       "case": "25475-15260",
       "kind": "Occupied",
@@ -135218,56 +135397,6 @@
    "last_sig": "2025-11-19"
   },
   {
-   "tag": "010-128029",
-   "cid": "010-128029",
-   "addr": "1722 NEWFIELD RD",
-   "zip": "43209",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "WOODFORD ERIC P",
-   "careof": "",
-   "mail": "4270 E MAIN ST",
-   "mail_city": "Whitehall, Oh 43213",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1510,
-   "year": 1962,
-   "value": 66200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-12-30",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 66200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "on the city vacant house list"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010128029",
-      "addr": "1722 NEWFIELD RD",
-      "status": "Vacant - No Placard",
-      "condition": "Good",
-      "inspected": 1763585160000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-11-19"
-  },
-  {
    "tag": "010-114396",
    "cid": "010-114396",
    "addr": "1019 LAWRENCE DR",
@@ -135961,124 +136090,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-11-13"
-  },
-  {
-   "tag": "010-143334",
-   "cid": "010-143334",
-   "addr": "3461 N BINBROOK RD",
-   "zip": "43227",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "OVIEDO MAURO E",
-   "careof": "",
-   "mail": "708 STAMBAUGH AVE",
-   "mail_city": "Columbus, Oh 43207",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 896,
-   "year": 1965,
-   "value": 162200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-06-02",
-   "sale_price": 160000,
-   "home_state": "OH",
-   "mkt": 162200,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open housing code case (city)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010143334",
-      "addr": "3461 N BINBROOK RD",
-      "case": "25440-07878",
-      "kind": "Exterior",
-      "status": "Active",
-      "opened": 1762923600000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010143334",
-      "addr": "3461 N BINBROOK RD",
-      "case": "25475-17460",
-      "kind": "Other",
-      "status": "Active",
-      "opened": 1762923600000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-11-12"
-  },
-  {
-   "tag": "010-112770",
-   "cid": "010-112770",
-   "addr": "481 LLEWELLYN AVE",
-   "zip": "43207",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "ALDANA ASTEREO",
-   "careof": "",
-   "mail": "4181 CHESFORD RD",
-   "mail_city": "Columbus, Oh 43224-1713",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1900,
-   "value": 190100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-01-09",
-   "sale_price": 52000,
-   "home_state": "OH",
-   "mkt": 190100,
-   "score": 45,
-   "why": [
-    "absentee",
-    "on the city vacant house list"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "on the city vacant house list",
-      "tag": "010112770",
-      "addr": "481 LLEWELLYN AVE",
-      "status": "Vacant - No Placard",
-      "condition": "Good",
-      "inspected": 1762817880000
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-11-10"
   }
  ],
- "absentee_only": 71203,
- "stale_since": "2026-12-17T05:58:24Z",
- "stale_reason": "source guard tripped: signal:Franklin County:unsafe: error: HTTP Error 500: Internal Server Error; signal:Franklin County:emergency: error: HTTP Error 500: Internal Server Error; signal:Franklin County:housing_case: error: HTTP Error 500: Internal Server Error; signal:Franklin County:vacant: error: "
+ "absentee_only": 71210
 }

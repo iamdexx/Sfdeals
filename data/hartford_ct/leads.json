@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-17",
- "updated": "2026-12-17T06:44:34Z",
- "count": 29747,
- "hot": 1232,
+ "updated": "2026-12-17T11:22:00Z",
+ "count": 29749,
+ "hot": 1234,
  "leads": [
   {
    "tag": "204528154",
@@ -11989,6 +11989,17 @@
       "label": "open housing code violation",
       "tag": "251665111",
       "addr": "15 WARNER ST",
+      "case": "BLDG-CASE-26-000318",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-05-21"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "251665111",
+      "addr": "15 WARNER ST",
       "case": "BLDG-CASE-26-000396",
       "kind": "Building Code Case",
       "status": "In Violation",
@@ -21478,97 +21489,6 @@
    "last_sig": "2026-08-10"
   },
   {
-   "tag": "177251041",
-   "cid": "177251041",
-   "addr": "266 SARGEANT ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "ROCKINGHAM LLC",
-   "careof": "",
-   "mail": "460 NEW BRITAIN RD",
-   "mail_city": "Kensington",
-   "mail_state": "CT",
-   "mail_zip": "06037",
-   "occ": null,
-   "landuse": "RESIDENTIAL THREE FAMILY",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 3963,
-   "year": 1880,
-   "value": 267900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-02-09",
-   "sale_price": 1,
-   "home_state": "CT",
-   "mkt": 267900,
-   "score": 45,
-   "why": [
-    "absentee",
-    "city ordered the building or a unit vacated",
-    "open blight case",
-    "open housing code violation",
-    "investor owned"
-   ],
-   "signals": {
-    "vacate": [
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "177251041",
-      "addr": "266 SARGEANT ST",
-      "case": "HCE-VACATE-2024-000020",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2024-03-08"
-     }
-    ],
-    "blight": [
-     {
-      "sig": "blight",
-      "weight": 30,
-      "label": "open blight case",
-      "tag": "177251041",
-      "addr": "266 SARGEANT ST",
-      "case": "BRT-2025-000070",
-      "kind": "Blight Remediation Team",
-      "status": "Stay Pending",
-      "opened": "2025-06-09"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "177251041",
-      "addr": "266 SARGEANT ST",
-      "case": "BLDG-CASE-24-000107",
-      "kind": "Building Code Case",
-      "status": "In Violation",
-      "opened": "2024-03-06"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "177251041",
-      "addr": "266 SARGEANT ST",
-      "case": "HCE-NUC-2026-001304",
-      "kind": "Non-Urgent Case",
-      "status": "NOV Issued",
-      "opened": "2026-08-10"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-08-10"
-  },
-  {
    "tag": "240127168",
    "cid": "240127168",
    "addr": "59 WESTLAND ST",
@@ -23764,6 +23684,86 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-06-14"
+  },
+  {
+   "tag": "177251041",
+   "cid": "177251041",
+   "addr": "266 SARGEANT ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "ROCKINGHAM LLC",
+   "careof": "",
+   "mail": "460 NEW BRITAIN RD",
+   "mail_city": "Kensington",
+   "mail_state": "CT",
+   "mail_zip": "06037",
+   "occ": null,
+   "landuse": "RESIDENTIAL THREE FAMILY",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 3963,
+   "year": 1880,
+   "value": 267900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-02-09",
+   "sale_price": 1,
+   "home_state": "CT",
+   "mkt": 267900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "city ordered the building or a unit vacated",
+    "open blight case",
+    "open housing code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "vacate": [
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "177251041",
+      "addr": "266 SARGEANT ST",
+      "case": "HCE-VACATE-2024-000020",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2024-03-08"
+     }
+    ],
+    "blight": [
+     {
+      "sig": "blight",
+      "weight": 30,
+      "label": "open blight case",
+      "tag": "177251041",
+      "addr": "266 SARGEANT ST",
+      "case": "BRT-2025-000070",
+      "kind": "Blight Remediation Team",
+      "status": "Stay Pending",
+      "opened": "2025-06-09"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "177251041",
+      "addr": "266 SARGEANT ST",
+      "case": "BLDG-CASE-24-000107",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2024-03-06"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2025-06-09"
   },
   {
    "tag": "220230167",
@@ -27273,6 +27273,51 @@
       "weight": 25,
       "label": "owner of record is an estate",
       "value": "HENNINGS FLORENCE G  ESTATE OF &"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "161499028",
+   "cid": "161499028",
+   "addr": "215 BONNER ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "JANEIRO MANUEL ESTATE R",
+   "careof": "",
+   "mail": "6 AUTUMN LN",
+   "mail_city": "East Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06108",
+   "occ": null,
+   "landuse": "RESIDENTIAL ONE FAMILY",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 900,
+   "year": 1954,
+   "value": 165700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-26",
+   "sale_price": 1,
+   "home_state": "CT",
+   "mkt": 165700,
+   "score": 45,
+   "why": [
+    "absentee",
+    "owner of record is an estate"
+   ],
+   "signals": {
+    "estate": [
+     {
+      "sig": "estate",
+      "weight": 25,
+      "label": "owner of record is an estate",
+      "value": "JANEIRO MANUEL ESTATE R"
      }
     ]
    },
@@ -31331,6 +31376,95 @@
    "last_sig": "2026-08-20"
   },
   {
+   "tag": "243242095",
+   "cid": "243242095",
+   "addr": "9 FLORENCE ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "VELAZQUEZ ZORAIDA",
+   "careof": "",
+   "mail": "9 FLORENCE ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06120",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2452,
+   "year": 2003,
+   "value": 227000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-05-29",
+   "sale_price": 350000,
+   "home_state": "CT",
+   "mkt": 227000,
+   "score": 40,
+   "why": [
+    "city ordered the building or a unit vacated",
+    "city posted the building unfit to live in",
+    "open housing code violation"
+   ],
+   "signals": {
+    "vacate": [
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "HCE-VACATE-2026-000209",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2026-12-04"
+     },
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "HCE-VACATE-2026-000215",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2026-12-16"
+     }
+    ],
+    "placard": [
+     {
+      "sig": "placard",
+      "weight": 40,
+      "label": "city posted the building unfit to live in",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "HCE-PLAC-2026-000066",
+      "kind": "Placard",
+      "status": "Issued",
+      "opened": "2026-12-15"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "243242095",
+      "addr": "9 FLORENCE ST",
+      "case": "BLDG-CASE-26-000682",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-04"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
    "tag": "178257140",
    "cid": "178257140",
    "addr": "281 COLLINS ST",
@@ -31441,95 +31575,6 @@
       "kind": "Placard",
       "status": "Issued",
       "opened": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "243242095",
-   "cid": "243242095",
-   "addr": "9 FLORENCE ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "VELAZQUEZ ZORAIDA",
-   "careof": "",
-   "mail": "9 FLORENCE ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06120",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2452,
-   "year": 2003,
-   "value": 227000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-29",
-   "sale_price": 350000,
-   "home_state": "CT",
-   "mkt": 227000,
-   "score": 40,
-   "why": [
-    "city ordered the building or a unit vacated",
-    "city posted the building unfit to live in",
-    "open housing code violation"
-   ],
-   "signals": {
-    "vacate": [
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "243242095",
-      "addr": "9 FLORENCE ST",
-      "case": "HCE-VACATE-2026-000209",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2026-12-04"
-     },
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "243242095",
-      "addr": "9 FLORENCE ST",
-      "case": "HCE-VACATE-2026-000214",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2026-12-15"
-     }
-    ],
-    "placard": [
-     {
-      "sig": "placard",
-      "weight": 40,
-      "label": "city posted the building unfit to live in",
-      "tag": "243242095",
-      "addr": "9 FLORENCE ST",
-      "case": "HCE-PLAC-2026-000066",
-      "kind": "Placard",
-      "status": "Issued",
-      "opened": "2026-12-15"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "243242095",
-      "addr": "9 FLORENCE ST",
-      "case": "BLDG-CASE-26-000682",
-      "kind": "Building Code Case",
-      "status": "In Violation",
-      "opened": "2026-12-04"
      }
     ]
    },
@@ -40012,57 +40057,6 @@
    "tags": []
   },
   {
-   "tag": "251666024",
-   "cid": "251666024",
-   "addr": "124 BOND ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "RODRIGUEZ EFRAIN RONDA",
-   "careof": "",
-   "mail": "124-126 BOND ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06114",
-   "occ": null,
-   "landuse": "RESIDENTIAL THREE FAMILY",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 3030,
-   "year": 1900,
-   "value": 243600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-05-28",
-   "sale_price": 396000,
-   "home_state": "CT",
-   "mkt": 243600,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open trash or overgrowth case"
-   ],
-   "signals": {
-    "nuisance": [
-     {
-      "sig": "nuisance",
-      "weight": 15,
-      "label": "open trash or overgrowth case",
-      "tag": "251666024",
-      "addr": "124 BOND ST",
-      "case": "ENF-HHS-EGD-2026-000283",
-      "kind": "Exterior Garbage or Debris",
-      "status": "In Violation",
-      "opened": "2026-12-08"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-08"
-  },
-  {
    "tag": "135382077",
    "cid": "135382077",
    "addr": "83 S WHITNEY ST",
@@ -43690,6 +43684,56 @@
    "as_of": "2026-12-17",
    "nfam": 1,
    "tags": []
+  },
+  {
+   "tag": "216105033",
+   "cid": "216105033",
+   "addr": "103 CHARLOTTE ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "LESLIE ARTHUR",
+   "careof": "",
+   "mail": "103 CHARLOTTE ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06112",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2855,
+   "year": 1920,
+   "value": 204200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2007-10-23",
+   "sale_price": 43000,
+   "home_state": "CT",
+   "mkt": 204200,
+   "score": 30,
+   "why": [
+    "open blight case"
+   ],
+   "signals": {
+    "blight": [
+     {
+      "sig": "blight",
+      "weight": 30,
+      "label": "open blight case",
+      "tag": "216105033",
+      "addr": "103 CHARLOTTE ST",
+      "case": "BRT-2026-000185",
+      "kind": "Blight Remediation Team",
+      "status": "In Violation",
+      "opened": "2026-12-16"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-16"
   },
   {
    "tag": "134389152",
@@ -52424,6 +52468,56 @@
    "tags": []
   },
   {
+   "tag": "251678211",
+   "cid": "251678211",
+   "addr": "56 BOND ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "SAMUELS JIMMY",
+   "careof": "",
+   "mail": "56 BOND ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06114",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1934,
+   "year": 1890,
+   "value": 157700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-10-19",
+   "sale_price": 326000,
+   "home_state": "CT",
+   "mkt": 157700,
+   "score": 25,
+   "why": [
+    "open housing code violation"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "251678211",
+      "addr": "56 BOND ST",
+      "case": "BLDG-CASE-26-000697",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-16"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-16"
+  },
+  {
    "tag": "256799055",
    "cid": "256799055",
    "addr": "176 VICTORIA RD",
@@ -52563,7 +52657,7 @@
       "addr": "219 CLEVELAND AVE",
       "case": "HCE-NUC-2026-001989",
       "kind": "Non-Urgent Case",
-      "status": "In Violation",
+      "status": "NOV Issued",
       "opened": "2026-11-30"
      }
     ]
