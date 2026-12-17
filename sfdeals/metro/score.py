@@ -20,13 +20,15 @@ BUILDER = re.compile(r"\b(HOMES? (OF|INC|LLC|CORP)|BUILDERS?|CONSTRUCTION|DEVELO
 
 def derived(p, rules, today_ms):
     """Signals read off the parcel record itself (building condition, deed type, no homestead...).
-    rule: {name, weight, label, field, in|contains, since_field?, since_days?}"""
+    rule: {name, weight, label, field, in|contains|match (regex on the upper-cased value), not_match?, since_field?, since_days?}"""
     out = {}
     x = p.get("x") or {}
     for r in rules:
         v = x.get(r["field"])
         sv = str(v or "").strip().upper()
-        hit = (sv in [o.upper() for o in r["in"]]) if "in" in r else (r["contains"].upper() in sv) if "contains" in r else bool(v)
+        hit = (sv in [o.upper() for o in r["in"]]) if "in" in r else (r["contains"].upper() in sv) if "contains" in r             else bool(re.search(r["match"], sv)) if "match" in r else bool(v)
+        if hit and r.get("not_match") and re.search(r["not_match"], sv):  # e.g. 'SMITH JOHN EST' is an estate, 'RUDD ESTATE LP' is not
+            hit = False
         if hit and r.get("since_field"):
             d = x.get(r["since_field"])
             hit = bool(d) and (today_ms - float(d)) / 86400000 <= r.get("since_days", 730)
