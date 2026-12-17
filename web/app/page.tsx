@@ -71,8 +71,8 @@ export default function Home() {
       <Hero pulse={pulse} chat={<ChatView variant="home" markets={am} hero={askHead} prompts={prompts} top={top} />} />
       <Reveal className="mt-6 md:mt-8">
         <section id="today" aria-label="Hottest deals and live public records" className="grid scroll-mt-20 grid-cols-1 gap-4 rounded-[28px] bg-raised p-4 text-text md:grid-cols-2 md:p-6 [&>*]:min-w-0">
-          <HotFeed items={hot} />
-          <Feed items={pulse.feed} recent7={pulse.recent7} />
+          <HotFeed items={hot} markets={am} />
+          <Feed items={pulse.feed} recent7={pulse.recent7} markets={am} />
         </section>
       </Reveal>
       <Reveal className="mt-6 md:mt-8">
