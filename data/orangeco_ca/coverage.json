@@ -1,11 +1,15 @@
 {
  "count": 81240,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Orange County",
+  "signal:Orange County:oc_ttc_delinquent_flag",
+  "step:signals"
+ ],
  "future_dates_rejected": 0,
  "hot": 2737,
  "market": "orangeco_ca",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: step:signals: 8612 rows, down more than 50% from 21823; parcels:Orange County: error: HTTP Error 500: Internal Server Error",
+ "stale_since": "2026-12-17T02:58:28Z",
+ "status": "stale",
  "updated": "2026-12-17T02:58:28Z"
 }

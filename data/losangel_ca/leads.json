@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-17",
- "updated": "2026-12-17T03:06:44Z",
+ "updated": "2026-12-17T04:45:22Z",
  "count": 79232,
  "hot": 43351,
  "leads": [
@@ -123821,6 +123821,75 @@
    "tags": []
   },
   {
+   "tag": "5211007031",
+   "cid": "5211007031",
+   "addr": "2205 LINCOLN PARK AVE",
+   "zip": "90031",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Four Units (Any Combination)",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1231,
+   "year": 1960,
+   "value": 255913,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 255913,
+   "score": 63,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "5211007031",
+      "addr": "",
+      "owed": 8548.11,
+      "since": "2026",
+      "defaults": "012"
+     }
+    ]
+   },
+   "as_of": "2026-12-17",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "2205 LINCOLN PARK AVE",
+      "zip": "90031",
+      "request": "Animal Complaint/Violation",
+      "opened": "2026-12-16T19:48:35.000",
+      "case": "05965820",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-16"
+  },
+  {
    "tag": "5083022005",
    "cid": "5083022005",
    "addr": "1321 KENISTON AVE",
@@ -159947,56 +160016,6 @@
       "owed": 1378.9,
       "since": "2026",
       "defaults": "001"
-     }
-    ]
-   },
-   "as_of": "2026-12-17",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "8636023033",
-   "cid": "8636023033",
-   "addr": "1021 KREGMONT DR",
-   "zip": "91741",
-   "county": "Los Angeles County",
-   "muni": "Glendora Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2139,
-   "year": 1973,
-   "value": 309978,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 309978,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "8636023033",
-      "addr": "",
-      "owed": 18335.01,
-      "since": "2026",
-      "defaults": "002"
      }
     ]
    },
