@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T03:57:42Z",
+ "updated": "2026-12-18T05:30:12Z",
  "count": 118729,
  "hot": 7851,
  "leads": [
@@ -189,8 +189,7 @@
     "absentee",
     "On 2026 tax sale list",
     "Receivership case open",
-    "Vacant building notice",
-    "City cleaning or boarding order"
+    "Vacant building notice"
    ],
    "signals": {
     "tax_sale": [
@@ -221,16 +220,6 @@
       "tag": "3960 029",
       "addr": "1725 E 32ND ST",
       "noticed": 1528989600000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3960 029",
-      "addr": "1725 E 32ND ST",
-      "type": "Cleaning"
      }
     ]
    },
@@ -6201,7 +6190,6 @@
     "On 2026 tax sale list",
     "Vacant building notice",
     "Open housing code case",
-    "City cleaning or boarding order",
     "investor owned"
    ],
    "signals": {
@@ -6234,16 +6222,6 @@
       "addr": "1730 N CAROLINE ST",
       "type": "HCD Sanitation Property",
       "date": "2025-06-09"
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1107 027",
-      "addr": "1730 N CAROLINE ST",
-      "type": "Cleaning"
      }
     ]
    },
@@ -8356,77 +8334,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2024-01-16",
-   "score_raw": 105
-  },
-  {
-   "tag": "2717A049",
-   "cid": "2717A049",
-   "addr": "4017 OAKFORD AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CANN, JAMES E",
-   "careof": "",
-   "mail": "P O BOX 11914",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2506,
-   "year": 1935,
-   "value": 69833,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1983-12-23",
-   "sale_price": 35000,
-   "home_state": "MD",
-   "mkt": 69833,
-   "score": 100,
-   "why": [
-    "absentee",
-    "City in rem tax foreclosure",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "inrem": [
-     {
-      "sig": "inrem",
-      "weight": 40,
-      "label": "City in rem tax foreclosure",
-      "tag": "2717A049",
-      "addr": "4017 OAKFORD AVE",
-      "status": "VBN - In Rem"
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2717A049",
-      "addr": "4017 OAKFORD AVE",
-      "noticed": 1705081620000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2717A049",
-      "addr": "4017 OAKFORD AVE",
-      "type": "Boarding"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2024-01-12",
    "score_raw": 105
   },
   {
@@ -13499,77 +13406,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2026-11-21"
-  },
-  {
-   "tag": "1741 074",
-   "cid": "1741 074",
-   "addr": "36 S CURLEY ST",
-   "zip": "21224",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "DAYSTAR HEALTHCARE LLC",
-   "careof": "",
-   "mail": "7120 SUSANS PASS ELKRIDGE MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1092,
-   "year": 1904,
-   "value": 149700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-08-11",
-   "sale_price": 120000,
-   "home_state": "MD",
-   "mkt": 149700,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1741 074",
-      "addr": "36 S CURLEY ST",
-      "lien": 3479.96
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1741 074",
-      "addr": "36 S CURLEY ST",
-      "noticed": 1788369000000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1741 074",
-      "addr": "36 S CURLEY ST",
-      "type": "Boarding"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-09-02"
   },
   {
    "tag": "2394 039",
@@ -31473,144 +31309,6 @@
    "last_sig": "2005-02-08"
   },
   {
-   "tag": "2213B020",
-   "cid": "2213B020",
-   "addr": "2631 EDMONDSON AVE",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PETTIGREW, CHARLES R PETTIGREW, BETTY A",
-   "careof": "",
-   "mail": "2631 EDMONDSON AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1464,
-   "year": 1920,
-   "value": 72500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1974-07-29",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 72500,
-   "score": 90,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2213B020",
-      "addr": "2631 EDMONDSON AVE",
-      "lien": 2462.76
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2213B020",
-      "addr": "2631 EDMONDSON AVE",
-      "noticed": 1794620040000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2213B020",
-      "addr": "2631 EDMONDSON AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-11-14"
-  },
-  {
-   "tag": "3402 019",
-   "cid": "3402 019",
-   "addr": "2736 PENNSYLVANIA AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "BARAKATAIN, HOSSEIN FOROUHAN, FARID",
-   "careof": "",
-   "mail": "2736 PENNSYLVANIA AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1148,
-   "year": 1920,
-   "value": 51500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-01-28",
-   "sale_price": 93500,
-   "home_state": "MD",
-   "mkt": 51500,
-   "score": 90,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "3402 019",
-      "addr": "2736 PENNSYLVANIA AVE",
-      "lien": 9044.87
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3402 019",
-      "addr": "2736 PENNSYLVANIA AVE",
-      "noticed": 1652287320000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3402 019",
-      "addr": "2736 PENNSYLVANIA AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2022-05-11"
-  },
-  {
    "tag": "2199H007",
    "cid": "2199H007",
    "addr": "128 S HILTON ST",
@@ -32023,6 +31721,65 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2024-01-14"
+  },
+  {
+   "tag": "2717A049",
+   "cid": "2717A049",
+   "addr": "4017 OAKFORD AVE",
+   "zip": "21215",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "CANN, JAMES E",
+   "careof": "",
+   "mail": "P O BOX 11914",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2506,
+   "year": 1935,
+   "value": 69833,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1983-12-23",
+   "sale_price": 35000,
+   "home_state": "MD",
+   "mkt": 69833,
+   "score": 90,
+   "why": [
+    "absentee",
+    "City in rem tax foreclosure",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "inrem": [
+     {
+      "sig": "inrem",
+      "weight": 40,
+      "label": "City in rem tax foreclosure",
+      "tag": "2717A049",
+      "addr": "4017 OAKFORD AVE",
+      "status": "VBN - In Rem"
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2717A049",
+      "addr": "4017 OAKFORD AVE",
+      "noticed": 1705081620000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2024-01-12"
   },
   {
    "tag": "7184 022",
@@ -37165,6 +36922,66 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-09-05"
+  },
+  {
+   "tag": "1741 074",
+   "cid": "1741 074",
+   "addr": "36 S CURLEY ST",
+   "zip": "21224",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "DAYSTAR HEALTHCARE LLC",
+   "careof": "",
+   "mail": "7120 SUSANS PASS ELKRIDGE MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1092,
+   "year": 1904,
+   "value": 149700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-08-11",
+   "sale_price": 120000,
+   "home_state": "MD",
+   "mkt": 149700,
+   "score": 80,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1741 074",
+      "addr": "36 S CURLEY ST",
+      "lien": 3479.96
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1741 074",
+      "addr": "36 S CURLEY ST",
+      "noticed": 1788369000000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-09-02"
   },
   {
    "tag": "3325 033",
@@ -56160,6 +55977,64 @@
    "last_sig": "2026-11-19"
   },
   {
+   "tag": "2213B020",
+   "cid": "2213B020",
+   "addr": "2631 EDMONDSON AVE",
+   "zip": "21223",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "PETTIGREW, CHARLES R PETTIGREW, BETTY A",
+   "careof": "",
+   "mail": "2631 EDMONDSON AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1464,
+   "year": 1920,
+   "value": 72500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1974-07-29",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 72500,
+   "score": 75,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2213B020",
+      "addr": "2631 EDMONDSON AVE",
+      "lien": 2462.76
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2213B020",
+      "addr": "2631 EDMONDSON AVE",
+      "noticed": 1794620040000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-14"
+  },
+  {
    "tag": "2295 043",
    "cid": "2295 043",
    "addr": "523 WILDWOOD PKWY",
@@ -65527,6 +65402,64 @@
    "last_sig": "2022-05-12"
   },
   {
+   "tag": "3402 019",
+   "cid": "3402 019",
+   "addr": "2736 PENNSYLVANIA AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "BARAKATAIN, HOSSEIN FOROUHAN, FARID",
+   "careof": "",
+   "mail": "2736 PENNSYLVANIA AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1148,
+   "year": 1920,
+   "value": 51500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-01-28",
+   "sale_price": 93500,
+   "home_state": "MD",
+   "mkt": 51500,
+   "score": 75,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "3402 019",
+      "addr": "2736 PENNSYLVANIA AVE",
+      "lien": 9044.87
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3402 019",
+      "addr": "2736 PENNSYLVANIA AVE",
+      "noticed": 1652287320000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2022-05-11"
+  },
+  {
    "tag": "2934 013",
    "cid": "2934 013",
    "addr": "3819 CHATHAM RD",
@@ -74262,124 +74195,6 @@
    "last_sig": "2026-01-09"
   },
   {
-   "tag": "6155 005",
-   "cid": "6155 005",
-   "addr": "508 N EAST AVE",
-   "zip": "21205",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "GARCIA, MANUEL FLORES",
-   "careof": "",
-   "mail": "0508 N EAST AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 976,
-   "year": 1924,
-   "value": 62000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-02-07",
-   "sale_price": 60000,
-   "home_state": "MD",
-   "mkt": 62000,
-   "score": 65,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "6155 005",
-      "addr": "508 N EAST AVE",
-      "noticed": 1748454720000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "6155 005",
-      "addr": "508 N EAST AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2025-05-28"
-  },
-  {
-   "tag": "3416 051",
-   "cid": "3416 051",
-   "addr": "2319 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HILL, ERIC V",
-   "careof": "",
-   "mail": "PO BOX 22182",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1472,
-   "year": 1907,
-   "value": 119767,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-12-01",
-   "sale_price": 10000,
-   "home_state": "MD",
-   "mkt": 119767,
-   "score": 65,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3416 051",
-      "addr": "2319 DRUID HILL AVE",
-      "noticed": 1726283760000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3416 051",
-      "addr": "2319 DRUID HILL AVE",
-      "type": "Boarding"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2024-09-14"
-  },
-  {
    "tag": "7245A005",
    "cid": "7245A005",
    "addr": "3609 ST MARGARET ST",
@@ -75412,7 +75227,6 @@
     "absentee",
     "Vacant building notice",
     "Open housing code case",
-    "City cleaning or boarding order",
     "investor owned"
    ],
    "signals": {
@@ -75435,16 +75249,6 @@
       "addr": "400 MOUNT HOLLY ST",
       "type": "Maintenance Structure",
       "date": ""
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "2298 013",
-      "addr": "400 MOUNT HOLLY ST",
-      "type": "Boarding"
      }
     ]
    },
@@ -75658,7 +75462,7 @@
       "label": "City cleaning or boarding order",
       "tag": "1677 060",
       "addr": "433 N CURLEY ST",
-      "type": "Boarding"
+      "type": "Cleaning"
      }
     ]
    },
@@ -93295,66 +93099,6 @@
    "last_sig": "2026-12-08"
   },
   {
-   "tag": "4747B029",
-   "cid": "4747B029",
-   "addr": "2741 CYLBURN AVE",
-   "zip": "21215",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MULTIPLE HOMES INC",
-   "careof": "",
-   "mail": "5220 FAIRLAWN AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1764,
-   "year": 1921,
-   "value": 147867,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-01",
-   "sale_price": 161700,
-   "home_state": "MD",
-   "mkt": 147867,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "4747B029",
-      "addr": "2741 CYLBURN AVE",
-      "noticed": 1791164220000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "4747B029",
-      "addr": "2741 CYLBURN AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-10-05"
-  },
-  {
    "tag": "3208 053",
    "cid": "3208 053",
    "addr": "1922 N FULTON AVE",
@@ -93413,66 +93157,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-10-02"
-  },
-  {
-   "tag": "3903 025",
-   "cid": "3903 025",
-   "addr": "3963 GREENMOUNT AVE",
-   "zip": "21218",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "CD&M REAL ESTATE INVESTMENTS, LLC",
-   "careof": "",
-   "mail": "6804 CHEROKEE DR",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 1584,
-   "year": 1920,
-   "value": 125100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-06-30",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 125100,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "3903 025",
-      "addr": "3963 GREENMOUNT AVE",
-      "noticed": 1781741100000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "3903 025",
-      "addr": "3963 GREENMOUNT AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-06-18"
   },
   {
    "tag": "2205 021",
@@ -101537,6 +101221,54 @@
    "last_sig": "2025-06-05"
   },
   {
+   "tag": "6155 005",
+   "cid": "6155 005",
+   "addr": "508 N EAST AVE",
+   "zip": "21205",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "GARCIA, MANUEL FLORES",
+   "careof": "",
+   "mail": "0508 N EAST AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 976,
+   "year": 1924,
+   "value": 62000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-02-07",
+   "sale_price": 60000,
+   "home_state": "MD",
+   "mkt": 62000,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "6155 005",
+      "addr": "508 N EAST AVE",
+      "noticed": 1748454720000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2025-05-28"
+  },
+  {
    "tag": "5798 059H",
    "cid": "5798 059H",
    "addr": "5133 HARFORD RD",
@@ -103119,6 +102851,54 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2024-10-24"
+  },
+  {
+   "tag": "3416 051",
+   "cid": "3416 051",
+   "addr": "2319 DRUID HILL AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "HILL, ERIC V",
+   "careof": "",
+   "mail": "PO BOX 22182",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1472,
+   "year": 1907,
+   "value": 119767,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1988-12-01",
+   "sale_price": 10000,
+   "home_state": "MD",
+   "mkt": 119767,
+   "score": 50,
+   "why": [
+    "absentee",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "3416 051",
+      "addr": "2319 DRUID HILL AVE",
+      "noticed": 1726283760000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2024-09-14"
   },
   {
    "tag": "1149B032",
@@ -117435,64 +117215,6 @@
    "last_sig": "2026-10-05"
   },
   {
-   "tag": "7446 041",
-   "cid": "7446 041",
-   "addr": "2316 SIDNEY AVE",
-   "zip": "21230",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "PRATHER, JOSIE M",
-   "careof": "",
-   "mail": "2316 SIDNEY AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1120,
-   "year": 1920,
-   "value": 70200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1987-03-05",
-   "sale_price": 19500,
-   "home_state": "MD",
-   "mkt": 70200,
-   "score": 45,
-   "why": [
-    "Vacant building notice",
-    "City cleaning or boarding order"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "7446 041",
-      "addr": "2316 SIDNEY AVE",
-      "noticed": 1782067860000
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "7446 041",
-      "addr": "2316 SIDNEY AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-06-21"
-  },
-  {
    "tag": "2800 009",
    "cid": "2800 009",
    "addr": "3401 WALBROOK AVE",
@@ -117541,7 +117263,7 @@
       "label": "City cleaning or boarding order",
       "tag": "2800 009",
       "addr": "3401 WALBROOK AVE",
-      "type": "Boarding"
+      "type": "Cleaning"
      }
     ]
    },
@@ -141842,6 +141564,159 @@
       "tag": "1510 030",
       "addr": "1427 N DECKER AVE",
       "type": "HCD Sanitation Property",
+      "date": ""
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "1135 024",
+   "cid": "1135 024",
+   "addr": "1431 N CENTRAL AVE",
+   "zip": "21202",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "BRASWELL, CHRISTOPHER L BRASWELL, MARVIN",
+   "careof": "",
+   "mail": "6 ASGARD CT",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 5042,
+   "year": 1890,
+   "value": 150867,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-10-26",
+   "sale_price": 150000,
+   "home_state": "MD",
+   "mkt": 150867,
+   "score": 45,
+   "why": [
+    "absentee",
+    "Open housing code case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "1135 024",
+      "addr": "1431 N CENTRAL AVE",
+      "type": "HCD Sanitation Property",
+      "date": ""
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "1510 032",
+   "cid": "1510 032",
+   "addr": "1431 N DECKER AVE",
+   "zip": "21213",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "IMANOEL, BABAK",
+   "careof": "",
+   "mail": "3126 ENCLAVE CT",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 1326,
+   "year": 1945,
+   "value": 130767,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-04-12",
+   "sale_price": 126500,
+   "home_state": "MD",
+   "mkt": 130767,
+   "score": 45,
+   "why": [
+    "absentee",
+    "Open housing code case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "1510 032",
+      "addr": "1431 N DECKER AVE",
+      "type": "HCD Sanitation Property",
+      "date": ""
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "1510 032",
+      "addr": "1431 N DECKER AVE",
+      "type": "HCD Sanitation Property",
+      "date": ""
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "2275A066",
+   "cid": "2275A066",
+   "addr": "145 N MONASTERY AVE",
+   "zip": "21229",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "HAMMOND, SHERIDA JAYWANA",
+   "careof": "",
+   "mail": "0145 N MONASTERY AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1080,
+   "year": 1932,
+   "value": 95200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-03",
+   "sale_price": 214000,
+   "home_state": "MD",
+   "mkt": 95200,
+   "score": 45,
+   "why": [
+    "absentee",
+    "Open housing code case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "2275A 066",
+      "addr": "145 N MONASTERY AVE",
+      "type": "Vacant Building",
       "date": ""
      }
     ]
