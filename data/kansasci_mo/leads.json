@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T21:18:53Z",
- "count": 41125,
- "hot": 4090,
+ "updated": "2026-12-18T21:57:11Z",
+ "count": 41122,
+ "hot": 4089,
  "leads": [
   {
    "tag": "47012",
@@ -271,112 +271,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-04-02",
-   "score_raw": 110
-  },
-  {
-   "tag": "11651",
-   "cid": "11651",
-   "addr": "2300 E 9TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Olive Park Village MO",
-   "careof": "",
-   "mail": "127 PUBLIC SQ 1300 KEY TOWER",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44114",
-   "occ": null,
-   "landuse": 1125,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 91219,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 91219,
-   "score": 100,
-   "why": [
-    "absentee",
-    "out of state",
-    "dangerous building case (city)",
-    "fire damage case (city)",
-    "open property maintenance case (city)",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 45,
-      "label": "dangerous building case (city)",
-      "tag": "11651",
-      "addr": "2302 E 9TH ST",
-      "case": "NPDDB-2026-00073",
-      "kind": "NPD - Dangerous Buildings",
-      "status": "In-Violation",
-      "opened": 1772185818000
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage case (city)",
-      "tag": "11651",
-      "addr": "2302 E 9TH ST",
-      "case": "CPIN-FD-2026-00083",
-      "kind": "CPIN - Fire Damage",
-      "status": "In-Violation",
-      "opened": 1771847660000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "11651",
-      "addr": "2310 E 9TH ST",
-      "case": "NPD-2024-06081",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1717803807000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "11651",
-      "addr": "2324 E 9TH ST",
-      "case": "NPD-2025-04892",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1746477214000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "11651",
-      "addr": "801 PARK AVE",
-      "case": "NPD-2025-16375",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1761829316000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-02-27",
    "score_raw": 110
   },
   {
@@ -957,6 +851,97 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-10"
+  },
+  {
+   "tag": "11651",
+   "cid": "11651",
+   "addr": "2300 E 9TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Olive Park Village MO",
+   "careof": "",
+   "mail": "127 PUBLIC SQ 1300 KEY TOWER",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44114",
+   "occ": null,
+   "landuse": 1125,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 91219,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 91219,
+   "score": 90,
+   "why": [
+    "absentee",
+    "out of state",
+    "fire damage case (city)",
+    "open property maintenance case (city)",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "11651",
+      "addr": "2302 E 9TH ST",
+      "case": "CPIN-FD-2026-00083",
+      "kind": "CPIN - Fire Damage",
+      "status": "In-Violation",
+      "opened": 1771847660000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "11651",
+      "addr": "2310 E 9TH ST",
+      "case": "NPD-2024-06081",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1717803807000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "11651",
+      "addr": "2324 E 9TH ST",
+      "case": "NPD-2025-04892",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1746477214000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "11651",
+      "addr": "801 PARK AVE",
+      "case": "NPD-2025-16375",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1761829316000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-02-23"
   },
   {
    "tag": "35447",
@@ -12445,6 +12430,58 @@
    "last_sig": "2025-12-06"
   },
   {
+   "tag": "117378",
+   "cid": "117378",
+   "addr": "2007 E 81ST TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Revite LLC",
+   "careof": "",
+   "mail": "47 E 32ND ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64111",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 11398,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 11398,
+   "score": 50,
+   "why": [
+    "absentee",
+    "dangerous building case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 45,
+      "label": "dangerous building case (city)",
+      "tag": "117378",
+      "addr": "2007 E 81ST TER",
+      "case": "NPDDB-2026-00344",
+      "kind": "NPD - Dangerous Buildings",
+      "status": "In-Violation",
+      "opened": 1797629394000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-18"
+  },
+  {
    "tag": "28873",
    "cid": "28873",
    "addr": "3719 S BENTON AVE",
@@ -15233,7 +15270,7 @@
       "addr": "8617 E 97TH TER",
       "case": "NPD-2026-19135",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1796945355000
      }
     ]
@@ -41417,84 +41454,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-16"
-  },
-  {
-   "tag": "56810",
-   "cid": "56810",
-   "addr": "6700 E 96TH TER",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Csma Blt LLC",
-   "careof": "",
-   "mail": "1850 PARKWAY PL",
-   "mail_city": "Marietta",
-   "mail_state": "GA",
-   "mail_zip": "30067",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 16764,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 16764,
-   "score": 40,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "56810",
-      "addr": "6700 E 96TH TER",
-      "case": "NPD-2026-19201",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797286384000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "56810",
-      "addr": "6700 E 96TH TER",
-      "case": "NPD-2026-19223",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797360117000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "56810",
-      "addr": "6700 E 96TH TER",
-      "case": "NPD-2026-12808",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1785760130000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-15"
   },
   {
    "tag": "64393",
@@ -99889,59 +99848,6 @@
    "last_sig": "2026-06-12"
   },
   {
-   "tag": "133384",
-   "cid": "133384",
-   "addr": "4105 OAK ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Descott Holdings LLC",
-   "careof": "",
-   "mail": "5400 JOHNSON DR",
-   "mail_city": "Mission",
-   "mail_state": "KS",
-   "mail_zip": "66205",
-   "occ": null,
-   "landuse": 1122,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 23608,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 23608,
-   "score": 30,
-   "why": [
-    "absentee",
-    "out of state",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "133384",
-      "addr": "4105 OAK ST",
-      "case": "NPD-2026-08356",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1781264202000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-06-12"
-  },
-  {
    "tag": "37811",
    "cid": "37811",
    "addr": "4215 E 54TH ST",
@@ -115356,6 +115262,56 @@
    "last_sig": "2021-05-20"
   },
   {
+   "tag": "236831",
+   "cid": "236831",
+   "addr": "8107 NE 102ND TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Jimenez Marco A & Sarah P",
+   "careof": "",
+   "mail": "8107 NE 102ND TER",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64157",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 41360,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 41360,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "236831",
+      "addr": "8107 NE 102ND TER",
+      "case": "NPD-2026-19307",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797846673000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-18"
+  },
+  {
    "tag": "101136",
    "cid": "101136",
    "addr": "1201 NE 114TH ST",
@@ -130584,5 +130540,5 @@
    "last_sig": "2026-06-03"
   }
  ],
- "absentee_only": 37035
+ "absentee_only": 37033
 }
