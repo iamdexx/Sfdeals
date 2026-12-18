@@ -1,6 +1,9 @@
 {
  "count": 127566,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Suffolk County (Brookhaven)",
+  "signal:Suffolk County (Brookhaven):condition"
+ ],
  "future_dates_rejected": 2,
  "hot": 4349,
  "layer_edited": null,
@@ -8,8 +11,8 @@
  "newest_sale_date": "2026-12-16",
  "recency": "ok",
  "recency_checked": "2026-12-18",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Suffolk County (Brookhaven):condition: error: <urlopen error timed out>; parcels:Suffolk County (Brookhaven): error: skipped: host gis.brookhavenny.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried",
+ "stale_since": "2026-12-18T22:07:09Z",
+ "status": "stale",
  "updated": "2026-12-18T22:07:09Z"
 }
