@@ -1,6 +1,11 @@
 {
  "count": 22817,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Monroe County (City of Rochester)",
+  "signal:Monroe County (City of Rochester):code_case",
+  "signal:Monroe County (City of Rochester):demolish",
+  "signal:Monroe County (City of Rochester):tax_late"
+ ],
  "future_dates_rejected": 0,
  "hot": 5939,
  "layer_edited": null,
@@ -8,8 +13,8 @@
  "newest_sale_date": "2026-11-18",
  "recency": "ok",
  "recency_checked": "2026-12-18",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Monroe County (City of Rochester):demolish: error: <urlopen error timed out>; signal:Monroe County (City of Rochester):code_case: error: skipped: host maps.cityofrochester.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried; signa",
+ "stale_since": "2026-12-18T10:25:53Z",
+ "status": "stale",
  "updated": "2026-12-18T10:25:53Z"
 }

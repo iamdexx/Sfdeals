@@ -1,6 +1,10 @@
 {
  "count": 26184,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Greenville County",
+  "signal:Greenville County:estate_owner",
+  "signal:Greenville County:life_estate"
+ ],
  "future_dates_rejected": 0,
  "hot": 401,
  "layer_edited": null,
@@ -8,8 +12,8 @@
  "newest_sale_date": "2026-12-16",
  "recency": "ok",
  "recency_checked": "2026-12-18",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Greenville County:estate_owner: error: HTTP Error 403: Forbidden; signal:Greenville County:life_estate: error: HTTP Error 403: Forbidden; parcels:Greenville County: error: HTTP Error 403: Forbidden",
+ "stale_since": "2026-12-18T10:20:45Z",
+ "status": "stale",
  "updated": "2026-12-18T10:20:45Z"
 }

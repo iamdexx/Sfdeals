@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T10:24:18Z",
- "count": 149812,
- "hot": 22754,
+ "updated": "2026-12-18T17:30:37Z",
+ "count": 149813,
+ "hot": 22755,
  "leads": [
   {
    "tag": "252456300",
@@ -12169,6 +12169,103 @@
    "score_raw": 120
   },
   {
+   "tag": "871533430",
+   "cid": "871533430",
+   "addr": "3013 KENSINGTON AVE",
+   "zip": "19134",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "RIVERA KORY",
+   "careof": "",
+   "mail": "2140 N 4TH ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19122",
+   "occ": null,
+   "landuse": "ROW MIXED-COM/RES-BLT AS RES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1920,
+   "year": 1915,
+   "value": 63300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-10-22",
+   "sale_price": 50000,
+   "home_state": "PA",
+   "mkt": 63300,
+   "score": 100,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "871533430",
+      "addr": "3013 KENSINGTON AVE",
+      "case": "660120",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2018-10-20"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "871533430",
+      "addr": "3013 KENSINGTON AVE",
+      "case": "CF-2025-088116",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=906803629&hash=7E56BCFE17BE219900523C00A1AAE7F927D86C25630B39F8FAAD0AE177A0D6C5",
+      "date": "2025-08-18"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "871533430",
+      "addr": "3013 KENSINGTON AVE",
+      "case": "CF-2025-088116",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=906803629&hash=7E56BCFE17BE219900523C00A1AAE7F927D86C25630B39F8FAAD0AE177A0D6C5",
+      "date": "2025-08-18"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "871533430",
+      "addr": "3013 KENSINGTON AVE",
+      "kind": "ROW W-OFF/STR 2STY MASONR",
+      "date": "2026-12-15"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 120
+  },
+  {
    "tag": "441214500",
    "cid": "441214500",
    "addr": "307 N 54TH ST",
@@ -23450,6 +23547,104 @@
    "score_raw": 110
   },
   {
+   "tag": "884342025",
+   "cid": "884342025",
+   "addr": "4945-51 WAKEFIELD ST",
+   "zip": "19144",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "UNITED FOR A BETTER COMMUNITY DEVELOPMEN",
+   "careof": "",
+   "mail": "330 E PRICE ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19144",
+   "occ": null,
+   "landuse": "LOFT (INDUSTRIAL)",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 9545,
+   "year": 1920,
+   "value": 381800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-10-30",
+   "sale_price": 145000,
+   "home_state": "PA",
+   "mkt": 381800,
+   "score": 100,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "EXTERIOR STRUCTURE ROOF DRAINAGE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "kind": "IND. LGHT MFG MASONRY",
+      "date": "2026-12-15"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 110
+  },
+  {
    "tag": "871517790",
    "cid": "871517790",
    "addr": "5014 GERMANTOWN AVE",
@@ -29273,104 +29468,6 @@
       "tag": "871118250",
       "addr": "2955 FRANKFORD AVE",
       "kind": "STR/OFF+APTS 3STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-15",
-   "score_raw": 105
-  },
-  {
-   "tag": "871533430",
-   "cid": "871533430",
-   "addr": "3013 KENSINGTON AVE",
-   "zip": "19134",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "PRESTIGE REALTY CORP",
-   "careof": "",
-   "mail": "2140 N 4TH ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19122",
-   "occ": null,
-   "landuse": "ROW MIXED-COM/RES-BLT AS RES",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1920,
-   "year": 1915,
-   "value": 63300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-10-22",
-   "sale_price": 50000,
-   "home_state": "PA",
-   "mkt": 63300,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "871533430",
-      "addr": "3013 KENSINGTON AVE",
-      "case": "660120",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2018-10-20"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "871533430",
-      "addr": "3013 KENSINGTON AVE",
-      "case": "CF-2025-088116",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=906803629&hash=7E56BCFE17BE219900523C00A1AAE7F927D86C25630B39F8FAAD0AE177A0D6C5",
-      "date": "2025-08-18"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "871533430",
-      "addr": "3013 KENSINGTON AVE",
-      "case": "CF-2025-088116",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=906803629&hash=7E56BCFE17BE219900523C00A1AAE7F927D86C25630B39F8FAAD0AE177A0D6C5",
-      "date": "2025-08-18"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871533430",
-      "addr": "3013 KENSINGTON AVE",
-      "kind": "ROW W-OFF/STR 2STY MASONR",
       "date": "2026-12-15"
      }
     ],
@@ -155180,94 +155277,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "884342025",
-   "cid": "884342025",
-   "addr": "4945-51 WAKEFIELD ST",
-   "zip": "19144",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "UNITED FOR A BETTER COMMUNITY DEVELOPMEN",
-   "careof": "",
-   "mail": "330 E PRICE ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19144",
-   "occ": null,
-   "landuse": "LOFT (INDUSTRIAL)",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 9545,
-   "year": 1920,
-   "value": 381800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-10-30",
-   "sale_price": 145000,
-   "home_state": "PA",
-   "mkt": 381800,
-   "score": 75,
-   "why": [
-    "absentee",
-    "L&I court case open against the owner",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "EXTERIOR STRUCTURE ROOF DRAINAGE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "kind": "IND. LGHT MFG MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "123129700",
    "cid": "123129700",
    "addr": "5012 GERMANTOWN AVE",
@@ -214727,76 +214736,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "884344840",
-   "cid": "884344840",
-   "addr": "4273R FRANKFORD AVE",
-   "zip": "19124",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "DEFULGENTIS ALEXANDER",
-   "careof": "",
-   "mail": "4273R FRANKFORD AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19124",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 6117,
-   "year": 1922,
-   "value": 381700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2004-07-16",
-   "sale_price": 99900,
-   "home_state": "PA",
-   "mkt": 381700,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "vacant (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884344840",
-      "addr": "4273R FRANKFORD AVE",
-      "case": "CF-2026-041358",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2026-04-25"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884344840",
-      "addr": "4273R FRANKFORD AVE",
-      "kind": "IND.LOFT MASONRY",
-      "date": "2026-12-15"
-     }
-    ],
-    "vacant_cond": [
-     {
-      "sig": "vacant_cond",
-      "weight": 25,
-      "label": "vacant (assessor exterior condition)",
-      "value": "6"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "062217000",
    "cid": "062217000",
    "addr": "4275 VIOLA ST",
@@ -223957,6 +223896,103 @@
       "tag": "604159800",
       "addr": "5828 SANSOM ST",
       "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
+   "tag": "591226800",
+   "cid": "591226800",
+   "addr": "5838 BRUSH RD",
+   "zip": "19138",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "ACKISS RONNIE E",
+   "careof": "",
+   "mail": "5838 BRUSH RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19138",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1220,
+   "year": 1915,
+   "value": 175200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1999-02-12",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 175200,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "591226800",
+      "addr": "5838 BRUSH RD",
+      "case": "CF-2025-136829",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2025-12-25"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "591226800",
+      "addr": "5838 BRUSH RD",
+      "case": "CF-2026-086404",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1007671302&hash=8A1FB94EDA07CE52CCD33E3F3D843798A37E4B41538C1866A4D7A3D7E515DA26",
+      "date": "2026-07-13"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "591226800",
+      "addr": "5838 BRUSH RD",
+      "case": "CF-2026-086404",
+      "kind": "VACANT & OPEN PROPERTIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1007671302&hash=8A1FB94EDA07CE52CCD33E3F3D843798A37E4B41538C1866A4D7A3D7E515DA26",
+      "date": "2026-07-13"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "591226800",
+      "addr": "5838 BRUSH RD",
+      "case": "CF-2026-086415",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1006895412&hash=C35E04D4EAA29ED68E5EB65BCDA2C5D093050F94489341F9C4C62D8F43EEAB32",
+      "date": "2026-07-13"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "591226800",
+      "addr": "5838 BRUSH RD",
+      "kind": "ROW B/GAR 2STY MASONRY",
       "date": "2026-12-15"
      }
     ]

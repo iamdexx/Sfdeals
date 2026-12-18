@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T10:21:34Z",
- "count": 13949,
- "hot": 1868,
+ "updated": "2026-12-18T17:31:05Z",
+ "count": 13948,
+ "hot": 1866,
  "leads": [
   {
    "tag": "5802    0904",
@@ -16445,65 +16445,6 @@
       "tag": "0363    0007",
       "addr": "913 R ST NW WASHINGTON DC",
       "owed": 40760.08,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": []
-  },
-  {
-   "tag": "0933    0031",
-   "cid": "0933    0031",
-   "addr": "915 I ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "DELOACH, PERRY",
-   "careof": "",
-   "mail": "915 I ST NE",
-   "mail_city": "Washington Dc 20002-3745",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 671010,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 671010,
-   "score": 60,
-   "why": [
-    "vacant building (city tax class 3)",
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "0933    0031",
-      "addr": "915 I ST NE WASHINGTON DC",
-      "owed": 53821.22,
-      "tax_class": "3"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "0933    0031",
-      "addr": "915 I ST NE WASHINGTON DC",
-      "owed": 53821.22,
       "tax_class": "3"
      }
     ]
@@ -34067,54 +34008,6 @@
    "tags": []
   },
   {
-   "tag": "0909    0068",
-   "cid": "0909    0068",
-   "addr": "811 W VIRGINIA AVE NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "JACKSON, HAROLD",
-   "careof": "",
-   "mail": "12110 CRESTWOOD TURN",
-   "mail_city": "Brandywine Md 20613-5722",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 643470,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2018-04-09",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 643470,
-   "score": 50,
-   "why": [
-    "absentee",
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "0909    0068",
-      "addr": "811 W VIRGINIA AVE NE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "3025    0049",
    "cid": "3025    0049",
    "addr": "812 UPSHUR ST NW",
@@ -43730,6 +43623,65 @@
       "addr": "869 ADRIAN ST SE WASHINGTON DC",
       "owed": 15412.35,
       "tax_class": "4"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "0933    0031",
+   "cid": "0933    0031",
+   "addr": "915 I ST NE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "DELOACH, PERRY",
+   "careof": "",
+   "mail": "915 I ST NE",
+   "mail_city": "Washington Dc 20002-3745",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 671010,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "DC",
+   "mkt": 671010,
+   "score": 45,
+   "why": [
+    "tax sale flag on the tax record",
+    "back taxes owed from last year"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax sale flag on the tax record",
+      "tag": "0933    0031",
+      "addr": "915 I ST NE WASHINGTON DC",
+      "owed": 37213.72,
+      "tax_class": "1B"
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "back taxes owed from last year",
+      "tag": "0933    0031",
+      "addr": "915 I ST NE WASHINGTON DC",
+      "owed": 37213.72,
+      "tax_class": "1B"
      }
     ]
    },
@@ -53577,7 +53529,7 @@
       "label": "vacant building (city tax class 3)",
       "tag": "2965    0006",
       "addr": "7109 GEORGIA AVE NW WASHINGTON DC",
-      "owed": 20200.51,
+      "owed": 34654.34,
       "tax_class": "3"
      }
     ]
@@ -65793,53 +65745,6 @@
    "tags": []
   },
   {
-   "tag": "2759E   0005",
-   "cid": "2759E   0005",
-   "addr": "1905 TULIP ST NW",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "PATRICK, KEISHA",
-   "careof": "",
-   "mail": "1905 TULIP ST NW",
-   "mail_city": "Washington Dc 20012-1046",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Det",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 1212430,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-08-26",
-   "sale_price": 1250000,
-   "home_state": "DC",
-   "mkt": 1212430,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "2759E   0005",
-      "addr": "1905 TULIP ST NW WASHINGTON DC",
-      "owed": 4644.37,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "5605    0150",
    "cid": "5605    0150",
    "addr": "1910 14TH ST SE",
@@ -68887,6 +68792,53 @@
       "tag": "0969    0087",
       "addr": "235 11TH ST SE WASHINGTON DC",
       "owed": 27538.26,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "3111    0041",
+   "cid": "3111    0041",
+   "addr": "24 RHODE ISLAND AVE NW",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "JEFFERSON, ALICIA",
+   "careof": "",
+   "mail": "24 RHODE ISLAND AVE NW",
+   "mail_city": "Washington Dc 20001-1007",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 841780,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-02",
+   "sale_price": null,
+   "home_state": "DC",
+   "mkt": 841780,
+   "score": 30,
+   "why": [
+    "back taxes owed from last year"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "back taxes owed from last year",
+      "tag": "3111    0041",
+      "addr": "24 RHODE ISLAND AVE NW WASHINGTON DC",
+      "owed": 10940.23,
       "tax_class": "1B"
      }
     ]
@@ -75543,53 +75495,6 @@
       "tag": "1314    0119",
       "addr": "3736 W ST NW WASHINGTON DC",
       "owed": 10633.74,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "3398    0028",
-   "cid": "3398    0028",
-   "addr": "38 HAMILTON ST NW",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "BARNES, ALMA A",
-   "careof": "",
-   "mail": "38 HAMILTON ST NW",
-   "mail_city": "Washington Dc 20011-3312",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 729330,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 729330,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "3398    0028",
-      "addr": "38 HAMILTON ST NW WASHINGTON DC",
-      "owed": 3117.13,
       "tax_class": "1B"
      }
     ]
@@ -93645,5 +93550,5 @@
    "tags": []
   }
  ],
- "absentee_only": 12081
+ "absentee_only": 12082
 }
