@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T17:28:07Z",
- "count": 41136,
+ "updated": "2026-12-18T17:55:44Z",
+ "count": 41134,
  "hot": 4101,
  "leads": [
   {
@@ -2641,71 +2641,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2024-01-02"
-  },
-  {
-   "tag": "41381",
-   "cid": "41381",
-   "addr": "4125 ST JOHN AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Mireles Amelia",
-   "careof": "",
-   "mail": "1034 WOODLAND AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64106",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 33712,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 33712,
-   "score": 65,
-   "why": [
-    "absentee",
-    "vacant: board up, open to entry or unregistered vacant (city)",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant: board up, open to entry or unregistered vacant (city)",
-      "tag": "41381",
-      "addr": "4125 ST JOHN AVE",
-      "case": "NPDBU-2026-01155",
-      "kind": "NPD - Board Up",
-      "status": "Pending Investigation",
-      "opened": 1797607045000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "41381",
-      "addr": "4125 ST JOHN AVE",
-      "case": "NPD-2025-01727",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1741384934000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-18"
   },
   {
    "tag": "59563",
@@ -41443,6 +41378,58 @@
    "last_sig": "2026-12-18"
   },
   {
+   "tag": "117378",
+   "cid": "117378",
+   "addr": "2007 E 81ST TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Revite LLC",
+   "careof": "",
+   "mail": "47 E 32ND ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64111",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 11398,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 11398,
+   "score": 40,
+   "why": [
+    "absentee",
+    "fire damage case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "117378",
+      "addr": "2007 E 81ST TER",
+      "case": "CPIN-FD-2026-00414",
+      "kind": "CPIN - Fire Damage",
+      "status": "Case Pending",
+      "opened": 1797593640000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-18"
+  },
+  {
    "tag": "129235",
    "cid": "129235",
    "addr": "3499 WYOMING ST",
@@ -75221,6 +75208,57 @@
    "last_sig": "2025-03-07"
   },
   {
+   "tag": "41381",
+   "cid": "41381",
+   "addr": "4125 ST JOHN AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Mireles Amelia",
+   "careof": "",
+   "mail": "1034 WOODLAND AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64106",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 33712,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 33712,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "41381",
+      "addr": "4125 ST JOHN AVE",
+      "case": "NPD-2025-01727",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1741384934000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2025-03-07"
+  },
+  {
    "tag": "39748",
    "cid": "39748",
    "addr": "537 TROOST AVE",
@@ -77106,57 +77144,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2024-04-29"
-  },
-  {
-   "tag": "10616",
-   "cid": "10616",
-   "addr": "719 PROSPECT AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Farah Jama Abdiwali",
-   "careof": "",
-   "mail": "3228 MOHAWK LN",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64116",
-   "occ": null,
-   "landuse": 1122,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 26178,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 26178,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "10616",
-      "addr": "719 PROSPECT AVE",
-      "case": "NPD-2024-04788",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1714156877000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2024-04-26"
   },
   {
    "tag": "39954",
@@ -80979,58 +80966,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1796244749000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-02"
-  },
-  {
-   "tag": "104977",
-   "cid": "104977",
-   "addr": "1319 E 59TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Marvest LLC",
-   "careof": "",
-   "mail": "PO BOX 1",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64114",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 8472,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 8472,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "104977",
-      "addr": "1319 E 59TH ST",
-      "case": "NPD-2026-18902",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1796227398000
      }
     ]
    },
@@ -130642,7 +130577,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-06-08"
+  },
+  {
+   "tag": "236361",
+   "cid": "236361",
+   "addr": "11313 N MAIN ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Sissel Harrison",
+   "careof": "",
+   "mail": "11313 N MAIN ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64155",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 25160,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 25160,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "236361",
+      "addr": "11313 N MAIN ST",
+      "case": "NPD-2026-07800",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1780744626000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-06"
   }
  ],
- "absentee_only": 37035
+ "absentee_only": 37033
 }
