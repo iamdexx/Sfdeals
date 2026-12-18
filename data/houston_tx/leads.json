@@ -1,9 +1,111 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T01:08:16Z",
- "count": 251987,
- "hot": 41920,
+ "updated": "2026-12-18T01:35:59Z",
+ "count": 251999,
+ "hot": 41949,
  "leads": [
+  {
+   "tag": "0810210000032",
+   "cid": "0810210000032",
+   "addr": "3125 CORKSIE ST",
+   "zip": "77051",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "JONES EARL JR",
+   "careof": "",
+   "mail": "1514 QUAIL TRACE DR",
+   "mail_city": "Missouri City",
+   "mail_state": "TX",
+   "mail_zip": "77489",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 121510,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2008-09-09",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 121510,
+   "score": 100,
+   "why": [
+    "absentee",
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0810210000032",
+      "addr": "",
+      "due": 698.25,
+      "suit": "A:202546384",
+      "homestead": null
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0810210000032",
+      "addr": "",
+      "due": 698.25,
+      "suit": "A:202546384",
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "810210000032",
+      "addr": "3125 CORKSIE ST",
+      "case": "2600397087",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1796065442000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "810210000032",
+      "addr": "3125 CORKSIE ST",
+      "case": "2600375545",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1794262863000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "810210000032",
+      "addr": "3125 CORKSIE ST",
+      "case": "2600397085",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1796065388000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-30"
+  },
   {
    "tag": "0903880000011",
    "cid": "0903880000011",
@@ -464,6 +566,83 @@
    "last_sig": "2026-10-05"
   },
   {
+   "tag": "0835200000020",
+   "cid": "0835200000020",
+   "addr": "809 E WELLINGTON ST",
+   "zip": "77076",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "VEGA LINDA K",
+   "careof": "",
+   "mail": "301 COMAL DR",
+   "mail_city": "Huntsville",
+   "mail_state": "TX",
+   "mail_zip": "77340",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 226129,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2001-04-06",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 226129,
+   "score": 100,
+   "why": [
+    "absentee",
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0835200000020",
+      "addr": "",
+      "due": 1337.56,
+      "suit": "A:202514026",
+      "homestead": null
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0835200000020",
+      "addr": "",
+      "due": 1337.56,
+      "suit": "A:202514026",
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "835200000020",
+      "addr": "809 E WELLINGTON ST",
+      "case": "2600314153",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1790102727000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-09-22"
+  },
+  {
    "tag": "0660550050229",
    "cid": "0660550050229",
    "addr": "6302 TORREON ST",
@@ -863,6 +1042,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1786375304000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "540790000001",
+      "addr": "1820 DUNSTAN RD",
+      "case": "2600205704",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1782317982000
      }
     ],
     "nuisance_case": [
@@ -1610,6 +1800,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1773291333000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "202120000019",
+      "addr": "1028 YALE ST",
+      "case": "2600082098",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1773179280000
      }
     ]
    },
@@ -2153,6 +2354,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1794421856000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "834860000028",
+      "addr": "3325 AIRPORT BLVD",
+      "case": "2600288070",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1788271529000
      }
     ],
     "nuisance_case": [
@@ -2173,6 +2385,70 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-11"
+  },
+  {
+   "tag": "0660550150036",
+   "cid": "0660550150036",
+   "addr": "2101 LINDER ST",
+   "zip": "77026",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "JONES MAURINE R",
+   "careof": "",
+   "mail": "117 CEDAR HEIGHTS DR",
+   "mail_city": "Palestine",
+   "mail_state": "TX",
+   "mail_zip": "75803",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 119778,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1995-01-21",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 119778,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0660550150036",
+      "addr": "",
+      "due": 733.11,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "660550150036",
+      "addr": "2101 LINDER ST",
+      "case": "2600363845",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1793393285000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-10-30"
   },
   {
    "tag": "1154200480013",
@@ -3054,6 +3330,70 @@
    "last_sig": "2026-07-25"
   },
   {
+   "tag": "0131650000014",
+   "cid": "0131650000014",
+   "addr": "508 N NAGLE ST",
+   "zip": "77003",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "SALAZAR REFUGIO",
+   "careof": "",
+   "mail": "1443 PEARSON ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77023",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 297559,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-10-07",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 297559,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0131650000014",
+      "addr": "",
+      "due": 1453.01,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "131650000014",
+      "addr": "508 N NAGLE ST",
+      "case": "2600235818",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1784584991000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-07-20"
+  },
+  {
    "tag": "0642250140007",
    "cid": "0642250140007",
    "addr": "986 SHEFFIELD BLVD",
@@ -3338,6 +3678,70 @@
    "last_sig": "2026-06-13"
   },
   {
+   "tag": "0974410000031",
+   "cid": "0974410000031",
+   "addr": "5331 BUNGALOW LN",
+   "zip": "77048",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "DICKSON ROBERT L II",
+   "careof": "",
+   "mail": "3934 ROSENEATH DR",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77021",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 146500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1989-08-17",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 146500,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0974410000031",
+      "addr": "",
+      "due": 848.06,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "974410000031",
+      "addr": "5331 BUNGALOW LN",
+      "case": "2600192121",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1781374875000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-06-13"
+  },
+  {
    "tag": "1449720010003",
    "cid": "1449720010003",
    "addr": "9132 PEMBROOK ST",
@@ -3400,6 +3804,84 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-06-12"
+  },
+  {
+   "tag": "0813360000055",
+   "cid": "0813360000055",
+   "addr": "8409 HOMEWOOD LN",
+   "zip": "77028",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "NEWSOME JOYCE GILMON",
+   "careof": "",
+   "mail": "6726 SANDY OAKS DR",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77050",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 137831,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1989-01-25",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 137831,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0813360000055",
+      "addr": "",
+      "due": 771.47,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "813360000055",
+      "addr": "8409 HOMEWOOD LN",
+      "case": "2600184135",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1780925556000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "813360000055",
+      "addr": "8409 HOMEWOOD LN",
+      "case": "2500395342",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1759772903000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-06-08"
   },
   {
    "tag": "0210240000021",
@@ -3850,6 +4332,95 @@
    "last_sig": "2026-04-15"
   },
   {
+   "tag": "0825210000015",
+   "cid": "0825210000015",
+   "addr": "7402 BOGGESS RD",
+   "zip": "77016",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "WILLIAMS CAROL",
+   "careof": "",
+   "mail": "16031 WISTERIA HILL ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77073",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 115253,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2005-10-12",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 115253,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0825210000015",
+      "addr": "",
+      "due": 754.3,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "825210000015",
+      "addr": "7402 BOGGESS RD",
+      "case": "2600042012",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1770398134000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "825210000015",
+      "addr": "7402 BOGGESS RD",
+      "case": "2600119087",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1776107310000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "825210000015",
+      "addr": "7402 BOGGESS RD",
+      "case": "2500411085",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1760725693000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-04-13"
+  },
+  {
    "tag": "0710300120336",
    "cid": "0710300120336",
    "addr": "9213 KELBURN DR",
@@ -4259,6 +4830,70 @@
    "last_sig": "2025-12-15"
   },
   {
+   "tag": "0451690000087",
+   "cid": "0451690000087",
+   "addr": "5601 ALLENDALE RD",
+   "zip": "77017",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "SAUCEDO LUIS D & ESMERALDA",
+   "careof": "",
+   "mail": "5627 BONSRELL ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77023",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 221404,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2015-09-15",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 221404,
+   "score": 90,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0451690000087",
+      "addr": "",
+      "due": 1475.11,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "451690000087",
+      "addr": "5601 ALLENDALE RD",
+      "case": "2500478874",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1765659812000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2025-12-13"
+  },
+  {
    "tag": "0610230070007",
    "cid": "0610230070007",
    "addr": "4607 VERNON ST",
@@ -4477,6 +5112,83 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-07-16"
+  },
+  {
+   "tag": "0211860760016",
+   "cid": "0211860760016",
+   "addr": "4620 FULTON ST",
+   "zip": "77009",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "FRANCO ALBERTO & HEYDIS",
+   "careof": "",
+   "mail": "310 FRAWLEY",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77009",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 309064,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1990-07-11",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 309064,
+   "score": 85,
+   "why": [
+    "absentee",
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "open building code complaint (city 311)"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0211860760016",
+      "addr": "",
+      "due": 1984.27,
+      "suit": "J:202254605",
+      "homestead": null
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0211860760016",
+      "addr": "",
+      "due": 1984.27,
+      "suit": "J:202254605",
+      "homestead": null
+     }
+    ],
+    "building_case": [
+     {
+      "sig": "building_case",
+      "weight": 25,
+      "label": "open building code complaint (city 311)",
+      "tag": "211860760016",
+      "addr": "4620 FULTON ST",
+      "case": "2600410626",
+      "kind": "Building Code Violation",
+      "status": "Routed",
+      "opened": 1797000649000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-11"
   },
   {
    "tag": "0372350000008",
@@ -5077,6 +5789,84 @@
    "last_sig": "2026-06-18"
   },
   {
+   "tag": "0312220000007",
+   "cid": "0312220000007",
+   "addr": "2715 CHAPMAN ST",
+   "zip": "77009",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "CCTS4 LLC",
+   "careof": "",
+   "mail": "40 CYPRESS CREEK PKWY PMB 268",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77090",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 265503,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-04-30",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 265503,
+   "score": 85,
+   "why": [
+    "absentee",
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0312220000007",
+      "addr": "",
+      "due": 1611.84,
+      "suit": "A:202596757",
+      "homestead": null
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0312220000007",
+      "addr": "",
+      "due": 1611.84,
+      "suit": "A:202596757",
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "312220000007",
+      "addr": "2715 CHAPMAN ST",
+      "case": "2600136953",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1777432064000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-04-29"
+  },
+  {
    "tag": "1157780040033",
    "cid": "1157780040033",
    "addr": "3111 BERAN DR",
@@ -5510,6 +6300,194 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-01"
+  },
+  {
+   "tag": "0940810000002",
+   "cid": "0940810000002",
+   "addr": "1015 SHAWNEE ST",
+   "zip": "77034",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "CHILDRESS NELDA M",
+   "careof": "",
+   "mail": "1015 SHAWNEE ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77034",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 187149,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-03-14",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 187149,
+   "score": 80,
+   "why": [
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open building code complaint (city 311)"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0940810000002",
+      "addr": "",
+      "due": 929.13,
+      "suit": "J:202056396",
+      "homestead": "Y"
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0940810000002",
+      "addr": "",
+      "due": 929.13,
+      "suit": "J:202056396",
+      "homestead": "Y"
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "940810000002",
+      "addr": "1015 SHAWNEE ST",
+      "case": "2500344715",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1756486570000
+     }
+    ],
+    "building_case": [
+     {
+      "sig": "building_case",
+      "weight": 25,
+      "label": "open building code complaint (city 311)",
+      "tag": "940810000002",
+      "addr": "1015 SHAWNEE ST",
+      "case": "2600383661",
+      "kind": "Building Code Violation",
+      "status": "Routed",
+      "opened": 1794921281000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-17"
+  },
+  {
+   "tag": "0823730000016",
+   "cid": "0823730000016",
+   "addr": "4702 REDSTART ST",
+   "zip": "77035",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "WILLHELM BETH ANNE",
+   "careof": "",
+   "mail": "4702 REDSTART ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77035",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 281551,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1990-03-17",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 281551,
+   "score": 80,
+   "why": [
+    "county tax lawsuit on file",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "tax_suit": [
+     {
+      "sig": "tax_suit",
+      "weight": 40,
+      "label": "county tax lawsuit on file",
+      "tag": "0823730000016",
+      "addr": "",
+      "due": 1411.11,
+      "suit": "A:202562390",
+      "homestead": "Y"
+     }
+    ],
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0823730000016",
+      "addr": "",
+      "due": 1411.11,
+      "suit": "A:202562390",
+      "homestead": "Y"
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "823730000016",
+      "addr": "4702 REDSTART ST",
+      "case": "2600105770",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1774980630000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "823730000016",
+      "addr": "4702 REDSTART ST",
+      "case": "2600293956",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1788646366000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "823730000016",
+      "addr": "4702 REDSTART ST",
+      "case": "2600289400",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1788355093000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-09-05"
   },
   {
    "tag": "0131750000010",
@@ -6354,82 +7332,6 @@
    "last_sig": "2026-04-18"
   },
   {
-   "tag": "0823730000016",
-   "cid": "0823730000016",
-   "addr": "4702 REDSTART ST",
-   "zip": "77035",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "WILLHELM BETH ANNE",
-   "careof": "",
-   "mail": "4702 REDSTART ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77035",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 281551,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1990-03-17",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 281551,
-   "score": 80,
-   "why": [
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)",
-    "dangerous building report open (city 311)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0823730000016",
-      "addr": "",
-      "due": 1411.11,
-      "suit": "A:202562390",
-      "homestead": "Y"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0823730000016",
-      "addr": "",
-      "due": 1411.11,
-      "suit": "A:202562390",
-      "homestead": "Y"
-     }
-    ],
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 40,
-      "label": "dangerous building report open (city 311)",
-      "tag": "823730000016",
-      "addr": "4702 REDSTART ST",
-      "case": "2600105770",
-      "kind": "Dangerous Buildings",
-      "status": "Routed",
-      "opened": 1774980630000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-03-31"
-  },
-  {
    "tag": "0790610080019",
    "cid": "0790610080019",
    "addr": "6210 THRUSH DR",
@@ -7015,94 +7917,6 @@
    "last_sig": "2026-12-02"
   },
   {
-   "tag": "0810210000032",
-   "cid": "0810210000032",
-   "addr": "3125 CORKSIE ST",
-   "zip": "77051",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "JONES EARL JR",
-   "careof": "",
-   "mail": "1514 QUAIL TRACE DR",
-   "mail_city": "Missouri City",
-   "mail_state": "TX",
-   "mail_zip": "77489",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 121510,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-09-09",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 121510,
-   "score": 75,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)",
-    "open weeds or trash complaint (city 311)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0810210000032",
-      "addr": "",
-      "due": 698.25,
-      "suit": "A:202546384",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0810210000032",
-      "addr": "",
-      "due": 698.25,
-      "suit": "A:202546384",
-      "homestead": null
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open weeds or trash complaint (city 311)",
-      "tag": "810210000032",
-      "addr": "3125 CORKSIE ST",
-      "case": "2600375545",
-      "kind": "Weeds/Trash/Stagnant Water on Property",
-      "status": "Routed",
-      "opened": 1794262863000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open weeds or trash complaint (city 311)",
-      "tag": "810210000032",
-      "addr": "3125 CORKSIE ST",
-      "case": "2600397085",
-      "kind": "Weeds/Trash/Stagnant Water on Property",
-      "status": "Routed",
-      "opened": 1796065388000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-30"
-  },
-  {
    "tag": "0710700240009",
    "cid": "0710700240009",
    "addr": "5601 FINCH ST",
@@ -7200,6 +8014,85 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-17"
+  },
+  {
+   "tag": "0731470030020",
+   "cid": "0731470030020",
+   "addr": "7418 ARNIM ST",
+   "zip": "77087",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "AM & MARK INVESTMENTS LLC",
+   "careof": "",
+   "mail": "1925 SOUTHWEST FREEWAY",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77098",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 263966,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-10-25",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 263966,
+   "score": 75,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0731470030020",
+      "addr": "",
+      "due": 1412.39,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "731470030020",
+      "addr": "7418 ARNIM ST",
+      "case": "2600378370",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1794492391000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "731470030020",
+      "addr": "7418 ARNIM ST",
+      "case": "2600051901",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1771018776000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-12"
   },
   {
    "tag": "0740170010023",
@@ -8946,6 +9839,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1789978071000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "913980000007",
+      "addr": "11430 SPOTTSWOOD DR",
+      "case": "2600099943",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1774520085000
      }
     ]
    },
@@ -9200,6 +10104,71 @@
       "kind": "Weeds/Trash/Stagnant Water on Property",
       "status": "Routed",
       "opened": 1774900053000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-09-13"
+  },
+  {
+   "tag": "0670770050021",
+   "cid": "0670770050021",
+   "addr": "12945 SARAHS LN",
+   "zip": "77015",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "DIAMOND SKY INVESTMENTS LLC",
+   "careof": "",
+   "mail": "4808 FAIRMONT PKWY",
+   "mail_city": "Pasadena",
+   "mail_state": "TX",
+   "mail_zip": "77505",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 287412,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2021-05-12",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 287412,
+   "score": 75,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0670770050021",
+      "addr": "",
+      "due": 1696.6,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "670770050021",
+      "addr": "12945 SARAHS LN",
+      "case": "2600302040",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1789285117000
      }
     ]
    },
@@ -9991,6 +10960,85 @@
       "kind": "Weeds/Trash/Stagnant Water on Property",
       "status": "Routed",
       "opened": 1787775681000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-08-26"
+  },
+  {
+   "tag": "0422300010011",
+   "cid": "0422300010011",
+   "addr": "3008 BOSTIC ST",
+   "zip": "77093",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "PIONEER HB LLC",
+   "careof": "",
+   "mail": "3108 W 6TH ST",
+   "mail_city": "Fort Worth",
+   "mail_state": "TX",
+   "mail_zip": "76107",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 198138,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-06-18",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 198138,
+   "score": 75,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0422300010011",
+      "addr": "",
+      "due": 1027.9,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "422300010011",
+      "addr": "3008 BOSTIC ST",
+      "case": "2600141562",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1777738616000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "422300010011",
+      "addr": "3008 BOSTIC ST",
+      "case": "2600280781",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1787758958000
      }
     ]
    },
@@ -13167,6 +14215,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1778530359000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "312320000002",
+      "addr": "1419 HALPERN ST",
+      "case": "2600151425",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1778528483000
      }
     ]
    },
@@ -14104,6 +15163,96 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-04-10"
+  },
+  {
+   "tag": "1054640000018",
+   "cid": "1054640000018",
+   "addr": "5510 TURFWOOD LN",
+   "zip": "77088",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "PCLO H2 LLC",
+   "careof": "",
+   "mail": "539 W COMMERCE ST",
+   "mail_city": "Dallas",
+   "mail_state": "TX",
+   "mail_zip": "75208",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 194052,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-07-03",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 194052,
+   "score": 75,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "1054640000018",
+      "addr": "",
+      "due": 1368.79,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "1054640000018",
+      "addr": "5510 TURFWOOD LN",
+      "case": "2600003629",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1767640746000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "1054640000018",
+      "addr": "5510 TURFWOOD LN",
+      "case": "2600109429",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1775244290000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "1054640000018",
+      "addr": "5510 TURFWOOD LN",
+      "case": "2500325154",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1755359938000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-04-03"
   },
   {
    "tag": "0710690070062",
@@ -16342,6 +17491,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1795800427000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "651280480109",
+      "addr": "5509 WAYNE ST",
+      "case": "2600054932",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1771341020000
      }
     ],
     "nuisance_case": [
@@ -17408,6 +18568,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1785517478000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "804560000005",
+      "addr": "5405 LIBBEY LN",
+      "case": "2600248632",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1785512372000
      }
     ]
    },
@@ -25486,82 +26657,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-27"
-  },
-  {
-   "tag": "0940810000002",
-   "cid": "0940810000002",
-   "addr": "1015 SHAWNEE ST",
-   "zip": "77034",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "CHILDRESS NELDA M",
-   "careof": "",
-   "mail": "1015 SHAWNEE ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77034",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 187149,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2011-03-14",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 187149,
-   "score": 65,
-   "why": [
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)",
-    "open building code complaint (city 311)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0940810000002",
-      "addr": "",
-      "due": 929.13,
-      "suit": "J:202056396",
-      "homestead": "Y"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0940810000002",
-      "addr": "",
-      "due": 929.13,
-      "suit": "J:202056396",
-      "homestead": "Y"
-     }
-    ],
-    "building_case": [
-     {
-      "sig": "building_case",
-      "weight": 25,
-      "label": "open building code complaint (city 311)",
-      "tag": "940810000002",
-      "addr": "1015 SHAWNEE ST",
-      "case": "2600383661",
-      "kind": "Building Code Violation",
-      "status": "Routed",
-      "opened": 1794921281000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-17"
   },
   {
    "tag": "0912210000005",
@@ -37582,81 +38677,6 @@
    "last_sig": "2026-04-13"
   },
   {
-   "tag": "0825210000015",
-   "cid": "0825210000015",
-   "addr": "7402 BOGGESS RD",
-   "zip": "77016",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "WILLIAMS CAROL",
-   "careof": "",
-   "mail": "16031 WISTERIA HILL ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77073",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 115253,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2005-10-12",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 115253,
-   "score": 65,
-   "why": [
-    "absentee",
-    "2025 county tax unpaid (April 2026 list)",
-    "open weeds or trash complaint (city 311)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0825210000015",
-      "addr": "",
-      "due": 754.3,
-      "suit": null,
-      "homestead": null
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open weeds or trash complaint (city 311)",
-      "tag": "825210000015",
-      "addr": "7402 BOGGESS RD",
-      "case": "2600119087",
-      "kind": "Weeds/Trash/Stagnant Water on Property",
-      "status": "Routed",
-      "opened": 1776107310000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open weeds or trash complaint (city 311)",
-      "tag": "825210000015",
-      "addr": "7402 BOGGESS RD",
-      "case": "2500411085",
-      "kind": "Weeds/Trash/Stagnant Water on Property",
-      "status": "Routed",
-      "opened": 1760725693000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-04-13"
-  },
-  {
    "tag": "0740170010009",
    "cid": "0740170010009",
    "addr": "3534 ROSEWOOD ST",
@@ -41134,70 +42154,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-10-07"
-  },
-  {
-   "tag": "0813360000055",
-   "cid": "0813360000055",
-   "addr": "8409 HOMEWOOD LN",
-   "zip": "77028",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "NEWSOME JOYCE GILMON",
-   "careof": "",
-   "mail": "6726 SANDY OAKS DR",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77050",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 137831,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1989-01-25",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 137831,
-   "score": 65,
-   "why": [
-    "absentee",
-    "2025 county tax unpaid (April 2026 list)",
-    "open weeds or trash complaint (city 311)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0813360000055",
-      "addr": "",
-      "due": 771.47,
-      "suit": null,
-      "homestead": null
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open weeds or trash complaint (city 311)",
-      "tag": "813360000055",
-      "addr": "8409 HOMEWOOD LN",
-      "case": "2500395342",
-      "kind": "Weeds/Trash/Stagnant Water on Property",
-      "status": "Routed",
-      "opened": 1759772903000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2025-10-06"
   },
   {
    "tag": "0741190020015",
@@ -46552,6 +47508,71 @@
    "last_sig": "2026-02-11"
   },
   {
+   "tag": "0090110000015",
+   "cid": "0090110000015",
+   "addr": "1101 CAGE ST",
+   "zip": "77020",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "WONDER US PROPERTY GROUP LLC",
+   "careof": "",
+   "mail": "10402 RAVENWOOD VIEW LN",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77075",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 65210,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-05-10",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 65210,
+   "score": 60,
+   "why": [
+    "absentee",
+    "2025 county tax unpaid (April 2026 list)",
+    "open building code complaint (city 311)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "0090110000015",
+      "addr": "",
+      "due": 540.67,
+      "suit": null,
+      "homestead": null
+     }
+    ],
+    "building_case": [
+     {
+      "sig": "building_case",
+      "weight": 25,
+      "label": "open building code complaint (city 311)",
+      "tag": "90110000015",
+      "addr": "1101 CAGE ST",
+      "case": "2600013954",
+      "kind": "Building Code Violation",
+      "status": "Routed",
+      "opened": 1768334020000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-01-13"
+  },
+  {
    "tag": "1023950010007",
    "cid": "1023950010007",
    "addr": "4910 FAIRGREEN LN",
@@ -49011,6 +50032,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1784311714000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "730990030033",
+      "addr": "1226 ALTHEA DR",
+      "case": "2600268831",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1787018892000
      }
     ],
     "nuisance_case": [
@@ -49140,6 +50172,107 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-03"
+  },
+  {
+   "tag": "0933210000013",
+   "cid": "0933210000013",
+   "addr": "7910 ROWAN LN",
+   "zip": "77036",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "MOSK ANNE L",
+   "careof": "",
+   "mail": "11423 LONG PINE DR",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77077",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 297346,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1988-01-02",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 297346,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)",
+    "open building code complaint (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "933210000013",
+      "addr": "7910 ROWAN LN",
+      "case": "2600187269",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1781057034000
+     }
+    ],
+    "building_case": [
+     {
+      "sig": "building_case",
+      "weight": 25,
+      "label": "open building code complaint (city 311)",
+      "tag": "933210000013",
+      "addr": "7910 ROWAN LN",
+      "case": "2600289990",
+      "kind": "Building Code Violation",
+      "status": "Routed",
+      "opened": 1788372817000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "933210000013",
+      "addr": "7910 ROWAN LN",
+      "case": "2600160175",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1779204526000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "933210000013",
+      "addr": "7910 ROWAN LN",
+      "case": "2600006912",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1767814514000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "933210000013",
+      "addr": "7910 ROWAN LN",
+      "case": "2600159858",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1779185115000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-09-02"
   },
   {
    "tag": "0350850290014",
@@ -49494,6 +50627,57 @@
    "last_sig": "2026-08-25"
   },
   {
+   "tag": "0082460000001",
+   "cid": "0082460000001",
+   "addr": "501 PECORE ST",
+   "zip": "77009",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "ANGERMILLER WM J",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77249",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 688847,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1988-01-02",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 688847,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "82460000001",
+      "addr": "501 PECORE ST",
+      "case": "2600279475",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1787679958000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-08-25"
+  },
+  {
    "tag": "0953690010402",
    "cid": "0953690010402",
    "addr": "915 CHANTILLY LN",
@@ -49599,6 +50783,17 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1756890652000
+     },
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "610630280006",
+      "addr": "5408 NIGHTINGALE DR",
+      "case": "2600138991",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1777564859000
      }
     ],
     "building_case": [
@@ -49864,6 +51059,82 @@
    "last_sig": "2026-08-13"
   },
   {
+   "tag": "0542150000023",
+   "cid": "0542150000023",
+   "addr": "3519 MOSES ST",
+   "zip": "77020",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "CAIN MELINA B",
+   "careof": "",
+   "mail": "416 WESTHEIMER",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77006",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 134227,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-07-22",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 134227,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "542150000023",
+      "addr": "3519 MOSES ST",
+      "case": "2600205966",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1782324817000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "542150000023",
+      "addr": "3519 MOSES ST",
+      "case": "2600260175",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1786394224000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "542150000023",
+      "addr": "3519 MOSES ST",
+      "case": "2600237077",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1784668902000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-08-10"
+  },
+  {
    "tag": "0222270020021",
    "cid": "0222270020021",
    "addr": "3508 AJAX ST",
@@ -50029,6 +51300,93 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-08-06"
+  },
+  {
+   "tag": "0563340570004",
+   "cid": "0563340570004",
+   "addr": "2916 FAY ST",
+   "zip": "77023",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "ALSATAR INTERNATIONAL",
+   "careof": "",
+   "mail": "10622 MOONLIGHT DR",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77096",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 69401,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-01-16",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 69401,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "563340570004",
+      "addr": "2916 FAY ST",
+      "case": "2600182156",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1780688931000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "563340570004",
+      "addr": "2916 FAY ST",
+      "case": "2600254062",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1785939338000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "563340570004",
+      "addr": "2916 FAY ST",
+      "case": "2600223040",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1783553146000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "563340570004",
+      "addr": "2916 FAY ST",
+      "case": "2600228193",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1783983066000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-08-05"
   },
   {
    "tag": "1146530140001",
@@ -50307,6 +51665,57 @@
    "last_sig": "2026-07-27"
   },
   {
+   "tag": "0522450000006",
+   "cid": "0522450000006",
+   "addr": "3209 ROGERS ST",
+   "zip": "77022",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "BANKS EDDIE & ETHEL EST",
+   "careof": "",
+   "mail": "2213 KING ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77026",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 128000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1999-03-25",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 128000,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "522450000006",
+      "addr": "3209 ROGERS ST",
+      "case": "2600241719",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1784990460000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-07-25"
+  },
+  {
    "tag": "0731000280030",
    "cid": "0731000280030",
    "addr": "1602 DU BARRY LN",
@@ -50432,6 +51841,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-07-23"
+  },
+  {
+   "tag": "0952880000001",
+   "cid": "0952880000001",
+   "addr": "6419 NEWQUAY ST",
+   "zip": "77085",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "BURGER ZACHARY C",
+   "careof": "",
+   "mail": "5219 BRAEBURN DR",
+   "mail_city": "Bellaire",
+   "mail_state": "TX",
+   "mail_zip": "77401",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 170918,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-11-06",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 170918,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "952880000001",
+      "addr": "6419 NEWQUAY ST",
+      "case": "2600236031",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1784596783000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-07-21"
   },
   {
    "tag": "0854500000744",
@@ -50657,6 +52117,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-07-17"
+  },
+  {
+   "tag": "0510590000010",
+   "cid": "0510590000010",
+   "addr": "905 71ST ST",
+   "zip": "77011",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "CERVANTES ROSA E",
+   "careof": "",
+   "mail": "7368 CAYTON ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77061",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 190834,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-12-11",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 190834,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "510590000005",
+      "addr": "905 71ST ST",
+      "case": "2600230642",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1784143968000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-07-15"
   },
   {
    "tag": "1092500000029",
@@ -52008,6 +53519,57 @@
    "last_sig": "2026-06-04"
   },
   {
+   "tag": "0943440000011",
+   "cid": "0943440000011",
+   "addr": "3011 GARAPAN ST",
+   "zip": "77091",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "HENRY ALMA LEE",
+   "careof": "",
+   "mail": "835 RACHEL ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77091",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 210477,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1988-01-02",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 210477,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "943440000011",
+      "addr": "3011 GARAPAN ST",
+      "case": "2600178510",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1780496382000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-03"
+  },
+  {
    "tag": "0121720000015",
    "cid": "0121720000015",
    "addr": "2014 SHELDON ST",
@@ -52275,6 +53837,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-05-28"
+  },
+  {
+   "tag": "0730640050011",
+   "cid": "0730640050011",
+   "addr": "7342 ST LOUIS ST",
+   "zip": "77028",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "PRUITT PATRICIA R",
+   "careof": "",
+   "mail": "21403 BRANFORD HILLS LN",
+   "mail_city": "Katy",
+   "mail_state": "TX",
+   "mail_zip": "77450",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 125339,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2012-05-23",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 125339,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "730640050011",
+      "addr": "7342 ST LOUIS ST",
+      "case": "2600168988",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1779834522000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-26"
   },
   {
    "tag": "0965630000137",
@@ -52653,6 +54266,57 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1778185245000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-07"
+  },
+  {
+   "tag": "0402660060037",
+   "cid": "0402660060037",
+   "addr": "3103 ALTOONA ST",
+   "zip": "77026",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "DOVE MARY ANN",
+   "careof": "",
+   "mail": "PO BOX 773",
+   "mail_city": "Converse",
+   "mail_state": "TX",
+   "mail_zip": "78109",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 121804,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-01-03",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 121804,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "402660060037",
+      "addr": "3103 ALTOONA ST",
+      "case": "2600147188",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1778154943000
      }
     ]
    },
@@ -53646,6 +55310,104 @@
    "last_sig": "2026-03-13"
   },
   {
+   "tag": "0821880000001",
+   "cid": "0821880000001",
+   "addr": "1655 WOODVINE DR",
+   "zip": "77055",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "MOHAMMED SHIRLINA",
+   "careof": "",
+   "mail": "1431 WIRT RD",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77055",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 437318,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2011-12-14",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 437318,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)",
+    "open weeds or trash complaint (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "821880000001",
+      "addr": "1655 WOODVINE DR",
+      "case": "2600078665",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1772988286000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "821880000001",
+      "addr": "1655 WOODVINE DR",
+      "case": "2600078656",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1772987914000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "821880000001",
+      "addr": "1655 WOODVINE DR",
+      "case": "2600083664",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1773273944000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "821880000001",
+      "addr": "1655 WOODVINE DR",
+      "case": "2600078653",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1772987812000
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open weeds or trash complaint (city 311)",
+      "tag": "821880000001",
+      "addr": "1655 WOODVINE DR",
+      "case": "2600078659",
+      "kind": "Weeds/Trash/Stagnant Water on Property",
+      "status": "Routed",
+      "opened": 1772988001000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-03-12"
+  },
+  {
    "tag": "0630340370038",
    "cid": "0630340370038",
    "addr": "9015 KLONDIKE ST",
@@ -53899,6 +55661,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-03-05"
+  },
+  {
+   "tag": "0772010020007",
+   "cid": "0772010020007",
+   "addr": "3805 S BRAESWOOD BLVD",
+   "zip": "77025",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "JOSEPH ELIZABETH",
+   "careof": "",
+   "mail": "4010 DUMBARTON ST",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77025",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 309365,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2013-01-15",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 309365,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "772010020007",
+      "addr": "3805 S BRAESWOOD BLVD",
+      "case": "2600072879",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1772564121000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-03-03"
   },
   {
    "tag": "0650520060023",
@@ -54198,6 +56011,57 @@
       "kind": "Dangerous Buildings",
       "status": "Routed",
       "opened": 1768516645000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-15"
+  },
+  {
+   "tag": "0042290000003",
+   "cid": "0042290000003",
+   "addr": "3206 ROLAND ST",
+   "zip": "77026",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "CALLEJAS JENNY",
+   "careof": "",
+   "mail": "1215 CREEKFORD CIR",
+   "mail_city": "Sugar Land",
+   "mail_state": "TX",
+   "mail_zip": "77478",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 279170,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-10-20",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 279170,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "42290000003",
+      "addr": "3206 ROLAND ST",
+      "case": "2600016949",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1768515547000
      }
     ]
    },
@@ -55457,6 +57321,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-09-17"
+  },
+  {
+   "tag": "0882660000005",
+   "cid": "0882660000005",
+   "addr": "9611 TRUSCON DR",
+   "zip": "77080",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "RAMIREZ GUILLERMO IV",
+   "careof": "",
+   "mail": "514 FERN TRACE CT",
+   "mail_city": "Spring",
+   "mail_state": "TX",
+   "mail_zip": "77386",
+   "occ": null,
+   "landuse": "A1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 198369,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-10-23",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 198369,
+   "score": 60,
+   "why": [
+    "absentee",
+    "dangerous building report open (city 311)"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 40,
+      "label": "dangerous building report open (city 311)",
+      "tag": "882660000005",
+      "addr": "9611 TRUSCON DR",
+      "case": "2500367623",
+      "kind": "Dangerous Buildings",
+      "status": "Routed",
+      "opened": 1757961752000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2025-09-15"
   },
   {
    "tag": "0182710040007",
@@ -101800,56 +103715,6 @@
    "tags": []
   },
   {
-   "tag": "1144040060008",
-   "cid": "1144040060008",
-   "addr": "2350 BERING DR",
-   "zip": "77057",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "PORTO LIDIA C",
-   "careof": "",
-   "mail": "1234 N LAS PALMAS AVE",
-   "mail_city": "Los Angeles",
-   "mail_state": "CA",
-   "mail_zip": "90038",
-   "occ": null,
-   "landuse": "Z4",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 134776,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-03-28",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 134776,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "1144040060008",
-      "addr": "",
-      "due": 956.15,
-      "suit": null,
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "1144040010009",
    "cid": "1144040010009",
    "addr": "2350 BERING DR",
@@ -101890,6 +103755,56 @@
       "tag": "1144040010009",
       "addr": "",
       "due": 739.98,
+      "suit": null,
+      "homestead": null
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "1144040060008",
+   "cid": "1144040060008",
+   "addr": "2350 BERING DR",
+   "zip": "77057",
+   "county": "Harris County",
+   "muni": "Houston",
+   "owner": "PORTO LIDIA C",
+   "careof": "",
+   "mail": "1234 N LAS PALMAS AVE",
+   "mail_city": "Los Angeles",
+   "mail_state": "CA",
+   "mail_zip": "90038",
+   "occ": null,
+   "landuse": "Z4",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 134776,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-03-28",
+   "sale_price": null,
+   "home_state": "TX",
+   "mkt": 134776,
+   "score": 60,
+   "why": [
+    "absentee",
+    "out of state",
+    "2025 county tax unpaid (April 2026 list)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "2025 county tax unpaid (April 2026 list)",
+      "tag": "1144040060008",
+      "addr": "",
+      "due": 956.15,
       "suit": null,
       "homestead": null
      }
@@ -129211,68 +131126,6 @@
    "tags": []
   },
   {
-   "tag": "0211860760016",
-   "cid": "0211860760016",
-   "addr": "4620 FULTON ST",
-   "zip": "77009",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "FRANCO ALBERTO & HEYDIS",
-   "careof": "",
-   "mail": "310 FRAWLEY",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77009",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 309064,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1990-07-11",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 309064,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0211860760016",
-      "addr": "",
-      "due": 1984.27,
-      "suit": "J:202254605",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0211860760016",
-      "addr": "",
-      "due": 1984.27,
-      "suit": "J:202254605",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "0630670130010",
    "cid": "0630670130010",
    "addr": "4623 COLLINS RD",
@@ -153718,1457 +155571,7 @@
    "as_of": "2026-12-18",
    "nfam": 1,
    "tags": []
-  },
-  {
-   "tag": "0700110040005",
-   "cid": "0700110040005",
-   "addr": "713 DEFENDER ST",
-   "zip": "77029",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "SANTIBANEZ ISRAEL",
-   "careof": "",
-   "mail": "6202 BELDART ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77087",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 191422,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-05-14",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 191422,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0700110040005",
-      "addr": "",
-      "due": 1161.73,
-      "suit": "A:202613106",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0700110040005",
-      "addr": "",
-      "due": 1161.73,
-      "suit": "A:202613106",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0740490040007",
-   "cid": "0740490040007",
-   "addr": "713 E REPUBLIC ST",
-   "zip": "77520",
-   "county": "Harris County",
-   "muni": "Baytown",
-   "owner": "CLOTTER MARCOS & MARIA P",
-   "careof": "",
-   "mail": "713 E REPUBLIC AVE",
-   "mail_city": "Baytown",
-   "mail_state": "TX",
-   "mail_zip": "77520",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 102363,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2004-12-29",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 102363,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0740490040007",
-      "addr": "",
-      "due": 877.03,
-      "suit": "A:202561035",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0740490040007",
-      "addr": "",
-      "due": 877.03,
-      "suit": "A:202561035",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0502000000011",
-   "cid": "0502000000011",
-   "addr": "713 N AVENUE D",
-   "zip": "77338",
-   "county": "Harris County",
-   "muni": "Humble",
-   "owner": "GUAN DAVID & NGA LE",
-   "careof": "",
-   "mail": "1080 S MAYFAIR AVE",
-   "mail_city": "Daly City",
-   "mail_state": "CA",
-   "mail_zip": "94015",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 116781,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-03-04",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 116781,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0502000000011",
-      "addr": "",
-      "due": 823.46,
-      "suit": null,
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1141230040016",
-   "cid": "1141230040016",
-   "addr": "713 SUGAR HILL DR",
-   "zip": "77571",
-   "county": "Harris County",
-   "muni": "La Porte",
-   "owner": "NGUYEN NGAN M",
-   "careof": "",
-   "mail": "713 SUGAR HL",
-   "mail_city": "La Porte",
-   "mail_state": "TX",
-   "mail_zip": "77571",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 265330,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-11-12",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 265330,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "1141230040016",
-      "addr": "",
-      "due": 1518.95,
-      "suit": "A:202417044",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "1141230040016",
-      "addr": "",
-      "due": 1518.95,
-      "suit": "A:202417044",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0522370000008",
-   "cid": "0522370000008",
-   "addr": "714 E 32ND ST",
-   "zip": "77022",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "WYDEMYRE TOMMY E",
-   "careof": "",
-   "mail": "5403 CANDLETREE DR",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77091",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 137058,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-02-18",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 137058,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0522370000008",
-      "addr": "",
-      "due": 800.69,
-      "suit": "A:202079821",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0522370000008",
-      "addr": "",
-      "due": 800.69,
-      "suit": "A:202079821",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0904260000004",
-   "cid": "0904260000004",
-   "addr": "714 PENNINGTON ST",
-   "zip": "77022",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "CHARLES PAMELA",
-   "careof": "",
-   "mail": "714 PENNIGTON ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77022",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 234530,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-10-12",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 234530,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0904260000004",
-      "addr": "",
-      "due": 1174.36,
-      "suit": "A:202564006",
-      "homestead": "Y"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0904260000004",
-      "addr": "",
-      "due": 1174.36,
-      "suit": "A:202564006",
-      "homestead": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0882390000009",
-   "cid": "0882390000009",
-   "addr": "7143 ROOS RD",
-   "zip": "77074",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "PIPER DAVID",
-   "careof": "",
-   "mail": "810 MARTIN ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77018",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 235103,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-02-24",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 235103,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0882390000009",
-      "addr": "",
-      "due": 1387.39,
-      "suit": "A:202564004",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0882390000009",
-      "addr": "",
-      "due": 1387.39,
-      "suit": "A:202564004",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0843910000004",
-   "cid": "0843910000004",
-   "addr": "715 CASEY ST",
-   "zip": "77530",
-   "county": "Harris County",
-   "muni": "Channelview",
-   "owner": "SALINAS GUSTAVO CABRERA",
-   "careof": "",
-   "mail": "16004 HAGAN CT",
-   "mail_city": "Crosby",
-   "mail_state": "TX",
-   "mail_zip": "77532",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 168308,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-01-02",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 168308,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0843910000004",
-      "addr": "",
-      "due": 1125.76,
-      "suit": "A:202584620",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0843910000004",
-      "addr": "",
-      "due": 1125.76,
-      "suit": "A:202584620",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0610870030227",
-   "cid": "0610870030227",
-   "addr": "716 LLANO ST",
-   "zip": "77504",
-   "county": "Harris County",
-   "muni": "Pasadena",
-   "owner": "HERNANDEZ RUBEN",
-   "careof": "",
-   "mail": "1714 ROBINHOOD ST",
-   "mail_city": "Pasadena",
-   "mail_state": "TX",
-   "mail_zip": "77502",
-   "occ": null,
-   "landuse": "A3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 205098,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-03-15",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 205098,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0610870030227",
-      "addr": "",
-      "due": 1280.07,
-      "suit": "F:202219412",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0610870030227",
-      "addr": "",
-      "due": 1280.07,
-      "suit": "F:202219412",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0370730010002",
-   "cid": "0370730010002",
-   "addr": "717 WILLARD ST",
-   "zip": "77006",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "RATHORE HARGOVIND",
-   "careof": "",
-   "mail": "204 ADAMS POINTE BLVD",
-   "mail_city": "Mars",
-   "mail_state": "PA",
-   "mail_zip": "16046",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 415751,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-03-07",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 415751,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0370730010002",
-      "addr": "",
-      "due": 2530.01,
-      "suit": null,
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0590090020001",
-   "cid": "0590090020001",
-   "addr": "718 BRINGHURST ST",
-   "zip": "77020",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "COHEN JAY H",
-   "careof": "",
-   "mail": "P O BOX 5",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77254",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 127810,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-01-02",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 127810,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0590090020001",
-      "addr": "",
-      "due": 356.9,
-      "suit": "A:202309230",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1216740020009",
-   "cid": "1216740020009",
-   "addr": "719 CYPRESSWOOD CV",
-   "zip": "77373",
-   "county": "Harris County",
-   "muni": "Spring",
-   "owner": "VALDEZ JESUS ANTONIO TORRES",
-   "careof": "",
-   "mail": "719 CYPRESSWOOD COVE",
-   "mail_city": "Spring",
-   "mail_state": "TX",
-   "mail_zip": "77373",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 255733,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-10-07",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 255733,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "1216740020009",
-      "addr": "",
-      "due": 1475.19,
-      "suit": "J:202385252",
-      "homestead": "Y"
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "1216740020009",
-      "addr": "",
-      "due": 1475.19,
-      "suit": "J:202385252",
-      "homestead": "Y"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1142890000072",
-   "cid": "1142890000072",
-   "addr": "72 OAK LEAF DR",
-   "zip": "77336",
-   "county": "Harris County",
-   "muni": "Huffman",
-   "owner": "VU DUNG TIEN",
-   "careof": "",
-   "mail": "3245 ESSIE RD",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77086",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 499688,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-08-03",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 499688,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "1142890000072",
-      "addr": "",
-      "due": 3237.56,
-      "suit": "A:202584303",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "1142890000072",
-      "addr": "",
-      "due": 3237.56,
-      "suit": "A:202584303",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0422300000060",
-   "cid": "0422300000060",
-   "addr": "7201 SCHNEIDER ST",
-   "zip": "77093",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "TURNBO LESLIE D",
-   "careof": "",
-   "mail": "516 GRACELAND ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77009",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 294000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-11-17",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 294000,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0422300000060",
-      "addr": "",
-      "due": 1809.97,
-      "suit": "J:202141652",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0422300000060",
-      "addr": "",
-      "due": 1809.97,
-      "suit": "J:202141652",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1123920000057",
-   "cid": "1123920000057",
-   "addr": "7202 CANDA LN",
-   "zip": "77083",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "VO HUONG U",
-   "careof": "",
-   "mail": "2799 ROUTE 611",
-   "mail_city": "Tannersville",
-   "mail_state": "PA",
-   "mail_zip": "18372",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 229118,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-12-13",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 229118,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "1123920000057",
-      "addr": "",
-      "due": 1430,
-      "suit": null,
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0670940020011",
-   "cid": "0670940020011",
-   "addr": "7202 CAROTHERS ST",
-   "zip": "77028",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "PHILLIPS JACKSON-FANNER STRATEGIES",
-   "careof": "",
-   "mail": "PO BOX 3",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77221",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 178381,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-07-24",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 178381,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0670940020011",
-      "addr": "",
-      "due": 858.73,
-      "suit": "A:202507251",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0670940020011",
-      "addr": "",
-      "due": 858.73,
-      "suit": "A:202507251",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0640510000027",
-   "cid": "0640510000027",
-   "addr": "7203 AIRPORT BLVD",
-   "zip": "77061",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "NEDBALEK DAVID",
-   "careof": "",
-   "mail": "12726 HIGHWAY 35",
-   "mail_city": "Danbury",
-   "mail_state": "TX",
-   "mail_zip": "77534",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 142446,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1989-01-02",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 142446,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0640510000027",
-      "addr": "",
-      "due": 889.04,
-      "suit": "A:202621136",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0640510000027",
-      "addr": "",
-      "due": 889.04,
-      "suit": "A:202621136",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0251840000003",
-   "cid": "0251840000003",
-   "addr": "7203 AVENUE K",
-   "zip": "77011",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "PRUDENCIO SANTOS FLORA AYALA",
-   "careof": "",
-   "mail": "7201 AVENUE K",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77011",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 167515,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2023-04-19",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 167515,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0251840000003",
-      "addr": "",
-      "due": 249.77,
-      "suit": "J:202467096",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0181910000003",
-   "cid": "0181910000003",
-   "addr": "7204 TILGHAM ST",
-   "zip": "77020",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "RICHARDSON ROBERT T ESTATE OF",
-   "careof": "",
-   "mail": "7212 TILGHAM ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77020",
-   "occ": null,
-   "landuse": "A3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 74723,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-01-02",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 74723,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0181910000003",
-      "addr": "",
-      "due": 466.37,
-      "suit": "A:202310574",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0641290570059",
-   "cid": "0641290570059",
-   "addr": "7207 HARLEM ST",
-   "zip": "77521",
-   "county": "Harris County",
-   "muni": "Baytown",
-   "owner": "CASTLE FREDDY",
-   "careof": "",
-   "mail": "3117 ROYAL ST",
-   "mail_city": "Baytown",
-   "mail_state": "TX",
-   "mail_zip": "77521",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 74542,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1988-01-02",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 74542,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0641290570059",
-      "addr": "",
-      "due": 457.97,
-      "suit": "A:202440856",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0251680000040",
-   "cid": "0251680000040",
-   "addr": "7212 AVENUE J",
-   "zip": "77011",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "CALDERON JULIO & DORA",
-   "careof": "",
-   "mail": "207 N PARK ST",
-   "mail_city": "Pasadena",
-   "mail_state": "TX",
-   "mail_zip": "77506",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 252669,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1992-08-11",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 252669,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0251680000040",
-      "addr": "",
-      "due": 1771.25,
-      "suit": "A:202467093",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0251680000040",
-      "addr": "",
-      "due": 1771.25,
-      "suit": "A:202467093",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0181910000007",
-   "cid": "0181910000007",
-   "addr": "7214 TILGHAM ST",
-   "zip": "77020",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "RICHERSON ROBERT T EST OF",
-   "careof": "",
-   "mail": "7212 TILGHAM ST",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77020",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 85763,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2006-03-26",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 85763,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0181910000007",
-      "addr": "",
-      "due": 535.27,
-      "suit": "A:202310574",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0181910000007",
-      "addr": "",
-      "due": 535.27,
-      "suit": "A:202310574",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0825090000026",
-   "cid": "0825090000026",
-   "addr": "7225 GLEASON RD",
-   "zip": "77016",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "LEWIS JOEL R ESTATE OF",
-   "careof": "",
-   "mail": "7241 E 21ST AVE",
-   "mail_city": "Anchorage",
-   "mail_state": "AK",
-   "mail_zip": "99504",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 101984,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-08-07",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 101984,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0825090000026",
-      "addr": "",
-      "due": 674.59,
-      "suit": null,
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0825090000007",
-   "cid": "0825090000007",
-   "addr": "7226 SAUNDERS RD",
-   "zip": "77016",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "CANTU EULALIA CANTU",
-   "careof": "",
-   "mail": "240 LONGVIEW ST",
-   "mail_city": "Conroe",
-   "mail_state": "TX",
-   "mail_zip": "77301",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 188757,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-06-07",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 188757,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0825090000007",
-      "addr": "",
-      "due": 1264.52,
-      "suit": "J:202277550",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0825090000007",
-      "addr": "",
-      "due": 1264.52,
-      "suit": "J:202277550",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0181910000031",
-   "cid": "0181910000031",
-   "addr": "7229 COWART ST",
-   "zip": "77020",
-   "county": "Harris County",
-   "muni": "Houston",
-   "owner": "MEZA JOSE ALEJANDRO CARDENAS",
-   "careof": "",
-   "mail": "5170 ALDINE MAIL RT 138",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77039",
-   "occ": null,
-   "landuse": "A1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 133384,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-05-05",
-   "sale_price": null,
-   "home_state": "TX",
-   "mkt": 133384,
-   "score": 60,
-   "why": [
-    "absentee",
-    "county tax lawsuit on file",
-    "2025 county tax unpaid (April 2026 list)"
-   ],
-   "signals": {
-    "tax_suit": [
-     {
-      "sig": "tax_suit",
-      "weight": 40,
-      "label": "county tax lawsuit on file",
-      "tag": "0181910000031",
-      "addr": "",
-      "due": 832.49,
-      "suit": "J:202150051",
-      "homestead": null
-     }
-    ],
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "2025 county tax unpaid (April 2026 list)",
-      "tag": "0181910000031",
-      "addr": "",
-      "due": 832.49,
-      "suit": "J:202150051",
-      "homestead": null
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": []
   }
  ],
- "absentee_only": 210067
+ "absentee_only": 210050
 }
