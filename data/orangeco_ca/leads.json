@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-18",
- "updated": "2026-12-18T05:33:02Z",
- "count": 81250,
- "hot": 2755,
+ "updated": "2026-12-18T10:27:41Z",
+ "count": 81252,
+ "hot": 2756,
  "leads": [
   {
    "tag": "035-073-13",
@@ -668,6 +668,98 @@
     ]
    },
    "last_sig": "2026-07-14"
+  },
+  {
+   "tag": "930-28-588",
+   "cid": "930-28-588",
+   "addr": "1801 E KATELLA AVE",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2765 GRANDE VALLEY DR LAS VEGAS",
+   "mail_city": "",
+   "mail_state": "NV",
+   "mail_zip": "89135",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 193030,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 193030,
+   "score": 85,
+   "why": [
+    "absentee",
+    "out of state",
+    "open city code enforcement case",
+    "flagged delinquent on the county tax map (date not published; verify the current bill)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "082-260-97",
+      "addr": "1801 E KATELLA AVE",
+      "case": "COD2026-05642",
+      "status": "Received",
+      "opened": 1781049600000,
+      "what": "Landscape (See Comments)"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [
+    "tax_delinquent"
+   ],
+   "tag_info": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "930-287-81",
+      "addr": "1801 E KATELLA AVE",
+      "tax_amount": 7451.84,
+      "landuse_code": "112",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028781",
+      "tag_only": true
+     },
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "930-286-50",
+      "addr": "1801 E KATELLA AVE",
+      "tax_amount": 7734.44,
+      "landuse_code": "112",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028650",
+      "tag_only": true
+     },
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "930-288-86",
+      "addr": "1801 E KATELLA AVE",
+      "tax_amount": 6825.12,
+      "landuse_code": "112",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028886",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-06-10"
   },
   {
    "tag": "072-292-04",
@@ -1909,78 +2001,6 @@
     ]
    },
    "last_sig": "2026-11-03"
-  },
-  {
-   "tag": "938-23-426",
-   "cid": "938-23-426",
-   "addr": "435 W CENTER STREET PROMENADE",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1141 FREESIA CT ANN ARBOR",
-   "mail_city": "",
-   "mail_state": "MI",
-   "mail_zip": "48105",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 250879,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 250879,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "open city code enforcement case",
-    "building permit expired (work abandoned; City of Anaheim)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "938-234-36",
-      "addr": "435 W CENTER STREET PROMENADE",
-      "case": "COD2026-10533",
-      "status": "Review",
-      "opened": 1793577600000,
-      "what": "From Anaheim Anytime Request 11241150 For Topic Other (Code Enforcement)"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [
-    "permit_expired"
-   ],
-   "tag_info": {
-    "permit_expired": [
-     {
-      "sig": "permit_expired",
-      "weight": 20,
-      "label": "building permit expired (work abandoned; City of Anaheim)",
-      "tag": "036-191-56",
-      "addr": "435 W CENTER STREET PROMENADE",
-      "case": "BLD2024-06350",
-      "kind": "Trade Only",
-      "status": "Expired",
-      "since": 1733356800000,
-      "what": "Plumbing: Changeout (1) Water Heater",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-11-02"
   },
   {
    "tag": "037-102-07",
@@ -3458,97 +3478,6 @@
    "last_sig": "2026-06-15"
   },
   {
-   "tag": "930-28-755",
-   "cid": "930-28-755",
-   "addr": "1801 E KATELLA AVE",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "7329 TRASK AVE PLAYA DEL REY",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "90293",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 238013,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 238013,
-   "score": 75,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "flagged delinquent on the county tax map (date not published; verify the current bill)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "082-260-97",
-      "addr": "1801 E KATELLA AVE",
-      "case": "COD2026-05642",
-      "status": "Received",
-      "opened": 1781049600000,
-      "what": "Landscape (See Comments)"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 2,
-   "tags": [
-    "tax_delinquent"
-   ],
-   "tag_info": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "930-287-81",
-      "addr": "1801 E KATELLA AVE",
-      "tax_amount": 7451.84,
-      "landuse_code": "112",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028781",
-      "tag_only": true
-     },
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "930-286-50",
-      "addr": "1801 E KATELLA AVE",
-      "tax_amount": 7734.44,
-      "landuse_code": "112",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028650",
-      "tag_only": true
-     },
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "930-288-86",
-      "addr": "1801 E KATELLA AVE",
-      "tax_amount": 6825.12,
-      "landuse_code": "112",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=93028886",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-06-10"
-  },
-  {
    "tag": "363-601-08",
    "cid": "363-601-08",
    "addr": "NO SITUS",
@@ -3634,8 +3563,8 @@
    "last_sig": "2026-05-14"
   },
   {
-   "tag": "934-10-750",
-   "cid": "934-10-750",
+   "tag": "934-10-804",
+   "cid": "934-10-804",
    "addr": "3131 MICHELSON DR",
    "zip": "92612",
    "county": "Orange County",
@@ -3652,13 +3581,13 @@
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 620195,
+   "value": 645042,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "CA",
-   "mkt": 620195,
+   "mkt": 645042,
    "score": 75,
    "why": [
     "absentee",
@@ -4366,18 +4295,6 @@
    ],
    "tag_info": {
     "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "",
-      "addr": "2121 ALTON PKWY",
-      "case": "25-1976",
-      "kind": "Building & Safety",
-      "status": "Closed",
-      "opened": 1766016000000,
-      "tag_only": true
-     },
      {
       "sig": "complaint_311",
       "weight": 10,
@@ -7332,6 +7249,77 @@
    "last_sig": "2026-11-04"
   },
   {
+   "tag": "938-23-429",
+   "cid": "938-23-429",
+   "addr": "435 W CENTER STREET PROMENADE",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "313 PIPER CUB CT SCOTTS VALLEY",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "95066",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 213059,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 213059,
+   "score": 65,
+   "why": [
+    "absentee",
+    "open city code enforcement case",
+    "building permit expired (work abandoned; City of Anaheim)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "938-234-36",
+      "addr": "435 W CENTER STREET PROMENADE",
+      "case": "COD2026-10533",
+      "status": "Review",
+      "opened": 1793577600000,
+      "what": "From Anaheim Anytime Request 11241150 For Topic Other (Code Enforcement)"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 2,
+   "tags": [
+    "permit_expired"
+   ],
+   "tag_info": {
+    "permit_expired": [
+     {
+      "sig": "permit_expired",
+      "weight": 20,
+      "label": "building permit expired (work abandoned; City of Anaheim)",
+      "tag": "036-191-56",
+      "addr": "435 W CENTER STREET PROMENADE",
+      "case": "BLD2024-06350",
+      "kind": "Trade Only",
+      "status": "Expired",
+      "since": 1733356800000,
+      "what": "Plumbing: Changeout (1) Water Heater",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-11-02"
+  },
+  {
    "tag": "035-175-08",
    "cid": "035-175-08",
    "addr": "524 E ADELE ST",
@@ -9652,75 +9640,6 @@
    }
   },
   {
-   "tag": "131-645-48",
-   "cid": "131-645-48",
-   "addr": "NA STANTON AVE",
-   "zip": "90680",
-   "county": "Orange County",
-   "muni": "Stanton",
-   "owner": "BRADFORD PLACE EAST HOMEOWNERS ASSN",
-   "careof": "",
-   "mail": "1098 PO BOX WESTMINSTER",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92684",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": null,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": null,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax defaulted 5+ years, on the Treasurer's power to sell notice",
-    "flagged delinquent on the county tax map (date not published; verify the current bill)"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "tax defaulted 5+ years, on the Treasurer's power to sell notice",
-      "tag": "131-645-48",
-      "addr": "ADDRESS NOT AVAILABLE",
-      "owner": "BRADFORD PLACE EAST HOMEOWNERS ASSN",
-      "owed": 486.54,
-      "item": "NO.68",
-      "as_of": "2026-06-30",
-      "link": "https://www.octreasurer.gov/sites/ttc/files/2026-09/PTS-List-Published-June2026.pdf"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [
-    "tax_delinquent"
-   ],
-   "tag_info": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "131-645-48",
-      "addr": "NA STANTON AVE",
-      "tax_amount": 50.66,
-      "landuse_code": "163",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=13164548",
-      "tag_only": true
-     }
-    ]
-   }
-  },
-  {
    "tag": "131-646-44",
    "cid": "131-646-44",
    "addr": "NA STANTON AVE",
@@ -9790,8 +9709,8 @@
    }
   },
   {
-   "tag": "131-645-51",
-   "cid": "131-645-51",
+   "tag": "131-645-48",
+   "cid": "131-645-48",
    "addr": "NA STANTON AVE",
    "zip": "90680",
    "county": "Orange County",
@@ -9827,11 +9746,11 @@
       "sig": "taxsale",
       "weight": 45,
       "label": "tax defaulted 5+ years, on the Treasurer's power to sell notice",
-      "tag": "131-645-51",
+      "tag": "131-645-48",
       "addr": "ADDRESS NOT AVAILABLE",
       "owner": "BRADFORD PLACE EAST HOMEOWNERS ASSN",
-      "owed": 332.46,
-      "item": "NO.71",
+      "owed": 486.54,
+      "item": "NO.68",
       "as_of": "2026-06-30",
       "link": "https://www.octreasurer.gov/sites/ttc/files/2026-09/PTS-List-Published-June2026.pdf"
      }
@@ -9848,11 +9767,11 @@
       "sig": "tax_delinquent",
       "weight": 30,
       "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "131-645-51",
+      "tag": "131-645-48",
       "addr": "NA STANTON AVE",
-      "tax_amount": 31.92,
+      "tax_amount": 50.66,
       "landuse_code": "163",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=13164551",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=13164548",
       "tag_only": true
      }
     ]
@@ -9991,6 +9910,75 @@
       "tax_amount": 76.16,
       "landuse_code": "163",
       "link": "https://taxbill.octreasurer.gov/secured/apn?apn=13164550",
+      "tag_only": true
+     }
+    ]
+   }
+  },
+  {
+   "tag": "131-645-51",
+   "cid": "131-645-51",
+   "addr": "NA STANTON AVE",
+   "zip": "90680",
+   "county": "Orange County",
+   "muni": "Stanton",
+   "owner": "BRADFORD PLACE EAST HOMEOWNERS ASSN",
+   "careof": "",
+   "mail": "1098 PO BOX WESTMINSTER",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92684",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": null,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": null,
+   "score": 65,
+   "why": [
+    "absentee",
+    "tax defaulted 5+ years, on the Treasurer's power to sell notice",
+    "flagged delinquent on the county tax map (date not published; verify the current bill)"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax defaulted 5+ years, on the Treasurer's power to sell notice",
+      "tag": "131-645-51",
+      "addr": "ADDRESS NOT AVAILABLE",
+      "owner": "BRADFORD PLACE EAST HOMEOWNERS ASSN",
+      "owed": 332.46,
+      "item": "NO.71",
+      "as_of": "2026-06-30",
+      "link": "https://www.octreasurer.gov/sites/ttc/files/2026-09/PTS-List-Published-June2026.pdf"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [
+    "tax_delinquent"
+   ],
+   "tag_info": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "131-645-51",
+      "addr": "NA STANTON AVE",
+      "tax_amount": 31.92,
+      "landuse_code": "163",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=13164551",
       "tag_only": true
      }
     ]
@@ -19179,6 +19167,88 @@
    "last_sig": "2026-07-02"
   },
   {
+   "tag": "937-13-605",
+   "cid": "937-13-605",
+   "addr": "2253 MARTIN",
+   "zip": "92612",
+   "county": "Orange County",
+   "muni": "Irvine",
+   "owner": "",
+   "careof": "",
+   "mail": "1250 HOLLYWOOD DR MONROE",
+   "mail_city": "",
+   "mail_state": "MI",
+   "mail_zip": "48162",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 328167,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 328167,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "",
+      "addr": "2253 MARTIN",
+      "case": "25-0844",
+      "status": "Notice Issued",
+      "topic": "Building & Safety",
+      "opened": 1748995200000
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "",
+      "addr": "2253 MARTIN",
+      "case": "26-1693",
+      "status": "Investigating Case",
+      "topic": "Building & Safety",
+      "opened": 1782950400000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "",
+      "addr": "2253 MARTIN",
+      "case": "26-1693",
+      "kind": "Building & Safety",
+      "status": "Investigating Case",
+      "opened": 1782950400000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-07-02"
+  },
+  {
    "tag": "255-161-02",
    "cid": "255-161-02",
    "addr": "218 W LINCOLN AVE",
@@ -19427,69 +19497,6 @@
     ]
    },
    "last_sig": "2026-06-19"
-  },
-  {
-   "tag": "935-21-278",
-   "cid": "935-21-278",
-   "addr": "16782 VON KARMAN AVE",
-   "zip": "92606",
-   "county": "Orange County",
-   "muni": "Irvine",
-   "owner": "",
-   "careof": "",
-   "mail": "14705 MOCKINGBIRD DR GERMANTOWN",
-   "mail_city": "",
-   "mail_state": "MD",
-   "mail_zip": "20874",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 506231,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 506231,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "16782 VON KARMAN AVE",
-      "case": "26-1365",
-      "status": "Notice Issued",
-      "topic": "Land Use & Zoning",
-      "opened": 1778457600000
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "16782 VON KARMAN AVE",
-      "case": "26-1603",
-      "status": "Investigating Case",
-      "topic": "Land Use & Zoning",
-      "opened": 1781740800000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-06-18"
   },
   {
    "tag": "128-542-11",
@@ -20152,8 +20159,8 @@
    "last_sig": "2026-05-06"
   },
   {
-   "tag": "934-05-630",
-   "cid": "934-05-630",
+   "tag": "934-05-631",
+   "cid": "934-05-631",
    "addr": "401 ROCKEFELLER",
    "zip": "92612",
    "county": "Orange County",
@@ -20170,13 +20177,13 @@
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 786673,
+   "value": 730524,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "CA",
-   "mkt": 786673,
+   "mkt": 730524,
    "score": 55,
    "why": [
     "absentee",
@@ -22132,6 +22139,76 @@
    }
   },
   {
+   "tag": "644-452-07",
+   "cid": "644-452-07",
+   "addr": "NA LAGUNA AVE",
+   "zip": "92651",
+   "county": "Orange County",
+   "muni": "Laguna Beach",
+   "owner": "MENDOZA, KAY TR",
+   "careof": "",
+   "mail": "6065 PO BOX LONG BEACH",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "90806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": null,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": null,
+   "score": 50,
+   "why": [
+    "absentee",
+    "tax defaulted 5+ years, on the Treasurer's power to sell notice",
+    "flagged delinquent on the county tax map (date not published; verify the current bill)",
+    "investor owned"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax defaulted 5+ years, on the Treasurer's power to sell notice",
+      "tag": "644-452-07",
+      "addr": "ADDRESS NOT AVAILABLE",
+      "owner": "MENDOZA, KAY TR",
+      "owed": 6454.24,
+      "item": "NO.129",
+      "as_of": "2026-06-30",
+      "link": "https://www.octreasurer.gov/sites/ttc/files/2026-09/PTS-List-Published-June2026.pdf"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [
+    "tax_delinquent"
+   ],
+   "tag_info": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "644-452-07",
+      "addr": "NA LAGUNA AVE",
+      "tax_amount": 831.1,
+      "landuse_code": "163",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=64445207",
+      "tag_only": true
+     }
+    ]
+   }
+  },
+  {
    "tag": "644-402-16",
    "cid": "644-402-16",
    "addr": "NA LAGUNA AVE",
@@ -22234,76 +22311,6 @@
    "as_of": "2026-12-18",
    "nfam": 1,
    "tags": []
-  },
-  {
-   "tag": "644-452-07",
-   "cid": "644-452-07",
-   "addr": "NA LAGUNA AVE",
-   "zip": "92651",
-   "county": "Orange County",
-   "muni": "Laguna Beach",
-   "owner": "MENDOZA, KAY TR",
-   "careof": "",
-   "mail": "6065 PO BOX LONG BEACH",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "90806",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": null,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": null,
-   "score": 50,
-   "why": [
-    "absentee",
-    "tax defaulted 5+ years, on the Treasurer's power to sell notice",
-    "flagged delinquent on the county tax map (date not published; verify the current bill)",
-    "investor owned"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "tax defaulted 5+ years, on the Treasurer's power to sell notice",
-      "tag": "644-452-07",
-      "addr": "ADDRESS NOT AVAILABLE",
-      "owner": "MENDOZA, KAY TR",
-      "owed": 6454.24,
-      "item": "NO.129",
-      "as_of": "2026-06-30",
-      "link": "https://www.octreasurer.gov/sites/ttc/files/2026-09/PTS-List-Published-June2026.pdf"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [
-    "tax_delinquent"
-   ],
-   "tag_info": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
-      "tag": "644-452-07",
-      "addr": "NA LAGUNA AVE",
-      "tax_amount": 831.1,
-      "landuse_code": "163",
-      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=64445207",
-      "tag_only": true
-     }
-    ]
-   }
   },
   {
    "tag": "072-071-09",
@@ -38170,76 +38177,6 @@
    "last_sig": "2026-12-01"
   },
   {
-   "tag": "234-171-08",
-   "cid": "234-171-08",
-   "addr": "NA ANAHEIM BLVD",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "9 KPC PKWY 301 CORONA",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92879",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 88141,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 88141,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "234-171-08",
-      "addr": "983 S ANAHEIM BLVD",
-      "case": "COD2026-11374",
-      "status": "Received",
-      "opened": 1796083200000,
-      "what": "Landscape Maintenance."
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "234-171-08",
-      "addr": "983 S ANAHEIM BLVD",
-      "case": "COD2026-11374",
-      "kind": "Landscape Maintenance.",
-      "status": "Received",
-      "opened": 1796083200000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-01"
-  },
-  {
    "tag": "234-171-06",
    "cid": "234-171-06",
    "addr": "NA ANAHEIM BLVD",
@@ -38300,6 +38237,76 @@
       "tag": "234-171-06",
       "addr": "979 S ANAHEIM BLVD",
       "case": "COD2026-11371",
+      "kind": "Landscape Maintenance.",
+      "status": "Received",
+      "opened": 1796083200000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-01"
+  },
+  {
+   "tag": "234-171-08",
+   "cid": "234-171-08",
+   "addr": "NA ANAHEIM BLVD",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "9 KPC PKWY 301 CORONA",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92879",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 88141,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 88141,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "234-171-08",
+      "addr": "983 S ANAHEIM BLVD",
+      "case": "COD2026-11374",
+      "status": "Received",
+      "opened": 1796083200000,
+      "what": "Landscape Maintenance."
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "234-171-08",
+      "addr": "983 S ANAHEIM BLVD",
+      "case": "COD2026-11374",
       "kind": "Landscape Maintenance.",
       "status": "Received",
       "opened": 1796083200000,
@@ -91513,87 +91520,6 @@
    "last_sig": "2026-07-02"
   },
   {
-   "tag": "937-13-539",
-   "cid": "937-13-539",
-   "addr": "2253 MARTIN",
-   "zip": "92612",
-   "county": "Orange County",
-   "muni": "Irvine",
-   "owner": "",
-   "careof": "",
-   "mail": "45168 TOM BLALOCK ST 108 FREMONT",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "94539",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 224890,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 224890,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "2253 MARTIN",
-      "case": "25-0844",
-      "status": "Notice Issued",
-      "topic": "Building & Safety",
-      "opened": 1748995200000
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "2253 MARTIN",
-      "case": "26-1693",
-      "status": "Investigating Case",
-      "topic": "Building & Safety",
-      "opened": 1782950400000
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "",
-      "addr": "2253 MARTIN",
-      "case": "26-1693",
-      "kind": "Building & Safety",
-      "status": "Investigating Case",
-      "opened": 1782950400000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-07-02"
-  },
-  {
    "tag": "127-333-33",
    "cid": "127-333-33",
    "addr": "2560 W BALL RD",
@@ -93093,31 +93019,31 @@
    "last_sig": "2026-06-24"
   },
   {
-   "tag": "931-78-105",
-   "cid": "931-78-105",
-   "addr": "2 FLORENTINE",
-   "zip": "92656",
+   "tag": "934-30-053",
+   "cid": "934-30-053",
+   "addr": "2 FLORES",
+   "zip": "92612",
    "county": "Orange County",
-   "muni": "Aliso Viejo",
+   "muni": "Irvine",
    "owner": "",
    "careof": "",
-   "mail": "3609 E 2ND ST 408 LONG BEACH",
+   "mail": "2938 BLAKEMAN AVE ROWLAND HEIGHTS",
    "mail_city": "",
    "mail_state": "CA",
-   "mail_zip": "90803",
+   "mail_zip": "91748",
    "occ": null,
    "landuse": null,
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 270489,
+   "value": 214707,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "CA",
-   "mkt": 270489,
+   "mkt": 214707,
    "score": 45,
    "why": [
     "absentee",
@@ -93951,6 +93877,68 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-06-19"
+  },
+  {
+   "tag": "935-21-272",
+   "cid": "935-21-272",
+   "addr": "16782 VON KARMAN AVE",
+   "zip": "92606",
+   "county": "Orange County",
+   "muni": "Irvine",
+   "owner": "",
+   "careof": "",
+   "mail": "3731 6TH AVE 100 SAN DIEGO",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92103",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 735942,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 735942,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "",
+      "addr": "16782 VON KARMAN AVE",
+      "case": "26-1365",
+      "status": "Notice Issued",
+      "topic": "Land Use & Zoning",
+      "opened": 1778457600000
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "",
+      "addr": "16782 VON KARMAN AVE",
+      "case": "26-1603",
+      "status": "Investigating Case",
+      "topic": "Land Use & Zoning",
+      "opened": 1781740800000
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-18"
   },
   {
    "tag": "128-152-05",
@@ -101549,8 +101537,8 @@
    "last_sig": "2026-04-27"
   },
   {
-   "tag": "930-21-979",
-   "cid": "930-21-979",
+   "tag": "930-21-984",
+   "cid": "930-21-984",
    "addr": "16 GOODYEAR",
    "zip": "92618",
    "county": "Orange County",
@@ -101567,13 +101555,13 @@
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 845045,
+   "value": 762448,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "CA",
-   "mkt": 845045,
+   "mkt": 762448,
    "score": 45,
    "why": [
     "absentee",
@@ -121134,6 +121122,56 @@
       "status": "Received",
       "opened": 1797465600000,
       "what": "From Anaheim Anytime Request 11411922 For Topic Report A Concern Regarding Yard Or Property Maintenance"
+     }
+    ]
+   },
+   "as_of": "2026-12-18",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-17"
+  },
+  {
+   "tag": "268-271-01",
+   "cid": "268-271-01",
+   "addr": "226 N SUNKIST ST",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "226 N SUNKIST ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 73324,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 73324,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "268-271-01",
+      "addr": "226 N SUNKIST ST",
+      "case": "COD2026-11908",
+      "status": "Review",
+      "opened": 1797465600000,
+      "what": "Fruit Vendor (Adv)"
      }
     ]
    },
@@ -164221,59 +164259,7 @@
     ]
    },
    "last_sig": "2026-05-19"
-  },
-  {
-   "tag": "037-183-28",
-   "cid": "037-183-28",
-   "addr": "1243 E WILLOW ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1243 E WILLOW ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 78542,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 78542,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "037-183-28",
-      "addr": "1243 E WILLOW ST",
-      "case": "COD2026-04896",
-      "status": "Received",
-      "opened": 1778976000000,
-      "what": "Push Cart Vendor (Conf)"
-     }
-    ]
-   },
-   "as_of": "2026-12-18",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-05-17"
   }
  ],
- "absentee_only": 78495,
- "stale_since": "2026-12-18T05:33:02Z",
- "stale_reason": "source guard tripped: parcels:Orange County: 5932 rows, down more than 50% from 83196"
+ "absentee_only": 78496
 }
