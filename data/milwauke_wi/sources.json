@@ -10,26 +10,26 @@
  },
  "parcels:Milwaukee County": {
   "allow_empty": false,
-  "error": null,
-  "fetched_at": "2026-12-19T05:22:56Z",
+  "error": "skipped: host milwaukeemaps.milwaukee.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried",
+  "fetched_at": "2026-12-19T06:03:08Z",
   "last_nonzero_at": "2026-12-19T05:22:56Z",
   "last_nonzero_rows": 40953,
-  "rows": 40953,
-  "status": "ok"
+  "rows": 0,
+  "status": "failed"
  },
  "parcels:Milwaukee County suburbs": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-19T05:24:08Z",
-  "last_nonzero_at": "2026-12-19T05:24:08Z",
-  "last_nonzero_rows": 31729,
-  "rows": 31729,
+  "fetched_at": "2026-12-19T06:03:19Z",
+  "last_nonzero_at": "2026-12-19T06:03:19Z",
+  "last_nonzero_rows": 31737,
+  "rows": 31737,
   "status": "ok"
  },
  "signal:Milwaukee County:sheriff_sale": {
   "allow_empty": false,
   "error": null,
-  "fetched_at": "2026-12-19T05:17:43Z",
+  "fetched_at": "2026-12-19T05:50:56Z",
   "last_nonzero_at": "2026-12-14T14:15:44Z",
   "last_nonzero_rows": 37,
   "rows": 1,
@@ -37,12 +37,12 @@
  },
  "signal:Milwaukee County:vacant": {
   "allow_empty": false,
-  "error": null,
-  "fetched_at": "2026-12-19T05:17:44Z",
+  "error": "<urlopen error timed out>",
+  "fetched_at": "2026-12-19T06:03:08Z",
   "last_nonzero_at": "2026-12-19T05:17:44Z",
   "last_nonzero_rows": 1377,
-  "rows": 1377,
-  "status": "ok"
+  "rows": 0,
+  "status": "failed"
  },
  "step:parcels": {
   "allow_empty": false,
