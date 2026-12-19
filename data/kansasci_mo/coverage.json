@@ -1,11 +1,18 @@
 {
  "count": 41120,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Kansas City, MO",
+  "signal:Kansas City, MO:dangerous",
+  "signal:Kansas City, MO:fire",
+  "signal:Kansas City, MO:housing_case",
+  "signal:Kansas City, MO:nuisance_case",
+  "signal:Kansas City, MO:vacant_case"
+ ],
  "future_dates_rejected": 0,
  "hot": 4088,
  "market": "kansasci_mo",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
- "updated": "2026-12-19T17:08:38Z"
+ "stale_reason": "source guard tripped: signal:Kansas City, MO:dangerous: error: <urlopen error timed out>; signal:Kansas City, MO:fire: error: skipped: host maps2.kcmo.org already timed out earlier in this run (URLError: <urlopen error timed out>); not retried; signal:Kansas City, MO:vacant_case: error: skipped: hos",
+ "stale_since": "2026-12-19T16:41:11Z",
+ "status": "stale",
+ "updated": "2026-12-19T16:41:11Z"
 }
