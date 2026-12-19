@@ -1,11 +1,18 @@
 {
  "count": 3514,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Santa Clara County",
+  "signal:Santa Clara County:blight",
+  "signal:Santa Clara County:building",
+  "signal:Santa Clara County:housing",
+  "signal:Santa Clara County:vacant",
+  "signal:Santa Clara County:weeds"
+ ],
  "future_dates_rejected": 0,
  "hot": 3361,
  "market": "sanjose_ca",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Santa Clara County:vacant: error: <urlopen error timed out>; signal:Santa Clara County:housing: error: skipped: host geo.sanjoseca.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried; signal:Santa Clara County:building: error: ski",
+ "stale_since": "2026-12-19T00:51:01Z",
+ "status": "stale",
  "updated": "2026-12-19T00:51:01Z"
 }
