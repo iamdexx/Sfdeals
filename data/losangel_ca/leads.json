@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-19",
- "updated": "2026-12-19T10:00:25Z",
- "count": 79171,
- "hot": 43350,
+ "updated": "2026-12-19T16:41:51Z",
+ "count": 79170,
+ "hot": 43357,
  "leads": [
   {
    "tag": "2766001024",
@@ -60705,6 +60705,73 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-08-13"
+  },
+  {
+   "tag": "2701090036",
+   "cid": "2701090036",
+   "addr": "11701 GREENWOOD DR",
+   "zip": "91326",
+   "county": "Los Angeles County",
+   "muni": "Porter Ranch Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 5375,
+   "year": 2022,
+   "value": 1616510,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 1616510,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open LADBS code case (City of LA)",
+    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "11701 N GREENWOOD DR",
+      "case": "996031",
+      "case_type": "GENERAL",
+      "opened": "2023-11-30T00:00:00.000",
+      "zip": "91326-"
+     }
+    ],
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+      "tag": "2701090036",
+      "addr": "11701 N GREENWOOD DR",
+      "zip": "91326",
+      "since": "2026-08-12T00:00:00.000",
+      "kind": "Vacant Residential",
+      "lender": "Shellpoint Mortgage Servicing - Kevin Hamilton",
+      "units_max": 4,
+      "units_min": 0
+     }
+    ]
+   },
+   "as_of": "2026-12-19",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-08-12"
   },
   {
    "tag": "2543016043",
@@ -159866,57 +159933,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "8482038064",
-   "cid": "8482038064",
-   "addr": "1021 S EASTHILLS DR",
-   "zip": "91791",
-   "county": "Los Angeles County",
-   "muni": "West Covina Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2810,
-   "year": 1985,
-   "value": 436560,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 436560,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "8482038064",
-      "addr": "",
-      "owed": 1454.3,
-      "since": "2026",
-      "defaults": "002"
-     }
-    ]
-   },
-   "as_of": "2026-12-19",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
   }
  ],
- "absentee_only": 35821
+ "absentee_only": 35813
 }

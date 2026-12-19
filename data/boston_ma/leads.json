@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-19",
- "updated": "2026-12-19T09:53:39Z",
+ "updated": "2026-12-19T16:38:11Z",
  "count": 32468,
- "hot": 599,
+ "hot": 600,
  "leads": [
   {
    "tag": "1400051000",
@@ -324,11 +324,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00405750",
+      "case": "BCS-00399140",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-30 15:22:46.627+00",
-      "date": "2026-11-30"
+      "opened": "2026-11-23 13:00:54.105+00",
+      "date": "2026-11-23"
      },
      {
       "sig": "unsafe",
@@ -337,11 +337,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00399140",
+      "case": "BCS-00405750",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-23 13:00:54.105+00",
-      "date": "2026-11-23"
+      "opened": "2026-11-30 15:22:46.627+00",
+      "date": "2026-11-30"
      }
     ]
    },
@@ -1527,6 +1527,72 @@
    "as_of": "2026-12-19",
    "nfam": 1,
    "tags": []
+  },
+  {
+   "tag": "1808933000",
+   "cid": "1808933000",
+   "addr": "74 HARVARD AVE",
+   "zip": "02136",
+   "county": "Suffolk County",
+   "muni": "Hyde Park",
+   "owner": "JEAN PEDRE ANDRE",
+   "careof": "",
+   "mail": "15 STONEY RD",
+   "mail_city": "West Bridgewater",
+   "mail_state": "MA",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2600,
+   "year": 1890,
+   "value": 897100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 897100,
+   "score": 40,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "74 HARVARD AVE",
+      "zip": "02136",
+      "case": "BCS-00426091",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-18 19:19:06.662+00",
+      "date": "2026-12-18"
+     },
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "74 HARVARD AVE",
+      "zip": "02136",
+      "case": "BCS-00426293",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-19 08:24:24.176+00",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   "as_of": "2026-12-19",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-19"
   },
   {
    "tag": "1700490000",
@@ -26829,5 +26895,5 @@
    "tags": []
   }
  ],
- "absentee_only": 31869
+ "absentee_only": 31868
 }
