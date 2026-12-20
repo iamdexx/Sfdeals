@@ -7,7 +7,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:04Z"
+   "updated": "2026-12-20T20:30:14Z"
   },
   "austin_tx": {
    "count": 55969,
@@ -17,17 +17,17 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:41Z"
+   "updated": "2026-12-20T20:30:19Z"
   },
   "baltimor_md": {
-   "count": 122065,
+   "count": 122066,
    "failed_sources": [],
    "hot": 7883,
    "recency": "ok",
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:35:19Z"
+   "updated": "2026-12-20T20:36:00Z"
   },
   "birmingh_al": {
    "count": 70247,
@@ -46,12 +46,12 @@
   "boston_ma": {
    "count": 32468,
    "failed_sources": [],
-   "hot": 600,
+   "hot": 601,
    "recency": "unknown",
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:09Z"
+   "updated": "2026-12-20T20:30:12Z"
   },
   "buffalo_ny": {
    "count": 24244,
@@ -60,7 +60,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:02Z"
+   "updated": "2026-12-20T20:30:01Z"
   },
   "cincinna_oh": {
    "count": 29955,
@@ -84,7 +84,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:35Z"
+   "updated": "2026-12-20T20:30:50Z"
   },
   "clt": {
    "count": 58056,
@@ -94,7 +94,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:18Z"
+   "updated": "2026-12-20T20:32:32Z"
   },
   "columbus_oh": {
    "count": 78620,
@@ -104,7 +104,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:51Z"
+   "updated": "2026-12-20T20:32:18Z"
   },
   "dallas_tx": {
    "count": 72154,
@@ -113,7 +113,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:48Z"
+   "updated": "2026-12-20T20:33:33Z"
   },
   "denver_co": {
    "count": 37334,
@@ -123,7 +123,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:41:57Z"
+   "updated": "2026-12-20T20:35:35Z"
   },
   "detroit_mi": {
    "count": 59559,
@@ -133,7 +133,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:40:01Z"
+   "updated": "2026-12-20T20:34:43Z"
   },
   "fresno_ca": {
    "count": 55399,
@@ -143,7 +143,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:28Z"
+   "updated": "2026-12-20T20:31:14Z"
   },
   "grandrap_mi": {
    "count": 19897,
@@ -152,7 +152,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:01Z"
+   "updated": "2026-12-20T20:30:25Z"
   },
   "greenvil_sc": {
    "count": 26184,
@@ -176,7 +176,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:47Z"
+   "updated": "2026-12-20T20:34:57Z"
   },
   "houston_tx": {
    "count": 252921,
@@ -197,7 +197,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:41Z"
+   "updated": "2026-12-20T20:31:17Z"
   },
   "indianap_in": {
    "count": 74206,
@@ -206,16 +206,19 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:43:21Z"
+   "updated": "2026-12-20T20:41:35Z"
   },
   "jacksonv_fl": {
    "count": 74697,
-   "failed_sources": [],
+   "failed_sources": [
+    "parcels:Duval County",
+    "signal:Duval County:estate"
+   ],
    "hot": 2814,
    "recency": "ok",
-   "stale_reason": null,
-   "stale_since": null,
-   "status": "ok",
+   "stale_reason": "source guard tripped: signal:Duval County:estate: error: <urlopen error timed out>; parcels:Duval County: error: skipped: host maps.coj.net already timed out earlier in this run (URLError: <urlopen error timed out>); not retried",
+   "stale_since": "2026-12-20T17:36:20Z",
+   "status": "stale",
    "updated": "2026-12-20T17:36:20Z"
   },
   "kansasci_mo": {
@@ -225,7 +228,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:22Z"
+   "updated": "2026-12-20T20:32:42Z"
   },
   "lasvegas_nv": {
    "count": 157798,
@@ -235,7 +238,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:40:10Z"
+   "updated": "2026-12-20T20:42:40Z"
   },
   "longview_tx": {
    "count": 32673,
@@ -245,7 +248,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:50Z"
+   "updated": "2026-12-20T20:31:46Z"
   },
   "losangel_ca": {
    "count": 79156,
@@ -254,7 +257,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:37:45Z"
+   "updated": "2026-12-20T20:35:53Z"
   },
   "louisvil_ky": {
    "count": 48580,
@@ -264,7 +267,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:32:17Z"
+   "updated": "2026-12-20T20:33:24Z"
   },
   "memphis_tn": {
    "count": 78218,
@@ -273,7 +276,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:35:06Z"
+   "updated": "2026-12-20T20:30:53Z"
   },
   "miami_fl": {
    "count": 92970,
@@ -283,7 +286,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:41:31Z"
+   "updated": "2026-12-20T20:36:20Z"
   },
   "milwauke_wi": {
    "count": 50761,
@@ -305,7 +308,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:35:03Z"
+   "updated": "2026-12-20T20:34:33Z"
   },
   "neworlea_la": {
    "count": 41370,
@@ -328,7 +331,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:37:26Z"
+   "updated": "2026-12-20T20:35:20Z"
   },
   "oklahoma_ok": {
    "count": 83875,
@@ -338,7 +341,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:10Z"
+   "updated": "2026-12-20T20:30:39Z"
   },
   "omaha_ne": {
    "count": 49453,
@@ -347,7 +350,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:37:02Z"
+   "updated": "2026-12-20T20:38:42Z"
   },
   "orangeco_ca": {
    "count": 81256,
@@ -356,7 +359,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:39:17Z"
+   "updated": "2026-12-20T20:33:21Z"
   },
   "orlando_fl": {
    "count": 73132,
@@ -366,7 +369,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:36:46Z"
+   "updated": "2026-12-20T20:32:00Z"
   },
   "philadel_pa": {
    "count": 149821,
@@ -376,7 +379,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:36:55Z"
+   "updated": "2026-12-20T20:36:40Z"
   },
   "phx": {
    "count": 271801,
@@ -386,7 +389,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:40:24Z"
+   "updated": "2026-12-20T20:38:50Z"
   },
   "pittsbur_pa": {
    "count": 34590,
@@ -396,7 +399,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:35:33Z"
+   "updated": "2026-12-20T20:32:21Z"
   },
   "portland_or": {
    "count": 34001,
@@ -406,26 +409,28 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:21Z"
+   "updated": "2026-12-20T20:31:23Z"
   },
   "providen_ri": {
-   "count": 9455,
+   "count": 9454,
    "failed_sources": [],
    "hot": 1092,
    "recency": "ok",
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:36:56Z"
+   "updated": "2026-12-20T20:30:43Z"
   },
   "raleigh_nc": {
    "count": 67789,
-   "failed_sources": [],
+   "failed_sources": [
+    "parcels:Wake County"
+   ],
    "hot": 1209,
    "recency": "ok",
-   "stale_reason": null,
-   "stale_since": null,
-   "status": "ok",
+   "stale_reason": "source guard tripped: parcels:Wake County: error: <urlopen error timed out>",
+   "stale_since": "2026-12-20T17:37:20Z",
+   "status": "stale",
    "updated": "2026-12-20T17:37:20Z"
   },
   "riversid_ca": {
@@ -476,7 +481,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:32Z"
+   "updated": "2026-12-20T20:36:51Z"
   },
   "sananton_tx": {
    "count": 128600,
@@ -494,7 +499,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:36:20Z"
+   "updated": "2026-12-20T20:36:44Z"
   },
   "sandiego_ca": {
    "count": 7896,
@@ -503,7 +508,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:38:07Z"
+   "updated": "2026-12-20T20:32:36Z"
   },
   "sanfranc_ca": {
    "count": 11348,
@@ -513,7 +518,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:29Z"
+   "updated": "2026-12-20T20:31:01Z"
   },
   "sanjose_ca": {
    "count": 3511,
@@ -522,7 +527,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:30Z"
+   "updated": "2026-12-20T20:35:19Z"
   },
   "seattle_wa": {
    "count": 125048,
@@ -532,7 +537,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:36:49Z"
+   "updated": "2026-12-20T20:35:27Z"
   },
   "sf": {
    "count": 12361,
@@ -543,7 +548,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:33:47Z"
+   "updated": "2026-12-20T20:31:51Z"
   },
   "stl": {
    "count": 128389,
@@ -552,7 +557,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:12Z"
+   "updated": "2026-12-20T20:32:35Z"
   },
   "tpa": {
    "count": 127867,
@@ -562,7 +567,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:37:24Z"
+   "updated": "2026-12-20T20:36:16Z"
   },
   "tucson_az": {
    "count": 63946,
@@ -571,7 +576,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:03Z"
+   "updated": "2026-12-20T20:34:05Z"
   },
   "ventura_ca": {
    "count": 77516,
@@ -581,7 +586,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:40:01Z"
+   "updated": "2026-12-20T20:38:37Z"
   },
   "virginia_va": {
    "count": 26495,
@@ -590,7 +595,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:34:03Z"
+   "updated": "2026-12-20T20:32:01Z"
   },
   "washingt_va": {
    "count": 13948,
@@ -600,7 +605,7 @@
    "stale_reason": null,
    "stale_since": null,
    "status": "ok",
-   "updated": "2026-12-20T17:35:05Z"
+   "updated": "2026-12-20T20:35:08Z"
   }
  }
 }

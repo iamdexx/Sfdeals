@@ -1,6 +1,9 @@
 {
  "count": 74697,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Duval County",
+  "signal:Duval County:estate"
+ ],
  "future_dates_rejected": 0,
  "hot": 2814,
  "layer_edited": null,
@@ -8,8 +11,8 @@
  "newest_sale_date": "2026-12-07",
  "recency": "ok",
  "recency_checked": "2026-12-20",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Duval County:estate: error: <urlopen error timed out>; parcels:Duval County: error: skipped: host maps.coj.net already timed out earlier in this run (URLError: <urlopen error timed out>); not retried",
+ "stale_since": "2026-12-20T17:36:20Z",
+ "status": "stale",
  "updated": "2026-12-20T17:36:20Z"
 }

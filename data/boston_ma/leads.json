@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-20",
- "updated": "2026-12-20T17:32:09Z",
+ "updated": "2026-12-20T20:30:12Z",
  "count": 32468,
- "hot": 600,
+ "hot": 601,
  "leads": [
   {
    "tag": "1400051000",
@@ -7046,6 +7046,60 @@
    "as_of": "2026-12-20",
    "nfam": 1,
    "tags": []
+  },
+  {
+   "tag": "1302908000",
+   "cid": "1302908000",
+   "addr": "11 ROMSEY ST",
+   "zip": "02125",
+   "county": "Suffolk County",
+   "muni": "Dorchester",
+   "owner": "REAL ESTATE BOSTON LLC",
+   "careof": "",
+   "mail": "58 GAINSBOROUGH ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02115",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3234,
+   "year": 1905,
+   "value": 1301100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1301100,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "11 ROMSEY ST",
+      "zip": "02125",
+      "case": "BCS-00426658",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-19 14:57:56.724+00",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-19"
   },
   {
    "tag": "M165_096 422 210",
@@ -26895,5 +26949,5 @@
    "tags": []
   }
  ],
- "absentee_only": 31868
+ "absentee_only": 31867
 }
