@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-20",
- "updated": "2026-12-20T09:50:51Z",
- "count": 81254,
- "hot": 2753,
+ "updated": "2026-12-20T17:01:57Z",
+ "count": 81256,
+ "hot": 2754,
  "leads": [
   {
    "tag": "035-073-13",
@@ -24527,6 +24527,89 @@
    "last_sig": "2026-03-16"
   },
   {
+   "tag": "128-382-08",
+   "cid": "128-382-08",
+   "addr": "1307 S FANN ST",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1307 S FANN ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 145791,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 145791,
+   "score": 45,
+   "why": [
+    "open city code enforcement case",
+    "building permit expired (work abandoned; City of Anaheim)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-382-08",
+      "addr": "1307 S FANN ST",
+      "case": "COD2024-07595",
+      "status": "Received",
+      "opened": 1726012800000,
+      "what": "From Anaheim Anytime Request 8456903 For Topic Illegal Construction/No Permits"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [
+    "permit_expired"
+   ],
+   "tag_info": {
+    "permit_expired": [
+     {
+      "sig": "permit_expired",
+      "weight": 20,
+      "label": "building permit expired (work abandoned; City of Anaheim)",
+      "tag": "128-382-08",
+      "addr": "1307 S FANN ST",
+      "case": "BLD2024-05863",
+      "kind": "Residential Remodel",
+      "status": "Expired",
+      "since": 1730764800000,
+      "what": "Residential Remodel: Changeout (16) Retrofit Windows And (1) Sliding Door (Ref:inv2024-00422)",
+      "tag_only": true
+     },
+     {
+      "sig": "permit_expired",
+      "weight": 20,
+      "label": "building permit expired (work abandoned; City of Anaheim)",
+      "tag": "128-382-08",
+      "addr": "1307 S FANN ST C",
+      "case": "BLD2025-06380",
+      "kind": "Residential Addition",
+      "status": "Expired",
+      "since": 1766016000000,
+      "what": "(Jadu) Residential Addition: 500 Sq Ft To Legalize Conversion Of Attached Garage And Portion Of Main House Office To Junior Accessory Dwelling Unit. Install (2) Bay Windows. (2bd/1ba) Ref Bld2025-06379/-06381 / Bld2026-04735) ; Inv2025-00057",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2025-12-18"
+  },
+  {
    "tag": "035-202-13",
    "cid": "035-202-13",
    "addr": "700 N VINE ST",
@@ -24735,76 +24818,6 @@
     ]
    },
    "last_sig": "2025-02-21"
-  },
-  {
-   "tag": "128-382-08",
-   "cid": "128-382-08",
-   "addr": "1307 S FANN ST",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1307 S FANN ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92804",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 145791,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 145791,
-   "score": 45,
-   "why": [
-    "open city code enforcement case",
-    "building permit expired (work abandoned; City of Anaheim)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "128-382-08",
-      "addr": "1307 S FANN ST",
-      "case": "COD2024-07595",
-      "status": "Received",
-      "opened": 1726012800000,
-      "what": "From Anaheim Anytime Request 8456903 For Topic Illegal Construction/No Permits"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [
-    "permit_expired"
-   ],
-   "tag_info": {
-    "permit_expired": [
-     {
-      "sig": "permit_expired",
-      "weight": 20,
-      "label": "building permit expired (work abandoned; City of Anaheim)",
-      "tag": "128-382-08",
-      "addr": "1307 S FANN ST",
-      "case": "BLD2024-05863",
-      "kind": "Residential Remodel",
-      "status": "Expired",
-      "since": 1730764800000,
-      "what": "Residential Remodel: Changeout (16) Retrofit Windows And (1) Sliding Door (Ref:inv2024-00422)",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2024-11-05"
   },
   {
    "tag": "071-247-09",
@@ -25083,6 +25096,57 @@
       "status": "Received",
       "opened": 1797638400000,
       "what": "Fruit Vendor- Imp-ochca"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-19"
+  },
+  {
+   "tag": "090-452-21",
+   "cid": "090-452-21",
+   "addr": "1927 S WEST ST",
+   "zip": "92802",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2080 S DELLA LN ANAHEIM",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92802",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 242862,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 242862,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "090-452-21",
+      "addr": "1927 S WEST ST",
+      "case": "COD2026-11961",
+      "status": "Received",
+      "opened": 1797638400000,
+      "what": "Advertising Less Than 3-night Minimum"
      }
     ]
    },
@@ -164342,68 +164406,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-05-15"
-  },
-  {
-   "tag": "035-153-40",
-   "cid": "035-153-40",
-   "addr": "713 N TOPEKA ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "713 N TOPEKA ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 81289,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 81289,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-153-40",
-      "addr": "713 N TOPEKA ST",
-      "case": "COD2020-07898",
-      "status": "Received",
-      "opened": 1598511600000,
-      "what": "Expired Permit 01/01/18 (Bld2015-04339)"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "713 N TOPEKA ST",
-      "case": "COD2026-04865",
-      "status": "Received",
-      "opened": 1778803200000,
-      "what": "From Anaheim Anytime Request 10543039 For Topic Other (Code Enforcement)"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-05-15"
   }
  ],
- "absentee_only": 78501
+ "absentee_only": 78502
 }
