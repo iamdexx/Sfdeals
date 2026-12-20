@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-20",
- "updated": "2026-12-20T03:41:56Z",
+ "updated": "2026-12-20T05:07:22Z",
  "count": 122065,
  "hot": 7889,
  "leads": [
@@ -31438,6 +31438,75 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2005-02-08"
+  },
+  {
+   "tag": "4010H011",
+   "cid": "4010H011",
+   "addr": "1120 DARLEY AVE",
+   "zip": "21218",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "REED, ELIZABETH",
+   "careof": "",
+   "mail": "1120 DARLEY AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1920,
+   "value": 68400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MD",
+   "mkt": 68400,
+   "score": 90,
+   "why": [
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "4010H011",
+      "addr": "1120 DARLEY AVE",
+      "lien": 65142.91
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "4010H011",
+      "addr": "1120 DARLEY AVE",
+      "noticed": 1651762500000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "4010H011",
+      "addr": "1120 DARLEY AVE",
+      "type": "Boarding"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2022-05-05"
   },
   {
    "tag": "2743 015",
@@ -65843,64 +65912,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2022-05-09"
-  },
-  {
-   "tag": "4010H011",
-   "cid": "4010H011",
-   "addr": "1120 DARLEY AVE",
-   "zip": "21218",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "REED, ELIZABETH",
-   "careof": "",
-   "mail": "1120 DARLEY AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1920,
-   "value": 68400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 68400,
-   "score": 75,
-   "why": [
-    "On 2026 tax sale list",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "4010H011",
-      "addr": "1120 DARLEY AVE",
-      "lien": 65142.91
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "4010H011",
-      "addr": "1120 DARLEY AVE",
-      "noticed": 1651762500000
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2022-05-05"
   },
   {
    "tag": "7472 037",
