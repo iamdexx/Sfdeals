@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-20",
- "updated": "2026-12-20T05:51:18Z",
- "count": 122065,
- "hot": 7889,
+ "updated": "2026-12-20T09:51:50Z",
+ "count": 122067,
+ "hot": 7884,
  "leads": [
   {
    "tag": "4046 005",
@@ -4367,78 +4367,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2023-04-18",
-   "score_raw": 115
-  },
-  {
-   "tag": "1753 028",
-   "cid": "1753 028",
-   "addr": "1724 GOUGH ST",
-   "zip": "21231",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "NIDIA SIERRA, LLC",
-   "careof": "",
-   "mail": "1722-24 GOUGH ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "C ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 4764,
-   "year": 1920,
-   "value": 121300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2007-08-29",
-   "sale_price": 300000,
-   "home_state": "MD",
-   "mkt": 121300,
-   "score": 100,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Receivership case open",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1753 028",
-      "addr": "1724 GOUGH ST",
-      "lien": 4701.29
-     }
-    ],
-    "receivership": [
-     {
-      "sig": "receivership",
-      "weight": 35,
-      "label": "Receivership case open",
-      "tag": "1753 028",
-      "addr": "1724 GOUGH ST",
-      "filed": 1628481600000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "1753 028",
-      "addr": "1724 GOUGH ST",
-      "noticed": 1535132220000
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2021-08-09",
    "score_raw": 115
   },
   {
@@ -13253,6 +13181,77 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2007-12-20"
+  },
+  {
+   "tag": "1109 068",
+   "cid": "1109 068",
+   "addr": "1613 E LAFAYETTE AVE",
+   "zip": "21213",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "IMPERIAL HOMES, LLC",
+   "careof": "",
+   "mail": "6935 WOODLAND CT LUSBY MD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": 1913,
+   "value": 75000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-09",
+   "sale_price": 44000,
+   "home_state": "MD",
+   "mkt": 75000,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1109 068",
+      "addr": "1613 E LAFAYETTE AVE",
+      "lien": 2294.72
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "1109 068",
+      "addr": "1613 E LAFAYETTE AVE",
+      "noticed": 1797681900000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "1109 068",
+      "addr": "1613 E LAFAYETTE AVE",
+      "type": "Cleaning"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-19"
   },
   {
    "tag": "2322 050",
@@ -34808,6 +34807,66 @@
    "last_sig": "2021-12-06"
   },
   {
+   "tag": "1753 028",
+   "cid": "1753 028",
+   "addr": "1724 GOUGH ST",
+   "zip": "21231",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "NIDIA SIERRA, LLC",
+   "careof": "",
+   "mail": "1722-24 GOUGH ST",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "C ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 4764,
+   "year": 1920,
+   "value": 121300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2007-08-29",
+   "sale_price": 300000,
+   "home_state": "MD",
+   "mkt": 121300,
+   "score": 85,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Receivership case open",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "1753 028",
+      "addr": "1724 GOUGH ST",
+      "lien": 4701.29
+     }
+    ],
+    "receivership": [
+     {
+      "sig": "receivership",
+      "weight": 35,
+      "label": "Receivership case open",
+      "tag": "1753 028",
+      "addr": "1724 GOUGH ST",
+      "filed": 1628481600000
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2021-08-09"
+  },
+  {
    "tag": "6719 012",
    "cid": "6719 012",
    "addr": "6706 HUDSON ST",
@@ -38102,66 +38161,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-07-17"
-  },
-  {
-   "tag": "6042N001",
-   "cid": "6042N001",
-   "addr": "4808 FRANKFORD AVE",
-   "zip": "21206",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "MEJIAS REALTY CO",
-   "careof": "",
-   "mail": "1116 SPRINGFIELD AVE",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1523,
-   "year": 1940,
-   "value": 57200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-04-20",
-   "sale_price": 112000,
-   "home_state": "MD",
-   "mkt": 57200,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "6042N001",
-      "addr": "4808 FRANKFORD AVE",
-      "lien": 1878.71
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "6042N001",
-      "addr": "4808 FRANKFORD AVE",
-      "noticed": 1784209140000
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-07-16"
   },
   {
    "tag": "4166C038",
@@ -75057,65 +75056,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2014-03-20"
-  },
-  {
-   "tag": "1109 068",
-   "cid": "1109 068",
-   "addr": "1613 E LAFAYETTE AVE",
-   "zip": "21213",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "IMPERIAL HOMES, LLC",
-   "careof": "",
-   "mail": "6935 WOODLAND CT LUSBY MD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": 1913,
-   "value": 75000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-09",
-   "sale_price": 44000,
-   "home_state": "MD",
-   "mkt": 75000,
-   "score": 65,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "City cleaning or boarding order",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "1109 068",
-      "addr": "1613 E LAFAYETTE AVE",
-      "lien": 2294.72
-     }
-    ],
-    "workorder": [
-     {
-      "sig": "workorder",
-      "weight": 15,
-      "label": "City cleaning or boarding order",
-      "tag": "1109 068",
-      "addr": "1613 E LAFAYETTE AVE",
-      "type": "Cleaning"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": []
   },
   {
    "tag": "1751 056",
@@ -118409,6 +118349,54 @@
    "tags": []
   },
   {
+   "tag": "6042N001",
+   "cid": "6042N001",
+   "addr": "4808 FRANKFORD AVE",
+   "zip": "21206",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "MEJIAS REALTY CO",
+   "careof": "",
+   "mail": "1116 SPRINGFIELD AVE",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1523,
+   "year": 1940,
+   "value": 57200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-04-20",
+   "sale_price": 112000,
+   "home_state": "MD",
+   "mkt": 57200,
+   "score": 50,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "6042N001",
+      "addr": "4808 FRANKFORD AVE",
+      "lien": 1878.71
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "1788 074",
    "cid": "1788 074",
    "addr": "506 S ROSE ST",
@@ -141772,5 +141760,5 @@
    "tags": []
   }
  ],
- "absentee_only": 114176
+ "absentee_only": 114183
 }
