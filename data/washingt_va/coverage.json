@@ -1,6 +1,12 @@
 {
  "count": 13948,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:District of Columbia",
+  "signal:District of Columbia:blighted",
+  "signal:District of Columbia:tax_delinquent",
+  "signal:District of Columbia:taxsale",
+  "signal:District of Columbia:vacant"
+ ],
  "future_dates_rejected": 0,
  "hot": 1866,
  "layer_edited": null,
@@ -8,8 +14,8 @@
  "newest_sale_date": "2026-12-11",
  "recency": "ok",
  "recency_checked": "2026-12-20",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:District of Columbia:blighted: error: {'code': 400, 'message': 'Failed to execute query.', 'details': []}; signal:District of Columbia:vacant: error: {'code': 400, 'message': 'Failed to execute query.', 'details': []}; signal:District of Columbia:taxsale: error: {'code':",
+ "stale_since": "2026-12-20T23:53:15Z",
+ "status": "stale",
  "updated": "2026-12-20T23:53:15Z"
 }
