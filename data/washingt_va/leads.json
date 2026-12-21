@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-21",
- "updated": "2026-12-21T06:29:00Z",
+ "updated": "2026-12-21T11:37:08Z",
  "count": 13948,
- "hot": 1866,
+ "hot": 1864,
  "leads": [
   {
    "tag": "5802    0904",
@@ -3045,67 +3045,6 @@
       "tag": "0016    0056",
       "addr": "2505 I ST NW WASHINGTON DC",
       "owed": 297097.71,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": []
-  },
-  {
-   "tag": "2343    0004",
-   "cid": "2343    0004",
-   "addr": "2717 TENNYSON ST NW",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "MCK CONSTRUCTION GROUP, LLC",
-   "careof": "",
-   "mail": "12500 CONNECTICUT AVE",
-   "mail_city": "Silver Spring Md 20906-4307",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Det",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 5552120,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-09-03",
-   "sale_price": 2400000,
-   "home_state": "DC",
-   "mkt": 5552120,
-   "score": 80,
-   "why": [
-    "absentee",
-    "vacant building (city tax class 3)",
-    "tax sale flag on the tax record",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "2343    0004",
-      "addr": "2717 TENNYSON ST NW WASHINGTON DC",
-      "owed": 161011.46,
-      "tax_class": "3"
-     }
-    ],
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "tax sale flag on the tax record",
-      "tag": "2343    0004",
-      "addr": "2717 TENNYSON ST NW WASHINGTON DC",
-      "owed": 161011.46,
       "tax_class": "3"
      }
     ]
@@ -6516,65 +6455,6 @@
       "addr": "201 TAYLOR ST NW WASHINGTON DC",
       "owed": 167221.6,
       "tax_class": "4"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": []
-  },
-  {
-   "tag": "0753    0181",
-   "cid": "0753    0181",
-   "addr": "232 F ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "CHEEK, KEITH",
-   "careof": "",
-   "mail": "232 F ST NE",
-   "mail_city": "Washington Dc 20002-4929",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 833880,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1999-07-28",
-   "sale_price": 140000,
-   "home_state": "DC",
-   "mkt": 833880,
-   "score": 75,
-   "why": [
-    "vacant building (city tax class 3)",
-    "tax sale flag on the tax record"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "0753    0181",
-      "addr": "232 F ST NE WASHINGTON DC",
-      "owed": 75.74,
-      "tax_class": "3"
-     }
-    ],
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "tax sale flag on the tax record",
-      "tag": "0753    0181",
-      "addr": "232 F ST NE WASHINGTON DC",
-      "owed": 75.74,
-      "tax_class": "3"
      }
     ]
    },
@@ -19299,6 +19179,54 @@
    "tags": []
   },
   {
+   "tag": "1055    0103",
+   "cid": "1055    0103",
+   "addr": "1430 N CAROLINA AVE NE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "BURRUSS, BEVERLEY A",
+   "careof": "",
+   "mail": "300 NEW JERSEY AVE NW",
+   "mail_city": "Washington Dc 20001-3159",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 1024310,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "DC",
+   "mkt": 1024310,
+   "score": 50,
+   "why": [
+    "absentee",
+    "back taxes owed from last year"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "back taxes owed from last year",
+      "tag": "1055    0103",
+      "addr": "1430 N CAROLINA AVE NE WASHINGTON DC",
+      "owed": 6982.93,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "4127    0814",
    "cid": "4127    0814",
    "addr": "1435 CHANNING ST NE",
@@ -23261,6 +23189,54 @@
    "tags": []
   },
   {
+   "tag": "4118    0072",
+   "cid": "4118    0072",
+   "addr": "2240 15TH ST NE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "KERRU, TAKELE Y",
+   "careof": "",
+   "mail": "1604 PARHAM PL",
+   "mail_city": "Silver Spring Md 20903-2254",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 482380,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-12-26",
+   "sale_price": 350000,
+   "home_state": "DC",
+   "mkt": 482380,
+   "score": 50,
+   "why": [
+    "absentee",
+    "vacant building (city tax class 3)"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "vacant building (city tax class 3)",
+      "tag": "4118    0072",
+      "addr": "2240 15TH ST NE WASHINGTON DC",
+      "owed": 28882.47,
+      "tax_class": "3"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "5812    0805",
    "cid": "5812    0805",
    "addr": "2248 HUNTER PL SE",
@@ -25035,6 +25011,55 @@
    "tags": []
   },
   {
+   "tag": "2343    0004",
+   "cid": "2343    0004",
+   "addr": "2717 TENNYSON ST NW",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "MCK CONSTRUCTION GROUP, LLC",
+   "careof": "",
+   "mail": "12500 CONNECTICUT AVE",
+   "mail_city": "Silver Spring Md 20906-4307",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Det",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 5552120,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-09-03",
+   "sale_price": 2400000,
+   "home_state": "DC",
+   "mkt": 5552120,
+   "score": 50,
+   "why": [
+    "absentee",
+    "tax sale flag on the tax record",
+    "investor owned"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax sale flag on the tax record",
+      "tag": "2343    0004",
+      "addr": "2717 TENNYSON ST NW WASHINGTON DC",
+      "owed": 25842.1,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "5552    0800",
    "cid": "5552    0800",
    "addr": "2720 O ST SE",
@@ -25764,6 +25789,55 @@
       "tag": "4318    0859",
       "addr": "3128 CENTRAL AVE NE WASHINGTON DC",
       "owed": 2163.04,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "5266    0016",
+   "cid": "5266    0016",
+   "addr": "317 60TH ST NE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "6025-CLAY LLC",
+   "careof": "",
+   "mail": "21 MELBOURNE AVE",
+   "mail_city": "Silver Spring Md 20901-4928",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Det",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 348570,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-07-21",
+   "sale_price": 190800,
+   "home_state": "DC",
+   "mkt": 348570,
+   "score": 50,
+   "why": [
+    "absentee",
+    "tax sale flag on the tax record",
+    "investor owned"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax sale flag on the tax record",
+      "tag": "5266    0016",
+      "addr": "317 60TH ST NE WASHINGTON DC",
+      "owed": 0.0,
       "tax_class": "1B"
      }
     ]
@@ -37591,6 +37665,53 @@
    "tags": []
   },
   {
+   "tag": "3338    0060",
+   "cid": "3338    0060",
+   "addr": "217 PEABODY ST NW",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "DIBABA, MARGA J",
+   "careof": "",
+   "mail": "217 PEABODY ST NW",
+   "mail_city": "Washington Dc 20011-2215",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Det",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 596180,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-05-29",
+   "sale_price": 649000,
+   "home_state": "DC",
+   "mkt": 596180,
+   "score": 45,
+   "why": [
+    "tax sale flag on the tax record"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "tax sale flag on the tax record",
+      "tag": "3338    0060",
+      "addr": "217 PEABODY ST NW WASHINGTON DC",
+      "owed": 0.0,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "5978    1020",
    "cid": "5978    1020",
    "addr": "220 SAVANNAH ST SE",
@@ -38264,7 +38385,7 @@
       "label": "tax sale flag on the tax record",
       "tag": "4361    0035",
       "addr": "2428 S DAKOTA AVE NE WASHINGTON DC",
-      "owed": 6464.86,
+      "owed": 6274.01,
       "tax_class": "1B"
      }
     ]
@@ -39585,53 +39706,6 @@
       "addr": "3323 SHERMAN AVE NW WASHINGTON DC",
       "owed": 0.0,
       "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0963    0018",
-   "cid": "0963    0018",
-   "addr": "338 11TH ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "CRAWFORD, CLEVELAND",
-   "careof": "",
-   "mail": "338 11TH ST NE",
-   "mail_city": "Washington Dc 20002-6220",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 932360,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1998-04-30",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 932360,
-   "score": 45,
-   "why": [
-    "blighted building (city tax class 4)"
-   ],
-   "signals": {
-    "blighted": [
-     {
-      "sig": "blighted",
-      "weight": 45,
-      "label": "blighted building (city tax class 4)",
-      "tag": "0963    0018",
-      "addr": "338 11TH ST NE WASHINGTON DC",
-      "owed": 25131.29,
-      "tax_class": "4"
      }
     ]
    },
@@ -47110,7 +47184,7 @@
       "label": "vacant building (city tax class 3)",
       "tag": "4506    0167",
       "addr": "1912 BENNING RD NE WASHINGTON DC",
-      "owed": 14207.09,
+      "owed": 0.0,
       "tax_class": "3"
      }
     ]
@@ -49218,55 +49292,6 @@
       "tag": "5248    0803",
       "addr": "314 57TH ST NE WASHINGTON DC",
       "owed": 11651.04,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "5266    0016",
-   "cid": "5266    0016",
-   "addr": "317 60TH ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "6025-CLAY LLC",
-   "careof": "",
-   "mail": "21 MELBOURNE AVE",
-   "mail_city": "Silver Spring Md 20901-4928",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Det",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 348570,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-07-21",
-   "sale_price": 190800,
-   "home_state": "DC",
-   "mkt": 348570,
-   "score": 35,
-   "why": [
-    "absentee",
-    "vacant building (city tax class 3)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "5266    0016",
-      "addr": "317 60TH ST NE WASHINGTON DC",
-      "owed": 0.0,
       "tax_class": "3"
      }
     ]
@@ -55034,53 +55059,6 @@
       "addr": "1015 50TH PL NE WASHINGTON DC",
       "owed": 21698.04,
       "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "0806    0030",
-   "cid": "0806    0030",
-   "addr": "1016 5TH ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "GUERRERO, JUAN A",
-   "careof": "",
-   "mail": "1016 5TH ST NE",
-   "mail_city": "Washington Dc 20002-3534",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 1012570,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-12-23",
-   "sale_price": 1375000,
-   "home_state": "DC",
-   "mkt": 1012570,
-   "score": 30,
-   "why": [
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "0806    0030",
-      "addr": "1016 5TH ST NE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "3"
      }
     ]
    },
@@ -60899,53 +60877,6 @@
    "tags": []
   },
   {
-   "tag": "1055    0103",
-   "cid": "1055    0103",
-   "addr": "1430 N CAROLINA AVE NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "BURRUSS, BEVERLEY A",
-   "careof": "",
-   "mail": "1430 N CAROLINA AVE NE",
-   "mail_city": "Washington Dc 20002-6461",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 1024310,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 1024310,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "1055    0103",
-      "addr": "1430 N CAROLINA AVE NE WASHINGTON DC",
-      "owed": 6982.93,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "2739    0033",
    "cid": "2739    0033",
    "addr": "1433 JUNIPER ST NW",
@@ -63463,53 +63394,6 @@
    "tags": []
   },
   {
-   "tag": "4540    0066",
-   "cid": "4540    0066",
-   "addr": "1640 ROSEDALE ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "CHUKWUNYERE, HENRIATTA",
-   "careof": "",
-   "mail": "1640 ROSEDALE ST NE",
-   "mail_city": "Washington Dc 20002-4526",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 605520,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-03-31",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 605520,
-   "score": 30,
-   "why": [
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "4540    0066",
-      "addr": "1640 ROSEDALE ST NE WASHINGTON DC",
-      "owed": 0.0,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "2591    1005",
    "cid": "2591    1005",
    "addr": "1641 HARVARD ST NW",
@@ -65406,7 +65290,7 @@
       "label": "vacant building (city tax class 3)",
       "tag": "4202    0219",
       "addr": "1837 OTIS ST NE WASHINGTON DC",
-      "owed": 15704.9,
+      "owed": 483.57,
       "tax_class": "3"
      }
     ]
@@ -68331,53 +68215,6 @@
    "tags": []
   },
   {
-   "tag": "4118    0072",
-   "cid": "4118    0072",
-   "addr": "2240 15TH ST NE",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "KERRU, TAKELE Y",
-   "careof": "",
-   "mail": "2240 15TH ST NE",
-   "mail_city": "Washington Dc 20018-1223",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 482380,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-12-26",
-   "sale_price": 350000,
-   "home_state": "DC",
-   "mkt": 482380,
-   "score": 30,
-   "why": [
-    "vacant building (city tax class 3)"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "vacant building (city tax class 3)",
-      "tag": "4118    0072",
-      "addr": "2240 15TH ST NE WASHINGTON DC",
-      "owed": 28882.47,
-      "tax_class": "3"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "5812    0800",
    "cid": "5812    0800",
    "addr": "2258 HUNTER PL SE",
@@ -68566,6 +68403,53 @@
    "tags": []
   },
   {
+   "tag": "0753    0181",
+   "cid": "0753    0181",
+   "addr": "232 F ST NE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "CHEEK, KEITH",
+   "careof": "",
+   "mail": "232 F ST NE",
+   "mail_city": "Washington Dc 20002-4929",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 833880,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1999-07-28",
+   "sale_price": 140000,
+   "home_state": "DC",
+   "mkt": 833880,
+   "score": 30,
+   "why": [
+    "vacant building (city tax class 3)"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "vacant building (city tax class 3)",
+      "tag": "0753    0181",
+      "addr": "232 F ST NE WASHINGTON DC",
+      "owed": 75.74,
+      "tax_class": "3"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "3558    0042",
    "cid": "3558    0042",
    "addr": "2321 3RD ST NE",
@@ -68745,6 +68629,53 @@
       "tag": "5587    0049",
       "addr": "2343 Q ST SE WASHINGTON DC",
       "owed": 6604.37,
+      "tax_class": "1B"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "5809    0113",
+   "cid": "5809    0113",
+   "addr": "2346 HUNTER PL SE",
+   "zip": "",
+   "county": "District of Columbia",
+   "muni": "",
+   "owner": "RUCKER CHARLENE A",
+   "careof": "",
+   "mail": "2346 HUNTER PL SE",
+   "mail_city": "Washington Dc 20020-4471",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "Residential-Single Family (Row",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 229630,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1997-04-30",
+   "sale_price": null,
+   "home_state": "DC",
+   "mkt": 229630,
+   "score": 30,
+   "why": [
+    "back taxes owed from last year"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "back taxes owed from last year",
+      "tag": "5809    0113",
+      "addr": "2346 HUNTER PL SE WASHINGTON DC",
+      "owed": 3422.63,
       "tax_class": "1B"
      }
     ]
@@ -74131,7 +74062,7 @@
       "label": "vacant building (city tax class 3)",
       "tag": "6003    0037",
       "addr": "3359 BROTHERS PL SE WASHINGTON DC",
-      "owed": 10769.71,
+      "owed": 0.0,
       "tax_class": "3"
      }
     ]
@@ -79914,53 +79845,6 @@
       "tag": "5132    0125",
       "addr": "4508 EADS PL NE WASHINGTON DC",
       "owed": 4473.71,
-      "tax_class": "1B"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "2702    0028",
-   "cid": "2702    0028",
-   "addr": "4510 15TH ST NW",
-   "zip": "",
-   "county": "District of Columbia",
-   "muni": "",
-   "owner": "DUNN, AMIEL",
-   "careof": "",
-   "mail": "4510 15TH ST NW",
-   "mail_city": "Washington Dc 20011-4365",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "Residential-Single Family (Row",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 795640,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-08-14",
-   "sale_price": null,
-   "home_state": "DC",
-   "mkt": 795640,
-   "score": 30,
-   "why": [
-    "back taxes owed from last year"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 30,
-      "label": "back taxes owed from last year",
-      "tag": "2702    0028",
-      "addr": "4510 15TH ST NW WASHINGTON DC",
-      "owed": 4085.37,
       "tax_class": "1B"
      }
     ]
@@ -93550,5 +93434,5 @@
    "tags": []
   }
  ],
- "absentee_only": 12082
+ "absentee_only": 12084
 }
