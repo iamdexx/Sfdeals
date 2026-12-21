@@ -1,6 +1,9 @@
 {
  "count": 127565,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Suffolk County",
+  "parcels:Westchester County"
+ ],
  "future_dates_rejected": 2,
  "hot": 4349,
  "layer_edited": null,
@@ -8,8 +11,8 @@
  "newest_sale_date": "2026-12-16",
  "recency": "ok",
  "recency_checked": "2026-12-21",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
- "updated": "2026-12-21T21:03:47Z"
+ "stale_reason": "source guard tripped: parcels:Suffolk County: error: <urlopen error timed out>; parcels:Westchester County: error: skipped: host nysgeohub.ny.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried",
+ "stale_since": "2026-12-21T11:35:04Z",
+ "status": "stale",
+ "updated": "2026-12-21T11:35:04Z"
 }

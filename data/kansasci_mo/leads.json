@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-21",
- "updated": "2026-12-21T20:52:58Z",
+ "updated": "2026-12-21T21:15:44Z",
  "count": 41107,
- "hot": 4074,
+ "hot": 4072,
  "leads": [
   {
    "tag": "66311",
@@ -76,7 +76,7 @@
       "addr": "8806 FORD AVE",
       "case": "NPDBU-2026-01156",
       "kind": "NPD - Board Up",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797851754000
      }
     ],
@@ -91,17 +91,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1794332275000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "66311",
-      "addr": "8806 FORD AVE",
-      "case": "NPD-2026-19319",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797851972000
      }
     ]
    },
@@ -1821,8 +1810,7 @@
    "score": 75,
    "why": [
     "dangerous building case (city)",
-    "vacant: board up, open to entry or unregistered vacant (city)",
-    "open property maintenance case (city)"
+    "vacant: board up, open to entry or unregistered vacant (city)"
    ],
    "signals": {
     "dangerous": [
@@ -1849,19 +1837,6 @@
       "kind": "NPD - Board Up",
       "status": "Case Pending",
       "opened": 1797429514000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "134846",
-      "addr": "3635 VIRGINIA AVE",
-      "case": "NPD-2026-18867",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1796080781000
      }
     ]
    },
@@ -7894,58 +7869,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-17"
-  },
-  {
-   "tag": "63410",
-   "cid": "63410",
-   "addr": "12201 E 55TH TER",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Lis David V-Trustee",
-   "careof": "",
-   "mail": "651 E MCKINLEY AVE",
-   "mail_city": "Sunnyvale",
-   "mail_state": "CA",
-   "mail_zip": "94086",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 31437,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 31437,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "63410",
-      "addr": "12201 E 55TH TER",
-      "case": "NPD-2026-19177",
-      "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
-      "opened": 1797268039000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-14"
   },
   {
    "tag": "129704",
@@ -54622,7 +54545,7 @@
       "addr": "2953 FLORA AVE",
       "case": "NPDBU-2026-01137",
       "kind": "NPD - Board Up",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797285917000
      }
     ]
@@ -79600,7 +79523,7 @@
       "addr": "2840 PASEO",
       "case": "NPDBU-2026-01143",
       "kind": "NPD - Board Up",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797379948000
      }
     ]
@@ -130515,7 +130438,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-06-04"
+  },
+  {
+   "tag": "82154",
+   "cid": "82154",
+   "addr": "4842 N WHITE AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Gann Vincent",
+   "careof": "",
+   "mail": "4842 N WHITE AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64119",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 13660,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 13660,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "82154",
+      "addr": "4842 N WHITE AVE",
+      "case": "NPD-2026-07598",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1780578442000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-04"
   }
  ],
- "absentee_only": 37033
+ "absentee_only": 37035
 }
