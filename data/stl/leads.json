@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-21",
- "updated": "2026-12-21T11:37:14Z",
- "count": 128389,
- "hot": 2474,
+ "updated": "2026-12-21T20:54:10Z",
+ "count": 128392,
+ "hot": 2487,
  "leads": [
   {
    "tag": "36269130000",
@@ -29,12 +29,12 @@
    "sale_price": 62000.0,
    "sale_date": "2002-04-18",
    "mkt": 10000,
-   "score": 95,
+   "score": 100,
    "why": [
     "absentee",
     "out of state",
     "vacant building since 2018",
-    "1 code violation",
+    "2 code violations",
     "pre-foreclosure filed 2026-12-17",
     "investor owned"
    ],
@@ -50,6 +50,11 @@
      }
     ],
     "citations": [
+     {
+      "date": "2026-12-16",
+      "type": "Violation Letter",
+      "action": "ES - Complaint"
+     },
      {
       "date": "2026-12-16",
       "type": "Violation Letter",
@@ -82,7 +87,8 @@
    },
    "as_of": "2026-12-21",
    "nfam": 3,
-   "last_sig": "2026-12-17"
+   "last_sig": "2026-12-17",
+   "score_raw": 110
   },
   {
    "tag": "24129040000",
@@ -2518,6 +2524,57 @@
    "nfam": 2
   },
   {
+   "tag": "08L620669",
+   "cid": "08L620669",
+   "addr": "1540 YAQUI DR",
+   "zip": "63031",
+   "county": "St. Louis County",
+   "muni": "Florissant",
+   "owner": "FLYNN KATHRYN",
+   "careof": "",
+   "mail": "9725 CALUMET DR",
+   "mail_city": "Saint Louis",
+   "mail_state": "MO",
+   "mail_zip": "63137",
+   "occ": "N",
+   "landuse": "Single Family",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 956.0,
+   "year": 1962,
+   "value": 142400.0,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "mkt": 142400.0,
+   "score": 80,
+   "why": [
+    "absentee",
+    "trustee sale 2027-01-07"
+   ],
+   "signals": {
+    "trustee": [
+     {
+      "addr": "1540 YAQUI DR",
+      "addr_raw": "1540 Yaqui Dr",
+      "city": "Florissant",
+      "zip": "63031",
+      "county": "St. Louis County",
+      "date": "2027-01-07",
+      "time": "2:00PM",
+      "continued": "",
+      "bid": "",
+      "sale_at": "Clayton",
+      "case": "",
+      "file": "263494",
+      "firm": "SouthLaw"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "52739260000",
    "cid": "52739260000",
    "handle": "15273000260",
@@ -3806,17 +3863,17 @@
      {
       "date": "2026-12-10",
       "type": "Violation Letter",
-      "action": "Address"
-     },
-     {
-      "date": "2026-12-10",
-      "type": "Violation Letter",
-      "action": "Address"
-     },
-     {
-      "date": "2026-12-10",
-      "type": "Violation Letter",
       "action": "ES - Complaint"
+     },
+     {
+      "date": "2026-12-10",
+      "type": "Violation Letter",
+      "action": "Address"
+     },
+     {
+      "date": "2026-12-10",
+      "type": "Violation Letter",
+      "action": "Address"
      },
      {
       "date": "2026-12-10",
@@ -4585,8 +4642,8 @@
     "vacant": [
      {
       "mo": 51,
-      "vmin": 6,
-      "vmaj": 4,
+      "vmin": 12,
+      "vmaj": 8,
       "csb": 1,
       "unpd": 0.0,
       "year": 2002
@@ -7081,6 +7138,69 @@
    },
    "as_of": "2026-12-21",
    "nfam": 1
+  },
+  {
+   "tag": "58249060000",
+   "cid": "58249060000",
+   "handle": "15824000060",
+   "addr": "4966 NAGEL AVE",
+   "zip": "63109",
+   "county": "St. Louis City",
+   "nbhd": 6,
+   "owner": "SAFARI, ZEBA & AHMAD REZA-SAFARI",
+   "mail": "4966 NAGEL AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63109",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 4200,
+   "year": 1925,
+   "value": 35470.0,
+   "tax_bal": 2945.63,
+   "vac_year": 0,
+   "lender": "391",
+   "sale_price": 139000.0,
+   "sale_date": "2006-04-18",
+   "mkt": 186684,
+   "score": 65,
+   "why": [
+    "1 code violation",
+    "pre-foreclosure filed 2026-12-21"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-11-05",
+      "type": "Violation Letter",
+      "action": "Cornice/Fascia; Gutters/Downspout"
+     }
+    ],
+    "recorder": [
+     {
+      "doc": "12212026-0040",
+      "kind": "pre-foreclosure",
+      "type": "APPOINT SUCC TRUSTEE",
+      "date": "2026-12-21",
+      "addrs": [
+       "4966 NAGEL AVE"
+      ],
+      "pids": [
+       "58249060000"
+      ],
+      "lender": "SAFARI ZEBA",
+      "trustee": "WESTERN PROGRESSIVE MISSOURI INC",
+      "parties": [
+       "SAFARI ZEBA",
+       "TOWD POINT MORTGAGE TRUST 2015-3"
+      ]
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 2,
+   "last_sig": "2026-12-21"
   },
   {
    "tag": "28099280000",
@@ -17264,13 +17384,13 @@
     "citations": [
      {
       "date": "2026-12-17",
-      "type": "Structural Condemnation",
-      "action": "Condemnation"
+      "type": "Notice to Secure",
+      "action": "ES - Complaint"
      },
      {
       "date": "2026-12-17",
-      "type": "Notice to Secure",
-      "action": "ES - Complaint"
+      "type": "Structural Condemnation",
+      "action": "Condemnation"
      }
     ]
    },
@@ -19625,11 +19745,6 @@
    "signals": {
     "vacant": [
      {
-      "mo": 0,
-      "vmin": 1,
-      "vmaj": 0,
-      "csb": 0,
-      "unpd": 0.0,
       "year": 2000
      }
     ],
@@ -19971,6 +20086,172 @@
    },
    "as_of": "2026-12-21",
    "nfam": 2
+  },
+  {
+   "tag": "52699170000",
+   "cid": "52699170000",
+   "handle": "15269030340",
+   "addr": "4401 THOLOZAN AVE",
+   "zip": "63116",
+   "county": "St. Louis City",
+   "nbhd": 15,
+   "owner": "FELDEWERTH, HEATHER J",
+   "mail": "4401 THOLOZAN AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63116",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 5027,
+   "year": 1929,
+   "value": 34670.0,
+   "tax_bal": 2879.88,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 215000.0,
+   "sale_date": "2024-03-12",
+   "mkt": 182474,
+   "score": 50,
+   "why": [
+    "pre-foreclosure filed 2026-12-21"
+   ],
+   "signals": {
+    "recorder": [
+     {
+      "doc": "12212026-0051",
+      "kind": "pre-foreclosure",
+      "type": "APPOINT SUCC TRUSTEE",
+      "date": "2026-12-21",
+      "addrs": [
+       "4401 THOLOZAN AVE"
+      ],
+      "pids": [
+       "52699170000"
+      ],
+      "lender": "WILMINGTON SAVINGS FUND SOCIETY F S B",
+      "trustee": "VYLLA SOLUTIONS MISSOURI LLC",
+      "parties": [
+       "WILMINGTON  SAVINGS FUND  SOCIETY F S B",
+       "FELDEWERTH HEATHER J"
+      ]
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "54839085000",
+   "cid": "54839085000",
+   "handle": "15483000085",
+   "addr": "4726 PLOVER AVE",
+   "zip": "63120",
+   "county": "St. Louis City",
+   "nbhd": 72,
+   "owner": "JAMES, LEE V",
+   "mail": "4726 PLOVER AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63120",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 4876,
+   "year": 1954,
+   "value": 3290.0,
+   "tax_bal": 298.61,
+   "vac_year": 0,
+   "lender": "391",
+   "sale_price": 0.0,
+   "sale_date": "",
+   "mkt": 17316,
+   "score": 50,
+   "why": [
+    "pre-foreclosure filed 2026-12-21"
+   ],
+   "signals": {
+    "recorder": [
+     {
+      "doc": "12212026-0036",
+      "kind": "pre-foreclosure",
+      "type": "APPOINT SUCC TRUSTEE",
+      "date": "2026-12-21",
+      "addrs": [
+       "4726 PLOVER AVE"
+      ],
+      "pids": [
+       "54839085000"
+      ],
+      "lender": "CHASE BK USA NA",
+      "trustee": "WESTERN PROGRESSIVE MISSOURI INC",
+      "parties": [
+       "CHASE BK USA NA",
+       "JAMES LEE VERDIS",
+       "WILMINGTON SAVINGS FUND SOCIETY FSB"
+      ]
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "56549050000",
+   "cid": "56549050000",
+   "handle": "15654000050",
+   "addr": "5035 NEWPORT AVE",
+   "zip": "63116",
+   "county": "St. Louis City",
+   "nbhd": 5,
+   "owner": "TURNER, PERITA A",
+   "mail": "5035 NEWPORT AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63116",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3858,
+   "year": 1916,
+   "value": 18270.0,
+   "tax_bal": 1530.79,
+   "vac_year": 0,
+   "lender": "391",
+   "sale_price": 76000.0,
+   "sale_date": "2015-01-05",
+   "mkt": 96158,
+   "score": 50,
+   "why": [
+    "pre-foreclosure filed 2026-12-21"
+   ],
+   "signals": {
+    "recorder": [
+     {
+      "doc": "12212026-0034",
+      "kind": "pre-foreclosure",
+      "type": "APPOINT SUCC TRUSTEE",
+      "date": "2026-12-21",
+      "addrs": [
+       "5035 NEWPORT AVE"
+      ],
+      "pids": [
+       "56549050000"
+      ],
+      "lender": "TOWD POINT MORTGAGE TRUST 2018-2",
+      "trustee": "WESTERN PROGRESSIVE MISSOURI INC",
+      "parties": [
+       "TOWD POINT MORTGAGE TRUST 2018-2",
+       "TURNER PERITA A"
+      ]
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
   },
   {
    "tag": "25769200000",
@@ -29987,6 +30268,50 @@
       "case": "",
       "file": "263365",
       "firm": "SouthLaw"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "22789220000",
+   "cid": "22789220000",
+   "handle": "12278040165",
+   "addr": "1200 MACKAY PL",
+   "zip": "63104",
+   "county": "St. Louis City",
+   "nbhd": 32,
+   "owner": "NIMROD, PETER & ALLISON",
+   "mail": "145 BAYOU RD",
+   "mail_city": "Greenville",
+   "mail_state": "MS",
+   "mail_zip": "38701",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": 1361,
+   "year": 1883,
+   "value": 40340.0,
+   "tax_bal": 3346.28,
+   "vac_year": 0,
+   "lender": "670",
+   "sale_price": 240000.0,
+   "sale_date": "2022-07-21",
+   "mkt": 212316,
+   "score": 45,
+   "why": [
+    "absentee",
+    "out of state",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "General; Open Storage"
      }
     ]
    },
@@ -40822,50 +41147,6 @@
    "last_sig": "2026-12-11"
   },
   {
-   "tag": "52319120000",
-   "cid": "52319120000",
-   "handle": "15231040230",
-   "addr": "3101 NORWOOD AVE",
-   "zip": "63115",
-   "county": "St. Louis City",
-   "nbhd": 52,
-   "owner": "SOURCE 2 0 LLC",
-   "mail": "224 N HWY 67",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63117",
-   "occ": null,
-   "landuse": 1120,
-   "units": 2,
-   "sqft": 3866,
-   "year": 1926,
-   "value": 6420.0,
-   "tax_bal": 556.1,
-   "vac_year": 0,
-   "lender": "",
-   "sale_price": 39900.0,
-   "sale_date": "2016-07-18",
-   "mkt": 33789,
-   "score": 40,
-   "why": [
-    "absentee",
-    "condemned",
-    "investor owned"
-   ],
-   "signals": {
-    "citations": [
-     {
-      "date": "2026-12-09",
-      "type": "Condemned for Occupancy",
-      "action": "Condemnation"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "56859270000",
    "cid": "56859270000",
    "handle": "15685000270",
@@ -42959,6 +43240,264 @@
    "nfam": 2
   },
   {
+   "tag": "16429350000",
+   "cid": "16429350000",
+   "handle": "11642000350",
+   "addr": "2723 WINNEBAGO ST",
+   "zip": "63118",
+   "county": "St. Louis City",
+   "nbhd": 19,
+   "owner": "HENDERSON, MICHAEL",
+   "mail": "2723 WINNEBAGO",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63118",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 2227,
+   "year": 1885,
+   "value": 7890.0,
+   "tax_bal": 676.99,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 0.0,
+   "sale_date": "",
+   "mkt": 41526,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Windows"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "52979130000",
+   "cid": "52979130000",
+   "handle": "15297000130",
+   "addr": "3655 STEINS ST",
+   "zip": "63116",
+   "county": "St. Louis City",
+   "nbhd": 4,
+   "owner": "WHITE, TERRENCE & CRISTINE AUTRY",
+   "mail": "3655 W STEINS AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63116",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 4230,
+   "year": 1953,
+   "value": 18820.0,
+   "tax_bal": 1576.08,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 36250.0,
+   "sale_date": "1985-08-22",
+   "mkt": 99053,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Autos"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "16449050000",
+   "cid": "16449050000",
+   "handle": "11644000050",
+   "addr": "3830 IOWA AVE",
+   "zip": "63118",
+   "county": "St. Louis City",
+   "nbhd": 16,
+   "owner": "KATONA, JUDIT V",
+   "mail": "3420 S COMPTON AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63118",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3129,
+   "year": 1904,
+   "value": 10970.0,
+   "tax_bal": 930.36,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 6000.0,
+   "sale_date": "1999-01-12",
+   "mkt": 57737,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Address"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "49079470000",
+   "cid": "49079470000",
+   "handle": "14907020540",
+   "addr": "5123 WATERMAN BLVD",
+   "zip": "63108",
+   "county": "St. Louis City",
+   "nbhd": 38,
+   "owner": "GU, CHI",
+   "mail": "5061 WASHINGTON PL",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63108",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 9206,
+   "year": 1904,
+   "value": 62030.0,
+   "tax_bal": 5657.65,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 0.0,
+   "sale_date": "",
+   "mkt": 326474,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Dormer; Roof"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "57369010000",
+   "cid": "57369010000",
+   "handle": "15736000010",
+   "addr": "5914 GOODFELLOW BLVD",
+   "zip": "63147",
+   "county": "St. Louis City",
+   "nbhd": 73,
+   "owner": "SLATER, RAYMOND JR",
+   "mail": "4301 PRAIRIE AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63107",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3629,
+   "year": 1951,
+   "value": 5470.0,
+   "tax_bal": 477.92,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 0.0,
+   "sale_date": "",
+   "mkt": 28789,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Garage/Shed; Marquee/Fixed Awnings; Porch; Roof"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "32329260000",
+   "cid": "32329260000",
+   "handle": "13232000260",
+   "addr": "8519 WATER ST",
+   "zip": "63111",
+   "county": "St. Louis City",
+   "nbhd": 2,
+   "owner": "LATTRAY, MICHELLE LYNN",
+   "mail": "3378 DEKAMAY DR",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63125",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3612,
+   "year": 1897,
+   "value": 5450.0,
+   "tax_bal": 476.32,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 16000.0,
+   "sale_date": "1992-04-10",
+   "mkt": 28684,
+   "score": 35,
+   "why": [
+    "absentee",
+    "1 code violation"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Address; Autos; Cornice/Fascia; Door; Open Storage; Parking Area; Windows"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "30609220000",
    "cid": "30609220000",
    "handle": "13060000220",
@@ -43380,6 +43919,55 @@
       "date": "2026-12-17",
       "type": "Violation Letter",
       "action": "Open Storage"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-17"
+  },
+  {
+   "tag": "30559130000",
+   "cid": "30559130000",
+   "handle": "13055000130",
+   "addr": "7316 PENNSYLVANIA AVE",
+   "zip": "63111",
+   "county": "St. Louis City",
+   "nbhd": 2,
+   "owner": "TROPICANA MARKET CO INC",
+   "mail": "7307 S BROADWAY ST",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63111",
+   "occ": null,
+   "landuse": 1130,
+   "units": 3,
+   "sqft": 6940,
+   "year": 1890,
+   "value": 9260.0,
+   "tax_bal": 789.71,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 28900.0,
+   "sale_date": "1988-11-08",
+   "mkt": 48737,
+   "score": 35,
+   "why": [
+    "absentee",
+    "2 code violations",
+    "investor owned"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-17",
+      "type": "Violation Letter",
+      "action": "ES - Complaint"
+     },
+     {
+      "date": "2026-12-17",
+      "type": "Violation Letter",
+      "action": "ES - Complaint"
      }
     ]
    },
@@ -78008,50 +78596,6 @@
    "nfam": 1
   },
   {
-   "tag": "27459020000",
-   "cid": "27459020000",
-   "handle": "12745000020",
-   "addr": "4648 S COMPTON AVE",
-   "zip": "63111",
-   "county": "St. Louis City",
-   "nbhd": 17,
-   "owner": "ALLEN, MAKAYLAH",
-   "mail": "4648 S COMPTON AVE",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63111",
-   "occ": "Y",
-   "landuse": 1110,
-   "units": 1,
-   "sqft": 3156,
-   "year": 1902,
-   "value": 18090.0,
-   "tax_bal": 1516.05,
-   "vac_year": 2018,
-   "lender": "",
-   "sale_price": 60500.0,
-   "sale_date": "1999-05-05",
-   "mkt": 95211,
-   "score": 25,
-   "why": [
-    "vacant building since 2018"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "mo": 114,
-      "vmin": 6,
-      "vmaj": 10,
-      "csb": 0,
-      "unpd": 0.0,
-      "year": 2018
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1
-  },
-  {
    "tag": "47119240000",
    "cid": "47119240000",
    "handle": "14711000240",
@@ -78673,6 +79217,138 @@
    "last_sig": "2026-10-12"
   },
   {
+   "tag": "43329260000",
+   "cid": "43329260000",
+   "handle": "14332110040",
+   "addr": "1552 SWITZER AVE",
+   "zip": "63147",
+   "county": "St. Louis City",
+   "nbhd": 73,
+   "owner": "CG ST LOUIS PROPERTIES 1 LLC & C/O RENT SAINT LOUIS LLC",
+   "mail": "1717 HIDDEN CREEK CT",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63131",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 4473,
+   "year": 1939,
+   "value": 6170.0,
+   "tax_bal": 535.53,
+   "vac_year": 0,
+   "lender": "670",
+   "sale_price": 68000.0,
+   "sale_date": "2006-11-14",
+   "mkt": 32474,
+   "score": 20,
+   "why": [
+    "absentee",
+    "1 code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Fences; Open Storage; Windows"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "52319120000",
+   "cid": "52319120000",
+   "handle": "15231040230",
+   "addr": "3101 NORWOOD AVE",
+   "zip": "63115",
+   "county": "St. Louis City",
+   "nbhd": 52,
+   "owner": "SOURCE 2 0 LLC",
+   "mail": "224 N HWY 67",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63117",
+   "occ": null,
+   "landuse": 1120,
+   "units": 2,
+   "sqft": 3866,
+   "year": 1926,
+   "value": 6420.0,
+   "tax_bal": 556.1,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 39900.0,
+   "sale_date": "2016-07-18",
+   "mkt": 33789,
+   "score": 20,
+   "why": [
+    "absentee",
+    "1 code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Condemnation"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "16449040000",
+   "cid": "16449040000",
+   "handle": "11644000040",
+   "addr": "3832 IOWA AVE",
+   "zip": "63118",
+   "county": "St. Louis City",
+   "nbhd": 16,
+   "owner": "Y & J REALTY LLC",
+   "mail": "63 SANDWEDGE DR",
+   "mail_city": "St Charles",
+   "mail_state": "MO",
+   "mail_zip": "63303",
+   "occ": null,
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3129,
+   "year": 1928,
+   "value": 22360.0,
+   "tax_bal": 1867.29,
+   "vac_year": 0,
+   "lender": "",
+   "sale_price": 68000.0,
+   "sale_date": "2007-01-12",
+   "mkt": 117684,
+   "score": 20,
+   "why": [
+    "absentee",
+    "1 code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Address"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "15219170000",
    "cid": "15219170000",
    "handle": "11521000170",
@@ -78715,50 +79391,6 @@
    "as_of": "2026-12-21",
    "nfam": 1,
    "last_sig": "2026-12-18"
-  },
-  {
-   "tag": "30559130000",
-   "cid": "30559130000",
-   "handle": "13055000130",
-   "addr": "7316 PENNSYLVANIA AVE",
-   "zip": "63111",
-   "county": "St. Louis City",
-   "nbhd": 2,
-   "owner": "TROPICANA MARKET CO INC",
-   "mail": "7307 S BROADWAY ST",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63111",
-   "occ": null,
-   "landuse": 1130,
-   "units": 3,
-   "sqft": 6940,
-   "year": 1890,
-   "value": 9260.0,
-   "tax_bal": 789.71,
-   "vac_year": 0,
-   "lender": "",
-   "sale_price": 28900.0,
-   "sale_date": "1988-11-08",
-   "mkt": 48737,
-   "score": 20,
-   "why": [
-    "absentee",
-    "1 code violation",
-    "investor owned"
-   ],
-   "signals": {
-    "citations": [
-     {
-      "date": "2026-12-17",
-      "type": "Violation Letter",
-      "action": "ES - Complaint"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "last_sig": "2026-12-17"
   },
   {
    "tag": "31479040000",
@@ -91894,6 +92526,60 @@
    "last_sig": "2026-10-28"
   },
   {
+   "tag": "17569022000",
+   "cid": "17569022000",
+   "handle": "11756000022",
+   "addr": "3170 CALIFORNIA AVE",
+   "zip": "63118",
+   "county": "St. Louis City",
+   "nbhd": 30,
+   "owner": "3170 CALIFORNIA AVENUE LLC",
+   "mail": "3170 CALIFORNIA AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63118",
+   "occ": "Y",
+   "landuse": 1111,
+   "units": 1,
+   "sqft": 2913,
+   "year": 1890,
+   "value": 15000.0,
+   "tax_bal": 1247.91,
+   "vac_year": 0,
+   "lender": "670",
+   "sale_price": 38500.0,
+   "sale_date": "2014-09-23",
+   "mkt": 78947,
+   "score": 15,
+   "why": [
+    "notice to secure",
+    "2 code violations",
+    "investor owned"
+   ],
+   "signals": {
+    "citations": [
+     {
+      "date": "2026-12-21",
+      "type": "Violation Letter",
+      "action": "Open Storage; Parapet; Porch; Windows"
+     },
+     {
+      "date": "2026-12-09",
+      "type": "Notice to Secure",
+      "action": "Basement A'Way"
+     },
+     {
+      "date": "2026-11-30",
+      "type": "Violation Letter",
+      "action": "Open Storage; Parapet; Porch; Windows"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "23099205000",
    "cid": "23099205000",
    "handle": "12309000205",
@@ -95096,48 +95782,6 @@
       "date": "2026-11-05",
       "type": "Violation Letter",
       "action": "Open Storage"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "last_sig": "2026-11-05"
-  },
-  {
-   "tag": "58249060000",
-   "cid": "58249060000",
-   "handle": "15824000060",
-   "addr": "4966 NAGEL AVE",
-   "zip": "63109",
-   "county": "St. Louis City",
-   "nbhd": 6,
-   "owner": "SAFARI, ZEBA & AHMAD REZA-SAFARI",
-   "mail": "4966 NAGEL AVE",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63109",
-   "occ": "Y",
-   "landuse": 1110,
-   "units": 1,
-   "sqft": 4200,
-   "year": 1925,
-   "value": 35470.0,
-   "tax_bal": 2945.63,
-   "vac_year": 0,
-   "lender": "391",
-   "sale_price": 139000.0,
-   "sale_date": "2006-04-18",
-   "mkt": 186684,
-   "score": 15,
-   "why": [
-    "1 code violation"
-   ],
-   "signals": {
-    "citations": [
-     {
-      "date": "2026-11-05",
-      "type": "Violation Letter",
-      "action": "Cornice/Fascia; Gutters/Downspout"
      }
     ]
    },
@@ -108500,6 +109144,45 @@
    "nfam": 1
   },
   {
+   "tag": "27459020000",
+   "cid": "27459020000",
+   "handle": "12745000020",
+   "addr": "4648 S COMPTON AVE",
+   "zip": "63111",
+   "county": "St. Louis City",
+   "nbhd": 17,
+   "owner": "ALLEN, MAKAYLAH",
+   "mail": "4648 S COMPTON AVE",
+   "mail_city": "St Louis",
+   "mail_state": "MO",
+   "mail_zip": "63111",
+   "occ": "Y",
+   "landuse": 1110,
+   "units": 1,
+   "sqft": 3156,
+   "year": 1902,
+   "value": 18090.0,
+   "tax_bal": 1516.05,
+   "vac_year": 2018,
+   "lender": "",
+   "sale_price": 60500.0,
+   "sale_date": "1999-05-05",
+   "mkt": 95211,
+   "score": 15,
+   "why": [
+    "vacant building since 2018"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "year": 2018
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1
+  },
+  {
    "tag": "27649200000",
    "cid": "27649200000",
    "handle": "12764000200",
@@ -111449,55 +112132,6 @@
    "nfam": 1
   },
   {
-   "tag": "17569022000",
-   "cid": "17569022000",
-   "handle": "11756000022",
-   "addr": "3170 CALIFORNIA AVE",
-   "zip": "63118",
-   "county": "St. Louis City",
-   "nbhd": 30,
-   "owner": "3170 CALIFORNIA AVENUE LLC",
-   "mail": "3170 CALIFORNIA AVE",
-   "mail_city": "St Louis",
-   "mail_state": "MO",
-   "mail_zip": "63118",
-   "occ": "Y",
-   "landuse": 1111,
-   "units": 1,
-   "sqft": 2913,
-   "year": 1890,
-   "value": 15000.0,
-   "tax_bal": 1247.91,
-   "vac_year": 0,
-   "lender": "670",
-   "sale_price": 38500.0,
-   "sale_date": "2014-09-23",
-   "mkt": 78947,
-   "score": 10,
-   "why": [
-    "notice to secure",
-    "1 code violation",
-    "investor owned"
-   ],
-   "signals": {
-    "citations": [
-     {
-      "date": "2026-12-09",
-      "type": "Notice to Secure",
-      "action": "Basement A'Way"
-     },
-     {
-      "date": "2026-11-30",
-      "type": "Violation Letter",
-      "action": "Open Storage; Parapet; Porch; Windows"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "15039190000",
    "cid": "15039190000",
    "handle": "11503000190",
@@ -111597,7 +112231,7 @@
    "last_sig": "2026-12-11"
   }
  ],
- "absentee_only": 125915,
- "city": 1730,
- "county": 744
+ "absentee_only": 125905,
+ "city": 1742,
+ "county": 745
 }

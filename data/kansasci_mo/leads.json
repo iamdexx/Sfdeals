@@ -1,9 +1,116 @@
 {
  "as_of": "2026-12-21",
- "updated": "2026-12-21T06:29:40Z",
- "count": 41122,
- "hot": 4093,
+ "updated": "2026-12-21T20:52:58Z",
+ "count": 41107,
+ "hot": 4074,
  "leads": [
+  {
+   "tag": "66311",
+   "cid": "66311",
+   "addr": "8806 FORD AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "New Residential Borrower 2022-Sfr2 LLC",
+   "careof": "",
+   "mail": "2325 POINTE PKWY",
+   "mail_city": "Carmel",
+   "mail_state": "IN",
+   "mail_zip": "46032",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 21696,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 21696,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "dangerous building case (city)",
+    "fire damage case (city)",
+    "vacant: board up, open to entry or unregistered vacant (city)",
+    "open property maintenance case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "dangerous": [
+     {
+      "sig": "dangerous",
+      "weight": 45,
+      "label": "dangerous building case (city)",
+      "tag": "66311",
+      "addr": "8806 FORD AVE",
+      "case": "NPDDB-2026-00268",
+      "kind": "NPD - Dangerous Buildings",
+      "status": "In-Violation",
+      "opened": 1789050598000
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage case (city)",
+      "tag": "66311",
+      "addr": "8806 FORD AVE",
+      "case": "CPIN-FD-2026-00319",
+      "kind": "CPIN - Fire Damage",
+      "status": "In-Violation",
+      "opened": 1788613763000
+     }
+    ],
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant: board up, open to entry or unregistered vacant (city)",
+      "tag": "66311",
+      "addr": "8806 FORD AVE",
+      "case": "NPDBU-2026-01156",
+      "kind": "NPD - Board Up",
+      "status": "Case Pending",
+      "opened": 1797851754000
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "66311",
+      "addr": "8806 FORD AVE",
+      "case": "NPD-2026-18443",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1794332275000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "66311",
+      "addr": "8806 FORD AVE",
+      "case": "NPD-2026-19319",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797851972000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-21",
+   "score_raw": 125
+  },
   {
    "tag": "47012",
    "cid": "47012",
@@ -770,87 +877,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-09"
-  },
-  {
-   "tag": "66311",
-   "cid": "66311",
-   "addr": "8806 FORD AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "New Residential Borrower 2022-Sfr2 LLC",
-   "careof": "",
-   "mail": "2325 POINTE PKWY",
-   "mail_city": "Carmel",
-   "mail_state": "IN",
-   "mail_zip": "46032",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 21696,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 21696,
-   "score": 95,
-   "why": [
-    "absentee",
-    "out of state",
-    "dangerous building case (city)",
-    "fire damage case (city)",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 45,
-      "label": "dangerous building case (city)",
-      "tag": "66311",
-      "addr": "8806 FORD AVE",
-      "case": "NPDDB-2026-00268",
-      "kind": "NPD - Dangerous Buildings",
-      "status": "In-Violation",
-      "opened": 1789050598000
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage case (city)",
-      "tag": "66311",
-      "addr": "8806 FORD AVE",
-      "case": "CPIN-FD-2026-00319",
-      "kind": "CPIN - Fire Damage",
-      "status": "In-Violation",
-      "opened": 1788613763000
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "66311",
-      "addr": "8806 FORD AVE",
-      "case": "NPD-2026-18443",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1794332275000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-10"
   },
   {
    "tag": "11651",
@@ -2603,7 +2629,7 @@
       "addr": "4441 FLORA AVE",
       "case": "NPDBU-2026-01133",
       "kind": "NPD - Board Up",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797263900000
      }
     ],
@@ -5370,73 +5396,6 @@
    "last_sig": "2021-10-25"
   },
   {
-   "tag": "43765",
-   "cid": "43765",
-   "addr": "132 N LAWN AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Wiser KC LLC",
-   "careof": "",
-   "mail": "475 OBERLIN AVE S",
-   "mail_city": "Lakewood",
-   "mail_state": "NJ",
-   "mail_zip": "08701",
-   "occ": null,
-   "landuse": 1125,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 272498,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 272498,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "vacant: board up, open to entry or unregistered vacant (city)",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant: board up, open to entry or unregistered vacant (city)",
-      "tag": "43765",
-      "addr": "126 N LAWN AVE",
-      "case": "NPDBU-2026-01120",
-      "kind": "NPD - Board Up",
-      "status": "Pending Investigation",
-      "opened": 1796845545000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "43765",
-      "addr": "126 N LAWN AVE",
-      "case": "NPD-2026-01089",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1770370672000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "235569",
    "cid": "235569",
    "addr": "5305 E BANNISTER RD",
@@ -7926,7 +7885,7 @@
       "addr": "6626 COLLEGE AVE",
       "case": "NPD-2026-19285",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "In-Violation",
       "opened": 1797533320000
      }
     ]
@@ -8559,58 +8518,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-10-19"
-  },
-  {
-   "tag": "33745",
-   "cid": "33745",
-   "addr": "4331 MYRTLE AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Scott-Brown Gayla",
-   "careof": "",
-   "mail": "5613 NW 103RD PL",
-   "mail_city": "Oklahoma City",
-   "mail_state": "OK",
-   "mail_zip": "73162",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 12749,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 12749,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "33745",
-      "addr": "4331 MYRTLE AVE",
-      "case": "NPD-2026-17465",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1792008353000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-14"
   },
   {
    "tag": "16671",
@@ -12458,7 +12365,7 @@
       "addr": "3719 S BENTON AVE",
       "case": "NPDDB-2026-00342",
       "kind": "NPD - Dangerous Buildings",
-      "status": "Case Pending",
+      "status": "In-Violation",
       "opened": 1797565062000
      }
     ]
@@ -14842,66 +14749,56 @@
    "last_sig": "2021-06-15"
   },
   {
-   "tag": "123004",
-   "cid": "123004",
-   "addr": "1051 WASHINGTON ST",
+   "tag": "150836",
+   "cid": "150836",
+   "addr": "8900 WAYNE AVE",
    "zip": "",
    "county": "Kansas City, MO",
    "muni": "",
-   "owner": "Gray Gerald & Myra",
+   "owner": "Sevilla Robert Dela Cruz & Lorlyn Clemen",
    "careof": "",
-   "mail": "104 W 9TH ST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64105",
+   "mail": "3518 HAWKINS CIR",
+   "mail_city": "Missouri City",
+   "mail_state": "TX",
+   "mail_zip": "77459",
    "occ": null,
-   "landuse": 1125,
+   "landuse": 1111,
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 71680,
+   "value": 10686,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "MO",
-   "mkt": 71680,
+   "mkt": 10686,
    "score": 45,
    "why": [
     "absentee",
-    "open property maintenance case (city)"
+    "out of state",
+    "open nuisance case: weeds, trash or junk (city)"
    ],
    "signals": {
-    "housing_case": [
+    "nuisance_case": [
      {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "123004",
-      "addr": "1051 WASHINGTON ST BLD 5",
-      "case": "NPD-2026-16253",
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "150836",
+      "addr": "8900 WAYNE AVE",
+      "case": "NPD-2026-19330",
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
-      "opened": 1789922891000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "123004",
-      "addr": "1051 WASHINGTON ST BLD 5",
-      "case": "NPD-2026-19315",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797798110000
+      "opened": 1797877726000
      }
     ]
    },
    "as_of": "2026-12-21",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-20"
+   "last_sig": "2026-12-21"
   },
   {
    "tag": "168660",
@@ -15047,7 +14944,7 @@
       "addr": "2529 CHELSEA AVE",
       "case": "NPD-2026-19309",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797696263000
      }
     ]
@@ -15201,7 +15098,7 @@
       "addr": "3529 S BENTON AVE",
       "case": "NPD-2026-19215",
       "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
+      "status": "In-Violation",
       "opened": 1797353654000
      }
     ]
@@ -15365,71 +15262,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-13"
-  },
-  {
-   "tag": "70090",
-   "cid": "70090",
-   "addr": "8617 E 97TH TER",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Carpenter Stephen",
-   "careof": "",
-   "mail": "823 SW BENJAMIN DR",
-   "mail_city": "Lee'S Summit",
-   "mail_state": "MO",
-   "mail_zip": "64081",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 13716,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 13716,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "70090",
-      "addr": "8617 E 97TH TER",
-      "case": "NPD-2026-09983",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1782812635000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "70090",
-      "addr": "8617 E 97TH TER",
-      "case": "NPD-2026-19135",
-      "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
-      "opened": 1796945355000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-10"
   },
   {
    "tag": "24438",
@@ -20008,6 +19840,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-21"
+  },
+  {
+   "tag": "123004",
+   "cid": "123004",
+   "addr": "1051 WASHINGTON ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Gray Gerald & Myra",
+   "careof": "",
+   "mail": "104 W 9TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64105",
+   "occ": null,
+   "landuse": 1125,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 71680,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 71680,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "123004",
+      "addr": "1051 WASHINGTON ST BLD 5",
+      "case": "NPD-2026-16253",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1789922891000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-09-20"
   },
   {
    "tag": "167820",
@@ -26682,6 +26565,57 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1782848246000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-30"
+  },
+  {
+   "tag": "70090",
+   "cid": "70090",
+   "addr": "8617 E 97TH TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Carpenter Stephen",
+   "careof": "",
+   "mail": "823 SW BENJAMIN DR",
+   "mail_city": "Lee'S Summit",
+   "mail_state": "MO",
+   "mail_zip": "64081",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 13716,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 13716,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "70090",
+      "addr": "8617 E 97TH TER",
+      "case": "NPD-2026-09983",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1782812635000
      }
     ]
    },
@@ -41278,6 +41212,59 @@
    "last_sig": "2026-12-17"
   },
   {
+   "tag": "69791",
+   "cid": "69791",
+   "addr": "8725 E 96TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Dando LLC",
+   "careof": "",
+   "mail": "PO BOX",
+   "mail_city": "Overland Park",
+   "mail_state": "KS",
+   "mail_zip": "66283",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 12852,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 12852,
+   "score": 40,
+   "why": [
+    "absentee",
+    "out of state",
+    "open property maintenance case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "69791",
+      "addr": "8725 E 96TH ST",
+      "case": "NPD-2026-19348",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797885588000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "34504",
    "cid": "34504",
    "addr": "4418 COLLEGE AVE",
@@ -41493,7 +41480,7 @@
       "addr": "3415 A WYOMING ST",
       "case": "NPD-2026-19287",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797546925000
      }
     ]
@@ -41757,7 +41744,7 @@
       "addr": "307 NE 115TH ST",
       "case": "NPD-2026-19146",
       "kind": "NPD - Property Violations",
-      "status": "Pending Investigation",
+      "status": "In-Violation",
       "opened": 1797015093000
      }
     ]
@@ -43093,58 +43080,6 @@
    "last_sig": "2026-10-15"
   },
   {
-   "tag": "117950",
-   "cid": "117950",
-   "addr": "924 E 77TH TER",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Ibarra & Browne LLC",
-   "careof": "",
-   "mail": "1819 E 35TH ST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64109",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 13805,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 13805,
-   "score": 40,
-   "why": [
-    "absentee",
-    "fire damage case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage case (city)",
-      "tag": "117950",
-      "addr": "924 E 77TH TER",
-      "case": "CPIN-FD-2026-00350",
-      "kind": "CPIN - Fire Damage",
-      "status": "In-Violation",
-      "opened": 1791969870000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-14"
-  },
-  {
    "tag": "91646",
    "cid": "91646",
    "addr": "8200 NE 51ST ST",
@@ -44387,59 +44322,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-17"
-  },
-  {
-   "tag": "251006",
-   "cid": "251006",
-   "addr": "8300 N SKILES AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Cordillera Ranch Apartments LLC",
-   "careof": "",
-   "mail": "1251 AVENUE OF THE AMERICAS",
-   "mail_city": "New York",
-   "mail_state": "NY",
-   "mail_zip": "10020",
-   "occ": null,
-   "landuse": 1125,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 5293920,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 5293920,
-   "score": 40,
-   "why": [
-    "absentee",
-    "out of state",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "251006",
-      "addr": "8196 NE 82ND TER ELEC UTLITY",
-      "case": "NPD-2026-15992",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1789463240000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-15"
   },
   {
    "tag": "56748",
@@ -54444,31 +54326,31 @@
    "last_sig": "2021-06-10"
   },
   {
-   "tag": "24509",
-   "cid": "24509",
-   "addr": "2618 LOCKRIDGE ST",
+   "tag": "69796",
+   "cid": "69796",
+   "addr": "8705 E 96TH ST",
    "zip": "",
    "county": "Kansas City, MO",
    "muni": "",
-   "owner": "Igow Amina & Abdi Abukar",
+   "owner": "Taylor Martha C",
    "careof": "",
-   "mail": "2618 LOCKRIDGE AVE",
+   "mail": "8705 E 96TH",
    "mail_city": "Kansas City",
    "mail_state": "MO",
-   "mail_zip": "64128",
+   "mail_zip": "64134",
    "occ": null,
    "landuse": 1111,
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 15210,
+   "value": 17877,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "MO",
-   "mkt": 15210,
+   "mkt": 17877,
    "score": 35,
    "why": [
     "absentee",
@@ -54480,30 +54362,70 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "24509",
-      "addr": "2618 LOCKRIDGE ST",
-      "case": "NPD-2026-04657",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1777343250000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "24509",
-      "addr": "2618 LOCKRIDGE ST",
-      "case": "NPD-2026-19311",
+      "tag": "69796",
+      "addr": "8705 E 96TH ST",
+      "case": "NPD-2026-19347",
       "kind": "NPD - Property Violations",
       "status": "Case Pending",
-      "opened": 1797726977000
+      "opened": 1797885309000
      }
     ]
    },
    "as_of": "2026-12-21",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-20"
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "150683",
+   "cid": "150683",
+   "addr": "8540 HIGHLAND AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Duncan Sandra Marie",
+   "careof": "",
+   "mail": "8540 HIGHLAND",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64131",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 14879,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 14879,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "150683",
+      "addr": "8540 HIGHLAND AVE",
+      "case": "NPD-2026-19333",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797881054000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
   },
   {
    "tag": "106601",
@@ -54599,57 +54521,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1797435575000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-16"
-  },
-  {
-   "tag": "248747",
-   "cid": "248747",
-   "addr": "1012 E 5TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Nguyen Tien & Theresa",
-   "careof": "",
-   "mail": "3705 NE 50TH ST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64119",
-   "occ": null,
-   "landuse": 3120,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 34880,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 34880,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "248747",
-      "addr": "1012 E 5TH ST",
-      "case": "NPD-2026-19233",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797382965000
      }
     ]
    },
@@ -55619,14 +55490,14 @@
       "case": "NPD-2026-18651",
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
-      "opened": 1795037908000
+      "opened": 1795059508000
      }
     ]
    },
    "as_of": "2026-12-21",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-11-18"
+   "last_sig": "2026-11-19"
   },
   {
    "tag": "10845",
@@ -61596,7 +61467,7 @@
       "case": "NPD-2026-13452",
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
-      "opened": 1786525440000
+      "opened": 1786524578000
      }
     ]
    },
@@ -66617,57 +66488,6 @@
    "last_sig": "2026-06-02"
   },
   {
-   "tag": "81539",
-   "cid": "81539",
-   "addr": "5420 NE 49TH ST",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Bass Donna K & Douglas E II",
-   "careof": "",
-   "mail": "435 NW 78TH TER",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64118",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 15260,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 15260,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "81539",
-      "addr": "5420 NE 49TH ST",
-      "case": "NPD-2026-07263",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1780327441000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-06-01"
-  },
-  {
    "tag": "29511",
    "cid": "29511",
    "addr": "4041 AGNES AVE",
@@ -68444,6 +68264,57 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1777372952000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-04-28"
+  },
+  {
+   "tag": "24509",
+   "cid": "24509",
+   "addr": "2618 LOCKRIDGE ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Igow Amina & Abdi Abukar",
+   "careof": "",
+   "mail": "2618 LOCKRIDGE AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64128",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 15210,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 15210,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "24509",
+      "addr": "2618 LOCKRIDGE ST",
+      "case": "NPD-2026-04657",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1777343250000
      }
     ]
    },
@@ -75605,57 +75476,6 @@
    "last_sig": "2024-12-03"
   },
   {
-   "tag": "166721",
-   "cid": "166721",
-   "addr": "5617 N ADRIAN AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Eastland, Jeffery Lee",
-   "careof": "",
-   "mail": "5725 N AMORET AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64151",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 9500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 9500,
-   "score": 35,
-   "why": [
-    "absentee",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "166721",
-      "addr": "5617 N ADRIAN AVE",
-      "case": "NPD-2024-15801",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1732282632000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2024-11-22"
-  },
-  {
    "tag": "17134",
    "cid": "17134",
    "addr": "2407 CLEVELAND AVE",
@@ -79584,6 +79404,58 @@
    "last_sig": "2021-04-29"
   },
   {
+   "tag": "72610",
+   "cid": "72610",
+   "addr": "11423 DELMAR AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "G-Vi Capital LLC",
+   "careof": "",
+   "mail": "11423 DELMAR ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64134",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 11440,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 11440,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open property maintenance case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "72610",
+      "addr": "11423 DELMAR AVE",
+      "case": "NPD-2026-19350",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797886165000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "32858",
    "cid": "32858",
    "addr": "4745 E 44TH ST",
@@ -79635,70 +79507,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-18"
-  },
-  {
-   "tag": "256861",
-   "cid": "256861",
-   "addr": "3830 PROSPECT AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Aldi Inc",
-   "careof": "",
-   "mail": "PO BOX 4",
-   "mail_city": "Houston",
-   "mail_state": "TX",
-   "mail_zip": "77056",
-   "occ": null,
-   "landuse": 2100,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 254688,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 254688,
-   "score": 30,
-   "why": [
-    "absentee",
-    "out of state",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "256861",
-      "addr": "3830 PROSPECT AVE",
-      "case": "NPD-2026-14406",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1787417965000
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "256861",
-      "addr": "3830 PROSPECT AVE",
-      "case": "NPD-2026-19261",
-      "kind": "NPD - Property Violations",
-      "status": "Case Pending",
-      "opened": 1797465799000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-17"
   },
   {
    "tag": "144521",
@@ -80014,6 +79822,58 @@
    "last_sig": "2026-12-10"
   },
   {
+   "tag": "135016",
+   "cid": "135016",
+   "addr": "3800 FLORA AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Ibarra & Browne LLC",
+   "careof": "",
+   "mail": "1819 E 35TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64109",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 19800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 19800,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open property maintenance case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "135016",
+      "addr": "3800 FLORA AVE",
+      "case": "NPD-2026-19062",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1796772258000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-08"
+  },
+  {
    "tag": "69214",
    "cid": "69214",
    "addr": "9300 PALMER AVE",
@@ -80111,58 +79971,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1796755550000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-08"
-  },
-  {
-   "tag": "135016",
-   "cid": "135016",
-   "addr": "3800 FLORA AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Ibarra & Browne LLC",
-   "careof": "",
-   "mail": "1819 E 35TH ST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64109",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 19800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 19800,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "135016",
-      "addr": "3800 FLORA AVE",
-      "case": "NPD-2026-19062",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1796750658000
      }
     ]
    },
@@ -89936,6 +89744,59 @@
    "last_sig": "2026-08-24"
   },
   {
+   "tag": "256861",
+   "cid": "256861",
+   "addr": "3830 PROSPECT AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Aldi Inc",
+   "careof": "",
+   "mail": "PO BOX 4",
+   "mail_city": "Houston",
+   "mail_state": "TX",
+   "mail_zip": "77056",
+   "occ": null,
+   "landuse": 2100,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 254688,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 254688,
+   "score": 30,
+   "why": [
+    "absentee",
+    "out of state",
+    "open nuisance case: weeds, trash or junk (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "256861",
+      "addr": "3830 PROSPECT AVE",
+      "case": "NPD-2026-14406",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1787417965000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-08-22"
+  },
+  {
    "tag": "100630",
    "cid": "100630",
    "addr": "706 NE 115TH ST",
@@ -94360,59 +94221,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1784449308000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-19"
-  },
-  {
-   "tag": "72533",
-   "cid": "72533",
-   "addr": "11426 PALMER AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Cpt-Asl Sfr Propco LLC",
-   "careof": "",
-   "mail": "345 HERITAGE AVE",
-   "mail_city": "Portsmouth",
-   "mail_state": "NH",
-   "mail_zip": "03802",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 10015,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 10015,
-   "score": 30,
-   "why": [
-    "absentee",
-    "out of state",
-    "open nuisance case: weeds, trash or junk (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "72533",
-      "addr": "11426 PALMER AVE",
-      "case": "NPD-2026-11556",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1784449092000
      }
     ]
    },
@@ -102868,58 +102676,6 @@
    "last_sig": "2026-05-18"
   },
   {
-   "tag": "1862",
-   "cid": "1862",
-   "addr": "3319 E MEYER BLVD",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Queen Esther Royal Revocable Inter Vivos Trust Dated 02/12/1",
-   "careof": "",
-   "mail": "2821 MEYER BLVD",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64132",
-   "occ": null,
-   "landuse": 1122,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 13044,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 13044,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open property maintenance case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "1862",
-      "addr": "3319 E MEYER BLVD",
-      "case": "NPD-2026-06152",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1779101226000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-05-18"
-  },
-  {
    "tag": "56369",
    "cid": "56369",
    "addr": "9410 WHITE AVE",
@@ -103439,17 +103195,6 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1778689996000
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "44158",
-      "addr": "145 SPRUCE AVE",
-      "case": "NPD-2024-14305",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1728425241000
      }
     ]
    },
@@ -108119,6 +107864,59 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-02-08"
+  },
+  {
+   "tag": "43765",
+   "cid": "43765",
+   "addr": "132 N LAWN AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Wiser KC LLC",
+   "careof": "",
+   "mail": "475 OBERLIN AVE S",
+   "mail_city": "Lakewood",
+   "mail_state": "NJ",
+   "mail_zip": "08701",
+   "occ": null,
+   "landuse": 1125,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 272498,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 272498,
+   "score": 30,
+   "why": [
+    "absentee",
+    "out of state",
+    "open nuisance case: weeds, trash or junk (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "43765",
+      "addr": "126 N LAWN AVE",
+      "case": "NPD-2026-01089",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1770370672000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-02-06"
   },
   {
    "tag": "44223",
@@ -115427,6 +115225,206 @@
    "last_sig": "2021-05-20"
   },
   {
+   "tag": "101196",
+   "cid": "101196",
+   "addr": "1501 NE 113TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Loyd Jeremy",
+   "careof": "",
+   "mail": "1501 NE 113TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64155",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 26710,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 26710,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "101196",
+      "addr": "1501 NE 113TH ST",
+      "case": "NPD-2026-19332",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797879911000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "88648",
+   "cid": "88648",
+   "addr": "3504 NE 77TH TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Goforth Hilary & Collin",
+   "careof": "",
+   "mail": "3504 NE 77TH TER",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64119",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 28630,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 28630,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "88648",
+      "addr": "3504 NE 77TH TER",
+      "case": "NPD-2026-19325",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797871592000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "88645",
+   "cid": "88645",
+   "addr": "3416 NE 77TH TER",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Alexander Joshua Campbell & Elise K",
+   "careof": "",
+   "mail": "3416 NE 77TH TER",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64119",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 26540,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 26540,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "88645",
+      "addr": "3416 NE 77TH TER",
+      "case": "NPD-2026-19324",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797871441000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
+   "tag": "76738",
+   "cid": "76738",
+   "addr": "4216 N DRURY AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Chavez Yolaida Hernandez",
+   "careof": "",
+   "mail": "4216 N DRURY AVE",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64117",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 27320,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 27320,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "76738",
+      "addr": "4216 N DRURY AVE",
+      "case": "NPD-2026-19320",
+      "kind": "NPD - Property Violations",
+      "status": "Case Pending",
+      "opened": 1797854847000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "236831",
    "cid": "236831",
    "addr": "8107 NE 102ND TER",
@@ -115466,7 +115464,7 @@
       "addr": "8107 NE 102ND TER",
       "case": "NPD-2026-19307",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797846673000
      }
     ]
@@ -115580,7 +115578,7 @@
       "addr": "3018 E 7TH ST",
       "case": "NPD-2026-19313",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797782055000
      }
     ]
@@ -115630,7 +115628,7 @@
       "addr": "1201 NE 114TH ST",
       "case": "NPD-2026-19306",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1797626478000
      }
     ]
@@ -120203,56 +120201,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-10-08"
-  },
-  {
-   "tag": "75438",
-   "cid": "75438",
-   "addr": "4613 N BRIGHTON AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Sutton John T",
-   "careof": "",
-   "mail": "4613 N BRIGHTON AVE",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64117",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 22590,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 22590,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "75438",
-      "addr": "4631 N BRIGHTON AVE",
-      "case": "NPD-2026-17105",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1791376041000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-07"
   },
   {
    "tag": "80778",
@@ -127469,56 +127417,6 @@
    "last_sig": "2026-07-15"
   },
   {
-   "tag": "96666",
-   "cid": "96666",
-   "addr": "1105 NW 62ND TER",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Holdshoe Paul M",
-   "careof": "",
-   "mail": "1105 NW 62ND TER",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64118",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 27800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 27800,
-   "score": 25,
-   "why": [
-    "open property maintenance case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open property maintenance case (city)",
-      "tag": "96666",
-      "addr": "1105 NW 62ND TER",
-      "case": "NPD-2026-11135",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1784068630000
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-14"
-  },
-  {
    "tag": "131881",
    "cid": "131881",
    "addr": "417 E 37TH ST",
@@ -130567,9 +130465,57 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-06-04"
+  },
+  {
+   "tag": "4439",
+   "cid": "4439",
+   "addr": "4219 E 68TH ST",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Nickens Robert L & Erma J",
+   "careof": "",
+   "mail": "4219 E 68TH ST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64132",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 8413,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 8413,
+   "score": 25,
+   "why": [
+    "open property maintenance case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open property maintenance case (city)",
+      "tag": "4439",
+      "addr": "4219 E 68TH ST",
+      "case": "NPD-2026-07560",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1780583510000
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-04"
   }
  ],
- "absentee_only": 37029,
- "stale_since": "2026-12-21T06:29:40Z",
- "stale_reason": "source guard tripped: signal:Kansas City, MO:dangerous: error: <urlopen error timed out>; signal:Kansas City, MO:fire: error: skipped: host maps2.kcmo.org already timed out earlier in this run (URLError: <urlopen error timed out>); not retried; signal:Kansas City, MO:vacant_case: error: skipped: hos"
+ "absentee_only": 37033
 }

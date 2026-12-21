@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-21",
- "updated": "2026-12-21T11:44:46Z",
- "count": 45879,
- "hot": 11606,
+ "updated": "2026-12-21T20:52:59Z",
+ "count": 45881,
+ "hot": 11605,
  "leads": [
   {
    "tag": "10907018",
@@ -9791,6 +9791,226 @@
    "tags": [],
    "last_sig": "2015-06-04",
    "score_raw": 105
+  },
+  {
+   "tag": "11714035",
+   "cid": "11714035",
+   "addr": "16704 HILLSBORO RD",
+   "zip": "44112",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MUJAHEED, SHAREEF",
+   "careof": "",
+   "mail": "16704 HILLSBORO RD",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44112",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2481,
+   "year": 1924,
+   "value": 69100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-02-21",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 69100,
+   "score": 100,
+   "why": [
+    "condemned by the city",
+    "open housing code violation (city)",
+    "vacant and not registered with the city",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "11714035",
+      "addr": "16704 HILLSBORO RD",
+      "date": "2026-12-17"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11714035",
+      "addr": "16704 HILLSBORO RD",
+      "case": "V16012025",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": "2016-04-07"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11714035",
+      "addr": "16704 HILLSBORO RD",
+      "case": "V26052892",
+      "kind": "Failure to Register",
+      "status": "VN Mailed by Clerk",
+      "date": "2026-12-10"
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2228.94
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-17"
+  },
+  {
+   "tag": "02211016",
+   "cid": "02211016",
+   "addr": "3682 W 130 ST",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "JACENTY, CYNTHIA A.",
+   "careof": "",
+   "mail": "3682 W 130 ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44111",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1500,
+   "year": 1914,
+   "value": 116000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-01-02",
+   "sale_price": 50000,
+   "home_state": "OH",
+   "mkt": 116000,
+   "score": 100,
+   "why": [
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "02211016",
+      "addr": "3682 W 130 ST",
+      "date": "2026-12-17"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "V26003203",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-02-02"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B26052835",
+      "date": "2026-12-09"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B26035288",
+      "date": "2026-08-19"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B25041812",
+      "date": "2025-12-24"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B25012264",
+      "date": "2025-04-16"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02211016",
+      "addr": "3682 W 130TH ST",
+      "case": "B25009223",
+      "date": "2025-03-21"
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 58107.47
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-17"
   },
   {
    "tag": "13020036",
@@ -25385,93 +25605,6 @@
    "last_sig": "2026-09-22"
   },
   {
-   "tag": "01404016",
-   "cid": "01404016",
-   "addr": "3881 W 31 ST",
-   "zip": "44109",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "GOMEZ, ANDRES FELIPE RAMIREZ",
-   "careof": "",
-   "mail": "9416 BEHRWALD AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44144",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1333,
-   "year": 1880,
-   "value": 103000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-09",
-   "sale_price": 12000,
-   "home_state": "OH",
-   "mkt": 103000,
-   "score": 85,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "city board up in the last 2 years"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "date": "2026-08-27"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "case": "B26009494",
-      "date": "2026-03-18"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "case": "B26022821",
-      "date": "2026-06-04"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "case": "B25030796",
-      "date": "2025-09-17"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01404016",
-      "addr": "3881 W 31ST ST",
-      "case": "B25018837",
-      "date": "2025-06-09"
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-08-27"
-  },
-  {
    "tag": "01614007",
    "cid": "01614007",
    "addr": "3157 W 50 ST",
@@ -28820,88 +28953,6 @@
    "last_sig": "2014-05-13"
   },
   {
-   "tag": "11714035",
-   "cid": "11714035",
-   "addr": "16704 HILLSBORO RD",
-   "zip": "44112",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "MUJAHEED, SHAREEF",
-   "careof": "",
-   "mail": "16704 HILLSBORO RD",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44112",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2481,
-   "year": 1924,
-   "value": 69100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-02-21",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 69100,
-   "score": 80,
-   "why": [
-    "open housing code violation (city)",
-    "vacant and not registered with the city",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "11714035",
-      "addr": "16704 HILLSBORO RD",
-      "case": "V16012025",
-      "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": "2016-04-07"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "11714035",
-      "addr": "16704 HILLSBORO RD",
-      "case": "V26052892",
-      "kind": "Failure to Register",
-      "status": "VN Mailed by Clerk",
-      "date": "2026-12-10"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2228.94
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-10"
-  },
-  {
    "tag": "11526103",
    "cid": "11526103",
    "addr": "809 RUDYARD RD",
@@ -29386,6 +29437,108 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-18"
+  },
+  {
+   "tag": "11702015",
+   "cid": "11702015",
+   "addr": "1778 URBANA RD",
+   "zip": "44112",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "URBANA DUPLEX LLC",
+   "careof": "",
+   "mail": "PO BOX 3",
+   "mail_city": "Maple Heights",
+   "mail_state": "OH",
+   "mail_zip": "44137",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2028,
+   "year": 1920,
+   "value": 57000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-05-19",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 57000,
+   "score": 80,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "open housing code violation (city)",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "11702015",
+      "addr": "1778 URBANA RD",
+      "date": "2026-12-17"
+     },
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "11702015",
+      "addr": "1778 URBANA RD",
+      "date": "2026-12-17"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11702015",
+      "addr": "1778 URBANA RD",
+      "case": "V26051529",
+      "kind": "Exterior Maintenance",
+      "status": "Placard Post/Photo",
+      "date": "2026-12-02"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11702015",
+      "addr": "1778 URBANA RD",
+      "case": "V15008102",
+      "kind": "Exterior Maintenance",
+      "status": "Court Stat",
+      "date": "2015-03-20"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "11702015",
+      "addr": "1778 URBANA DOWN",
+      "case": "V21021927",
+      "kind": "Interior/Exterior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": "2021-08-05"
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 330.04
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-17"
   },
   {
    "tag": "00602027",
@@ -60641,6 +60794,90 @@
    "last_sig": "2026-12-16"
   },
   {
+   "tag": "01420109",
+   "cid": "01420109",
+   "addr": "2908 ROANOKE AVE",
+   "zip": "44109",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ERIE EDGE GROUP LLC",
+   "careof": "",
+   "mail": "4161 STONE HAVEN",
+   "mail_city": "South Euclid",
+   "mail_state": "OH",
+   "mail_zip": "44121",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 850,
+   "year": 1910,
+   "value": 90800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-09",
+   "sale_price": 25000,
+   "home_state": "OH",
+   "mkt": 90800,
+   "score": 70,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "01420109",
+      "addr": "2908 ROANOKE AVE",
+      "date": "2026-12-14"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "01420109",
+      "addr": "2908 ROANOKE AVE",
+      "case": "V26041911",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-09-28"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01420109",
+      "addr": "2908 ROANOKE AVE",
+      "case": "B26048523",
+      "date": "2026-11-09"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01420109",
+      "addr": "2908 ROANOKE AVE",
+      "case": "B26040639",
+      "date": "2026-09-21"
+     }
+    ]
+   },
+   "as_of": "2026-12-21",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-14"
+  },
+  {
    "tag": "00630022",
    "cid": "00630022",
    "addr": "3141 W 68 ST",
@@ -91415,89 +91652,6 @@
    "last_sig": "2026-12-07"
   },
   {
-   "tag": "11702015",
-   "cid": "11702015",
-   "addr": "1778 URBANA RD",
-   "zip": "44112",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "URBANA DUPLEX LLC",
-   "careof": "",
-   "mail": "PO BOX 3",
-   "mail_city": "Maple Heights",
-   "mail_state": "OH",
-   "mail_zip": "44137",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2028,
-   "year": 1920,
-   "value": 57000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-05-19",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 57000,
-   "score": 60,
-   "why": [
-    "absentee",
-    "open housing code violation (city)",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "11702015",
-      "addr": "1778 URBANA RD",
-      "case": "V26051529",
-      "kind": "Exterior Maintenance",
-      "status": "Placard Post/Photo",
-      "date": "2026-12-02"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "11702015",
-      "addr": "1778 URBANA RD",
-      "case": "V15008102",
-      "kind": "Exterior Maintenance",
-      "status": "Court Stat",
-      "date": "2015-03-20"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "11702015",
-      "addr": "1778 URBANA DOWN",
-      "case": "V21021927",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": "2021-08-05"
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 330.04
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-02"
-  },
-  {
    "tag": "12917088",
    "cid": "12917088",
    "addr": "2772 E 128 ST",
@@ -112056,122 +112210,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 8700.71
-     }
-    ]
-   },
-   "as_of": "2026-12-21",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-09"
-  },
-  {
-   "tag": "02211016",
-   "cid": "02211016",
-   "addr": "3682 W 130 ST",
-   "zip": "44111",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "JACENTY, CYNTHIA A.",
-   "careof": "",
-   "mail": "3682 W 130 ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44111",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1500,
-   "year": 1914,
-   "value": 116000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2002-01-02",
-   "sale_price": 50000,
-   "home_state": "OH",
-   "mkt": 116000,
-   "score": 55,
-   "why": [
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "V26003203",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": "2026-02-02"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "B26052835",
-      "date": "2026-12-09"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "B26035288",
-      "date": "2026-08-19"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "B25041812",
-      "date": "2025-12-24"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "B25012264",
-      "date": "2025-04-16"
-     },
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "02211016",
-      "addr": "3682 W 130TH ST",
-      "case": "B25009223",
-      "date": "2025-03-21"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 58107.47
      }
     ]
    },
@@ -153353,5 +153391,5 @@
    "tags": []
   }
  ],
- "absentee_only": 34273
+ "absentee_only": 34276
 }
