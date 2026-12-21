@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-20",
- "updated": "2026-12-20T21:58:59Z",
- "count": 45566,
- "hot": 11561,
+ "updated": "2026-12-20T23:49:47Z",
+ "count": 45879,
+ "hot": 11606,
  "leads": [
   {
    "tag": "10907018",
@@ -1088,6 +1088,99 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2026-12-04",
+   "score_raw": 120
+  },
+  {
+   "tag": "10829040",
+   "cid": "10829040",
+   "addr": "701 E 109 ST",
+   "zip": "44108",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "JACKSON, TEMETRIUS",
+   "careof": "",
+   "mail": "24380 GEORGETOWN RDG",
+   "mail_city": "Richmond Hts",
+   "mail_state": "OH",
+   "mail_zip": "44143",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1514,
+   "year": 1918,
+   "value": 44500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-10",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 44500,
+   "score": 100,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "date": "2026-09-01"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "case": "V26041333",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-11-30"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "10829040",
+      "addr": "701 E 109TH ST",
+      "case": "B26034165",
+      "date": "2026-08-12"
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 3410.21
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-11-30",
    "score_raw": 120
   },
   {
@@ -6165,6 +6258,87 @@
    "score_raw": 115
   },
   {
+   "tag": "12536024",
+   "cid": "12536024",
+   "addr": "7523 UNION AVE",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MACK RETAIL &VENDING, LLC",
+   "careof": "",
+   "mail": "7601 UNION AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44127",
+   "occ": null,
+   "landuse": "STORE W/ WALKUP APTS",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1468,
+   "year": 1910,
+   "value": 59200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-16",
+   "sale_price": 85000,
+   "home_state": "OH",
+   "mkt": 59200,
+   "score": 100,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "fire damage violation (city)",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "12536024",
+      "addr": "7527 UNION AVE",
+      "date": "2015-08-05"
+     },
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "12536024",
+      "addr": "7527 UNION AVE",
+      "date": "2015-08-05"
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "12536024",
+      "addr": "7523 UNION AVE",
+      "case": "V23003996",
+      "kind": "Fire Damage",
+      "status": "Post&Photo (NC)",
+      "date": "2023-02-13"
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 3588.03
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2023-02-13",
+   "score_raw": 115
+  },
+  {
    "tag": "10905057",
    "cid": "10905057",
    "addr": "1079 PARKSIDE RD",
@@ -7979,10 +8153,10 @@
    "muni": "Cleveland",
    "owner": "3382 E 108TH LLC",
    "careof": "",
-   "mail": "16122 GROVEWOOD AVE",
-   "mail_city": "Cleveland",
+   "mail": "7560 ROYAL PORTRUSH DR",
+   "mail_city": "Solon",
    "mail_state": "OH",
-   "mail_zip": "44110",
+   "mail_zip": "44139",
    "occ": null,
    "landuse": "2-FAMILY PLATTED LOT",
    "units": 1,
@@ -9713,97 +9887,6 @@
    "last_sig": "2026-12-11"
   },
   {
-   "tag": "10829040",
-   "cid": "10829040",
-   "addr": "701 E 109 ST",
-   "zip": "44108",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "WILLIAMSON, CALVIN   ETAL",
-   "careof": "",
-   "mail": "701 E 109 ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44108",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1514,
-   "year": 1918,
-   "value": 44500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-07-01",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 44500,
-   "score": 100,
-   "why": [
-    "condemned by the city",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "10829040",
-      "addr": "701 E 109TH ST",
-      "date": "2026-09-01"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "10829040",
-      "addr": "701 E 109TH ST",
-      "case": "V26041333",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": "2026-11-30"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "10829040",
-      "addr": "701 E 109TH ST",
-      "case": "B26034165",
-      "date": "2026-08-12"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 3410.21
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-11-30"
-  },
-  {
    "tag": "13910061",
    "cid": "13910061",
    "addr": "3601 E 144 ST",
@@ -10690,111 +10773,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2026-11-03"
-  },
-  {
-   "tag": "12925099",
-   "cid": "12925099",
-   "addr": "2994 E 128 ST",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "HATCHER, MARCELLA",
-   "careof": "",
-   "mail": "2994 E 128 ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44120",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1804,
-   "year": 1924,
-   "value": 52900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-09-19",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 52900,
-   "score": 100,
-   "why": [
-    "condemned by the city",
-    "open housing code violation (city)",
-    "vacant and not registered with the city",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "12925099",
-      "addr": "2994 E 128TH ST",
-      "date": "2026-09-23"
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "12925099",
-      "addr": "2994 E 128TH ST",
-      "case": "V21017966",
-      "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": "2021-08-09"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "12925099",
-      "addr": "2994 E 128TH ST",
-      "case": "V26047070",
-      "kind": "Failure to Register",
-      "status": "VN Mailed by Clerk",
-      "date": "2026-10-30"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12925099",
-      "addr": "2994 E 128TH ST",
-      "case": "B26042372",
-      "date": "2026-09-30"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 37893.93
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-10-30"
   },
   {
    "tag": "12813052",
@@ -18715,78 +18693,6 @@
    "last_sig": "2025-05-16"
   },
   {
-   "tag": "13003102",
-   "cid": "13003102",
-   "addr": "3190 E 121 ST",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "LEGADO LAS MARAVILLAS, LLC",
-   "careof": "",
-   "mail": "2139 LONGLEAF CIR",
-   "mail_city": "San Francisco",
-   "mail_state": "CA",
-   "mail_zip": "94582",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2304,
-   "year": 1922,
-   "value": 63000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-07-22",
-   "sale_price": 10000,
-   "home_state": "OH",
-   "mkt": 63000,
-   "score": 95,
-   "why": [
-    "absentee",
-    "out of state",
-    "condemned by the city",
-    "fire damage violation (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "13003102",
-      "addr": "3188 E 121ST ST",
-      "date": "2024-11-21"
-     },
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "13003102",
-      "addr": "3188 E 121ST ST",
-      "date": "2024-11-21"
-     }
-    ],
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage violation (city)",
-      "tag": "13003102",
-      "addr": "3188 E 121ST ST",
-      "case": "V23030031",
-      "kind": "Fire Damage",
-      "status": "Post&Photo (NC)",
-      "date": "2024-01-25"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2024-11-21"
-  },
-  {
    "tag": "11127033",
    "cid": "11127033",
    "addr": "14210 GLENSIDE AVE",
@@ -21228,65 +21134,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2025-08-27"
-  },
-  {
-   "tag": "00507049",
-   "cid": "00507049",
-   "addr": "3069 W 116 ST",
-   "zip": "44111",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "CLEVELAND DREAM HOMES LTD",
-   "careof": "",
-   "mail": "PO BOX",
-   "mail_city": "Scottsdale",
-   "mail_state": "AZ",
-   "mail_zip": "85267",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1023,
-   "year": 1921,
-   "value": 70900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-07-14",
-   "sale_price": 25000,
-   "home_state": "OH",
-   "mkt": 70900,
-   "score": 90,
-   "why": [
-    "absentee",
-    "out of state",
-    "condemned by the city",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "00507049",
-      "addr": "3069 W 116TH ST",
-      "date": "2026-10-13"
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 6496.82
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-10-13"
   },
   {
    "tag": "01610119",
@@ -23978,6 +23825,89 @@
    "last_sig": "2026-12-10"
   },
   {
+   "tag": "02133096",
+   "cid": "02133096",
+   "addr": "3451 W 137 ST",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "GASIEWSKI, SARAH",
+   "careof": "",
+   "mail": "3451 W 137TH ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44111",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 783,
+   "year": 1919,
+   "value": 75000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2025-01-31",
+   "sale_price": 152000,
+   "home_state": "OH",
+   "mkt": 75000,
+   "score": 85,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "vacant and not registered with the city",
+    "city board up in the last 2 years"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "02133096",
+      "addr": "3451 W 137TH ST",
+      "date": "2026-10-14"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "02133096",
+      "addr": "3451 W 137TH ST",
+      "case": "V26042183",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-12-08"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02133096",
+      "addr": "3451 W 137TH ST",
+      "case": "B26045931",
+      "date": "2026-10-22"
+     },
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "02133096",
+      "addr": "3451 W 137TH ST",
+      "case": "B26036135",
+      "date": "2026-08-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-08"
+  },
+  {
    "tag": "13320053",
    "cid": "13320053",
    "addr": "3858 E 72 ST",
@@ -25280,22 +25210,6 @@
       "tag": "12724051",
       "addr": "3450 E 105TH ST",
       "date": "2026-09-30"
-     },
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "01814019",
-      "addr": "3450 W 105 ST",
-      "date": "2025-02-10"
-     },
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "01814019",
-      "addr": "3450 W 105 ST",
-      "date": "2025-02-10"
      }
     ],
     "tax_foreclosure": [
@@ -27374,6 +27288,77 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-03-21"
+  },
+  {
+   "tag": "13003102",
+   "cid": "13003102",
+   "addr": "3190 E 121 ST",
+   "zip": "44120",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "LIAN & SAPIR REAL ESTATE LLC",
+   "careof": "",
+   "mail": "6545 MARKET AVE",
+   "mail_city": "Canton",
+   "mail_state": "OH",
+   "mail_zip": "44721",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2304,
+   "year": 1922,
+   "value": 63000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-11",
+   "sale_price": 70000,
+   "home_state": "OH",
+   "mkt": 63000,
+   "score": 85,
+   "why": [
+    "absentee",
+    "condemned by the city",
+    "fire damage violation (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "13003102",
+      "addr": "3188 E 121ST ST",
+      "date": "2024-11-21"
+     },
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "13003102",
+      "addr": "3188 E 121ST ST",
+      "date": "2024-11-21"
+     }
+    ],
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "13003102",
+      "addr": "3188 E 121ST ST",
+      "case": "V23030031",
+      "kind": "Fire Damage",
+      "status": "Post&Photo (NC)",
+      "date": "2024-01-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2024-11-21"
   },
   {
    "tag": "13812059",
@@ -31403,67 +31388,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-10-30"
-  },
-  {
-   "tag": "11627018",
-   "cid": "11627018",
-   "addr": "1565 E 172 ST",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "SEAMAN, DOUGLAS D.",
-   "careof": "",
-   "mail": "2326 CALLAWAY DR",
-   "mail_city": "The Villages",
-   "mail_state": "FL",
-   "mail_zip": "32162",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1040,
-   "year": 1959,
-   "value": 68000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2004-10-14",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 68000,
-   "score": 80,
-   "why": [
-    "absentee",
-    "out of state",
-    "vacant and not registered with the city",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "11627018",
-      "addr": "1565 E 172",
-      "case": "V26046870",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": "2026-10-29"
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 2777.05
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-10-29"
   },
   {
    "tag": "13315039",
@@ -36173,6 +36097,82 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-10-24"
+  },
+  {
+   "tag": "14406023",
+   "cid": "14406023",
+   "addr": "3097 BECKET RD",
+   "zip": "44120",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "CHASE LEGACY DEVELOPMENT GROUP LLC",
+   "careof": "",
+   "mail": "6011 PARK AVE",
+   "mail_city": "West New York",
+   "mail_state": "NJ",
+   "mail_zip": "07093",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1597,
+   "year": 1920,
+   "value": 152100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-10",
+   "sale_price": 126000,
+   "home_state": "OH",
+   "mkt": 152100,
+   "score": 80,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city",
+    "open housing code violation (city)",
+    "city board up in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "14406023",
+      "addr": "3097 BECKET RD",
+      "date": "2024-11-05"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "14406023",
+      "addr": "3097 BECKET RD",
+      "case": "V22017668",
+      "kind": "Exterior Maintenance",
+      "status": "VN Created & Mailed",
+      "date": "2022-08-03"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "14406023",
+      "addr": "3097 BECKET RD",
+      "case": "B25033971",
+      "date": "2025-10-14"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2025-10-14"
   },
   {
    "tag": "00708111",
@@ -42342,66 +42342,6 @@
    "last_sig": "2026-12-03"
   },
   {
-   "tag": "13418026",
-   "cid": "13418026",
-   "addr": "7803 MARYLAND AVE",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "KEEHL, HAROLD W",
-   "careof": "",
-   "mail": "1019 TUXEDO AVE",
-   "mail_city": "Parma",
-   "mail_state": "OH",
-   "mail_zip": "44134",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1980,
-   "year": 1910,
-   "value": 66600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-12-11",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 66600,
-   "score": 75,
-   "why": [
-    "absentee",
-    "open housing code violation (city)",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13418026",
-      "addr": "7803 MARYLAND AVE",
-      "case": "V26049365",
-      "kind": "Exterior Maintenance",
-      "status": "Post&Photo (NC)",
-      "date": "2026-12-03"
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1208.75
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-03"
-  },
-  {
    "tag": "11506081",
    "cid": "11506081",
    "addr": "862 E 146 ST",
@@ -42600,13 +42540,13 @@
    "sqft": null,
    "res_sqft": 1184,
    "year": 1921,
-   "value": 67400,
+   "value": 44000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "2024-02-07",
    "sale_price": 43000,
    "home_state": "OH",
-   "mkt": 67400,
+   "mkt": 44000,
    "score": 75,
    "why": [
     "absentee",
@@ -42646,6 +42586,71 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-18"
+  },
+  {
+   "tag": "11213001",
+   "cid": "11213001",
+   "addr": "269 E 150 ST",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "PALLANT, BRAD",
+   "careof": "",
+   "mail": "28765 ALTON RD",
+   "mail_city": "Wickliffe",
+   "mail_state": "OH",
+   "mail_zip": "44092",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1514,
+   "year": 1921,
+   "value": 119300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-16",
+   "sale_price": 10000,
+   "home_state": "OH",
+   "mkt": 119300,
+   "score": 75,
+   "why": [
+    "absentee",
+    "fire damage violation (city)",
+    "vacant and not registered with the city"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "11213001",
+      "addr": "269 E 150TH ST",
+      "case": "V21033909",
+      "kind": "Fire Damage",
+      "status": "Post&Photo (NC)",
+      "date": "2022-02-22"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11213001",
+      "addr": "269 E 150",
+      "case": "V26049727",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-11-17"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-17"
   },
   {
    "tag": "02309042",
@@ -44058,6 +44063,62 @@
    "last_sig": "2026-10-15"
   },
   {
+   "tag": "00507049",
+   "cid": "00507049",
+   "addr": "3069 W 116 ST",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ALHAWAMDEH, ADHAM",
+   "careof": "",
+   "mail": "3069 W 116 ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44111",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1023,
+   "year": 1921,
+   "value": 70900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-11",
+   "sale_price": 22000,
+   "home_state": "OH",
+   "mkt": 70900,
+   "score": 75,
+   "why": [
+    "condemned by the city",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "00507049",
+      "addr": "3069 W 116TH ST",
+      "date": "2026-10-13"
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 6496.82
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-10-13"
+  },
+  {
    "tag": "10808026",
    "cid": "10808026",
    "addr": "567 E 99 ST",
@@ -44328,7 +44389,7 @@
    "muni": "Cleveland",
    "owner": "DAVENPORT, ADAM",
    "careof": "",
-   "mail": "3162 W 26 PL",
+   "mail": "3162 W 26TH PL",
    "mail_city": "Cleveland",
    "mail_state": "OH",
    "mail_zip": "44109",
@@ -48339,73 +48400,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-02-03"
-  },
-  {
-   "tag": "12133039",
-   "cid": "12133039",
-   "addr": "11108 MT OVERLOOK AVE",
-   "zip": "44104",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "MILTON, JOSEPH D. & CANDICE",
-   "careof": "",
-   "mail": "3979 E 189TH ST",
-   "mail_city": "Beachwood",
-   "mail_state": "OH",
-   "mail_zip": "44122",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2138,
-   "year": 1921,
-   "value": 50500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2004-10-19",
-   "sale_price": 95000,
-   "home_state": "OH",
-   "mkt": 50500,
-   "score": 75,
-   "why": [
-    "absentee",
-    "city board up in the last 2 years",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "12133039",
-      "addr": "11108 MT OVERLOOK RD",
-      "case": "B26003332",
-      "date": "2026-02-02"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 42254.6
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-02-02"
   },
   {
    "tag": "10805063",
@@ -57489,6 +57483,77 @@
    "last_sig": "2015-04-06"
   },
   {
+   "tag": "12502131",
+   "cid": "12502131",
+   "addr": "2958 E 57 ST",
+   "zip": "44127",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "JEKAM PROPERTY SERVICES LLC,",
+   "careof": "",
+   "mail": "303 S BROADWAY AVE",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80209",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1848,
+   "year": 1900,
+   "value": 51500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-14",
+   "sale_price": 75000,
+   "home_state": "OH",
+   "mkt": 51500,
+   "score": 75,
+   "why": [
+    "absentee",
+    "out of state",
+    "open housing code violation (city)",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "12502131",
+      "addr": "2958 E 57 ST",
+      "case": "V15003251",
+      "kind": "Exterior Maintenance",
+      "status": "Court Stat",
+      "date": "2015-01-29"
+     }
+    ],
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 72152.5
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2015-01-29"
+  },
+  {
    "tag": "12819066",
    "cid": "12819066",
    "addr": "10701 MANOR AVE",
@@ -58351,6 +58416,55 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2024-10-01"
+  },
+  {
+   "tag": "02202032",
+   "cid": "02202032",
+   "addr": "14016 LAKOTA AVE",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ACHI, BCHARA ZAKI",
+   "careof": "",
+   "mail": "6411 WHEELER AVE",
+   "mail_city": "La Verne",
+   "mail_state": "CA",
+   "mail_zip": "91750",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 980,
+   "year": 1927,
+   "value": 98800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-16",
+   "sale_price": 98800,
+   "home_state": "OH",
+   "mkt": 98800,
+   "score": 75,
+   "why": [
+    "absentee",
+    "out of state",
+    "condemned by the city"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "02202032",
+      "addr": "14016 LAKOTA AVE",
+      "date": "2024-05-28"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2024-05-28"
   },
   {
    "tag": "13131029",
@@ -62091,6 +62205,66 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-11-03"
+  },
+  {
+   "tag": "11627018",
+   "cid": "11627018",
+   "addr": "1565 E 172 ST",
+   "zip": "44110",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MCCLOUD JR, RONALD",
+   "careof": "",
+   "mail": "1565 E 172ND ST",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44110",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1040,
+   "year": 1959,
+   "value": 68000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-16",
+   "sale_price": 40000,
+   "home_state": "OH",
+   "mkt": 68000,
+   "score": 70,
+   "why": [
+    "absentee",
+    "vacant and not registered with the city",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 20,
+      "label": "vacant and not registered with the city",
+      "tag": "11627018",
+      "addr": "1565 E 172",
+      "case": "V26046870",
+      "kind": "Failure to Register",
+      "status": "VN Created & Mailed",
+      "date": "2026-10-29"
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 2777.05
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-10-29"
   },
   {
    "tag": "10904126",
@@ -66306,81 +66480,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-12-03"
-  },
-  {
-   "tag": "14406023",
-   "cid": "14406023",
-   "addr": "3097 BECKET RD",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "WARD 3 REDEVELOPMENT LLC",
-   "careof": "",
-   "mail": "34525 MELINZ PKWY",
-   "mail_city": "Eastlake",
-   "mail_state": "OH",
-   "mail_zip": "44095",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1597,
-   "year": 1920,
-   "value": 152100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-12-07",
-   "sale_price": 121680,
-   "home_state": "OH",
-   "mkt": 152100,
-   "score": 70,
-   "why": [
-    "absentee",
-    "condemned by the city",
-    "open housing code violation (city)",
-    "city board up in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "condemned": [
-     {
-      "sig": "condemned",
-      "weight": 45,
-      "label": "condemned by the city",
-      "tag": "14406023",
-      "addr": "3097 BECKET RD",
-      "date": "2024-11-05"
-     }
-    ],
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "14406023",
-      "addr": "3097 BECKET RD",
-      "case": "V22017668",
-      "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": "2022-08-03"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "14406023",
-      "addr": "3097 BECKET RD",
-      "case": "B25033971",
-      "date": "2025-10-14"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2025-10-14"
   },
   {
    "tag": "02605048",
@@ -73363,12 +73462,12 @@
    "zip": "44120",
    "county": "Cuyahoga County",
    "muni": "Cleveland",
-   "owner": "OUTVETS LLC",
+   "owner": "URBAN HEIGHTS LLC",
    "careof": "",
-   "mail": "37939 VINE ST",
-   "mail_city": "Willoughby",
+   "mail": "4090 E 71ST ST",
+   "mail_city": "Cleveland",
    "mail_state": "OH",
-   "mail_zip": "44094",
+   "mail_zip": "44105",
    "occ": null,
    "landuse": "2-FAMILY PLATTED LOT",
    "units": 1,
@@ -73378,8 +73477,8 @@
    "value": 90800,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2020-07-02",
-   "sale_price": 25000,
+   "sale_date": "2026-12-10",
+   "sale_price": null,
    "home_state": "OH",
    "mkt": 90800,
    "score": 65,
@@ -75104,76 +75203,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2015-10-09"
-  },
-  {
-   "tag": "12502131",
-   "cid": "12502131",
-   "addr": "2958 E 57 ST",
-   "zip": "44127",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "CNT CONSTRUCTION CO",
-   "careof": "",
-   "mail": "7719 CARNEGIE AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44103",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1848,
-   "year": 1900,
-   "value": 51500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-10-01",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 51500,
-   "score": 65,
-   "why": [
-    "absentee",
-    "open housing code violation (city)",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "12502131",
-      "addr": "2958 E 57 ST",
-      "case": "V15003251",
-      "kind": "Exterior Maintenance",
-      "status": "Court Stat",
-      "date": "2015-01-29"
-     }
-    ],
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 72152.5
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2015-01-29"
   },
   {
    "tag": "01614048",
@@ -80565,6 +80594,54 @@
    "last_sig": "2013-08-15"
   },
   {
+   "tag": "02015148",
+   "cid": "02015148",
+   "addr": "12812 SPRECHER AVE",
+   "zip": "44135",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "IMPALA, BIAGIO",
+   "careof": "",
+   "mail": "27215 WATKIN RD",
+   "mail_city": "Olmsted Falls",
+   "mail_state": "OH",
+   "mail_zip": "44138",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 699,
+   "year": 1920,
+   "value": 57400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-10-15",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 57400,
+   "score": 65,
+   "why": [
+    "absentee",
+    "condemned by the city"
+   ],
+   "signals": {
+    "condemned": [
+     {
+      "sig": "condemned",
+      "weight": 45,
+      "label": "condemned by the city",
+      "tag": "02015148",
+      "addr": "12812 SPRECHER AVE",
+      "date": "2013-07-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2013-07-15"
+  },
+  {
    "tag": "10909049",
    "cid": "10909049",
    "addr": "10118 S BLVD",
@@ -81153,6 +81230,51 @@
    "sale_price": null,
    "home_state": "OH",
    "mkt": 111400,
+   "score": 65,
+   "why": [
+    "absentee",
+    "tax lien certificate sold (county treasurer)"
+   ],
+   "signals": {
+    "tax_lien": [
+     {
+      "sig": "tax_lien",
+      "weight": 45,
+      "label": "tax lien certificate sold (county treasurer)",
+      "value": 1
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "12909170",
+   "cid": "12909170",
+   "addr": "11615 CROMWELL AVE",
+   "zip": "44120",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "MADLOCK, DAVID SR & DAVID JR",
+   "careof": "",
+   "mail": "11707 CROMWELL AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44120",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2275,
+   "year": 2019,
+   "value": 379300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-11",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 379300,
    "score": 65,
    "why": [
     "absentee",
@@ -82170,6 +82292,51 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 3842.16
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "02201049",
+   "cid": "02201049",
+   "addr": "14206 PARKDALE AVE",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "TRAPPEMBERG IRENE J",
+   "careof": "",
+   "mail": "4976 DEVON DR",
+   "mail_city": "North Olmsted",
+   "mail_state": "OH",
+   "mail_zip": "44070",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1152,
+   "year": 1931,
+   "value": 108800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1975-01-01",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 108800,
+   "score": 65,
+   "why": [
+    "absentee",
+    "tax lien certificate sold (county treasurer)"
+   ],
+   "signals": {
+    "tax_lien": [
+     {
+      "sig": "tax_lien",
+      "weight": 45,
+      "label": "tax lien certificate sold (county treasurer)",
+      "value": 1
      }
     ]
    },
@@ -86012,51 +86179,6 @@
    "sale_price": 45000,
    "home_state": "OH",
    "mkt": 105100,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax lien certificate sold (county treasurer)"
-   ],
-   "signals": {
-    "tax_lien": [
-     {
-      "sig": "tax_lien",
-      "weight": 45,
-      "label": "tax lien certificate sold (county treasurer)",
-      "value": 1
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "13911060",
-   "cid": "13911060",
-   "addr": "3537 E 149 ST",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "MCCLOUD, REINA C",
-   "careof": "",
-   "mail": "14006 SCIOTO AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44112",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3071,
-   "year": 1915,
-   "value": 119500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-03-07",
-   "sale_price": 10500,
-   "home_state": "OH",
-   "mkt": 119500,
    "score": 65,
    "why": [
     "absentee",
@@ -91719,72 +91841,6 @@
    "last_sig": "2026-11-18"
   },
   {
-   "tag": "11213001",
-   "cid": "11213001",
-   "addr": "269 E 150 ST",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "RAL PROPERTY MANAGEMENT, LLC",
-   "careof": "",
-   "mail": "269 E 150TH ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44110",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1514,
-   "year": 1921,
-   "value": 119300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-11-20",
-   "sale_price": 25000,
-   "home_state": "OH",
-   "mkt": 119300,
-   "score": 60,
-   "why": [
-    "absentee",
-    "fire damage violation (city)",
-    "vacant and not registered with the city",
-    "investor owned"
-   ],
-   "signals": {
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage violation (city)",
-      "tag": "11213001",
-      "addr": "269 E 150TH ST",
-      "case": "V21033909",
-      "kind": "Fire Damage",
-      "status": "Post&Photo (NC)",
-      "date": "2022-02-22"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 20,
-      "label": "vacant and not registered with the city",
-      "tag": "11213001",
-      "addr": "269 E 150",
-      "case": "V26049727",
-      "kind": "Failure to Register",
-      "status": "VN Created & Mailed",
-      "date": "2026-11-17"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-11-17"
-  },
-  {
    "tag": "13905120",
    "cid": "13905120",
    "addr": "14200 KINGSFORD AVE AVE",
@@ -94779,6 +94835,70 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-07-15"
+  },
+  {
+   "tag": "01714075",
+   "cid": "01714075",
+   "addr": "10405 LINNET AVE",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ROCK REALTY INVESTMENTS LLC",
+   "careof": "",
+   "mail": "26777 LORAIN AVE",
+   "mail_city": "North Olmsted",
+   "mail_state": "OH",
+   "mail_zip": "44070",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1176,
+   "year": 1927,
+   "value": 103700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-15",
+   "sale_price": 25000,
+   "home_state": "OH",
+   "mkt": 103700,
+   "score": 60,
+   "why": [
+    "absentee",
+    "fire damage violation (city)",
+    "city board up in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "fire": [
+     {
+      "sig": "fire",
+      "weight": 35,
+      "label": "fire damage violation (city)",
+      "tag": "01714075",
+      "addr": "10405 LINNET AVE",
+      "case": "V26026712",
+      "kind": "Fire Damage",
+      "status": "Post&Photo (NC)",
+      "date": "2026-07-10"
+     }
+    ],
+    "boardup": [
+     {
+      "sig": "boardup",
+      "weight": 20,
+      "label": "city board up in the last 2 years",
+      "tag": "01714075",
+      "addr": "10405 LINNET AVE",
+      "case": "B26025980",
+      "date": "2026-06-24"
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-07-10"
   },
   {
    "tag": "00227034",
@@ -105220,6 +105340,52 @@
    "tags": []
   },
   {
+   "tag": "01815031",
+   "cid": "01815031",
+   "addr": "11400 THRUSH AVE",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "SADEQUE, ZUBAIR & NAHEEN, SYEDA",
+   "careof": "",
+   "mail": "1943 KIRBY RD",
+   "mail_city": "Mc Lean",
+   "mail_state": "VA",
+   "mail_zip": "22101",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2071,
+   "year": 1928,
+   "value": 75000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-06-05",
+   "sale_price": 75000,
+   "home_state": "OH",
+   "mkt": 75000,
+   "score": 60,
+   "why": [
+    "absentee",
+    "out of state",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 584.54
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "01812032",
    "cid": "01812032",
    "addr": "11404 FORTUNE AVE",
@@ -105541,52 +105707,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 915.39
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "11108062",
-   "cid": "11108062",
-   "addr": "12012 SILMOR AVE",
-   "zip": "44108",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "SHANNON, AISHA",
-   "careof": "",
-   "mail": "416 E 5TH ST",
-   "mail_city": "Mount Vernon",
-   "mail_state": "NY",
-   "mail_zip": "10553",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2384,
-   "year": 1929,
-   "value": 50000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-02-08",
-   "sale_price": 50000,
-   "home_state": "OH",
-   "mkt": 50000,
-   "score": 60,
-   "why": [
-    "absentee",
-    "out of state",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 1392.04
      }
     ]
    },
@@ -106702,6 +106822,52 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 382.14
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "02201106",
+   "cid": "02201106",
+   "addr": "14026 BEECH AVE",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "O'MALLEY, MICHAEL D.",
+   "careof": "",
+   "mail": "9699 RIPPLECREEK DR",
+   "mail_city": "Moreno Valley",
+   "mail_state": "CA",
+   "mail_zip": "92557",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1192,
+   "year": 1942,
+   "value": 108400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2008-06-30",
+   "sale_price": 81298,
+   "home_state": "OH",
+   "mkt": 108400,
+   "score": 60,
+   "why": [
+    "absentee",
+    "out of state",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 9153.43
      }
     ]
    },
@@ -109143,6 +109309,53 @@
    "tags": []
   },
   {
+   "tag": "01813132",
+   "cid": "01813132",
+   "addr": "3455 BOSWORTH RD",
+   "zip": "44111",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "3455 BOSWORTH LLC",
+   "careof": "",
+   "mail": "2404 VAN WINKLE CT",
+   "mail_city": "Modesto",
+   "mail_state": "CA",
+   "mail_zip": "95356",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2624,
+   "year": 1925,
+   "value": 140300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2016-05-05",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 140300,
+   "score": 60,
+   "why": [
+    "absentee",
+    "out of state",
+    "tax lien certificate sold (county treasurer)",
+    "investor owned"
+   ],
+   "signals": {
+    "tax_lien": [
+     {
+      "sig": "tax_lien",
+      "weight": 45,
+      "label": "tax lien certificate sold (county treasurer)",
+      "value": 1
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "12536068",
    "cid": "12536068",
    "addr": "3458 E 76 ST",
@@ -111082,6 +111295,52 @@
    "tags": []
   },
   {
+   "tag": "00626065",
+   "cid": "00626065",
+   "addr": "7410 NEVILLE AVE",
+   "zip": "44102",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "CLAUDIO, ANDRES",
+   "careof": "",
+   "mail": "228 PARK AVE",
+   "mail_city": "New York",
+   "mail_state": "NY",
+   "mail_zip": "10003",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1220,
+   "year": 1900,
+   "value": 47400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-12",
+   "sale_price": 132000,
+   "home_state": "OH",
+   "mkt": 47400,
+   "score": 60,
+   "why": [
+    "absentee",
+    "out of state",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 628.8
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "13402093",
    "cid": "13402093",
    "addr": "7441 CLEMENT AVE",
@@ -112114,6 +112373,65 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-04"
+  },
+  {
+   "tag": "13418026",
+   "cid": "13418026",
+   "addr": "7803 MARYLAND AVE",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "BOYD, JAMES EDGAR JR",
+   "careof": "",
+   "mail": "7803 MARYLAND AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44105",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1980,
+   "year": 1910,
+   "value": 66600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-16",
+   "sale_price": 69100,
+   "home_state": "OH",
+   "mkt": 66600,
+   "score": 55,
+   "why": [
+    "open housing code violation (city)",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code violation (city)",
+      "tag": "13418026",
+      "addr": "7803 MARYLAND AVE",
+      "case": "V26049365",
+      "kind": "Exterior Maintenance",
+      "status": "Post&Photo (NC)",
+      "date": "2026-12-03"
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 1208.75
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-03"
   },
   {
    "tag": "11122067",
@@ -114494,68 +114812,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-07-13"
-  },
-  {
-   "tag": "01714075",
-   "cid": "01714075",
-   "addr": "10405 LINNET AVE",
-   "zip": "44111",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "HARRIS, DENISE W & BRADLEY J",
-   "careof": "",
-   "mail": "10405 LINNET AVE",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44111",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1176,
-   "year": 1927,
-   "value": 103700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-05-18",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 103700,
-   "score": 55,
-   "why": [
-    "fire damage violation (city)",
-    "city board up in the last 2 years"
-   ],
-   "signals": {
-    "fire": [
-     {
-      "sig": "fire",
-      "weight": 35,
-      "label": "fire damage violation (city)",
-      "tag": "01714075",
-      "addr": "10405 LINNET AVE",
-      "case": "V26026712",
-      "kind": "Fire Damage",
-      "status": "Post&Photo (NC)",
-      "date": "2026-07-10"
-     }
-    ],
-    "boardup": [
-     {
-      "sig": "boardup",
-      "weight": 20,
-      "label": "city board up in the last 2 years",
-      "tag": "01714075",
-      "addr": "10405 LINNET AVE",
-      "case": "B26025980",
-      "date": "2026-06-24"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-07-10"
   },
   {
    "tag": "11807070",
@@ -121764,69 +122020,6 @@
    "last_sig": "2015-01-23"
   },
   {
-   "tag": "13910079",
-   "cid": "13910079",
-   "addr": "3533 E 144 ST",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "HENDERSON, LANGFORD",
-   "careof": "",
-   "mail": "86-55 BROADWAY",
-   "mail_city": "Elmhurst",
-   "mail_state": "NY",
-   "mail_zip": "11373",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1848,
-   "year": 1959,
-   "value": 62000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-06-27",
-   "sale_price": 62000,
-   "home_state": "OH",
-   "mkt": 62000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open housing code violation (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13910079",
-      "addr": "3533 E 144TH ST",
-      "case": "V26053543",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
-      "date": "2026-12-14"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "13910079",
-      "addr": "3533 E 144TH ST",
-      "case": "V26026509",
-      "kind": "Interior/Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
-      "date": "2026-07-17"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-14"
-  },
-  {
    "tag": "11632049",
    "cid": "11632049",
    "addr": "1382 E 188 ST",
@@ -122314,58 +122507,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-10-29"
-  },
-  {
-   "tag": "00604056",
-   "cid": "00604056",
-   "addr": "7814 LAWN AVE",
-   "zip": "44102",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "CHAUDHERY, HAYDER ALI & RAHMAN, SARAH",
-   "careof": "",
-   "mail": "29777 TELEGRAPH RD",
-   "mail_city": "Southfield",
-   "mail_state": "MI",
-   "mail_zip": "48034",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1632,
-   "year": 1890,
-   "value": 75600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-05-09",
-   "sale_price": 75000,
-   "home_state": "OH",
-   "mkt": 75600,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open housing code violation (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "00604056",
-      "addr": "7814 LAWN AVE",
-      "case": "V26045224",
-      "kind": "Exterior Maintenance",
-      "status": "VN Mailed by Clerk",
-      "date": "2026-10-28"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-28"
   },
   {
    "tag": "01409085",
@@ -134232,58 +134373,6 @@
    "last_sig": "2016-05-06"
   },
   {
-   "tag": "13701066",
-   "cid": "13701066",
-   "addr": "3553 E 117 ST",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "PIERRE-LOUIS, CHARLYNE & DERISMA, HAURLTZ",
-   "careof": "",
-   "mail": "46 HATHAWAY AVE",
-   "mail_city": "Elmont",
-   "mail_state": "NY",
-   "mail_zip": "11003",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2076,
-   "year": 1920,
-   "value": 56000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-08-18",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 56000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open housing code violation (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code violation (city)",
-      "tag": "01815009",
-      "addr": "3553 W 117 ST",
-      "case": "V16015203",
-      "kind": "Exterior Maintenance",
-      "status": "VN Created & Mailed",
-      "date": "2016-05-02"
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2016-05-02"
-  },
-  {
    "tag": "00523109",
    "cid": "00523109",
    "addr": "2043 W 99 ST",
@@ -135468,12 +135557,12 @@
    "zip": "44102",
    "county": "Cuyahoga County",
    "muni": "Cleveland",
-   "owner": "GLAZEN, MARTA",
+   "owner": "GLAZEN, ALAN",
    "careof": "",
-   "mail": "5818 EDGEHILL DR",
-   "mail_city": "Parma Hts.",
+   "mail": "5708 HERMAN AVE",
+   "mail_city": "Cleveland",
    "mail_state": "OH",
-   "mail_zip": "44130",
+   "mail_zip": "44102",
    "occ": null,
    "landuse": "1-FAMILY PLATTED LOT",
    "units": 1,
@@ -135483,8 +135572,8 @@
    "value": 832500,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2017-02-27",
-   "sale_price": null,
+   "sale_date": "2026-12-16",
+   "sale_price": 500000,
    "home_state": "OH",
    "mkt": 832500,
    "score": 55,
@@ -136704,6 +136793,60 @@
    "tags": []
   },
   {
+   "tag": "13605091",
+   "cid": "13605091",
+   "addr": "10916 DOVE AVE",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "HORNE, GROVER",
+   "careof": "",
+   "mail": "27400 TINKERS VALLEY DR",
+   "mail_city": "Solon",
+   "mail_state": "OH",
+   "mail_zip": "44139",
+   "occ": null,
+   "landuse": "2-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1752,
+   "year": 1919,
+   "value": 60400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-10",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 60400,
+   "score": 55,
+   "why": [
+    "absentee",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 4624.87
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "11126049",
    "cid": "11126049",
    "addr": "1092 E 144 ST",
@@ -136858,6 +137001,60 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 15085.33
+     }
+    ]
+   },
+   "as_of": "2026-12-20",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "13605079",
+   "cid": "13605079",
+   "addr": "11007 DOVE AVE",
+   "zip": "44105",
+   "county": "Cuyahoga County",
+   "muni": "Cleveland",
+   "owner": "ALIM, NAFISAH",
+   "careof": "",
+   "mail": "3214 PROSPECT AVE",
+   "mail_city": "Cleveland",
+   "mail_state": "OH",
+   "mail_zip": "44115",
+   "occ": null,
+   "landuse": "1-FAMILY PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1317,
+   "year": 1928,
+   "value": 43600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-10",
+   "sale_price": null,
+   "home_state": "OH",
+   "mkt": 43600,
+   "score": 55,
+   "why": [
+    "absentee",
+    "foreclosure flag on the county tax bill",
+    "delinquent taxes owed (county treasurer)"
+   ],
+   "signals": {
+    "tax_foreclosure": [
+     {
+      "sig": "tax_foreclosure",
+      "weight": 35,
+      "label": "foreclosure flag on the county tax bill",
+      "value": 1
+     }
+    ],
+    "tax_delq": [
+     {
+      "sig": "tax_delq",
+      "weight": 30,
+      "label": "delinquent taxes owed (county treasurer)",
+      "value": 24707.79
      }
     ]
    },
@@ -140926,60 +141123,6 @@
       "weight": 30,
       "label": "delinquent taxes owed (county treasurer)",
       "value": 14811.86
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "11122119",
-   "cid": "11122119",
-   "addr": "13509 EARLWOOD RD",
-   "zip": "44110",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "BASS, JUANITA",
-   "careof": "",
-   "mail": "PO BOX",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44108",
-   "occ": null,
-   "landuse": "1-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1806,
-   "year": 1910,
-   "value": 43800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1991-01-16",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 43800,
-   "score": 55,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 27855.73
      }
     ]
    },
@@ -147459,60 +147602,6 @@
    "tags": []
   },
   {
-   "tag": "12916092",
-   "cid": "12916092",
-   "addr": "2818 E 126 ST",
-   "zip": "44120",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "SCOTT, CHRISTOPHER",
-   "careof": "",
-   "mail": "2232 FRANKLIN AVE",
-   "mail_city": "Toledo",
-   "mail_state": "OH",
-   "mail_zip": "43620",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1825,
-   "year": 1900,
-   "value": 47600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-01-29",
-   "sale_price": 26600,
-   "home_state": "OH",
-   "mkt": 47600,
-   "score": 55,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 16389.64
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "12915114",
    "cid": "12915114",
    "addr": "2838 E 120 ST",
@@ -147999,7 +148088,7 @@
    "owner": "CALLAHAN, ELLIOTT & AMY",
    "careof": "",
    "mail": "19553 FAIRMOUNT BLVD",
-   "mail_city": "Cleveland",
+   "mail_city": "Shaker Hts",
    "mail_state": "OH",
    "mail_zip": "44118",
    "occ": null,
@@ -152894,7 +152983,7 @@
    "muni": "Cleveland",
    "owner": "MATTERN INVESTMENT GROUP, LTD",
    "careof": "",
-   "mail": "4759 AUTUMN LN",
+   "mail": "4753 AUTUMN LN",
    "mail_city": "Brooklyn",
    "mail_state": "OH",
    "mail_zip": "44144",
@@ -153262,169 +153351,7 @@
    "as_of": "2026-12-20",
    "nfam": 1,
    "tags": []
-  },
-  {
-   "tag": "01622001",
-   "cid": "01622001",
-   "addr": "3557 W 50 ST",
-   "zip": "44102",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "PEREZ, ASHILY",
-   "careof": "",
-   "mail": "3557 W 50TH ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44102",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1872,
-   "year": 1885,
-   "value": 85000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-06-28",
-   "sale_price": 85000,
-   "home_state": "OH",
-   "mkt": 85000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 4501.73
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "13702119",
-   "cid": "13702119",
-   "addr": "3569 E 120 ST",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "HART, DAVID",
-   "careof": "",
-   "mail": "3569 E 120TH ST",
-   "mail_city": "Cleveland",
-   "mail_state": "OH",
-   "mail_zip": "44105",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2067,
-   "year": 1922,
-   "value": 57000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2008-05-05",
-   "sale_price": 52250,
-   "home_state": "OH",
-   "mkt": 57000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 12759.58
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "13510054",
-   "cid": "13510054",
-   "addr": "3570 MARTIN LUTHER KING JR DR",
-   "zip": "44105",
-   "county": "Cuyahoga County",
-   "muni": "Cleveland",
-   "owner": "GREEN, DENISE L.",
-   "careof": "",
-   "mail": "6316 MAPLEWOOD RD",
-   "mail_city": "Mayfield Hts",
-   "mail_state": "OH",
-   "mail_zip": "44124",
-   "occ": null,
-   "landuse": "2-FAMILY PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2210,
-   "year": 1925,
-   "value": 94800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-06-23",
-   "sale_price": null,
-   "home_state": "OH",
-   "mkt": 94800,
-   "score": 55,
-   "why": [
-    "absentee",
-    "foreclosure flag on the county tax bill",
-    "delinquent taxes owed (county treasurer)"
-   ],
-   "signals": {
-    "tax_foreclosure": [
-     {
-      "sig": "tax_foreclosure",
-      "weight": 35,
-      "label": "foreclosure flag on the county tax bill",
-      "value": 1
-     }
-    ],
-    "tax_delq": [
-     {
-      "sig": "tax_delq",
-      "weight": 30,
-      "label": "delinquent taxes owed (county treasurer)",
-      "value": 62991.42
-     }
-    ]
-   },
-   "as_of": "2026-12-20",
-   "nfam": 1,
-   "tags": []
   }
  ],
- "absentee_only": 34005
+ "absentee_only": 34273
 }

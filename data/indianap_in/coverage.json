@@ -1,11 +1,20 @@
 {
  "count": 74206,
- "failed_sources": [],
+ "failed_sources": [
+  "parcels:Marion County",
+  "signal:Marion County:abandoned",
+  "signal:Marion County:demolish",
+  "signal:Marion County:housing_case",
+  "signal:Marion County:repair_order",
+  "signal:Marion County:tax_plan",
+  "signal:Marion County:taxsale",
+  "signal:Marion County:vacant_order"
+ ],
  "future_dates_rejected": 0,
  "hot": 7978,
  "market": "indianap_in",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: signal:Marion County:taxsale: error: <urlopen error timed out>; signal:Marion County:tax_plan: error: skipped: host gis.indy.gov already timed out earlier in this run (URLError: <urlopen error timed out>); not retried; signal:Marion County:demolish: error: skipped: host gis.ind",
+ "stale_since": "2026-12-20T22:08:43Z",
+ "status": "stale",
  "updated": "2026-12-20T22:08:43Z"
 }
