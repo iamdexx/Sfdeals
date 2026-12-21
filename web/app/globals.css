@@ -131,3 +131,19 @@ h1, h2 { font-family: var(--font-display); letter-spacing: -0.025em; }
    and focus borders use the ring color. (Unlayered, so it wins over the utilities layer.) */
 .text-accent, .hover\:text-accent:hover, .focus\:text-accent:focus { color: var(--link); }
 .focus\:border-accent:focus, .focus-within\:border-accent:focus-within, .hover\:border-accent:hover { border-color: var(--ring); }
+
+/* Homepage hero: the description under the headline ("SF Deals scans ...") must be fully readable above the fold.
+   It carried line clamps (3 lines on phones, 4 on desktop) that cut it off with an ellipsis, and on short desktop
+   windows the clamped paragraph, a shrinkable flex item because it is overflow:hidden, was squashed further by the
+   fixed-height hero (to 0px at 1280x720). Show it in full everywhere, and on short desktop windows let the hero grow
+   to its content and tighten the pitch spacing so the badge, headline, description, CTA and stats all fit. */
+[data-pitch] > p:not(:first-child) { display: block; overflow: visible; -webkit-line-clamp: unset; -webkit-box-orient: horizontal; }
+[data-pitch] > * { flex-shrink: 0; }
+@media (min-width: 768px) and (max-height: 860px) {
+  [data-hero] { height: auto; }
+  [data-pitch] { padding-bottom: 0; justify-content: flex-start; }
+  [data-pitch] > h1 { margin-top: 0.75rem; }
+  [data-pitch] > p:not(:first-child) { margin-top: 0.625rem; }
+  [data-pitch] > div { margin-top: 1rem; }
+  [data-pitch] > dl { margin-top: 1rem; padding-top: 0.75rem; }
+}
