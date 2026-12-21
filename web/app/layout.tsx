@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   icons: { icon: [{ url: "/icon.svg", sizes: "any", type: "image/svg+xml" }], apple: [{ url: "/icons/180", sizes: "180x180", type: "image/png" }] },
 };
-export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F6F3EE" }, { media: "(prefers-color-scheme: dark)", color: "#1B1814" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#FAF6F1" }, { media: "(prefers-color-scheme: dark)", color: "#1C1917" }], width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 
 // The homepage always opens at the top. The browser restores the previous scroll position on reload after our own
