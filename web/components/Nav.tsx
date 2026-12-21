@@ -42,6 +42,16 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   const [lp, setLp] = useState(path);
   if (lp !== path) { setLp(path); setOpen(false); }
   useEffect(() => { if (open) { setTimeout(() => input.current?.focus(), 0); } }, [open]);
+  // Close when a pointer goes down outside the picker. This replaces closing on blur: WebKit (Safari on Mac, every
+  // browser on iPhone and iPad) does not focus a <button> when it is tapped or clicked, so pressing a market row blurred
+  // the search box with relatedTarget null, the blur handler read that as focus leaving the picker and unmounted the list
+  // before the click reached the row. The header then stayed on the old market (e.g. East Texas (Longview)).
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (ev: PointerEvent) => { if (!box.current?.contains(ev.target as Node)) setOpen(false); };
+    document.addEventListener("pointerdown", onDown, true);
+    return () => document.removeEventListener("pointerdown", onDown, true);
+  }, [open]);
   const byKey = (k: string) => markets.find((m) => m.key === k);
   const hits = q.trim() ? matchMarkets(q, markets) : [];
   const sug = q.trim() && !hits.length ? marketSuggestions(q, markets) : { markets: [] as M[], similar: false }; // FS-4: suggestions when nothing matches
@@ -52,7 +62,14 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   // On the chat home, the Deals tab and Cash buyers, picking a market switches it in place: those pages follow the
   // shared active market, so the visitor stays where they are instead of being sent to the market page.
   const stay = path === "/" || path === "/assistant" || path === "/deals" || path === "/tools/buyers";
-  const go = (m?: M) => { if (!m) return; pickMarket(m.key); setOpen(false); setQ(""); if (!stay) router.push(`/m/${m.key}`); };
+  const go = (m?: M) => {
+    if (!m) return;
+    pickMarket(m.key); setOpen(false); setQ("");
+    if (!stay) { router.push(`/m/${m.key}`); return; }
+    // On the homepage the deal feeds sit below the first screen, so bring them into view after an active pick: the
+    // visitor sees the picked market's deals right away. Only on a pick, never on load or reload.
+    if (path === "/") requestAnimationFrame(() => document.getElementById("today")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }));
+  };
   const row = (m: M, i: number) => {
     const on = favs.includes(m.key);
     return (
@@ -68,7 +85,7 @@ export function MarketPicker({ markets }: { markets: M[] }) {
   };
   let i = -1; const next = () => ++i;
   return (
-    <div ref={box} className="relative" onBlur={(ev) => { if (!box.current?.contains(ev.relatedTarget as Node)) setOpen(false); }}>
+    <div ref={box} className="relative" onBlur={(ev) => { const to = ev.relatedTarget as Node | null; if (to && !box.current?.contains(to)) setOpen(false); }}>
       <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="listbox" aria-expanded={open} aria-controls={id}
         title="Switch market: type a city or state, or pick a recent or favorite one"
         className="flex h-11 max-w-[14rem] items-center gap-2 rounded-full border border-line-strong bg-surface pl-3 pr-2.5 text-sm font-medium text-text hover:bg-hover">
