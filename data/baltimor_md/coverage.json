@@ -1,15 +1,18 @@
 {
- "count": 122077,
- "failed_sources": [],
+ "count": 122075,
+ "failed_sources": [
+  "parcels:Baltimore County",
+  "signal:Baltimore County:vacant_reg"
+ ],
  "future_dates_rejected": 0,
- "hot": 7886,
+ "hot": 7885,
  "layer_edited": null,
  "market": "baltimor_md",
  "newest_sale_date": "2026-12-17",
  "recency": "ok",
  "recency_checked": "2026-12-22",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
- "updated": "2026-12-22T03:24:27Z"
+ "stale_reason": "source guard tripped: signal:Baltimore County:vacant_reg: error: <urlopen error timed out>; parcels:Baltimore County: error: <urlopen error timed out>",
+ "stale_since": "2026-12-22T02:37:52Z",
+ "status": "stale",
+ "updated": "2026-12-22T02:37:52Z"
 }
