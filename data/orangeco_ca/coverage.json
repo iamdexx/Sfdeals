@@ -1,11 +1,14 @@
 {
  "count": 81294,
- "failed_sources": [],
+ "failed_sources": [
+  "signal:Orange County:oc_ttc_delinquent_flag",
+  "step:signals"
+ ],
  "future_dates_rejected": 0,
  "hot": 2787,
  "market": "orangeco_ca",
- "stale_reason": null,
- "stale_since": null,
- "status": "ok",
+ "stale_reason": "source guard tripped: step:signals: 8762 rows, down more than 50% from 21972",
+ "stale_since": "2026-12-22T02:40:10Z",
+ "status": "stale",
  "updated": "2026-12-22T02:40:10Z"
 }
