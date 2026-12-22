@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-22",
- "updated": "2026-12-22T06:52:03Z",
- "count": 149845,
- "hot": 22782,
+ "updated": "2026-12-22T07:12:09Z",
+ "count": 149844,
+ "hot": 22781,
  "leads": [
   {
    "tag": "252456300",
@@ -24623,6 +24623,79 @@
    "score_raw": 105
   },
   {
+   "tag": "322123100",
+   "cid": "322123100",
+   "addr": "1851 JUDSON ST",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "MCCLINTON RONALD JR",
+   "careof": "",
+   "mail": "1851 N JUDSON ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19121",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 912,
+   "year": 1925,
+   "value": 78600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2000-07-25",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 78600,
+   "score": 100,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "vacant (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "322123100",
+      "addr": "1851 JUDSON ST",
+      "case": "CF-2026-168496",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-21"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "322123100",
+      "addr": "1851 JUDSON ST",
+      "owed": 3469.12,
+      "years": 6,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_cond": [
+     {
+      "sig": "vacant_cond",
+      "weight": 25,
+      "label": "vacant (assessor exterior condition)",
+      "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-22",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-21",
+   "score_raw": 105
+  },
+  {
    "tag": "324080000",
    "cid": "324080000",
    "addr": "2734 W MONTGOMERY AVE",
@@ -40727,103 +40800,6 @@
       "addr": "2827 N ORKNEY ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-22",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "884000207",
-   "cid": "884000207",
-   "addr": "2836 KENSINGTON AVE",
-   "zip": "19134",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "METROPOLY LLC",
-   "careof": "",
-   "mail": "1626 FITZWATER ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19146",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 900,
-   "year": 1935,
-   "value": 58500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-10-25",
-   "sale_price": 27500,
-   "home_state": "PA",
-   "mkt": 58500,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884000207",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2022-12-27"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "EXTERIOR WALLS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "kind": null,
-      "date": "2026-12-15"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
      }
     ]
    },
@@ -201528,69 +201504,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "282066000",
-   "cid": "282066000",
-   "addr": "2443 N 30TH ST",
-   "zip": "19132",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BIG CITY PROPERTIES INVES",
-   "careof": "",
-   "mail": "5213 LEEWARD RD",
-   "mail_city": "Bensalem Pa",
-   "mail_state": "PA",
-   "mail_zip": "19020",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1612,
-   "year": 1915,
-   "value": 67300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2015-01-02",
-   "sale_price": 45000,
-   "home_state": "PA",
-   "mkt": 67300,
-   "score": 65,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "282066000",
-      "addr": "2443 N 30TH ST",
-      "case": "CF-2020-017262",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2020-05-19"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "282066000",
-      "addr": "2443 N 30TH ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-22",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "282006900",
    "cid": "282006900",
    "addr": "2444 N 29TH ST",
@@ -224194,6 +224107,82 @@
       "tag": "612223800",
       "addr": "5900 N FRANKLIN ST",
       "kind": "ROW B/GAR 2STY MASONRY",
+      "date": "2026-12-15"
+     }
+    ]
+   },
+   "as_of": "2026-12-22",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-15"
+  },
+  {
+   "tag": "492162100",
+   "cid": "492162100",
+   "addr": "5908 N HUTCHINSON ST",
+   "zip": "19141",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "WHITTAKER JANET",
+   "careof": "",
+   "mail": "8127 FORREST AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19150",
+   "occ": null,
+   "landuse": "BUNGALOW",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1650,
+   "year": 1930,
+   "value": 114200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2007-02-16",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 114200,
+   "score": 65,
+   "why": [
+    "absentee",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "492162100",
+      "addr": "5908 N HUTCHINSON ST",
+      "case": "CF-2025-123830",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=933361298&hash=743E9F25E9C7D9A3801B69C0A94EFFA40225CC70169EE9CA42A198B7EC7C7D72",
+      "date": "2025-11-13"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "492162100",
+      "addr": "5908 N HUTCHINSON ST",
+      "owed": 8776.56,
+      "years": 7,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "492162100",
+      "addr": "5908 N HUTCHINSON ST",
+      "kind": "DET 2 STY FRAME",
       "date": "2026-12-15"
      }
     ]
