@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-27",
- "updated": "2026-12-27T22:27:18Z",
+ "updated": "2026-12-27T22:56:46Z",
  "count": 78591,
  "hot": 42873,
  "leads": [
@@ -122050,6 +122050,75 @@
    "tags": []
   },
   {
+   "tag": "4116021008",
+   "cid": "4116021008",
+   "addr": "7006 EARLDOM AVE",
+   "zip": "90293",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3923,
+   "year": 1962,
+   "value": 571200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 571200,
+   "score": 63,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "4116021008",
+      "addr": "",
+      "owed": 21400.2,
+      "since": "2026",
+      "defaults": "006"
+     }
+    ]
+   },
+   "as_of": "2026-12-27",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "7006 EARLDOM AVE",
+      "zip": "90293",
+      "request": "Animal Complaint/Violation",
+      "opened": "2026-12-27T14:08:11.000",
+      "case": "06032833",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-27"
+  },
+  {
    "tag": "5021009025",
    "cid": "5021009025",
    "addr": "4183 S HOBART BLVD",
@@ -159275,56 +159344,6 @@
       "owed": 1454.86,
       "since": "2026",
       "defaults": "003"
-     }
-    ]
-   },
-   "as_of": "2026-12-27",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "8488004013",
-   "cid": "8488004013",
-   "addr": "1024 S BUBBLING WELL RD",
-   "zip": "91790",
-   "county": "Los Angeles County",
-   "muni": "West Covina Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1371,
-   "year": 1953,
-   "value": 260100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 260100,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "8488004013",
-      "addr": "",
-      "owed": 16.11,
-      "since": "2026",
-      "defaults": "001"
      }
     ]
    },
