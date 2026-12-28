@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-28",
- "updated": "2026-12-28T06:43:35Z",
- "count": 149847,
- "hot": 22772,
+ "updated": "2026-12-28T07:32:27Z",
+ "count": 149848,
+ "hot": 22774,
  "leads": [
   {
    "tag": "252456300",
@@ -184874,6 +184874,79 @@
    "last_sig": "2026-12-15"
   },
   {
+   "tag": "323013400",
+   "cid": "323013400",
+   "addr": "3026 EUCLID AVE",
+   "zip": "19121",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "ARNOLD DENNIS",
+   "careof": "",
+   "mail": "3026 EUCLID AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19121",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 832,
+   "year": 1915,
+   "value": 88400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2000-11-03",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 88400,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "323013400",
+      "addr": "3026 EUCLID AVE",
+      "case": "CF-2026-170045",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-26"
+     },
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "323013400",
+      "addr": "3026 EUCLID AVE",
+      "case": "CF-2026-170046",
+      "kind": "VACANT & OPEN",
+      "date": "2026-12-26"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "323013400",
+      "addr": "3026 EUCLID AVE",
+      "case": "CF-2026-170046",
+      "kind": "VACANT & OPEN",
+      "link": null,
+      "date": "2026-12-26"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-26"
+  },
+  {
    "tag": "511158600",
    "cid": "511158600",
    "addr": "5228 BEAUMONT ST",
@@ -223698,93 +223771,7 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-15"
-  },
-  {
-   "tag": "592235200",
-   "cid": "592235200",
-   "addr": "6030 MAGNOLIA ST",
-   "zip": "19144",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "BERRY JAMES E",
-   "careof": "",
-   "mail": "6030 MAGNOLIA ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19144",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1200,
-   "year": 1905,
-   "value": 164600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1992-06-29",
-   "sale_price": 43500,
-   "home_state": "PA",
-   "mkt": 164600,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "592235200",
-      "addr": "6030 MAGNOLIA ST",
-      "case": "CF-2023-056840",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2023-06-15"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "592235200",
-      "addr": "6030 MAGNOLIA ST",
-      "case": "CF-2025-063582",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=890664955&hash=5F00769E034742DC874A21BE0AE6DD2055D063738A3887A9A7547F206A62F6B7",
-      "date": "2025-06-25"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "592235200",
-      "addr": "6030 MAGNOLIA ST",
-      "case": "CF-2025-063582",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=890664955&hash=5F00769E034742DC874A21BE0AE6DD2055D063738A3887A9A7547F206A62F6B7",
-      "date": "2025-06-25"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "592235200",
-      "addr": "6030 MAGNOLIA ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-15"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
   }
  ],
- "absentee_only": 127075
+ "absentee_only": 127074
 }
