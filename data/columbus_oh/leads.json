@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-28",
- "updated": "2026-12-28T07:38:45Z",
- "count": 78552,
- "hot": 7322,
+ "updated": "2026-12-28T13:48:51Z",
+ "count": 78554,
+ "hot": 7325,
  "leads": [
   {
    "tag": "010-112861",
@@ -8182,7 +8182,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010112559",
+      "tag": "010112558",
       "addr": "115 KAIL AVE",
       "case": "26440-07762",
       "kind": "Exterior",
@@ -12495,7 +12495,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121783",
+      "tag": "010121780",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -12506,7 +12506,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010121780",
+      "tag": "010121783",
       "addr": "1048 WHITETHORNE AVE",
       "case": "25440-02852",
       "kind": "Exterior",
@@ -14691,6 +14691,159 @@
    "last_sig": "2023-06-29"
   },
   {
+   "tag": "010-102451",
+   "cid": "010-102451",
+   "addr": "4236 N WALFORD ST",
+   "zip": "43224",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "OLVERA CIRILO MORENO ALONDRA",
+   "careof": "",
+   "mail": "4236 WALFORD ST",
+   "mail_city": "Columbus, Oh 43224",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 914,
+   "year": 1958,
+   "value": 182500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2009-06-16",
+   "sale_price": 82800,
+   "home_state": "OH",
+   "mkt": 182500,
+   "score": 70,
+   "why": [
+    "absentee",
+    "open housing code case (city)",
+    "open vacant structure case (city)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010102451",
+      "addr": "4236 WALFORD ST",
+      "case": "25440-06223",
+      "kind": "Structure",
+      "status": "Court",
+      "opened": 1757304000000
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "open housing code case (city)",
+      "tag": "010102451",
+      "addr": "4236 WALFORD ST",
+      "case": "26440-10582",
+      "kind": "Structure",
+      "status": "Active",
+      "opened": 1798347600000
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 25,
+      "label": "open vacant structure case (city)",
+      "tag": "010102451",
+      "addr": "4236 WALFORD ST",
+      "case": "26VAC-01373",
+      "kind": "Vacated",
+      "status": "Active",
+      "opened": 1785384000000
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010102451",
+      "addr": "4236 WALFORD ST",
+      "case": "25475-14936",
+      "kind": "Other",
+      "status": "Court",
+      "opened": 1757476800000
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-27"
+  },
+  {
+   "tag": "010-052422",
+   "cid": "010-052422",
+   "addr": "53 N ROYS AVE",
+   "zip": "43204",
+   "county": "Franklin County",
+   "muni": "City Of Columbus",
+   "owner": "PLEITEZ SALINAS SULMA Y",
+   "careof": "",
+   "mail": "5800 KATARA DR",
+   "mail_city": "Galloway, Oh 43119",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1332,
+   "year": 1925,
+   "value": 167000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-06-06",
+   "sale_price": 103700,
+   "home_state": "OH",
+   "mkt": 167000,
+   "score": 70,
+   "why": [
+    "absentee",
+    "behind on property taxes (county)",
+    "open trash or weeds case (city)"
+   ],
+   "signals": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 35,
+      "label": "behind on property taxes (county)",
+      "tag": "010-052422",
+      "addr": "53 N ROYS AVE",
+      "since": 2023,
+      "owed": 6728.87
+     }
+    ],
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open trash or weeds case (city)",
+      "tag": "010052422",
+      "addr": "53 N ROYS AVE",
+      "case": "26475-19971",
+      "kind": "Other",
+      "status": "Active",
+      "opened": 1798347600000
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-27"
+  },
+  {
    "tag": "010-247367",
    "cid": "010-247367",
    "addr": "4965 PETTICOAT CT",
@@ -16762,85 +16915,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-08-28"
-  },
-  {
-   "tag": "010-102451",
-   "cid": "010-102451",
-   "addr": "4236 N WALFORD ST",
-   "zip": "43224",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "OLVERA CIRILO MORENO ALONDRA",
-   "careof": "",
-   "mail": "4236 WALFORD ST",
-   "mail_city": "Columbus, Oh 43224",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 914,
-   "year": 1958,
-   "value": 182500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2009-06-16",
-   "sale_price": 82800,
-   "home_state": "OH",
-   "mkt": 182500,
-   "score": 70,
-   "why": [
-    "absentee",
-    "open housing code case (city)",
-    "open vacant structure case (city)",
-    "open trash or weeds case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "open housing code case (city)",
-      "tag": "010102451",
-      "addr": "4236 WALFORD ST",
-      "case": "25440-06223",
-      "kind": "Structure",
-      "status": "Court",
-      "opened": 1757304000000
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 25,
-      "label": "open vacant structure case (city)",
-      "tag": "010102451",
-      "addr": "4236 WALFORD ST",
-      "case": "26VAC-01373",
-      "kind": "Vacated",
-      "status": "Active",
-      "opened": 1785384000000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open trash or weeds case (city)",
-      "tag": "010102451",
-      "addr": "4236 WALFORD ST",
-      "case": "25475-14936",
-      "kind": "Other",
-      "status": "Court",
-      "opened": 1757476800000
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-07-30"
   },
   {
    "tag": "010-051470",
@@ -33556,7 +33630,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010114230",
+      "tag": "010114229",
       "addr": "552 LOCK AVE",
       "case": "25440-00227",
       "kind": "Exterior",
@@ -33980,7 +34054,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010113680",
+      "tag": "010113679",
       "addr": "2495 RHOADS AVE",
       "case": "24450-01193",
       "kind": "Residential",
@@ -33991,7 +34065,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010113679",
+      "tag": "010113680",
       "addr": "2495 RHOADS AVE",
       "case": "24450-01193",
       "kind": "Residential",
@@ -37372,7 +37446,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010121834",
+      "tag": "010121835",
       "addr": "991 WHITETHORNE AVE",
       "case": "26475-04041",
       "kind": "Other",
@@ -99078,55 +99152,6 @@
    "last_sig": "2023-01-01"
   },
   {
-   "tag": "010-052422",
-   "cid": "010-052422",
-   "addr": "53 N ROYS AVE",
-   "zip": "43204",
-   "county": "Franklin County",
-   "muni": "City Of Columbus",
-   "owner": "PLEITEZ SALINAS SULMA Y",
-   "careof": "",
-   "mail": "5800 KATARA DR",
-   "mail_city": "Galloway, Oh 43119",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "SINGLE FAMILY DWELLING, PLATTED LOT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1332,
-   "year": 1925,
-   "value": 167000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-06-06",
-   "sale_price": 103700,
-   "home_state": "OH",
-   "mkt": 167000,
-   "score": 55,
-   "why": [
-    "absentee",
-    "behind on property taxes (county)"
-   ],
-   "signals": {
-    "tax_delinquent": [
-     {
-      "sig": "tax_delinquent",
-      "weight": 35,
-      "label": "behind on property taxes (county)",
-      "tag": "010-052422",
-      "addr": "53 N ROYS AVE",
-      "since": 2023,
-      "owed": 6728.87
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2023-01-01"
-  },
-  {
    "tag": "590-281698",
    "cid": "590-281698",
    "addr": "5340 DARLINGTON RD",
@@ -122776,7 +122801,7 @@
       "sig": "vacant",
       "weight": 25,
       "label": "open vacant structure case (city)",
-      "tag": "010112999",
+      "tag": "010112998",
       "addr": "213 BENFIELD AVE",
       "case": "26450-00307",
       "kind": "Residential",
@@ -127506,7 +127531,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -127517,7 +127542,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26440-07666",
       "kind": "Exterior",
@@ -127530,7 +127555,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15346",
       "kind": "Occupied",
@@ -127541,7 +127566,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099048",
+      "tag": "010099049",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15800",
       "kind": "Occupied",
@@ -127552,7 +127577,7 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "open trash or weeds case (city)",
-      "tag": "010099049",
+      "tag": "010099048",
       "addr": "1675 E MAYNARD AVE",
       "case": "26475-15800",
       "kind": "Occupied",
@@ -132877,7 +132902,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010083728",
+      "tag": "010083729",
       "addr": "2873 MCGUFFEY RD",
       "case": "25440-06483",
       "kind": "Exterior",
@@ -132888,7 +132913,7 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "open housing code case (city)",
-      "tag": "010083729",
+      "tag": "010083728",
       "addr": "2873 MCGUFFEY RD",
       "case": "25440-06483",
       "kind": "Exterior",
@@ -136220,5 +136245,5 @@
    "last_sig": "2025-11-13"
   }
  ],
- "absentee_only": 71230
+ "absentee_only": 71229
 }

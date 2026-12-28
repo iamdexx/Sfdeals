@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-28",
- "updated": "2026-12-28T07:32:27Z",
- "count": 149848,
+ "updated": "2026-12-28T13:51:15Z",
+ "count": 149855,
  "hot": 22774,
  "leads": [
   {
@@ -5443,6 +5443,104 @@
       "tag": "323309400",
       "addr": "1914 N PATTON ST",
       "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-15"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-15",
+   "score_raw": 130
+  },
+  {
+   "tag": "884127500",
+   "cid": "884127500",
+   "addr": "2301-81 W HUNTING PARK AVE",
+   "zip": "19140",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "PA OPPORTUNITY PARK QOF 4",
+   "careof": "",
+   "mail": "1345 6TH AVE",
+   "mail_city": "New York Ny",
+   "mail_state": "NY",
+   "mail_zip": "10105",
+   "occ": null,
+   "landuse": "LOFT (INDUSTRIAL)",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 681480,
+   "year": 1915,
+   "value": 2385100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2019-10-31",
+   "sale_price": 450000,
+   "home_state": "PA",
+   "mkt": 2385100,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "884127500",
+      "addr": "2301-81 W HUNTING PARK AVE",
+      "case": "CF-2026-160802",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-02"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884127500",
+      "addr": "2301-81 W HUNTING PARK AVE",
+      "case": "CF-2026-130883",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1021552312&hash=160EDDB68F677F83DA6097070CE8C6BC59CCE3AF86A71208AB8538641749E0FB",
+      "date": "2026-09-25"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884127500",
+      "addr": "2301-81 W HUNTING PARK AVE",
+      "case": "CF-2026-130883",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1021552312&hash=160EDDB68F677F83DA6097070CE8C6BC59CCE3AF86A71208AB8538641749E0FB",
+      "date": "2026-09-25"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884127500",
+      "addr": "2301-81 W HUNTING PARK AVE",
+      "kind": "IND.FACTORY MAS+OTHER",
       "date": "2026-12-15"
      }
     ],
@@ -58183,103 +58281,6 @@
    "last_sig": "2026-12-15"
   },
   {
-   "tag": "884127500",
-   "cid": "884127500",
-   "addr": "2301-81 W HUNTING PARK AVE",
-   "zip": "19140",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "PA OPPORTUNITY PARK QOF 4",
-   "careof": "",
-   "mail": "1345 6TH AVE",
-   "mail_city": "New York Ny",
-   "mail_state": "NY",
-   "mail_zip": "10105",
-   "occ": null,
-   "landuse": "LOFT (INDUSTRIAL)",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 681480,
-   "year": 1915,
-   "value": 2385100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2019-10-31",
-   "sale_price": 450000,
-   "home_state": "PA",
-   "mkt": 2385100,
-   "score": 95,
-   "why": [
-    "absentee",
-    "out of state",
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "vacant (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884127500",
-      "addr": "2301-81 W HUNTING PARK AVE",
-      "case": "CF-2026-160802",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2026-12-02"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "884127500",
-      "addr": "2301-81 W HUNTING PARK AVE",
-      "case": "CF-2026-130883",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1021552312&hash=160EDDB68F677F83DA6097070CE8C6BC59CCE3AF86A71208AB8538641749E0FB",
-      "date": "2026-09-25"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "884127500",
-      "addr": "2301-81 W HUNTING PARK AVE",
-      "case": "CF-2026-130883",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1021552312&hash=160EDDB68F677F83DA6097070CE8C6BC59CCE3AF86A71208AB8538641749E0FB",
-      "date": "2026-09-25"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884127500",
-      "addr": "2301-81 W HUNTING PARK AVE",
-      "kind": "IND.FACTORY MAS+OTHER",
-      "date": "2026-12-15"
-     }
-    ],
-    "vacant_cond": [
-     {
-      "sig": "vacant_cond",
-      "weight": 25,
-      "label": "vacant (assessor exterior condition)",
-      "value": "6"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-15"
-  },
-  {
    "tag": "281095600",
    "cid": "281095600",
    "addr": "2407 N 28TH ST",
@@ -91795,7 +91796,7 @@
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "1995-11-28",
-   "sale_price": 1,
+   "sale_price": 12000,
    "home_state": "PA",
    "mkt": 74800,
    "score": 85,
@@ -223773,5 +223774,5 @@
    "last_sig": "2026-12-15"
   }
  ],
- "absentee_only": 127074
+ "absentee_only": 127081
 }
