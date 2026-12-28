@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-28",
- "updated": "2026-12-28T07:36:03Z",
- "count": 78563,
- "hot": 42873,
+ "updated": "2026-12-28T22:18:55Z",
+ "count": 78237,
+ "hot": 42599,
  "leads": [
   {
    "tag": "2766001024",
@@ -3960,6 +3960,89 @@
    "last_sig": "2026-02-17"
   },
   {
+   "tag": "5103029012",
+   "cid": "5103029012",
+   "addr": "927 E 52ND ST",
+   "zip": "90011",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1462,
+   "year": 1910,
+   "value": 300900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 300900,
+   "score": 95,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "open LADBS code case (City of LA)",
+    "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "5103029012",
+      "addr": "",
+      "owed": 8859.33,
+      "since": "2026",
+      "defaults": "007"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "927 E 52ND ST",
+      "case": "1102226",
+      "case_type": "GENERAL",
+      "opened": "2026-12-21T00:00:00.000",
+      "zip": "90011-"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 3,
+   "tags": [
+    "eviction_notice"
+   ],
+   "tag_info": {
+    "eviction_notice": [
+     {
+      "sig": "eviction_notice",
+      "weight": 15,
+      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
+      "tag": "5103029012",
+      "addr": "",
+      "notice_date": "2026-09-18T00:00:00.000",
+      "notice_type": "15 Day",
+      "tag_only": true,
+      "units_max": 4,
+      "units_min": 1
+     }
+    ]
+   },
+   "last_sig": "2026-12-21"
+  },
+  {
    "tag": "6002029025",
    "cid": "6002029025",
    "addr": "1706 W 62ND ST",
@@ -7494,23 +7577,10 @@
    "score": 90,
    "why": [
     "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
     "on the 2026A county tax sale list",
     "open LADBS code case (City of LA)"
    ],
    "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2531031032",
-      "addr": "",
-      "owed": 32254.34,
-      "since": "2018",
-      "defaults": "001"
-     }
-    ],
     "taxsale": [
      {
       "sig": "taxsale",
@@ -9112,72 +9182,6 @@
       "since": "2026-09-14T00:00:00.000",
       "kind": "Single Family",
       "lender": "Korsa Financial, Inc",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-09-14"
-  },
-  {
-   "tag": "2656021203",
-   "cid": "2656021203",
-   "addr": "9427 NOBLE AVE 106",
-   "zip": "91343",
-   "county": "Los Angeles County",
-   "muni": "North Hills Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2230,
-   "year": 2005,
-   "value": 351831,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 351831,
-   "score": 85,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2656021203",
-      "addr": "",
-      "owed": 2621.49,
-      "since": "2021",
-      "defaults": "001"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "2656021203",
-      "addr": "9427 N NOBLE AVE 1-10",
-      "zip": "91343",
-      "since": "2026-09-14T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "Rocket Mortgage",
       "units_max": 4,
       "units_min": 0
      }
@@ -13820,72 +13824,6 @@
    "last_sig": "2026-06-25"
   },
   {
-   "tag": "7404031011",
-   "cid": "7404031011",
-   "addr": "771 E 246TH ST",
-   "zip": "90744",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1003,
-   "year": 1944,
-   "value": 127315,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 127315,
-   "score": 85,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "7404031011",
-      "addr": "",
-      "owed": 1473.5,
-      "since": "2026",
-      "defaults": "006"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "7404031011",
-      "addr": "771 E 246TH ST",
-      "zip": "90744",
-      "since": "2026-06-22T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "MTC Financial Inc C/O Selene Finance LP",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-06-22"
-  },
-  {
    "tag": "6002006036",
    "cid": "6002006036",
    "addr": "1510 W 58TH PL",
@@ -18506,6 +18444,72 @@
    "last_sig": "2026-04-01"
   },
   {
+   "tag": "2272033041",
+   "cid": "2272033041",
+   "addr": "14155 BERESFORD RD",
+   "zip": "90210",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 8620,
+   "year": 1994,
+   "value": 4140302,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 4140302,
+   "score": 85,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "2272033041",
+      "addr": "",
+      "owed": 401345.86,
+      "since": "2024",
+      "defaults": "006"
+     }
+    ],
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+      "tag": "2272033041",
+      "addr": "14155 N BERESFORD RD",
+      "zip": "91423",
+      "since": "2026-04-01T00:00:00.000",
+      "kind": "Single Family",
+      "lender": "Beresford Estates LLC",
+      "units_max": 4,
+      "units_min": 0
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-04-01"
+  },
+  {
    "tag": "5590025005",
    "cid": "5590025005",
    "addr": "4534 KINGSWELL AVE",
@@ -21025,72 +21029,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-02-13"
-  },
-  {
-   "tag": "5015024023",
-   "cid": "5015024023",
-   "addr": "4627 CIMARRON ST",
-   "zip": "90062",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Two Units",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 572,
-   "year": 1921,
-   "value": 179931,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 179931,
-   "score": 85,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5015024023",
-      "addr": "",
-      "owed": 9591.36,
-      "since": "2026",
-      "defaults": "003"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "5015024023",
-      "addr": "4627 1/2 S CIMARRON ST",
-      "zip": "90062",
-      "since": "2026-02-06T00:00:00.000",
-      "kind": "Multi-Family",
-      "lender": "WILMINGTON SAVINGS FUND SOCIETY, FSB, AS OWNER TRUSTEE OF THE RESIDENTIAL CREDIT OPPORTUNITIES TRUS",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-02-06"
   },
   {
    "tag": "4007023008",
@@ -24659,72 +24597,6 @@
       "since": "2026-01-16T00:00:00.000",
       "kind": "Single Family",
       "lender": "Selene Finance LP - Kevin Hamilton",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-01-16"
-  },
-  {
-   "tag": "5007021016",
-   "cid": "5007021016",
-   "addr": "5742 CHESLEY AVE",
-   "zip": "90043",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1496,
-   "year": 1920,
-   "value": 520200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 520200,
-   "score": 85,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5007021016",
-      "addr": "",
-      "owed": 11706.99,
-      "since": "2026",
-      "defaults": "007"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "5007021016",
-      "addr": "5744 S CHESLEY AVE",
-      "zip": "90043",
-      "since": "2026-01-16T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "Shellpoint Mortgage Servicing - Almond Nolan",
       "units_max": 4,
       "units_min": 0
      }
@@ -30825,6 +30697,70 @@
     ]
    },
    "last_sig": "2026-07-02"
+  },
+  {
+   "tag": "5049030033",
+   "cid": "5049030033",
+   "addr": "2911 S WEST VIEW ST",
+   "zip": "90016",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1026,
+   "year": 1941,
+   "value": 94539,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 94539,
+   "score": 80,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "open LADBS code case (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "5049030033",
+      "addr": "",
+      "owed": 3250.55,
+      "since": "2026",
+      "defaults": "002"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "2911 S WEST VIEW ST",
+      "case": "1102228",
+      "case_type": "GENERAL",
+      "opened": "2026-12-22T00:00:00.000",
+      "zip": "90016-"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-22"
   },
   {
    "tag": "4325011004",
@@ -37129,7 +37065,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "5131020020",
       "addr": "",
-      "owed": 29035.14,
+      "owed": 26849.14,
       "since": "2023",
       "defaults": "001"
      }
@@ -37964,70 +37900,6 @@
     ]
    },
    "last_sig": "2026-05-11"
-  },
-  {
-   "tag": "2324024013",
-   "cid": "2324024013",
-   "addr": "12613 CREWE ST",
-   "zip": "91605",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2077,
-   "year": 1953,
-   "value": 346393,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 346393,
-   "score": 80,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "open LADBS code case (City of LA)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2324024013",
-      "addr": "",
-      "owed": 27.69,
-      "since": "2026",
-      "defaults": "002"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "12613 W CREWE ST",
-      "case": "1082450",
-      "case_type": "GENERAL",
-      "opened": "2026-05-07T00:00:00.000",
-      "zip": "91605-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-05-07"
   },
   {
    "tag": "2513014034",
@@ -49931,70 +49803,6 @@
    "last_sig": "2026-01-01"
   },
   {
-   "tag": "5178019020",
-   "cid": "5178019020",
-   "addr": "2840 CINCINNATI ST",
-   "zip": "90033",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1464,
-   "year": 1913,
-   "value": 94355,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 94355,
-   "score": 80,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "open LADBS code case (City of LA)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5178019020",
-      "addr": "",
-      "owed": 4481.16,
-      "since": "2024",
-      "defaults": "009"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "2840 E CINCINNATI ST",
-      "case": "1070790",
-      "case_type": "PACE",
-      "opened": "2025-12-26T00:00:00.000",
-      "zip": "90033-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2025-12-26"
-  },
-  {
    "tag": "6117011013",
    "cid": "6117011013",
    "addr": "727 W 124TH ST",
@@ -56094,7 +55902,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "5063024012",
       "addr": "",
-      "owed": 3686.72,
+      "owed": 2186.72,
       "since": "2021",
       "defaults": "003"
      }
@@ -56430,70 +56238,6 @@
       "case_type": "GENERAL",
       "opened": "2023-09-19T00:00:00.000",
       "zip": "91342-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2024-01-01"
-  },
-  {
-   "tag": "2329014028",
-   "cid": "2329014028",
-   "addr": "13501 HAYNES ST",
-   "zip": "91401",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3273,
-   "year": 1960,
-   "value": 249981,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 249981,
-   "score": 80,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "open LADBS code case (City of LA)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2329014028",
-      "addr": "",
-      "owed": 9677.24,
-      "since": "2024",
-      "defaults": "004"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "13501 W HAYNES ST",
-      "case": "977534",
-      "case_type": "GENERAL",
-      "opened": "2023-01-24T00:00:00.000",
-      "zip": "91401-"
      }
     ]
    },
@@ -57152,70 +56896,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2023-11-18"
-  },
-  {
-   "tag": "2509008026",
-   "cid": "2509008026",
-   "addr": "13959 BEAVER ST",
-   "zip": "91342",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 744,
-   "year": 1937,
-   "value": 76079,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 76079,
-   "score": 80,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "open LADBS code case (City of LA)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2509008026",
-      "addr": "",
-      "owed": 54.59,
-      "since": "2021",
-      "defaults": "003"
-     }
-    ],
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "13959 W BEAVER ST",
-      "case": "995222",
-      "case_type": "GENERAL",
-      "opened": "2023-11-03T00:00:00.000",
-      "zip": "91342-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2023-11-03"
   },
   {
    "tag": "6029023029",
@@ -58007,6 +57687,116 @@
     ]
    },
    "last_sig": "2026-09-02"
+  },
+  {
+   "tag": "5581015013",
+   "cid": "5581015013",
+   "addr": "6105 MULHOLLAND HWY",
+   "zip": "90068",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2515,
+   "year": 1963,
+   "value": 58578,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 58578,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open LADBS code case (City of LA)",
+    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "6105 W MULHOLLAND HWY",
+      "case": "1102322",
+      "case_type": "GENERAL",
+      "opened": "2026-12-24T00:00:00.000",
+      "zip": "90068-"
+     }
+    ],
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+      "tag": "5581015013",
+      "addr": "3541 N WOODVIEW DR",
+      "zip": "90068",
+      "since": "2026-02-04T00:00:00.000",
+      "kind": "Single Family",
+      "lender": "Mr Cooper",
+      "units_max": 4,
+      "units_min": 0
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "6105 MULHOLLAND HWY",
+      "zip": "90068",
+      "request": "Animal Complaint/Violation",
+      "opened": "2026-11-23T13:10:55.000",
+      "case": "05768813",
+      "tag_only": true
+     },
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "6105 MULHOLLAND HWY",
+      "zip": "90068",
+      "request": "Animal Complaint/Violation",
+      "opened": "2026-12-16T07:49:53.000",
+      "case": "05956694",
+      "tag_only": true
+     },
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "6105 MULHOLLAND HWY",
+      "zip": "90068",
+      "request": "Private Property Violation",
+      "opened": "2026-12-23T07:15:45.000",
+      "case": "06010546",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-28"
   },
   {
    "tag": "2637022004",
@@ -65261,7 +65051,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "3038012010",
       "addr": "",
-      "owed": 1127.54,
+      "owed": 627.54,
       "since": "2026",
       "defaults": "001"
      }
@@ -68031,75 +67821,6 @@
       "addr": "",
       "notice_date": "2026-08-10T00:00:00.000",
       "notice_type": "3 Day",
-      "tag_only": true,
-      "units_max": 4,
-      "units_min": 1
-     }
-    ]
-   },
-   "last_sig": "2026-09-18"
-  },
-  {
-   "tag": "5103029012",
-   "cid": "5103029012",
-   "addr": "927 E 52ND ST",
-   "zip": "90011",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1462,
-   "year": 1910,
-   "value": 300900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 300900,
-   "score": 70,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5103029012",
-      "addr": "",
-      "owed": 8859.33,
-      "since": "2026",
-      "defaults": "007"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "eviction_notice"
-   ],
-   "tag_info": {
-    "eviction_notice": [
-     {
-      "sig": "eviction_notice",
-      "weight": 15,
-      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
-      "tag": "5103029012",
-      "addr": "",
-      "notice_date": "2026-09-18T00:00:00.000",
-      "notice_type": "15 Day",
       "tag_only": true,
       "units_max": 4,
       "units_min": 1
@@ -75147,7 +74868,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "5041008005",
       "addr": "",
-      "owed": 13172.68,
+      "owed": 12272.68,
       "since": "2024",
       "defaults": "003"
      }
@@ -83722,74 +83443,6 @@
       "permit": "21016-30000-15604",
       "permit_type": "Bldg-Alter/Repair",
       "expired": "2025-01-11T00:00:00.000",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "4360015034",
-   "cid": "4360015034",
-   "addr": "624 HILGARD AVE",
-   "zip": "90024",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Rooming Houses",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 11187,
-   "year": 1929,
-   "value": 1664640,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 1664640,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "house permit expired before final (abandoned project, LADBS)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "4360015034",
-      "addr": "",
-      "owed": 48427,
-      "since": "2026",
-      "defaults": "005"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "permit_expired"
-   ],
-   "tag_info": {
-    "permit_expired": [
-     {
-      "sig": "permit_expired",
-      "weight": 10,
-      "label": "house permit expired before final (abandoned project, LADBS)",
-      "tag": "4360015034",
-      "addr": "",
-      "permit": "23016-90000-40161",
-      "permit_type": "Bldg-Alter/Repair",
-      "expired": "2025-01-10T00:00:00.000",
       "tag_only": true
      }
     ]
@@ -93248,68 +92901,6 @@
    "last_sig": "2026-01-01"
   },
   {
-   "tag": "5115016030",
-   "cid": "5115016030",
-   "addr": "945 E 43RD PL",
-   "zip": "90011",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Four Units (Any Combination)",
-   "units": 4,
-   "sqft": null,
-   "res_sqft": 3428,
-   "year": 1912,
-   "value": 47392,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 47392,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "on the 2026A county tax sale list"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5115016030",
-      "addr": "",
-      "owed": 70.22,
-      "since": "2026",
-      "defaults": "004"
-     }
-    ],
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "on the 2026A county tax sale list",
-      "tag": "5115016030",
-      "addr": "",
-      "min_bid": 7827,
-      "item": 2030
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
    "tag": "2748014064",
    "cid": "2748014064",
    "addr": "9631 FULLBRIGHT AVE",
@@ -94403,7 +93994,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "6189036022",
       "addr": "",
-      "owed": 35385.78,
+      "owed": 17385.78,
       "since": "2020",
       "defaults": "005"
      }
@@ -98805,7 +98396,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "3148034013",
       "addr": "",
-      "owed": 17061.89,
+      "owed": 14061.89,
       "since": "2020",
       "defaults": "002"
      }
@@ -99873,68 +99464,6 @@
       "addr": "",
       "min_bid": 42138,
       "item": 2016
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2020-01-01"
-  },
-  {
-   "tag": "2112015015",
-   "cid": "2112015015",
-   "addr": "7347 DE SOTO AVE",
-   "zip": "91303",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1040,
-   "year": 1942,
-   "value": 21469,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 21469,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "on the 2026A county tax sale list"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "2112015015",
-      "addr": "",
-      "owed": 10109.5,
-      "since": "2020",
-      "defaults": "002"
-     }
-    ],
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "on the 2026A county tax sale list",
-      "tag": "2112015015",
-      "addr": "",
-      "min_bid": 9564,
-      "item": 49
      }
     ]
    },
@@ -103207,7 +102736,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "6113008035",
       "addr": "",
-      "owed": 10777.41,
+      "owed": 10296.62,
       "since": "2017",
       "defaults": "004"
      }
@@ -103600,68 +103129,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2017-01-01"
-  },
-  {
-   "tag": "5118020011",
-   "cid": "5118020011",
-   "addr": "1507 1/2 W 24TH ST",
-   "zip": "90007",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 392,
-   "year": 1925,
-   "value": 58942,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 58942,
-   "score": 65,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "on the 2026C county tax sale list"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5118020011",
-      "addr": "",
-      "owed": 45022.66,
-      "since": "2016",
-      "defaults": "006"
-     }
-    ],
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "on the 2026C county tax sale list",
-      "tag": "5118020011",
-      "addr": "",
-      "min_bid": 250,
-      "item": 2577
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2016-01-01"
   },
   {
    "tag": "5106011011",
@@ -109226,6 +108693,54 @@
       "addr": "",
       "min_bid": 22177,
       "item": 3325
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "5118020011",
+   "cid": "5118020011",
+   "addr": "1507 1/2 W 24TH ST",
+   "zip": "90007",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 392,
+   "year": 1925,
+   "value": 58942,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 58942,
+   "score": 65,
+   "why": [
+    "absentee",
+    "on the 2026C county tax sale list"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "on the 2026C county tax sale list",
+      "tag": "5118020011",
+      "addr": "",
+      "min_bid": 250,
+      "item": 2577
      }
     ]
    },
@@ -119938,6 +119453,54 @@
    "tags": []
   },
   {
+   "tag": "2112015015",
+   "cid": "2112015015",
+   "addr": "7347 DE SOTO AVE",
+   "zip": "91303",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1040,
+   "year": 1942,
+   "value": 21469,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 21469,
+   "score": 65,
+   "why": [
+    "absentee",
+    "on the 2026A county tax sale list"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "on the 2026A county tax sale list",
+      "tag": "2112015015",
+      "addr": "",
+      "min_bid": 9564,
+      "item": 49
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "8488021005",
    "cid": "8488021005",
    "addr": "746 E GREENVILLE DR",
@@ -121858,6 +121421,54 @@
    "tags": []
   },
   {
+   "tag": "5115016030",
+   "cid": "5115016030",
+   "addr": "945 E 43RD PL",
+   "zip": "90011",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Four Units (Any Combination)",
+   "units": 4,
+   "sqft": null,
+   "res_sqft": 3428,
+   "year": 1912,
+   "value": 47392,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 47392,
+   "score": 65,
+   "why": [
+    "absentee",
+    "on the 2026A county tax sale list"
+   ],
+   "signals": {
+    "taxsale": [
+     {
+      "sig": "taxsale",
+      "weight": 45,
+      "label": "on the 2026A county tax sale list",
+      "tag": "5115016030",
+      "addr": "",
+      "min_bid": 7827,
+      "item": 2030
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": []
+  },
+  {
    "tag": "5529025062",
    "cid": "5529025062",
    "addr": "950 N KINGS RD NO 127",
@@ -122113,10 +121724,22 @@
       "opened": "2026-12-27T16:52:15.000",
       "case": "06033718",
       "tag_only": true
+     },
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "10805 SARAH ST",
+      "zip": "91602",
+      "request": "Private Property Violation",
+      "opened": "2026-12-28T10:55:26.000",
+      "case": "06038434",
+      "tag_only": true
      }
     ]
    },
-   "last_sig": "2026-12-27"
+   "last_sig": "2026-12-28"
   },
   {
    "tag": "4116021008",
@@ -129211,7 +128834,7 @@
       "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
       "tag": "5264003023",
       "addr": "",
-      "owed": 1126.5,
+      "owed": 41.65,
       "since": "2026",
       "defaults": "006"
      }
@@ -130940,74 +130563,6 @@
    "last_sig": "2023-01-01"
   },
   {
-   "tag": "5831020021",
-   "cid": "5831020021",
-   "addr": "3480 LOMA VIEW DR",
-   "zip": "91001",
-   "county": "Los Angeles County",
-   "muni": "Altadena Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1551,
-   "year": 1960,
-   "value": null,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": null,
-   "score": 63,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-    "on the weed/brush hazard list (inspection fee on the tax bill)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "5831020021",
-      "addr": "",
-      "owed": 134.85,
-      "since": "2023",
-      "defaults": "001"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "weed_declared"
-   ],
-   "tag_info": {
-    "weed_declared": [
-     {
-      "sig": "weed_declared",
-      "weight": 8,
-      "label": "on the weed/brush hazard list (inspection fee on the tax bill)",
-      "tag": "5831020021",
-      "addr": "",
-      "agency": "County weed/brush hazard abatement",
-      "owed": 59.07,
-      "roll": "26000",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2023-01-01"
-  },
-  {
    "tag": "5253036002",
    "cid": "5253036002",
    "addr": "1101 RIDGESIDE DR",
@@ -131074,6 +130629,111 @@
     ]
    },
    "last_sig": "2021-01-01"
+  },
+  {
+   "tag": "2644009026",
+   "cid": "2644009026",
+   "addr": "14028 GAIN ST",
+   "zip": "91331",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1086,
+   "year": 1951,
+   "value": 197689,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 197689,
+   "score": 60,
+   "why": [
+    "absentee",
+    "open LADBS code case (City of LA)",
+    "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "14028 W GAIN ST",
+      "case": "1092503",
+      "case_type": "GENERAL",
+      "opened": "2026-08-11T00:00:00.000",
+      "zip": "91331-"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "14028 W GAIN ST",
+      "case": "1102239",
+      "case_type": "GENERAL",
+      "opened": "2026-12-22T00:00:00.000",
+      "zip": "91331-"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [
+    "eviction_notice"
+   ],
+   "tag_info": {
+    "eviction_notice": [
+     {
+      "sig": "eviction_notice",
+      "weight": 15,
+      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
+      "tag": "2644009026",
+      "addr": "",
+      "notice_date": "2026-04-10T00:00:00.000",
+      "notice_type": "3 Day",
+      "tag_only": true,
+      "units_max": 4,
+      "units_min": 1
+     },
+     {
+      "sig": "eviction_notice",
+      "weight": 15,
+      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
+      "tag": "2644009026",
+      "addr": "",
+      "notice_date": "2026-03-13T00:00:00.000",
+      "notice_type": "3 Day",
+      "tag_only": true,
+      "units_max": 4,
+      "units_min": 1
+     },
+     {
+      "sig": "eviction_notice",
+      "weight": 15,
+      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
+      "tag": "2644009026",
+      "addr": "",
+      "notice_date": "2026-02-11T00:00:00.000",
+      "notice_type": "3 Day",
+      "tag_only": true,
+      "units_max": 4,
+      "units_min": 1
+     }
+    ]
+   },
+   "last_sig": "2026-12-22"
   },
   {
    "tag": "5021003005",
@@ -135566,100 +135226,6 @@
     ]
    },
    "last_sig": "2026-08-14"
-  },
-  {
-   "tag": "2644009026",
-   "cid": "2644009026",
-   "addr": "14028 GAIN ST",
-   "zip": "91331",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1086,
-   "year": 1951,
-   "value": 197689,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 197689,
-   "score": 60,
-   "why": [
-    "absentee",
-    "open LADBS code case (City of LA)",
-    "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "14028 W GAIN ST",
-      "case": "1092503",
-      "case_type": "GENERAL",
-      "opened": "2026-08-11T00:00:00.000",
-      "zip": "91331-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "eviction_notice"
-   ],
-   "tag_info": {
-    "eviction_notice": [
-     {
-      "sig": "eviction_notice",
-      "weight": 15,
-      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
-      "tag": "2644009026",
-      "addr": "",
-      "notice_date": "2026-04-10T00:00:00.000",
-      "notice_type": "3 Day",
-      "tag_only": true,
-      "units_max": 4,
-      "units_min": 1
-     },
-     {
-      "sig": "eviction_notice",
-      "weight": 15,
-      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
-      "tag": "2644009026",
-      "addr": "",
-      "notice_date": "2026-03-13T00:00:00.000",
-      "notice_type": "3 Day",
-      "tag_only": true,
-      "units_max": 4,
-      "units_min": 1
-     },
-     {
-      "sig": "eviction_notice",
-      "weight": 15,
-      "label": "at-fault eviction notice filed with LAHD, last 12 months (City of LA only; 1-4 unit buildings)",
-      "tag": "2644009026",
-      "addr": "",
-      "notice_date": "2026-02-11T00:00:00.000",
-      "notice_type": "3 Day",
-      "tag_only": true,
-      "units_max": 4,
-      "units_min": 1
-     }
-    ]
-   },
-   "last_sig": "2026-08-11"
   },
   {
    "tag": "5478028013",
@@ -140939,102 +140505,6 @@
    "last_sig": "2026-01-06"
   },
   {
-   "tag": "5581015013",
-   "cid": "5581015013",
-   "addr": "6105 MULHOLLAND HWY",
-   "zip": "90068",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2515,
-   "year": 1963,
-   "value": 58578,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 58578,
-   "score": 58,
-   "why": [
-    "absentee",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
-   ],
-   "signals": {
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "5581015013",
-      "addr": "3541 N WOODVIEW DR",
-      "zip": "90068",
-      "since": "2026-02-04T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "Mr Cooper",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "blight_311"
-   ],
-   "tag_info": {
-    "blight_311": [
-     {
-      "sig": "blight_311",
-      "weight": 8,
-      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
-      "tag": "",
-      "addr": "6105 MULHOLLAND HWY",
-      "zip": "90068",
-      "request": "Animal Complaint/Violation",
-      "opened": "2026-11-23T13:10:55.000",
-      "case": "05768813",
-      "tag_only": true
-     },
-     {
-      "sig": "blight_311",
-      "weight": 8,
-      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
-      "tag": "",
-      "addr": "6105 MULHOLLAND HWY",
-      "zip": "90068",
-      "request": "Animal Complaint/Violation",
-      "opened": "2026-12-16T07:49:53.000",
-      "case": "05956694",
-      "tag_only": true
-     },
-     {
-      "sig": "blight_311",
-      "weight": 8,
-      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
-      "tag": "",
-      "addr": "6105 MULHOLLAND HWY",
-      "zip": "90068",
-      "request": "Private Property Violation",
-      "opened": "2026-12-23T07:15:45.000",
-      "case": "06010546",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-23"
-  },
-  {
    "tag": "2109021014",
    "cid": "2109021014",
    "addr": "7743 LOMA VERDE AVE",
@@ -141615,6 +141085,75 @@
     ]
    },
    "last_sig": "2026-12-15"
+  },
+  {
+   "tag": "4423010004",
+   "cid": "4423010004",
+   "addr": "1016 ILIFF ST",
+   "zip": "90272",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 6259,
+   "year": 2021,
+   "value": null,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": null,
+   "score": 55,
+   "why": [
+    "absentee",
+    "fire-damage repair permit, last 2 years (LADBS)",
+    "house demolition permit filed, last 12 months (LADBS)"
+   ],
+   "signals": {
+    "fire_damage": [
+     {
+      "sig": "fire_damage",
+      "weight": 25,
+      "label": "fire-damage repair permit, last 2 years (LADBS)",
+      "tag": "4423010004",
+      "addr": "",
+      "permit": "26019-20000-03800",
+      "status": "Issued",
+      "opened": "2026-12-04T00:00:00.000",
+      "what": "** 2025 WILDFIRE REBUILD PROJECT**DEMOLISH EXISTING FIRE DAMAGED BASEMENT. BACKFILL UNDER 26030-20000-08692."
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [
+    "demolition"
+   ],
+   "tag_info": {
+    "demolition": [
+     {
+      "sig": "demolition",
+      "weight": 10,
+      "label": "house demolition permit filed, last 12 months (LADBS)",
+      "tag": "4423010004",
+      "addr": "",
+      "permit": "26019-20000-03800",
+      "status": "Issued",
+      "opened": "2026-12-04T00:00:00.000",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-04"
   },
   {
    "tag": "2510005006",
@@ -144915,75 +144454,6 @@
    "last_sig": "2025-07-25"
   },
   {
-   "tag": "4242034030",
-   "cid": "4242034030",
-   "addr": "2325 WALGROVE AVE",
-   "zip": "90066",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1284,
-   "year": 1958,
-   "value": 374088,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 374088,
-   "score": 55,
-   "why": [
-    "absentee",
-    "open LADBS code case (City of LA)",
-    "house permit expired before final (abandoned project, LADBS)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "2325 S WALGROVE AVE",
-      "case": "1051625",
-      "case_type": "GENERAL",
-      "opened": "2025-06-12T00:00:00.000",
-      "zip": "90066-"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [
-    "permit_expired"
-   ],
-   "tag_info": {
-    "permit_expired": [
-     {
-      "sig": "permit_expired",
-      "weight": 10,
-      "label": "house permit expired before final (abandoned project, LADBS)",
-      "tag": "4242034030",
-      "addr": "",
-      "permit": "22016-90000-10620",
-      "permit_type": "Bldg-Alter/Repair",
-      "expired": "2025-03-05T00:00:00.000",
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2025-06-12"
-  },
-  {
    "tag": "5539031018",
    "cid": "5539031018",
    "addr": "510 N MADISON AVE",
@@ -146813,56 +146283,6 @@
       "owed": 4577.76,
       "since": "2026",
       "defaults": "004"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "4335008202",
-   "cid": "4335008202",
-   "addr": "100 S DOHENY DR NO 908",
-   "zip": "90048",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 715,
-   "year": 1971,
-   "value": 183600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 183600,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "4335008202",
-      "addr": "",
-      "owed": 95.91,
-      "since": "2026",
-      "defaults": "001"
      }
     ]
    },
@@ -150763,56 +150183,6 @@
       "owed": 1954.09,
       "since": "2026",
       "defaults": "001"
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "8303002016",
-   "cid": "8303002016",
-   "addr": "1007 LAKE FOREST DR",
-   "zip": "91711",
-   "county": "Los Angeles County",
-   "muni": "Claremont Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1704,
-   "year": 1963,
-   "value": 360636,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 360636,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "8303002016",
-      "addr": "",
-      "owed": 1823.36,
-      "since": "2026",
-      "defaults": "004"
      }
     ]
    },
@@ -159370,9 +158740,507 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "5275012015",
+   "cid": "5275012015",
+   "addr": "1024 GRANDVIEW AVE",
+   "zip": "91770",
+   "county": "Los Angeles County",
+   "muni": "South San Gabriel Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 847,
+   "year": 1939,
+   "value": 30721,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 30721,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "5275012015",
+      "addr": "",
+      "owed": 1454.86,
+      "since": "2026",
+      "defaults": "003"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "8488004013",
+   "cid": "8488004013",
+   "addr": "1024 S BUBBLING WELL RD",
+   "zip": "91790",
+   "county": "Los Angeles County",
+   "muni": "West Covina Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1371,
+   "year": 1953,
+   "value": 260100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 260100,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "8488004013",
+      "addr": "",
+      "owed": 16.11,
+      "since": "2026",
+      "defaults": "001"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "8130019010",
+   "cid": "8130019010",
+   "addr": "10240 BERNARDINO AVE",
+   "zip": "90606",
+   "county": "Los Angeles County",
+   "muni": "Whittier Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1206,
+   "year": 1948,
+   "value": 35976,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 35976,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "8130019010",
+      "addr": "",
+      "owed": 752.93,
+      "since": "2026",
+      "defaults": "010"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "2420023039",
+   "cid": "2420023039",
+   "addr": "10240 CAMARILLO ST NO 214",
+   "zip": "91602",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1057,
+   "year": 1965,
+   "value": 168317,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 168317,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "2420023039",
+      "addr": "",
+      "owed": 4810.43,
+      "since": "2026",
+      "defaults": "003"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "4030017033",
+   "cid": "4030017033",
+   "addr": "10240 S 5TH AVE",
+   "zip": "90303",
+   "county": "Los Angeles County",
+   "muni": "Inglewood Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1400,
+   "year": 1946,
+   "value": 31582,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 31582,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "4030017033",
+      "addr": "",
+      "owed": 14755.3,
+      "since": "2026",
+      "defaults": "002"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "6280035010",
+   "cid": "6280035010",
+   "addr": "10240 VAN RUITEN ST",
+   "zip": "90706",
+   "county": "Los Angeles County",
+   "muni": "Bellflower Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1555,
+   "year": 1962,
+   "value": 208080,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 208080,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "6280035010",
+      "addr": "",
+      "owed": 6094.77,
+      "since": "2026",
+      "defaults": "005"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "2646022011",
+   "cid": "2646022011",
+   "addr": "10241 AMBOY AVE",
+   "zip": "91331",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1126,
+   "year": 1950,
+   "value": 321067,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 321067,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "2646022011",
+      "addr": "",
+      "owed": 9942.12,
+      "since": "2026",
+      "defaults": "003"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "2729027012",
+   "cid": "2729027012",
+   "addr": "10241 DEERFIELD LN",
+   "zip": "91324",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 6260,
+   "year": 1988,
+   "value": 705330,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 705330,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "2729027012",
+      "addr": "",
+      "owed": 35043.42,
+      "since": "2026",
+      "defaults": "005"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "6223005028",
+   "cid": "6223005028",
+   "addr": "10245 SAN CARLOS AVE",
+   "zip": "90280",
+   "county": "Los Angeles County",
+   "muni": "South Gate Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Two Units",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 624,
+   "year": 1930,
+   "value": 281107,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 281107,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "6223005028",
+      "addr": "",
+      "owed": 4922.1,
+      "since": "2026",
+      "defaults": "004"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
+  },
+  {
+   "tag": "2404031033",
+   "cid": "2404031033",
+   "addr": "10246 FALUN DR",
+   "zip": "91352",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1977,
+   "year": 1964,
+   "value": 487093,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 487093,
+   "score": 55,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "2404031033",
+      "addr": "",
+      "owed": 11104.62,
+      "since": "2026",
+      "defaults": "001"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-01-01"
   }
  ],
- "absentee_only": 35690,
- "stale_since": "2026-12-28T07:36:03Z",
- "stale_reason": "source guard tripped: signal:Los Angeles County:ttc_direct_assessment_abatement: 127 rows, down more than 50% from 3580"
+ "absentee_only": 35638
 }
