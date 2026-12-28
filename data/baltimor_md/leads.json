@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-28",
- "updated": "2026-12-28T02:37:59Z",
- "count": 122075,
- "hot": 7884,
+ "updated": "2026-12-28T04:46:41Z",
+ "count": 122103,
+ "hot": 7885,
  "leads": [
   {
    "tag": "4046 005",
@@ -5368,6 +5368,77 @@
    "tags": [],
    "last_sig": "2005-03-29",
    "score_raw": 115
+  },
+  {
+   "tag": "2145A031",
+   "cid": "2145A031",
+   "addr": "309 MILLINGTON AVE",
+   "zip": "21223",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "RICHARDSON, MICHAEL B.",
+   "careof": "",
+   "mail": "4103 PONIS RD",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1220,
+   "year": 1928,
+   "value": 50100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2003-01-08",
+   "sale_price": 25000,
+   "home_state": "MD",
+   "mkt": 50100,
+   "score": 100,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice",
+    "City cleaning or boarding order"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "2145A031",
+      "addr": "309 MILLINGTON AVE",
+      "lien": 4461.77
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "2145A031",
+      "addr": "309 MILLINGTON AVE",
+      "noticed": 1797868440000
+     }
+    ],
+    "workorder": [
+     {
+      "sig": "workorder",
+      "weight": 15,
+      "label": "City cleaning or boarding order",
+      "tag": "2145A031",
+      "addr": "309 MILLINGTON AVE",
+      "type": "Boarding"
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-21",
+   "score_raw": 110
   },
   {
    "tag": "5928 015",
@@ -14914,65 +14985,6 @@
    "nfam": 3,
    "tags": [],
    "last_sig": "2007-06-22"
-  },
-  {
-   "tag": "2145A031",
-   "cid": "2145A031",
-   "addr": "309 MILLINGTON AVE",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "RICHARDSON, MICHAEL B.",
-   "careof": "",
-   "mail": "4103 PONIS RD",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1220,
-   "year": 1928,
-   "value": 50100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2003-01-08",
-   "sale_price": 25000,
-   "home_state": "MD",
-   "mkt": 50100,
-   "score": 95,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "2145A031",
-      "addr": "309 MILLINGTON AVE",
-      "lien": 4461.77
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2145A031",
-      "addr": "309 MILLINGTON AVE",
-      "noticed": 1797868440000
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-21"
   },
   {
    "tag": "1456 023",
@@ -28624,6 +28636,65 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2018-08-14"
+  },
+  {
+   "tag": "0397 015",
+   "cid": "0397 015",
+   "addr": "1307 DRUID HILL AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "MAYOR AND CITY COUNCIL OF BALTIMORE",
+   "careof": "",
+   "mail": "1380 MONROE ST NW #308 WASHINGTON DC",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 2107,
+   "year": 1900,
+   "value": 61000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-14",
+   "sale_price": 38200,
+   "home_state": "MD",
+   "mkt": 61000,
+   "score": 95,
+   "why": [
+    "absentee",
+    "On 2026 tax sale list",
+    "Vacant building notice"
+   ],
+   "signals": {
+    "tax_sale": [
+     {
+      "sig": "tax_sale",
+      "weight": 45,
+      "label": "On 2026 tax sale list",
+      "tag": "0397 015",
+      "addr": "1307 DRUID HILL AVE",
+      "lien": 70446.57
+     }
+    ],
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "Vacant building notice",
+      "tag": "0397 015",
+      "addr": "1307 DRUID HILL AVE",
+      "noticed": 1532012100000
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2018-07-19"
   },
   {
    "tag": "0129 087",
@@ -49729,13 +49800,13 @@
    "sqft": null,
    "res_sqft": 9446,
    "year": 1920,
-   "value": 645033,
+   "value": 475000,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "2021-11-01",
    "sale_price": null,
    "home_state": "MD",
-   "mkt": 645033,
+   "mkt": 475000,
    "score": 80,
    "why": [
     "absentee",
@@ -54640,66 +54711,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2018-09-27"
-  },
-  {
-   "tag": "0397 015",
-   "cid": "0397 015",
-   "addr": "1307 DRUID HILL AVE",
-   "zip": "21217",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "ERASMUS INVESTMENTS LLC",
-   "careof": "",
-   "mail": "1380 MONROE ST NW #308 WASHINGTON DC",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 2107,
-   "year": 1900,
-   "value": 61000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2018-06-19",
-   "sale_price": 5000,
-   "home_state": "MD",
-   "mkt": 61000,
-   "score": 80,
-   "why": [
-    "absentee",
-    "On 2026 tax sale list",
-    "Vacant building notice",
-    "investor owned"
-   ],
-   "signals": {
-    "tax_sale": [
-     {
-      "sig": "tax_sale",
-      "weight": 45,
-      "label": "On 2026 tax sale list",
-      "tag": "0397 015",
-      "addr": "1307 DRUID HILL AVE",
-      "lien": 70446.57
-     }
-    ],
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "0397 015",
-      "addr": "1307 DRUID HILL AVE",
-      "noticed": 1532012100000
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2018-07-19"
   },
   {
    "tag": "1557 017",
@@ -76302,7 +76313,7 @@
    "zip": "21205",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "ZAHAV VENTURES LLC",
+   "owner": "HOF GRANTOR TRUST 3",
    "careof": "",
    "mail": "6 MARMAN PL SPRING VALLEY NY",
    "mail_city": "",
@@ -76317,8 +76328,8 @@
    "value": 66200,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2023-04-21",
-   "sale_price": 1410000,
+   "sale_date": "2026-12-16",
+   "sale_price": 675000,
    "home_state": "MD",
    "mkt": 66200,
    "score": 60,
@@ -85632,7 +85643,7 @@
    "zip": "21223",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "MAY, SHIRLEY",
+   "owner": "MAY SR., BILLY K",
    "careof": "",
    "mail": "1163 SARGEANT ST",
    "mail_city": "",
@@ -85647,8 +85658,8 @@
    "value": 107600,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2004-08-06",
-   "sale_price": 900,
+   "sale_date": "2026-12-16",
+   "sale_price": null,
    "home_state": "MD",
    "mkt": 107600,
    "score": 55,
@@ -89861,6 +89872,66 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2020-02-28"
+  },
+  {
+   "tag": "3233 018",
+   "cid": "3233 018",
+   "addr": "2303 WHITTIER AVE",
+   "zip": "21217",
+   "county": "Baltimore City",
+   "muni": "",
+   "owner": "PHOENIX, MASHAD S ONWUCHEKWA, EUNICE",
+   "careof": "",
+   "mail": "PO BOX 18235",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": null,
+   "landuse": "R ",
+   "units": 4,
+   "sqft": null,
+   "res_sqft": 3030,
+   "year": 1920,
+   "value": 265100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-18",
+   "sale_price": 450000,
+   "home_state": "MD",
+   "mkt": 265100,
+   "score": 55,
+   "why": [
+    "absentee",
+    "Receivership case open",
+    "Open housing code case"
+   ],
+   "signals": {
+    "receivership": [
+     {
+      "sig": "receivership",
+      "weight": 35,
+      "label": "Receivership case open",
+      "tag": "3233 018",
+      "addr": "2303 WHITTIER AVE",
+      "filed": 1582693200000
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "Open housing code case",
+      "tag": "3233 018",
+      "addr": "2303 WHITTIER AVE",
+      "type": "Systems",
+      "date": ""
+     }
+    ]
+   },
+   "as_of": "2026-12-28",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2020-02-26"
   },
   {
    "tag": "5149 024",
@@ -108785,54 +108856,6 @@
    "last_sig": "2022-04-12"
   },
   {
-   "tag": "2131B024A",
-   "cid": "2131B024A",
-   "addr": "501 S LONGWOOD ST",
-   "zip": "21223",
-   "county": "Baltimore City",
-   "muni": "",
-   "owner": "HOLLIS, MARIE (LIFE)",
-   "careof": "",
-   "mail": "0501 S LONGWOOD ST",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": null,
-   "landuse": "R ",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1136,
-   "year": 1927,
-   "value": 87800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2007-12-04",
-   "sale_price": null,
-   "home_state": "MD",
-   "mkt": 87800,
-   "score": 50,
-   "why": [
-    "absentee",
-    "Vacant building notice"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "Vacant building notice",
-      "tag": "2131B024A",
-      "addr": "501 S LONGWOOD ST",
-      "noticed": 1649429100000
-     }
-    ]
-   },
-   "as_of": "2026-12-28",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2022-04-08"
-  },
-  {
    "tag": "1610 065",
    "cid": "1610 065",
    "addr": "816 N GLOVER ST",
@@ -122523,7 +122546,7 @@
    "zip": "21224",
    "county": "Baltimore City",
    "muni": "",
-   "owner": "MOSER, JAMES",
+   "owner": "BARTON, ALIVIA BARTON, JULIE",
    "careof": "",
    "mail": "0920 S ELLWOOD AVE",
    "mail_city": "",
@@ -122538,8 +122561,8 @@
    "value": 343400,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2020-01-27",
-   "sale_price": 304500,
+   "sale_date": "2026-12-15",
+   "sale_price": 326000,
    "home_state": "MD",
    "mkt": 343400,
    "score": 45,
@@ -141893,5 +141916,5 @@
    "tags": []
   }
  ],
- "absentee_only": 114191
+ "absentee_only": 114218
 }
