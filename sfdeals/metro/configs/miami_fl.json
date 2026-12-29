@@ -9,10 +9,10 @@
    "parcels": {
     "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/PaGISView_gdb/FeatureServer/0",
     "page": 2000,
-    "where": "DOR_CODE_CUR LIKE '01%' AND (TRUE_MAILING_STATE <> 'FL' OR TRUE_MAILING_ZIP_CODE <> SUBSTRING(TRUE_SITE_ZIP_CODE,1,5) OR TRUE_MAILING_ADDR1 <> TRUE_SITE_ADDR_NO_UNIT)",
+    "where": "DOR_CODE_CUR LIKE '01%' AND (TRUE_MAILING_STATE <> 'FL' OR TRUE_MAILING_ZIP_CODE <> SUBSTRING(TRUE_SITE_ZIP_CODE,1,5) OR (TRUE_MAILING_ADDR1 <> TRUE_SITE_ADDR AND NOT (TRUE_SITE_UNIT IS NOT NULL AND TRUE_SITE_UNIT <> '' AND TRUE_MAILING_ADDR1 = SUBSTRING(TRUE_SITE_ADDR,1,CHAR_LENGTH(TRUE_SITE_ADDR)-CHAR_LENGTH(TRUE_SITE_UNIT)-1))))",
     "map": {
      "tag": "FOLIO",
-     "addr": "TRUE_SITE_ADDR_NO_UNIT",
+     "addr": "TRUE_SITE_ADDR",
      "zip": "TRUE_SITE_ZIP_CODE",
      "muni": "TRUE_SITE_CITY",
      "owner": "TRUE_OWNER1",
@@ -33,7 +33,8 @@
      "TRUE_MAILING_COUNTRY",
      "BEDROOM_COUNT",
      "BATHROOM_COUNT"
-    ]
+    ],
+    "addr_unit": "TRUE_SITE_UNIT"
    },
    "signals": [
     {

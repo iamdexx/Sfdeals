@@ -163,6 +163,12 @@ def row(a, spec, county, state):
     if spec.get("occ_field"):
         occ = "Y" if num(a.get(spec["occ_field"])) else "N"
     addr = g("addr") or ""
+    if spec.get("addr_unit") and addr:
+        # The layer appends the separate unit value to the situs address (Miami-Dade TRUE_SITE_ADDR).
+        unit = str(a.get(spec["addr_unit"]) or "")
+        suffix = " " + unit
+        if unit and str(addr).endswith(suffix):
+            addr = str(addr)[:-len(suffix)]
     if spec.get("addr_strip"):
         addr = re.sub(spec["addr_strip"], "", addr.strip(), flags=re.I)
     mail, mail_zip = g("mail") or "", str(g("mail_zip") or "").strip()[:5]
@@ -196,6 +202,8 @@ def fields(spec):
     out = []
     for v in spec["map"].values():
         out += v if isinstance(v, list) else [v]
+    if spec.get("addr_unit"):
+        out.append(spec["addr_unit"])
     out += list((spec.get("sale_date_parts") or {}).values())  # S1 Change 2: request the split date fields
     return ",".join(dict.fromkeys(out + list(spec.get("extra", []))))
 
