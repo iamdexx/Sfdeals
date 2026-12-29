@@ -143,6 +143,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.sha }}
           ARTIFACTS: ${{ runner.temp }}/artifacts
+          OUTCOMES: ${{ runner.temp }}/outcomes
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
@@ -150,7 +151,7 @@ jobs:
             # start every attempt from the newest main: no rebase, no conflict resolution, nothing stale survives
             git fetch -q origin main
             git reset -q --hard origin/main
-            python3 .github/scripts/heartbeat_apply.py "$ARTIFACTS" "$BASE_SHA"
+            python3 .github/scripts/heartbeat_apply.py "$ARTIFACTS" "$BASE_SHA" "$OUTCOMES"
             python3 -c "from sfdeals.metro import ui; print('markets.json:', ui.run(), 'markets')"
             # data/status.json: per-market last good pull, stale flag and failed sources, for the app and humans
             python3 -m sfdeals.status
