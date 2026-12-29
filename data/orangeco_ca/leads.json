@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-29",
- "updated": "2026-12-29T07:50:37Z",
- "count": 81336,
- "hot": 2773,
+ "updated": "2026-12-29T19:51:01Z",
+ "count": 81328,
+ "hot": 2749,
  "leads": [
   {
    "tag": "035-073-13",
@@ -10180,6 +10180,74 @@
    }
   },
   {
+   "tag": "128-225-03",
+   "cid": "128-225-03",
+   "addr": "628 S HACIENDA ST",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "628 S HACIENDA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 78339,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 78339,
+   "score": 55,
+   "why": [
+    "open city code enforcement case",
+    "flagged delinquent on the county tax map (date not published; verify the current bill)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-225-03",
+      "addr": "628 S HACIENDA ST",
+      "case": "COD2026-12198",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "From Anaheim Anytime Request 11445140 For Topic Other (Code Enforcement)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 2,
+   "tags": [
+    "tax_delinquent"
+   ],
+   "tag_info": {
+    "tax_delinquent": [
+     {
+      "sig": "tax_delinquent",
+      "weight": 30,
+      "label": "flagged delinquent on the county tax map (date not published; verify the current bill)",
+      "tag": "128-225-03",
+      "addr": "628 S HACIENDA ST",
+      "tax_amount": 10220.68,
+      "landuse_code": "163",
+      "link": "https://taxbill.octreasurer.gov/secured/apn?apn=12822503",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "359-152-21",
    "cid": "359-152-21",
    "addr": "204 N SAGAMORE ST",
@@ -14166,6 +14234,193 @@
    "last_sig": "2022-03-01"
   },
   {
+   "tag": "128-034-12",
+   "cid": "128-034-12",
+   "addr": "2047 W VICTORIA AVE",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2525 W FRYE RD 300 CHANDLER",
+   "mail_city": "",
+   "mail_state": "AZ",
+   "mail_zip": "85224",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 95824,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 95824,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-034-12",
+      "addr": "2047 W VICTORIA AVE",
+      "case": "COD2026-12199",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "From Anaheim Anytime Request 11438546 For Topic Report A Concern Regarding Yard Or Property Maintenance"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "128-034-12",
+      "addr": "2047 W VICTORIA AVE",
+      "case": "COD2026-05549",
+      "kind": "Trash Cans In Public View (Comment)",
+      "status": "Closed",
+      "opened": 1780876800000,
+      "tag_only": true
+     },
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "128-034-12",
+      "addr": "2047 W VICTORIA AVE",
+      "case": "COD2026-09765",
+      "kind": "Trash Cans In Public View (See Comment)",
+      "status": "Closed",
+      "opened": 1791331200000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "035-082-29",
+   "cid": "035-082-29",
+   "addr": "777 N ANAHEIM BLVD",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "490 JONES DR LAKE HAVASU CITY",
+   "mail_city": "",
+   "mail_state": "AZ",
+   "mail_zip": "86406",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 93766,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 93766,
+   "score": 55,
+   "why": [
+    "absentee",
+    "out of state",
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-082-29",
+      "addr": "775 N ANAHEIM BLVD",
+      "case": "COD2026-06411",
+      "status": "Review",
+      "opened": 1783296000000,
+      "what": "Flags/Banners (See Comment)"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-082-29",
+      "addr": "777 N ANAHEIM BLVD",
+      "case": "COD2026-07349",
+      "status": "Review",
+      "opened": 1785283200000,
+      "what": "Business ( See Comments )"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-082-29",
+      "addr": "777 N ANAHEIM BLVD",
+      "case": "COD2026-11954",
+      "status": "Review",
+      "opened": 1797552000000,
+      "what": "Substandard Housing"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-082-29",
+      "addr": "775 N ANAHEIM BLVD",
+      "case": "COD2026-12195",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "From Anaheim Anytime Request 11435013 For Topic Report A Concern Regarding Yard Or Property Maintenance"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "035-082-29",
+      "addr": "777 N ANAHEIM BLVD",
+      "case": "COD2026-11954",
+      "kind": "Substandard Housing",
+      "status": "Review",
+      "opened": 1797552000000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "035-213-12",
    "cid": "035-213-12",
    "addr": "517 N ROSE ST",
@@ -14864,99 +15119,6 @@
    "last_sig": "2026-12-21"
   },
   {
-   "tag": "035-082-29",
-   "cid": "035-082-29",
-   "addr": "777 N ANAHEIM BLVD",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "490 JONES DR LAKE HAVASU CITY",
-   "mail_city": "",
-   "mail_state": "AZ",
-   "mail_zip": "86406",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 93766,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 93766,
-   "score": 55,
-   "why": [
-    "absentee",
-    "out of state",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-082-29",
-      "addr": "775 N ANAHEIM BLVD",
-      "case": "COD2026-06411",
-      "status": "Review",
-      "opened": 1783296000000,
-      "what": "Flags/Banners (See Comment)"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-082-29",
-      "addr": "777 N ANAHEIM BLVD",
-      "case": "COD2026-07349",
-      "status": "Review",
-      "opened": 1785283200000,
-      "what": "Business ( See Comments )"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-082-29",
-      "addr": "777 N ANAHEIM BLVD",
-      "case": "COD2026-11954",
-      "status": "Review",
-      "opened": 1797552000000,
-      "what": "Substandard Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "035-082-29",
-      "addr": "777 N ANAHEIM BLVD",
-      "case": "COD2026-11954",
-      "kind": "Substandard Housing",
-      "status": "Review",
-      "opened": 1797552000000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-18"
-  },
-  {
    "tag": "340-173-10",
    "cid": "340-173-10",
    "addr": "1757 N LANDFAIR ST",
@@ -15370,7 +15532,7 @@
       "tag": "267-101-44",
       "addr": "1027 N STATE COLLEGE BLVD",
       "case": "COD2026-11682",
-      "status": "Received",
+      "status": "Review",
       "opened": 1796947200000,
       "what": "Business License Required"
      }
@@ -22472,6 +22634,76 @@
    }
   },
   {
+   "tag": "071-272-02",
+   "cid": "071-272-02",
+   "addr": "1012 N HARON ST",
+   "zip": "92801",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1012 N HARON ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92801",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 63395,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 63395,
+   "score": 45,
+   "why": [
+    "open city code enforcement case",
+    "building permit expired (work abandoned; City of Anaheim)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "071-272-02",
+      "addr": "1012 N HARON ST",
+      "case": "COD2026-12192",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "Expired Permit"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 2,
+   "tags": [
+    "permit_expired"
+   ],
+   "tag_info": {
+    "permit_expired": [
+     {
+      "sig": "permit_expired",
+      "weight": 20,
+      "label": "building permit expired (work abandoned; City of Anaheim)",
+      "tag": "071-272-02",
+      "addr": "1012 N HARON ST",
+      "case": "BLD2025-00956",
+      "kind": "Miscellaneous",
+      "status": "Expired",
+      "since": 1740614400000,
+      "what": "Building Remodel: Convert Garage Back To Original Use; Cap Off Electrical, Plumbing And Hvac. No Drywall Per Owner.  Inv2024-00472",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "253-325-02",
    "cid": "253-325-02",
    "addr": "830 S DUNE ST",
@@ -22533,7 +22765,7 @@
       "tag": "253-325-02",
       "addr": "830 S DUNE ST",
       "case": "COD2026-12058",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797897600000,
       "what": "Lawn Parking - Illegally Parked Commercial Vehicles (See Comment)"
      },
@@ -25771,108 +26003,6 @@
    "last_sig": "2026-12-28"
   },
   {
-   "tag": "129-451-15",
-   "cid": "129-451-15",
-   "addr": "1571 W AUDRE DR",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1000 LANDS END CT CARLSBAD",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92011",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 140685,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 140685,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "129-451-15",
-      "addr": "1571 W AUDRE DR",
-      "case": "COD2026-12165",
-      "status": "Review",
-      "opened": 1798243200000,
-      "what": "Maximum Occupancy Violation"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-26"
-  },
-  {
-   "tag": "129-451-16",
-   "cid": "129-451-16",
-   "addr": "1575 W AUDRE DR",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "6715 LEMON LEAF DR CARLSBAD",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92011",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 190847,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 190847,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "129-451-16",
-      "addr": "1575 W AUDRE DR",
-      "case": "COD2026-12164",
-      "status": "Review",
-      "opened": 1798243200000,
-      "what": "Maximum Occupancy Violation"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-26"
-  },
-  {
    "tag": "072-551-13",
    "cid": "072-551-13",
    "addr": "1151 N EUCLID ST",
@@ -27291,57 +27421,6 @@
       "status": "Received",
       "opened": 1797984000000,
       "what": "From Anaheim Anytime Request 11430540 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-23"
-  },
-  {
-   "tag": "079-882-34",
-   "cid": "079-882-34",
-   "addr": "3175 W BALL RD",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1175 N EAST ST ANAHEIM",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": null,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": null,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "079-882-34",
-      "addr": "3175 W BALL RD",
-      "case": "COD2026-12114",
-      "status": "Review",
-      "opened": 1797984000000,
-      "what": "From Anaheim Anytime Request 11412692 For Topic Other (Code Enforcement)"
      }
     ]
    },
@@ -29403,57 +29482,6 @@
      }
     ]
    },
-   "last_sig": "2026-12-21"
-  },
-  {
-   "tag": "128-433-28",
-   "cid": "128-433-28",
-   "addr": "1511 S WHITEGATE RD",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "18395 SANTA ALBERTA CIR FOUNTAIN VALLEY",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92708",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 117813,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 117813,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "128-433-28",
-      "addr": "1511 S WHITEGATE RD",
-      "case": "COD2026-12041",
-      "status": "Review",
-      "opened": 1797811200000,
-      "what": "Unsightly/Broken Fence (See Comment)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
    "last_sig": "2026-12-21"
   },
   {
@@ -31713,76 +31741,6 @@
    "last_sig": "2026-12-21"
   },
   {
-   "tag": "354-161-19",
-   "cid": "354-161-19",
-   "addr": "8160 E BAUER RD",
-   "zip": "92808",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "201 S ANAHEIM BLVD ANAHEIM",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": null,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": null,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "354-161-19",
-      "addr": "8100 E MONTE VISTA RD",
-      "case": "COD2026-12044",
-      "status": "Review",
-      "opened": 1797811200000,
-      "what": "Overgrown Vegetation (See Comment)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "354-161-19",
-      "addr": "8100 E MONTE VISTA RD",
-      "case": "COD2026-12044",
-      "kind": "Overgrown Vegetation (See Comment)",
-      "status": "Review",
-      "opened": 1797811200000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-21"
-  },
-  {
    "tag": "035-143-17",
    "cid": "035-143-17",
    "addr": "825 N PAULINE ST",
@@ -33322,7 +33280,7 @@
       "tag": "253-012-21",
       "addr": "808 S HILDA ST",
       "case": "COD2026-11939",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797552000000,
       "what": "Illegal Dumping (See Comment)"
      }
@@ -33343,7 +33301,7 @@
       "addr": "808 S HILDA ST",
       "case": "COD2026-11939",
       "kind": "Illegal Dumping (See Comment)",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797552000000,
       "tag_only": true
      }
@@ -36815,17 +36773,6 @@
       "label": "open city code enforcement case",
       "tag": "234-054-16",
       "addr": "1811 E BASSETT WAY",
-      "case": "COD2026-07981",
-      "status": "Review",
-      "opened": 1786665600000,
-      "what": "From Anaheim Anytime Request 10978268 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "234-054-16",
-      "addr": "1811 E BASSETT WAY",
       "case": "COD2026-11754",
       "status": "Review",
       "opened": 1797206400000,
@@ -36889,7 +36836,7 @@
       "tag": "128-551-35",
       "addr": "1813 W SUMAC LN",
       "case": "COD2026-11762",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797206400000,
       "what": "R/P States That Neighbors Are Working On Their Cars In Their Garage And It Appears As Though They Are Running A Business."
      }
@@ -38941,7 +38888,7 @@
       "tag": "135-331-24",
       "addr": "3430 W LINCOLN AVE",
       "case": "COD2026-04668",
-      "status": "Received",
+      "status": "Review",
       "opened": 1778457600000,
       "what": "Delinquent License."
      },
@@ -40401,87 +40348,6 @@
    "last_sig": "2026-12-09"
   },
   {
-   "tag": "137-337-05",
-   "cid": "137-337-05",
-   "addr": "303 E WAKEFIELD AVE",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "611 W 17TH ST SANTA ANA",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92706",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 199779,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 199779,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "137-337-05",
-      "addr": "303 E WAKEFIELD AVE",
-      "case": "COD2026-06730",
-      "status": "Review",
-      "opened": 1783900800000,
-      "what": "Quality Rental Housing"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "137-337-05",
-      "addr": "303 E WAKEFIELD AVE",
-      "case": "COD2026-11606",
-      "status": "Review",
-      "opened": 1796774400000,
-      "what": "Business License Required"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "137-337-05",
-      "addr": "303 E WAKEFIELD AVE",
-      "case": "COD2026-06730",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1783900800000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-09"
-  },
-  {
    "tag": "234-161-11",
    "cid": "234-161-11",
    "addr": "323 E BALL RD",
@@ -41388,17 +41254,6 @@
       "addr": "1678 W BALL RD",
       "case": "COD2026-11572",
       "status": "Received",
-      "opened": 1796688000000,
-      "what": "Business License Required"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "129-181-10",
-      "addr": "1664 W BALL RD",
-      "case": "COD2026-11573",
-      "status": "Review",
       "opened": 1796688000000,
       "what": "Business License Required"
      }
@@ -44922,57 +44777,6 @@
    "last_sig": "2026-12-01"
   },
   {
-   "tag": "082-185-56",
-   "cid": "082-185-56",
-   "addr": "100 W MIDWAY DR",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "22880 SAVI RANCH PKWY YORBA LINDA",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92887",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 325785,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 325785,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "082-185-56",
-      "addr": "",
-      "case": "COD2026-11360",
-      "status": "Review",
-      "opened": 1795996800000,
-      "what": "From Anaheim Anytime Request 11361523 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-30"
-  },
-  {
    "tag": "234-161-29",
    "cid": "234-161-29",
    "addr": "101 E BALL RD",
@@ -46325,7 +46129,7 @@
       "tag": "035-071-09",
       "addr": "122 E MILLS DR",
       "case": "COD2026-11287",
-      "status": "Received",
+      "status": "Review",
       "opened": 1795478400000,
       "what": "Quality Rental Housing"
      }
@@ -46346,7 +46150,7 @@
       "addr": "122 E MILLS DR",
       "case": "COD2026-11287",
       "kind": "Quality Rental Housing",
-      "status": "Received",
+      "status": "Review",
       "opened": 1795478400000,
       "tag_only": true
      }
@@ -46408,57 +46212,6 @@
       "status": "Review",
       "opened": 1795478400000,
       "what": "Business Is Illegally Selling Helium, Storage Of Large Gas Tanks"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-24"
-  },
-  {
-   "tag": "082-403-22",
-   "cid": "082-403-22",
-   "addr": "1341 S ANAHEIM BLVD",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "459 N TUSTIN ST ORANGE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92867",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 304543,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 304543,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "082-403-22",
-      "addr": "1343 S ANAHEIM BLVD",
-      "case": "COD2026-11299",
-      "status": "Review",
-      "opened": 1795478400000,
-      "what": "Business Is Illegally Selling A Possible Harmful Aerosol Gas From Tanks"
      }
     ]
    },
@@ -46825,17 +46578,6 @@
       "status": "Review",
       "opened": 1795478400000,
       "what": "Obstruction Of Thoroughfare - Inadequate Sanitation (See Comment)"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "037-164-09",
-      "addr": "321 S ROSE ST",
-      "case": "COD2026-09439",
-      "status": "Review",
-      "opened": 1790553600000,
-      "what": "Quality Rental Housing"
      }
     ]
    },
@@ -46866,7 +46608,7 @@
       "addr": "321 S ROSE ST",
       "case": "COD2026-09439",
       "kind": "Quality Rental Housing",
-      "status": "Review",
+      "status": "Closed",
       "opened": 1790553600000,
       "tag_only": true
      }
@@ -47661,7 +47403,7 @@
       "tag": "072-501-34",
       "addr": "2131 W LINCOLN AVE",
       "case": "COD2026-11189",
-      "status": "Received",
+      "status": "Review",
       "opened": 1795392000000,
       "what": "Refuse & Stored Vehicles"
      }
@@ -47682,7 +47424,7 @@
       "addr": "2131 W LINCOLN AVE",
       "case": "COD2026-11189",
       "kind": "Refuse & Stored Vehicles",
-      "status": "Received",
+      "status": "Review",
       "opened": 1795392000000,
       "tag_only": true
      }
@@ -48286,76 +48028,6 @@
       "case": "COD2026-11217",
       "kind": "Quality Rental Housing",
       "status": "Received",
-      "opened": 1795392000000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-11-23"
-  },
-  {
-   "tag": "035-063-11",
-   "cid": "035-063-11",
-   "addr": "915 N PHILADELPHIA ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1848 ISLAND DR FULLERTON",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92833",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 68984,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 68984,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-063-11",
-      "addr": "915 N PHILADELPHIA ST",
-      "case": "COD2026-11238",
-      "status": "Review",
-      "opened": 1795392000000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "035-063-11",
-      "addr": "915 N PHILADELPHIA ST",
-      "case": "COD2026-11238",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
       "opened": 1795392000000,
       "tag_only": true
      }
@@ -49020,76 +48692,6 @@
    "last_sig": "2026-11-20"
   },
   {
-   "tag": "035-084-12",
-   "cid": "035-084-12",
-   "addr": "201 E WILHELMINA ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "706 N CLAUDINA ST ANAHEIM",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 96203,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 96203,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-084-12",
-      "addr": "201 E WILHELMINA ST",
-      "case": "COD2026-11143",
-      "status": "Review",
-      "opened": 1795132800000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "035-084-12",
-      "addr": "201 E WILHELMINA ST",
-      "case": "COD2026-11143",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1795132800000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-11-20"
-  },
-  {
    "tag": "082-412-20",
    "cid": "082-412-20",
    "addr": "219 W PALAIS RD",
@@ -49586,57 +49188,6 @@
       "status": "Received",
       "opened": 1795132800000,
       "what": "No Permit For Electrical Panel"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-20"
-  },
-  {
-   "tag": "271-012-28",
-   "cid": "271-012-28",
-   "addr": "929 W LODGE AVE",
-   "zip": "92801",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "19401 YORBA LINDA BLVD YORBA LINDA",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92886",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 216485,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 216485,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "271-012-28",
-      "addr": "1173 N MAYFAIR AVE",
-      "case": "COD2026-11125",
-      "status": "Review",
-      "opened": 1795132800000,
-      "what": "From Anaheim Anytime Request 11323845 For Topic Other (Code Enforcement)"
      }
     ]
    },
@@ -58424,76 +57975,6 @@
    "last_sig": "2026-11-02"
   },
   {
-   "tag": "035-174-02",
-   "cid": "035-174-02",
-   "addr": "322 N OLIVE ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1331 S SCARBOROUGH LN ANAHEIM",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92804",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 591897,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 591897,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "035-174-02",
-      "addr": "320 N OLIVE ST",
-      "case": "COD2026-10541",
-      "status": "Review",
-      "opened": 1793577600000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "035-174-02",
-      "addr": "320 N OLIVE ST",
-      "case": "COD2026-10541",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1793577600000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-11-02"
-  },
-  {
    "tag": "127-163-04",
    "cid": "127-163-04",
    "addr": "424 S GAIN ST",
@@ -58735,7 +58216,7 @@
       "tag": "255-032-17",
       "addr": "1101 W LINCOLN AVE 165",
       "case": "COD2026-10482",
-      "status": "Received",
+      "status": "Review",
       "opened": 1793318400000,
       "what": "Business License Required (See Comments)"
      }
@@ -62600,7 +62081,7 @@
       "tag": "037-112-12",
       "addr": "424 S OLIVE ST",
       "case": "COD2026-10252",
-      "status": "Received",
+      "status": "Review",
       "opened": 1792627200000,
       "what": "Quality Rental Housing"
      }
@@ -62633,7 +62114,7 @@
       "addr": "424 S OLIVE ST",
       "case": "COD2026-10252",
       "kind": "Quality Rental Housing",
-      "status": "Received",
+      "status": "Review",
       "opened": 1792627200000,
       "tag_only": true
      }
@@ -64498,57 +63979,6 @@
      }
     ]
    },
-   "last_sig": "2026-10-19"
-  },
-  {
-   "tag": "071-491-33",
-   "cid": "071-491-33",
-   "addr": "512 N MAGNOLIA AVE",
-   "zip": "92801",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "19072 MATHEW CIR HUNTINGTON BEACH",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92646",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 727367,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 727367,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "071-491-33",
-      "addr": "522 N MAGNOLIA AVE",
-      "case": "COD2026-10119",
-      "status": "Review",
-      "opened": 1792368000000,
-      "what": "Business License Required"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
    "last_sig": "2026-10-19"
   },
   {
@@ -68465,76 +67895,6 @@
    "last_sig": "2026-09-30"
   },
   {
-   "tag": "037-164-34",
-   "cid": "037-164-34",
-   "addr": "1006 E BROADWAY",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "30147 SKIPPERS WAY DR CANYON LAKE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92587",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 253094,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 253094,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "037-164-34",
-      "addr": "1006 E BROADWAY",
-      "case": "COD2026-09487",
-      "status": "Review",
-      "opened": 1790640000000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "037-164-34",
-      "addr": "1006 E BROADWAY",
-      "case": "COD2026-09487",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1790640000000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-09-29"
-  },
-  {
    "tag": "037-164-27",
    "cid": "037-164-27",
    "addr": "326 S BUSH ST",
@@ -69141,76 +68501,6 @@
    "last_sig": "2026-09-28"
   },
   {
-   "tag": "037-164-08",
-   "cid": "037-164-08",
-   "addr": "317 S ROSE ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "12121 RANCHITO ST EL MONTE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "91732",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 237376,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 237376,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "037-164-08",
-      "addr": "317 S ROSE ST",
-      "case": "COD2026-09436",
-      "status": "Review",
-      "opened": 1790553600000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "037-164-08",
-      "addr": "317 S ROSE ST",
-      "case": "COD2026-09436",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1790553600000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-09-28"
-  },
-  {
    "tag": "255-111-10",
    "cid": "255-111-10",
    "addr": "928 W NORTH ST",
@@ -69290,76 +68580,6 @@
     ]
    },
    "last_sig": "2026-09-28"
-  },
-  {
-   "tag": "036-082-09",
-   "cid": "036-082-09",
-   "addr": "1102 W BROADWAY",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "2102 LA CUESTA DR SANTA ANA",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92705",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 181739,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 181739,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "036-082-09",
-      "addr": "1102 W BROADWAY",
-      "case": "COD2026-09391",
-      "status": "Review",
-      "opened": 1790294400000,
-      "what": "Quality Rental Housing"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "036-082-09",
-      "addr": "1102 W BROADWAY",
-      "case": "COD2026-09391",
-      "kind": "Quality Rental Housing",
-      "status": "Review",
-      "opened": 1790294400000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-09-25"
   },
   {
    "tag": "233-085-10",
@@ -71266,57 +70486,6 @@
     ]
    },
    "last_sig": "2026-09-17"
-  },
-  {
-   "tag": "137-171-35",
-   "cid": "137-171-35",
-   "addr": "1800 S HARBOR BLVD",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "444 W KATELLA AVE ANAHEIM",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92802",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 29592381,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 29592381,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "137-171-35",
-      "addr": "1800 S HARBOR BLVD",
-      "case": "COD2026-08970",
-      "status": "Review",
-      "opened": 1789516800000,
-      "what": "Hyatt"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-09-16"
   },
   {
    "tag": "035-241-22",
@@ -75650,76 +74819,6 @@
     ]
    },
    "last_sig": "2026-08-13"
-  },
-  {
-   "tag": "128-544-01",
-   "cid": "128-544-01",
-   "addr": "1702 W SUMAC LN",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "9351 SHANNON AVE GARDEN GROVE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92841",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 31368,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 31368,
-   "score": 45,
-   "why": [
-    "absentee",
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "128-544-01",
-      "addr": "1702 W SUMAC LN",
-      "case": "COD2026-07903",
-      "status": "Review",
-      "opened": 1786492800000,
-      "what": "Inoperable Vehicle - Refuse & Waste (Email Attached)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "128-544-01",
-      "addr": "1702 W SUMAC LN",
-      "case": "COD2026-07903",
-      "kind": "Inoperable Vehicle - Refuse & Waste (Email Attached)",
-      "status": "Review",
-      "opened": 1786492800000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-08-12"
   },
   {
    "tag": "070-191-23",
@@ -88134,6 +87233,76 @@
       "case": "COD2026-06775",
       "kind": "Refuse And Waste Around Trash Enclosure.",
       "status": "Received",
+      "opened": 1783900800000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-07-13"
+  },
+  {
+   "tag": "137-337-05",
+   "cid": "137-337-05",
+   "addr": "303 E WAKEFIELD AVE",
+   "zip": "92802",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "611 W 17TH ST SANTA ANA",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92706",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 199779,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 199779,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "137-337-05",
+      "addr": "303 E WAKEFIELD AVE",
+      "case": "COD2026-06730",
+      "status": "Review",
+      "opened": 1783900800000,
+      "what": "Quality Rental Housing"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "137-337-05",
+      "addr": "303 E WAKEFIELD AVE",
+      "case": "COD2026-06730",
+      "kind": "Quality Rental Housing",
+      "status": "Review",
       "opened": 1783900800000,
       "tag_only": true
      }
@@ -116916,8 +116085,8 @@
       "tag": "338-191-10",
       "addr": "2282 E VIA BURTON ST",
       "case": "COD2024-05224",
-      "status": "Received",
-      "opened": 1719385200000,
+      "status": "Review",
+      "opened": 1719360000000,
       "what": "Unpermaitted Tenant Improvements (See Comments)"
      }
     ]
@@ -121957,6 +121126,175 @@
    }
   },
   {
+   "tag": "035-214-10",
+   "cid": "035-214-10",
+   "addr": "517 N EAST ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "517 N EAST ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 116941,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 116941,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-214-10",
+      "addr": "517 N EAST ST",
+      "case": "COD2026-12194",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "From Anaheim Anytime Request 11431919 For Topic Report A Concern Regarding Yard Or Property Maintenance"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "358-031-04",
+   "cid": "358-031-04",
+   "addr": "5409 E GARRICK DR",
+   "zip": "92807",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "5409 E GARRICK DR",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92807",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 97977,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 97977,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "358-031-04",
+      "addr": "5409 E GARRICK DR",
+      "case": "COD2026-12193",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "Expired Building Permit"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "037-091-19",
+   "cid": "037-091-19",
+   "addr": "863 S CLAUDINA ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "863 S CLAUDINA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 35504,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 35504,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "037-091-19",
+      "addr": "863 S CLAUDINA ST",
+      "case": "COD2026-12191",
+      "status": "Received",
+      "opened": 1798502400000,
+      "what": "Unpermitted Garage Conversion"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "037-091-19",
+      "addr": "863 S CLAUDINA ST",
+      "case": "COD2026-12191",
+      "kind": "Unpermitted Garage Conversion",
+      "status": "Received",
+      "opened": 1798502400000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "071-231-01",
    "cid": "071-231-01",
    "addr": "1373 N GILBERT ST",
@@ -123328,56 +122666,6 @@
    "last_sig": "2026-12-23"
   },
   {
-   "tag": "250-023-27",
-   "cid": "250-023-27",
-   "addr": "1500 W TEDMAR AVE",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1500 W TEDMAR AVE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92802",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 136043,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 136043,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "250-023-27",
-      "addr": "1500 W TEDMAR AVE",
-      "case": "COD2026-12082",
-      "status": "Review",
-      "opened": 1797897600000,
-      "what": "Building Permit"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-22"
-  },
-  {
    "tag": "129-391-16",
    "cid": "129-391-16",
    "addr": "1621 W SUMAC LN",
@@ -123691,7 +122979,7 @@
       "tag": "268-282-08",
       "addr": "2703 E MARDI GRAS AVE",
       "case": "COD2026-12084",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797897600000,
       "what": "Abandoned House (See Comment)"
      }
@@ -123714,75 +123002,6 @@
       "kind": "Trash Cans In Public View (See Comment)",
       "status": "Review",
       "opened": 1784764800000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-22"
-  },
-  {
-   "tag": "126-142-07",
-   "cid": "126-142-07",
-   "addr": "2845 W KEYS LN",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "2845 W KEYS LN",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92804",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 83710,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 83710,
-   "score": 25,
-   "why": [
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "126-142-07",
-      "addr": "2845 W KEYS LN",
-      "case": "COD2026-12089",
-      "status": "Review",
-      "opened": 1797897600000,
-      "what": "Refuse & Waste (See Comment)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "126-142-07",
-      "addr": "2845 W KEYS LN",
-      "case": "COD2026-12089",
-      "kind": "Refuse & Waste (See Comment)",
-      "status": "Review",
-      "opened": 1797897600000,
       "tag_only": true
      }
     ]
@@ -124176,67 +123395,6 @@
       "status": "Received",
       "opened": 1797897600000,
       "what": "High Grass (See Comment)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-22"
-  },
-  {
-   "tag": "253-014-03",
-   "cid": "253-014-03",
-   "addr": "851 S HILDA ST",
-   "zip": "92806",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "851 S HILDA ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92806",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 129682,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 129682,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "",
-      "addr": "851 S HILDA ST",
-      "case": "COD2026-04836",
-      "status": "Review",
-      "opened": 1778716800000,
-      "what": "From Anaheim Anytime Request 10544430 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "253-014-03",
-      "addr": "851 S HILDA ST",
-      "case": "COD2026-12085",
-      "status": "Review",
-      "opened": 1797897600000,
-      "what": "Abandoned Home"
      }
     ]
    },
@@ -127311,56 +126469,6 @@
    "last_sig": "2026-12-16"
   },
   {
-   "tag": "126-181-13",
-   "cid": "126-181-13",
-   "addr": "616 S SHERRILL ST",
-   "zip": "92804",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "616 S SHERRILL ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92804",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 57729,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 57729,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "126-181-13",
-      "addr": "616 S SHERRILL ST",
-      "case": "COD2026-11851",
-      "status": "Review",
-      "opened": 1797379200000,
-      "what": "From Anaheim Anytime Request 11406778 For Topic Other (Code Enforcement)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-16"
-  },
-  {
    "tag": "035-152-15",
    "cid": "035-152-15",
    "addr": "702 N OLIVE ST",
@@ -127978,7 +127086,7 @@
       "tag": "073-421-15",
       "addr": "1202 N LOMBARD DR",
       "case": "COD2026-11766",
-      "status": "Received",
+      "status": "Review",
       "opened": 1797206400000,
       "what": "From Anaheim Anytime Request 11403196 For Topic Other (Code Enforcement)"
      }
@@ -128745,7 +127853,7 @@
       "tag": "233-084-18",
       "addr": "105 W SIRIUS AVE",
       "case": "COD2026-11680",
-      "status": "Received",
+      "status": "Review",
       "opened": 1796947200000,
       "what": "From Anaheim Anytime Request 11399347 For Topic Report A Concern Regarding Yard Or Property Maintenance"
      }
@@ -128881,56 +127989,6 @@
       "status": "Received",
       "opened": 1796947200000,
       "what": "Business License Required"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-11"
-  },
-  {
-   "tag": "253-312-21",
-   "cid": "253-312-21",
-   "addr": "2757 E VERDE AVE",
-   "zip": "92806",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "2757 E VERDE AVE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92806",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 134041,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 134041,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "253-312-21",
-      "addr": "2757 E VERDE AVE",
-      "case": "COD2026-11668",
-      "status": "Review",
-      "opened": 1796947200000,
-      "what": "From Anaheim Anytime Request 11398963 For Topic Other (Code Enforcement)"
      }
     ]
    },
@@ -129315,56 +128373,6 @@
      }
     ]
    },
-   "last_sig": "2026-12-09"
-  },
-  {
-   "tag": "073-374-08",
-   "cid": "073-374-08",
-   "addr": "1323 W ROMNEYA DR",
-   "zip": "92801",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1323 W ROMNEYA DR",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92801",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 89251,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 89251,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "073-374-08",
-      "addr": "1323 W ROMNEYA DR",
-      "case": "COD2026-11635",
-      "status": "Review",
-      "opened": 1796774400000,
-      "what": "From Anaheim Anytime Request 11398806 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
    "last_sig": "2026-12-09"
   },
   {
@@ -130828,56 +129836,6 @@
    "last_sig": "2026-12-04"
   },
   {
-   "tag": "036-352-05",
-   "cid": "036-352-05",
-   "addr": "1412 W CRONE AVE",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1412 W CRONE AVE",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92802",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 89232,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 89232,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "036-352-05",
-      "addr": "1412 W CRONE AVE",
-      "case": "COD2026-11488",
-      "status": "Review",
-      "opened": 1796342400000,
-      "what": "From Anaheim Anytime Request 11364427 For Topic Other (Code Enforcement)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-04"
-  },
-  {
    "tag": "128-113-05",
    "cid": "128-113-05",
    "addr": "1792 W BROADWAY",
@@ -131293,75 +130251,6 @@
       "kind": "Unpermitted Auto Shop (See Comment)",
       "status": "Closed",
       "opened": 1771459200000,
-      "tag_only": true
-     }
-    ]
-   },
-   "last_sig": "2026-12-04"
-  },
-  {
-   "tag": "036-365-74",
-   "cid": "036-365-74",
-   "addr": "627 S WALNUT ST",
-   "zip": "92802",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "627 S WALNUT ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92802",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 83771,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 83771,
-   "score": 25,
-   "why": [
-    "open city code enforcement case",
-    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "036-365-74",
-      "addr": "627 S WALNUT ST",
-      "case": "COD2026-11511",
-      "status": "Review",
-      "opened": 1796342400000,
-      "what": "Overgrown Vegetation (See Comment)"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [
-    "complaint_311"
-   ],
-   "tag_info": {
-    "complaint_311": [
-     {
-      "sig": "complaint_311",
-      "weight": 10,
-      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
-      "tag": "036-365-74",
-      "addr": "627 S WALNUT ST",
-      "case": "COD2026-11511",
-      "kind": "Overgrown Vegetation (See Comment)",
-      "status": "Review",
-      "opened": 1796342400000,
       "tag_only": true
      }
     ]
@@ -132175,67 +131064,6 @@
       "status": "Received",
       "opened": 1796169600000,
       "what": "From Anaheim Anytime Request 11371970 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-02"
-  },
-  {
-   "tag": "358-041-09",
-   "cid": "358-041-09",
-   "addr": "138 N WADE CIR",
-   "zip": "92807",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "138 N WADE CIR",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92807",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 176166,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 176166,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "358-041-09",
-      "addr": "138 N WADE CIR",
-      "case": "COD2026-04052",
-      "status": "Received",
-      "opened": 1777248000000,
-      "what": "From Anaheim Anytime Request 10475167 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     },
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "358-041-09",
-      "addr": "138 N WADE CIR",
-      "case": "COD2026-11409",
-      "status": "Review",
-      "opened": 1796169600000,
-      "what": "From Anaheim Anytime Request 11364879 For Topic Report A Concern Regarding Yard Or Property Maintenance"
      }
     ]
    },
@@ -136827,56 +135655,6 @@
    "last_sig": "2026-11-17"
   },
   {
-   "tag": "034-042-10",
-   "cid": "034-042-10",
-   "addr": "1153 W CLAREDGE DR",
-   "zip": "92801",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1153 W CLAREDGE DR",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92801",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 93708,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 93708,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "034-042-10",
-      "addr": "1153 W CLAREDGE DR",
-      "case": "COD2026-10955",
-      "status": "Review",
-      "opened": 1794787200000,
-      "what": "From Anaheim Anytime Request 11328576 For Topic Report A Concern Regarding Yard Or Property Maintenance"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-16"
-  },
-  {
    "tag": "073-381-05",
    "cid": "073-381-05",
    "addr": "1441 W ARLINGTON AVE",
@@ -137900,56 +136678,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-11-10"
-  },
-  {
-   "tag": "082-021-03",
-   "cid": "082-021-03",
-   "addr": "1282 E SANTA ANA ST",
-   "zip": "92805",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1282 E SANTA ANA ST",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92805",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 273404,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 273404,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "082-021-03",
-      "addr": "1282 E SANTA ANA ST",
-      "case": "COD2026-10842",
-      "status": "Review",
-      "opened": 1794182400000,
-      "what": "From Anaheim Anytime Request 11301984 For Topic Other (Code Enforcement)    ."
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-11-09"
   },
   {
    "tag": "073-352-14",
@@ -140319,7 +139047,7 @@
       "tag": "361-191-08",
       "addr": "281 S ORANGE ACRES RD",
       "case": "COD2026-10487",
-      "status": "Received",
+      "status": "Review",
       "opened": 1793318400000,
       "what": "Construction Over Waterway"
      }
@@ -143398,56 +142126,6 @@
    "last_sig": "2026-10-13"
   },
   {
-   "tag": "073-384-27",
-   "cid": "073-384-27",
-   "addr": "1243 N DRESDEN PL",
-   "zip": "92801",
-   "county": "Orange County",
-   "muni": "Anaheim",
-   "owner": "",
-   "careof": "",
-   "mail": "1243 N DRESDEN PL",
-   "mail_city": "",
-   "mail_state": "CA",
-   "mail_zip": "92801",
-   "occ": null,
-   "landuse": null,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 256566,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 256566,
-   "score": 25,
-   "why": [
-    "open city code enforcement case"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open city code enforcement case",
-      "tag": "073-384-27",
-      "addr": "1243 N DRESDEN PL 9",
-      "case": "COD2026-09902",
-      "status": "Review",
-      "opened": 1791763200000,
-      "what": "Roach Infestation"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-12"
-  },
-  {
    "tag": "090-583-10",
    "cid": "090-583-10",
    "addr": "2014 S EILEEN DR",
@@ -144403,7 +143081,7 @@
       "tag": "034-051-22",
       "addr": "1205 W NORTH ST",
       "case": "COD2026-09824",
-      "status": "Received",
+      "status": "Review",
       "opened": 1791417600000,
       "what": "From Anaheim Anytime Request 11178756 For Topic Report A Concern Regarding Yard Or Property Maintenance"
      }
@@ -161671,7 +160349,7 @@
       "tag": "343-202-32",
       "addr": "4936 E BUDLONG ST",
       "case": "COD2026-06315",
-      "status": "Received",
+      "status": "Review",
       "opened": 1782864000000,
       "what": "From Anaheim Anytime Request 10779056 For Topic Report A Concern Regarding Yard Or Property Maintenance"
      }
@@ -165139,7 +163817,1396 @@
     ]
    },
    "last_sig": "2026-06-03"
+  },
+  {
+   "tag": "128-113-09",
+   "cid": "128-113-09",
+   "addr": "1790 W ELM AVE",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1790 W ELM AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 71122,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 71122,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-113-09",
+      "addr": "1790 W ELM AVE",
+      "case": "COD2026-05411",
+      "status": "Received",
+      "opened": 1780444800000,
+      "what": "Substandard (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "128-113-09",
+      "addr": "1790 W ELM AVE",
+      "case": "COD2026-05411",
+      "kind": "Substandard (See Comment)",
+      "status": "Received",
+      "opened": 1780444800000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-06-03"
+  },
+  {
+   "tag": "128-401-19",
+   "cid": "128-401-19",
+   "addr": "1360 S GARY ST",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1360 S GARY ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 89305,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 89305,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-401-19",
+      "addr": "1360 S GARY ST",
+      "case": "COD2026-05337",
+      "status": "Received",
+      "opened": 1780358400000,
+      "what": "Expired Building Permit (#bld2021-04169) (See Email)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-06-02"
+  },
+  {
+   "tag": "128-453-26",
+   "cid": "128-453-26",
+   "addr": "1912 W SLOOP AVE",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1912 W SLOOP AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 180017,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 180017,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "128-453-26",
+      "addr": "1912 W SLOOP AVE",
+      "case": "COD2026-05270",
+      "status": "Received",
+      "opened": 1780012800000,
+      "what": "Unpermitted Construction, Animal Feces"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "128-453-26",
+      "addr": "1912 W SLOOP AVE",
+      "case": "COD2026-05270",
+      "kind": "Unpermitted Construction, Animal Feces",
+      "status": "Received",
+      "opened": 1780012800000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-29"
+  },
+  {
+   "tag": "268-112-04",
+   "cid": "268-112-04",
+   "addr": "2669 E DUTCH AVE",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2669 E DUTCH AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 179507,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 179507,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "268-112-04",
+      "addr": "2669 E DUTCH AVE",
+      "case": "COD2026-05196",
+      "status": "Review",
+      "opened": 1779840000000,
+      "what": "Trash Cans In Public View (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "268-112-04",
+      "addr": "2669 E DUTCH AVE",
+      "case": "COD2026-05196",
+      "kind": "Trash Cans In Public View (See Comment)",
+      "status": "Review",
+      "opened": 1779840000000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-27"
+  },
+  {
+   "tag": "346-221-13",
+   "cid": "346-221-13",
+   "addr": "5399 E HUNTER AVE",
+   "zip": "92807",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "5399 E HUNTER AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92807",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 2612326,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 2612326,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "346-221-13",
+      "addr": "5399 E HUNTER AVE",
+      "case": "COD2026-05184",
+      "status": "Received",
+      "opened": 1779840000000,
+      "what": "Expired Permit (Bld202-0039)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-27"
+  },
+  {
+   "tag": "253-402-07",
+   "cid": "253-402-07",
+   "addr": "1037 S HILDA ST",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1037 S HILDA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 123001,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 123001,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "253-402-07",
+      "addr": "1037 S HILDA ST",
+      "case": "COD2026-05099",
+      "status": "Received",
+      "opened": 1779321600000,
+      "what": "Lawn Parking - Landscape Maintenance (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "253-402-07",
+      "addr": "1037 S HILDA ST",
+      "case": "COD2026-05099",
+      "kind": "Lawn Parking - Landscape Maintenance (See Comment)",
+      "status": "Received",
+      "opened": 1779321600000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-21"
+  },
+  {
+   "tag": "035-283-11",
+   "cid": "035-283-11",
+   "addr": "144 N EVELYN DR",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "144 N EVELYN DR",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 77985,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 77985,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-283-11",
+      "addr": "144 N EVELYN DR",
+      "case": "COD2026-05093",
+      "status": "Review",
+      "opened": 1779321600000,
+      "what": "Chickens In Unpermitted Area (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "035-283-11",
+      "addr": "144 N EVELYN DR",
+      "case": "COD2026-05093",
+      "kind": "Chickens In Unpermitted Area (See Comment)",
+      "status": "Review",
+      "opened": 1779321600000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-21"
+  },
+  {
+   "tag": "126-131-33",
+   "cid": "126-131-33",
+   "addr": "640 S GAYMONT ST",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "640 S GAYMONT ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 157768,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 157768,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "126-131-33",
+      "addr": "640 S GAYMONT ST",
+      "case": "COD2026-05123",
+      "status": "Review",
+      "opened": 1779321600000,
+      "what": "Broken/Unsightly Fence (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-21"
+  },
+  {
+   "tag": "073-415-01",
+   "cid": "073-415-01",
+   "addr": "1503 E PINEWOOD AVE",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1503 E PINEWOOD AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 93763,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 93763,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "073-415-01",
+      "addr": "1503 E PINEWOOD AVE",
+      "case": "COD2026-04719",
+      "status": "Review",
+      "opened": 1778544000000,
+      "what": "Bins (See Comments)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "073-415-01",
+      "addr": "1503 E PINEWOOD AVE",
+      "case": "COD2026-05032",
+      "kind": "Trash Cans In Public View (See Comments)",
+      "status": "Closed",
+      "opened": 1779235200000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-20"
+  },
+  {
+   "tag": "127-071-15",
+   "cid": "127-071-15",
+   "addr": "2210 W LINCOLN AVE",
+   "zip": "92801",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2210 W LINCOLN AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92801",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 99366,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 99366,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "127-071-15",
+      "addr": "2210 W LINCOLN AVE",
+      "case": "COD2026-05035",
+      "status": "Received",
+      "opened": 1779235200000,
+      "what": "Landuse Regulation (See Email - Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-20"
+  },
+  {
+   "tag": "035-052-17",
+   "cid": "035-052-17",
+   "addr": "112 W LA VERNE ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "112 W LA VERNE ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 138548,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 138548,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-052-17",
+      "addr": "852 N ZEYN ST",
+      "case": "COD2026-04986",
+      "status": "Received",
+      "opened": 1779148800000,
+      "what": "Odor//Sanitization (See Comments)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-19"
+  },
+  {
+   "tag": "253-361-04",
+   "cid": "253-361-04",
+   "addr": "2523 E OSHKOSH AVE",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2523 E OSHKOSH AVE",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 67333,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 67333,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "253-361-04",
+      "addr": "2523 E OSHKOSH AVE",
+      "case": "COD2026-04978",
+      "status": "Received",
+      "opened": 1779148800000,
+      "what": "Remodeling Without Permit"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-19"
+  },
+  {
+   "tag": "034-261-19",
+   "cid": "034-261-19",
+   "addr": "426 W ALBERTA ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "426 W ALBERTA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 179989,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 179989,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "034-261-19",
+      "addr": "426 W ALBERTA ST",
+      "case": "COD2026-04969",
+      "status": "Review",
+      "opened": 1779148800000,
+      "what": "Overgrown Vegetation (See Email)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "034-261-19",
+      "addr": "426 W ALBERTA ST",
+      "case": "COD2026-04969",
+      "kind": "Overgrown Vegetation (See Email)",
+      "status": "Review",
+      "opened": 1779148800000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-19"
+  },
+  {
+   "tag": "251-101-13",
+   "cid": "251-101-13",
+   "addr": "715 S CLAUDINA ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "715 S CLAUDINA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 75274,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 75274,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "251-101-13",
+      "addr": "715 S CLAUDINA ST",
+      "case": "COD2026-04957",
+      "status": "Received",
+      "opened": 1779148800000,
+      "what": "Landuse Regulation (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-19"
+  },
+  {
+   "tag": "034-243-21",
+   "cid": "034-243-21",
+   "addr": "829 N CLEMENTINE ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "829 N CLEMENTINE ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 44611,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 44611,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "034-243-21",
+      "addr": "829 N CLEMENTINE ST",
+      "case": "COD2026-05013",
+      "status": "Received",
+      "opened": 1779148800000,
+      "what": "Trash Cans In The Alley All Of The Time"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "034-243-21",
+      "addr": "829 N CLEMENTINE ST",
+      "case": "COD2026-05013",
+      "kind": "Trash Cans In The Alley All Of The Time",
+      "status": "Received",
+      "opened": 1779148800000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-19"
+  },
+  {
+   "tag": "037-183-28",
+   "cid": "037-183-28",
+   "addr": "1243 E WILLOW ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1243 E WILLOW ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 78542,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 78542,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "037-183-28",
+      "addr": "1243 E WILLOW ST",
+      "case": "COD2026-04896",
+      "status": "Received",
+      "opened": 1778976000000,
+      "what": "Push Cart Vendor (Conf)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-17"
+  },
+  {
+   "tag": "134-362-24",
+   "cid": "134-362-24",
+   "addr": "1328 S FREMONT ST",
+   "zip": "92804",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1328 S FREMONT ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92804",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 79954,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 79954,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "134-362-24",
+      "addr": "1328 S FREMONT ST",
+      "case": "COD2026-04873",
+      "status": "Review",
+      "opened": 1778803200000,
+      "what": "Bld Permit"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-15"
+  },
+  {
+   "tag": "035-153-40",
+   "cid": "035-153-40",
+   "addr": "713 N TOPEKA ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "713 N TOPEKA ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 81289,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 81289,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "035-153-40",
+      "addr": "713 N TOPEKA ST",
+      "case": "COD2020-07898",
+      "status": "Received",
+      "opened": 1598511600000,
+      "what": "Expired Permit 01/01/18 (Bld2015-04339)"
+     },
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "",
+      "addr": "713 N TOPEKA ST",
+      "case": "COD2026-04865",
+      "status": "Received",
+      "opened": 1778803200000,
+      "what": "From Anaheim Anytime Request 10543039 For Topic Other (Code Enforcement)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-15"
+  },
+  {
+   "tag": "072-465-09",
+   "cid": "072-465-09",
+   "addr": "921 N FAIRVIEW ST",
+   "zip": "92801",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "921 N FAIRVIEW ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92801",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 64653,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 64653,
+   "score": 25,
+   "why": [
+    "open city code enforcement case"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "072-465-09",
+      "addr": "921 N FAIRVIEW ST",
+      "case": "COD2026-04843",
+      "status": "Received",
+      "opened": 1778716800000,
+      "what": "Oversized Vehicle (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-05-14"
+  },
+  {
+   "tag": "090-244-23",
+   "cid": "090-244-23",
+   "addr": "1863 S JANETTE LN",
+   "zip": "92802",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1863 S JANETTE LN",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92802",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 167839,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 167839,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "090-244-23",
+      "addr": "1863 S JANETTE LN",
+      "case": "COD2026-04784",
+      "status": "Review",
+      "opened": 1778630400000,
+      "what": "Substandard (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "090-244-23",
+      "addr": "1863 S JANETTE LN",
+      "case": "COD2026-04784",
+      "kind": "Substandard (See Comment)",
+      "status": "Review",
+      "opened": 1778630400000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-13"
+  },
+  {
+   "tag": "268-283-06",
+   "cid": "268-283-06",
+   "addr": "218 N CAROUSEL ST",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "218 N CAROUSEL ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 111054,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 111054,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "268-283-06",
+      "addr": "218 N CAROUSEL ST",
+      "case": "COD2026-04749",
+      "status": "Received",
+      "opened": 1778630400000,
+      "what": "Building Permit Required (See Email)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "268-283-06",
+      "addr": "218 N CAROUSEL ST",
+      "case": "COD2026-04749",
+      "kind": "Building Permit Required (See Email)",
+      "status": "Received",
+      "opened": 1778630400000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-13"
+  },
+  {
+   "tag": "082-342-01",
+   "cid": "082-342-01",
+   "addr": "1310 S PALM ST",
+   "zip": "92805",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "1310 S PALM ST",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92805",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 71986,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 71986,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "082-342-01",
+      "addr": "1310 S PALM ST",
+      "case": "COD2026-04723",
+      "status": "Received",
+      "opened": 1778544000000,
+      "what": "Unpermitted Garage And Storage Structures (See Email)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "082-342-01",
+      "addr": "1310 S PALM ST",
+      "case": "COD2026-04723",
+      "kind": "Unpermitted Garage And Storage Structures (See Email)",
+      "status": "Received",
+      "opened": 1778544000000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-12"
+  },
+  {
+   "tag": "253-512-08",
+   "cid": "253-512-08",
+   "addr": "2539 E LARK ELLEN LN",
+   "zip": "92806",
+   "county": "Orange County",
+   "muni": "Anaheim",
+   "owner": "",
+   "careof": "",
+   "mail": "2539 E LARK ELLEN LN",
+   "mail_city": "",
+   "mail_state": "CA",
+   "mail_zip": "92806",
+   "occ": null,
+   "landuse": null,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 152410,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 152410,
+   "score": 25,
+   "why": [
+    "open city code enforcement case",
+    "property complaint to the city in the last 12 months (Anaheim, Irvine)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open city code enforcement case",
+      "tag": "253-512-08",
+      "addr": "2539 E LARK ELLEN LN",
+      "case": "COD2026-04735",
+      "status": "Received",
+      "opened": 1778544000000,
+      "what": "Refuse & Waste (See Comment)"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [
+    "complaint_311"
+   ],
+   "tag_info": {
+    "complaint_311": [
+     {
+      "sig": "complaint_311",
+      "weight": 10,
+      "label": "property complaint to the city in the last 12 months (Anaheim, Irvine)",
+      "tag": "253-512-08",
+      "addr": "2539 E LARK ELLEN LN",
+      "case": "COD2026-04735",
+      "kind": "Refuse & Waste (See Comment)",
+      "status": "Received",
+      "opened": 1778544000000,
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-05-12"
   }
  ],
- "absentee_only": 78563
+ "absentee_only": 78579
 }

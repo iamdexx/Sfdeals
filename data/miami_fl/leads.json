@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-29",
- "updated": "2026-12-29T04:18:21Z",
- "count": 92945,
+ "updated": "2026-12-29T19:52:55Z",
+ "count": 92848,
  "hot": 11077,
  "leads": [
   {
@@ -53519,6 +53519,59 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-09-26"
+  },
+  {
+   "tag": "3050170260290",
+   "cid": "3050170260290",
+   "addr": "13324 SW 106 AVE",
+   "zip": "33176",
+   "county": "Miami-Dade County",
+   "muni": "Unincorporated County",
+   "owner": "LILY POND LLC",
+   "careof": "",
+   "mail": "180 N LASALLE ST 3RD FL",
+   "mail_city": "Chicago",
+   "mail_state": "IL",
+   "mail_zip": "60601",
+   "occ": null,
+   "landuse": "0101",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 4040,
+   "year": 1990,
+   "value": 632265,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-05",
+   "sale_price": 100100,
+   "home_state": "FL",
+   "mkt": 632265,
+   "score": 45,
+   "why": [
+    "absentee",
+    "out of state",
+    "foreclosure registry case (lender has started foreclosure)",
+    "investor owned"
+   ],
+   "signals": {
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "foreclosure registry case (lender has started foreclosure)",
+      "tag": "3050170260290",
+      "addr": "13324 SW 106 AVE",
+      "case": "202624000357",
+      "kind": "Foreclosure Registry                              ",
+      "status": "Open                                         ",
+      "opened": 1790308800000
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-09-25"
   },
   {
    "tag": "3031040050770",
@@ -148835,59 +148888,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-08-01"
-  },
-  {
-   "tag": "3022040220050",
-   "cid": "3022040220050",
-   "addr": "2080 NE 197 TER",
-   "zip": "33179",
-   "county": "Miami-Dade County",
-   "muni": "Unincorporated County",
-   "owner": "MIGUEL BUBIS",
-   "careof": "",
-   "mail": "2080 NE 197 TERR",
-   "mail_city": "North Miami Beach",
-   "mail_state": "FL",
-   "mail_zip": "33179",
-   "occ": null,
-   "landuse": "0101",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2749,
-   "year": 1959,
-   "value": 437056,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2011-12-30",
-   "sale_price": 510000,
-   "home_state": "FL",
-   "mkt": 437056,
-   "score": 40,
-   "why": [
-    "absentee",
-    "open building code violation (county)"
-   ],
-   "signals": {
-    "bldg_violation": [
-     {
-      "sig": "bldg_violation",
-      "weight": 20,
-      "label": "open building code violation (county)",
-      "tag": "3022040220050",
-      "addr": "2080 NE 197 TER",
-      "case": "20250240526",
-      "kind": "All Other Code Violations",
-      "opened": 1753920000000
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-07-31"
   }
  ],
- "absentee_only": 81868,
- "stale_since": "2026-12-29T04:18:21Z",
- "stale_reason": "source guard tripped: parcels:Miami-Dade County: error: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': [\"'outFields' parameter is invalid\"]}"
+ "absentee_only": 81771
 }

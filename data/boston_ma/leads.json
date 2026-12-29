@@ -1,9 +1,71 @@
 {
  "as_of": "2026-12-29",
- "updated": "2026-12-29T07:44:39Z",
+ "updated": "2026-12-29T19:41:13Z",
  "count": 32703,
- "hot": 603,
+ "hot": 607,
  "leads": [
+  {
+   "tag": "1001428000",
+   "cid": "1001428000",
+   "addr": "16 COPENGER ST",
+   "zip": "02120",
+   "county": "Suffolk County",
+   "muni": "Roxbury Crossing",
+   "owner": "HUANG XIAOLAN",
+   "careof": "",
+   "mail": "118 HIGHLAND ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02119",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2700,
+   "year": 1935,
+   "value": 1230200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1230200,
+   "score": 55,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "building condition fair (assessor)"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "16 COPENGER ST",
+      "zip": "02120",
+      "case": "BCS-00434901",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-29 10:15:36.303+00",
+      "date": "2026-12-29"
+     }
+    ],
+    "condition_fair": [
+     {
+      "sig": "condition_fair",
+      "weight": 15,
+      "label": "building condition fair (assessor)",
+      "value": "F - Fair"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
   {
    "tag": "1400051000",
    "cid": "1400051000",
@@ -271,11 +333,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00405750",
+      "case": "BCS-00399140",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-30 15:22:46.627+00",
-      "date": "2026-11-30"
+      "opened": "2026-11-23 13:00:54.105+00",
+      "date": "2026-11-23"
      },
      {
       "sig": "unsafe",
@@ -284,11 +346,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00399140",
+      "case": "BCS-00405750",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-23 13:00:54.105+00",
-      "date": "2026-11-23"
+      "opened": "2026-11-30 15:22:46.627+00",
+      "date": "2026-11-30"
      }
     ]
    },
@@ -1515,18 +1577,18 @@
       "tag": "",
       "addr": "27 GAYLORD ST",
       "zip": "02124",
-      "case": "BCS-00431525",
+      "case": "BCS-00434393",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-24 22:59:05.864+00",
-      "date": "2026-12-24"
+      "opened": "2026-12-28 19:48:46.308+00",
+      "date": "2026-12-28"
      }
     ]
    },
    "as_of": "2026-12-29",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-24"
+   "last_sig": "2026-12-28"
   },
   {
    "tag": "1700490000",
@@ -3153,51 +3215,6 @@
    "sale_price": null,
    "home_state": "MA",
    "mkt": 521300,
-   "score": 35,
-   "why": [
-    "absentee",
-    "building condition fair (assessor)"
-   ],
-   "signals": {
-    "condition_fair": [
-     {
-      "sig": "condition_fair",
-      "weight": 15,
-      "label": "building condition fair (assessor)",
-      "value": "F - Fair"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1001428000",
-   "cid": "1001428000",
-   "addr": "16 COPENGER ST",
-   "zip": "02120",
-   "county": "Suffolk County",
-   "muni": "Roxbury Crossing",
-   "owner": "HUANG XIAOLAN",
-   "careof": "",
-   "mail": "118 HIGHLAND ST",
-   "mail_city": "Boston",
-   "mail_state": "MA",
-   "mail_zip": "02119",
-   "occ": null,
-   "landuse": "R2",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2700,
-   "year": 1935,
-   "value": 1230200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1230200,
    "score": 35,
    "why": [
     "absentee",
@@ -6539,6 +6556,222 @@
    "tags": []
   },
   {
+   "tag": "0502438000",
+   "cid": "0502438000",
+   "addr": "112 CHARLES ST",
+   "zip": "02114",
+   "county": "Suffolk County",
+   "muni": "Boston",
+   "owner": "112 CHARLES STREET LLC",
+   "careof": "",
+   "mail": "92 HIGH ST UNIT",
+   "mail_city": "Medford",
+   "mail_state": "MA",
+   "mail_zip": "02155",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3326,
+   "year": 1890,
+   "value": 4346900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 4346900,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open unsafe structure report to the city (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 25,
+      "label": "open unsafe structure report to the city (311)",
+      "tag": "",
+      "addr": "112 CHARLES ST",
+      "zip": "02114",
+      "case": "BCS-00434646",
+      "kind": "Unsafe Structure",
+      "status": "In progress",
+      "opened": "2026-12-29 07:30:21.637+00",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "0202620360",
+   "cid": "0202620360",
+   "addr": "442 MAIN ST",
+   "zip": "02129",
+   "county": "Suffolk County",
+   "muni": "Charlestown",
+   "owner": "3SEAS LLC",
+   "careof": "",
+   "mail": "21 BAKER HILL DR",
+   "mail_city": "Hingham",
+   "mail_state": "MA",
+   "mail_zip": "02043",
+   "occ": null,
+   "landuse": "R1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1264,
+   "year": 1989,
+   "value": 1103100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1103100,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open unsafe structure report to the city (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 25,
+      "label": "open unsafe structure report to the city (311)",
+      "tag": "",
+      "addr": "442 MAIN ST",
+      "zip": "02129",
+      "case": "BCS-00434769",
+      "kind": "Unsafe Structure",
+      "status": "In progress",
+      "opened": "2026-12-29 09:09:32.116988+00",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "1703765000",
+   "cid": "1703765000",
+   "addr": "30 SANFORD ST",
+   "zip": "02126",
+   "county": "Suffolk County",
+   "muni": "Mattapan",
+   "owner": "BLESS MOVEMENT GROUP LLC",
+   "careof": "",
+   "mail": "118 HOLLINGSWORTH RD",
+   "mail_city": "Milton",
+   "mail_state": "MA",
+   "mail_zip": "02186",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2806,
+   "year": 1925,
+   "value": 831100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 831100,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open unsafe structure report to the city (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 25,
+      "label": "open unsafe structure report to the city (311)",
+      "tag": "",
+      "addr": "30 SANFORD ST",
+      "zip": "02126",
+      "case": "BCS-00433636",
+      "kind": "Unsafe Structure",
+      "status": "In progress",
+      "opened": "2026-12-28 12:15:14.185+00",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-28"
+  },
+  {
+   "tag": "1503149000",
+   "cid": "1503149000",
+   "addr": "85 AUCKLAND ST",
+   "zip": "02125",
+   "county": "Suffolk County",
+   "muni": "Dorchester",
+   "owner": "85 AUCKLAND STREET REALTY  TRUST",
+   "careof": "",
+   "mail": "2 SUMMER ST",
+   "mail_city": "Natick",
+   "mail_state": "MA",
+   "mail_zip": "01760",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 4002,
+   "year": 1910,
+   "value": 1763600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1763600,
+   "score": 30,
+   "why": [
+    "absentee",
+    "open unsafe structure report to the city (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 25,
+      "label": "open unsafe structure report to the city (311)",
+      "tag": "",
+      "addr": "85 AUCKLAND ST",
+      "zip": "02125",
+      "case": "BCS-00434289",
+      "kind": "Unsafe Structure",
+      "status": "In progress",
+      "opened": "2026-12-28 18:21:57.872+00",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-28"
+  },
+  {
    "tag": "0201261000",
    "cid": "0201261000",
    "addr": "530 MEDFORD ST",
@@ -6969,31 +7202,31 @@
    "tags": []
   },
   {
-   "tag": "1000629000",
-   "cid": "1000629000",
-   "addr": "72 CALUMET ST",
-   "zip": "02120",
+   "tag": "0101638000",
+   "cid": "0101638000",
+   "addr": "951 SARATOGA ST",
+   "zip": "02128",
    "county": "Suffolk County",
-   "muni": "Roxbury Crossing",
-   "owner": "SIX WHITTIER ROAD LLC",
+   "muni": "East Boston",
+   "owner": "951 SARATOGA LLC",
    "careof": "",
-   "mail": "58 GAINSBOROUGH ST",
-   "mail_city": "Boston",
+   "mail": "900 CUMMINGS CENTER",
+   "mail_city": "Beverly",
    "mail_state": "MA",
-   "mail_zip": "02115",
+   "mail_zip": "01915",
    "occ": null,
    "landuse": "R3",
    "units": 1,
    "sqft": null,
-   "res_sqft": 4448,
-   "year": 1885,
-   "value": 2156500,
+   "res_sqft": 3114,
+   "year": 1900,
+   "value": 1373900,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "MA",
-   "mkt": 2156500,
+   "mkt": 1373900,
    "score": 25,
    "why": [
     "absentee",
@@ -7007,46 +7240,20 @@
       "weight": 20,
       "label": "open housing complaint to city inspectors (311)",
       "tag": "",
-      "addr": "72 CALUMET ST",
-      "zip": "02120",
-      "case": "BCS-00431911",
-      "kind": "Insufficient Heat",
+      "addr": "951 SARATOGA ST",
+      "zip": "02128",
+      "case": "BCS-00433720",
+      "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-25 19:58:07.39+00",
-      "date": "2026-12-25"
-     },
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "72 CALUMET ST",
-      "zip": "02120",
-      "case": "BCS-00432417",
-      "kind": "Insufficient Heat",
-      "status": "In progress",
-      "opened": "2026-12-26 16:09:46.662+00",
-      "date": "2026-12-26"
-     },
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "72 CALUMET ST",
-      "zip": "02120",
-      "case": "BCS-00431913",
-      "kind": "Insufficient Heat",
-      "status": "In progress",
-      "opened": "2026-12-25 20:09:28.446+00",
-      "date": "2026-12-25"
+      "opened": "2026-12-28 13:13:48.571+00",
+      "date": "2026-12-28"
      }
     ]
    },
    "as_of": "2026-12-29",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-26"
+   "last_sig": "2026-12-28"
   },
   {
    "tag": "2007564000",
@@ -7103,6 +7310,60 @@
    "last_sig": "2026-12-25"
   },
   {
+   "tag": "1000629000",
+   "cid": "1000629000",
+   "addr": "72 CALUMET ST",
+   "zip": "02120",
+   "county": "Suffolk County",
+   "muni": "Roxbury Crossing",
+   "owner": "SIX WHITTIER ROAD LLC",
+   "careof": "",
+   "mail": "58 GAINSBOROUGH ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02115",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 4448,
+   "year": 1885,
+   "value": 2156500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 2156500,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "72 CALUMET ST",
+      "zip": "02120",
+      "case": "BCS-00431913",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-25 20:09:28.446+00",
+      "date": "2026-12-25"
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-25"
+  },
+  {
    "tag": "1702917000",
    "cid": "1702917000",
    "addr": "74 MORA ST",
@@ -7145,7 +7406,7 @@
       "zip": "02124",
       "case": "BCS-00430702",
       "kind": "Unsatisfactory Living Conditions",
-      "status": "In progress",
+      "status": "Needs Reallocation",
       "opened": "2026-12-24 02:09:22.597+00",
       "date": "2026-12-24"
      }
@@ -7155,60 +7416,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-24"
-  },
-  {
-   "tag": "1704552000",
-   "cid": "1704552000",
-   "addr": "68 BURT ST",
-   "zip": "02124",
-   "county": "Suffolk County",
-   "muni": "Dorchester",
-   "owner": "68 BURT STREET LLC",
-   "careof": "",
-   "mail": "17 PARKMAN ST",
-   "mail_city": "Dorchester",
-   "mail_state": "MA",
-   "mail_zip": "02122",
-   "occ": null,
-   "landuse": "R3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3870,
-   "year": 1905,
-   "value": 1087100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1087100,
-   "score": 25,
-   "why": [
-    "absentee",
-    "open housing complaint to city inspectors (311)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_complaint": [
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "68 BURT ST",
-      "zip": "02124",
-      "case": "BCS-00428914",
-      "kind": "Insufficient Heat",
-      "status": "In progress",
-      "opened": "2026-12-22 11:07:14.494+00",
-      "date": "2026-12-22"
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-22"
   },
   {
    "tag": "M165_096 422 210",
@@ -27058,5 +27265,5 @@
    "tags": []
   }
  ],
- "absentee_only": 32100
+ "absentee_only": 32096
 }
