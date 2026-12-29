@@ -209,9 +209,36 @@ def date_fallback(s, rows, seen, today):
             r["date"], r["date_src"] = d, mode
 
 
+def ranged_rows(s, shared):
+    """Fetch a shared ArcGIS query once and apply the configured string range locally (Detroit blight_tickets)."""
+    spec = s.get("local_range")
+    if not spec:
+        yield from source_rows(s)
+        return
+    k = spec["group"]
+    if k not in shared:
+        try:
+            shared[k] = list(source_rows(s))
+        except Exception as e:  # noqa: BLE001  every slice of this group fails; do not repeat the same failed query
+            shared[k] = e
+    data = shared[k]
+    if isinstance(data, Exception):
+        raise data
+    for a in data:
+        v = a.get(spec["field"])
+        if v is None:
+            continue
+        if "ge" in spec and v < spec["ge"]:
+            continue
+        if "lt" in spec and v >= spec["lt"]:
+            continue
+        yield a
+
+
 def run(key):
     cfg = metros.METROS[key]
     out, failed = [], []
+    shared = {}
     today = dt.date.today().isoformat()
     first_seen = {}                      # "sig|tag or addr|case" -> first run date, only for signals with date_fallback: first_seen
     fs_old, fs_names = load("first_seen.json", {}) or {}, set()
@@ -220,7 +247,7 @@ def run(key):
             src = f"signal:{c['name']}:{s.get('source', s['name'])}"
             n_trip = len(util.TRIPPED.get(util.MARKET, []))
             try:
-                got = [r for r in (row(a, s) for a in source_rows(s)) if keep(r, s)]
+                got = [r for r in (row(a, s) for a in ranged_rows(s, shared)) if keep(r, s)]
                 if s.get("date_fallback") == "first_seen":
                     fs_names.add(s["name"])
                     seen = {k: v for k, v in fs_old.items() if k.split("|", 1)[0] == s["name"]}

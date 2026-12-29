@@ -101,7 +101,12 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id < '1200'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "lt": "1200"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -120,7 +125,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '1200' AND parcel_id < '1500'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "1200",
+      "lt": "1500"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -139,7 +150,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '1500' AND parcel_id < '1700'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "1500",
+      "lt": "1700"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -158,7 +175,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '1700' AND parcel_id < '2100'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "1700",
+      "lt": "2100"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -177,7 +200,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2100' AND parcel_id < '2105'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2100",
+      "lt": "2105"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -196,7 +225,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2105' AND parcel_id < '2201'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2105",
+      "lt": "2201"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -215,7 +250,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2201' AND parcel_id < '2207'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2201",
+      "lt": "2207"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -234,7 +275,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2209' AND parcel_id < '2213'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2209",
+      "lt": "2213"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -253,7 +300,13 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2207' AND parcel_id < '2209'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2207",
+      "lt": "2209"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
@@ -272,7 +325,12 @@
      "weight": 25,
      "label": "unpaid blight ticket for the building, in collections (city)",
      "url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/blight_tickets/FeatureServer/0",
-     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209')) AND parcel_id >= '2213'",
+     "where": "(collection_status = 'In Collections' AND amt_balance_due >= 100 AND ticket_issued_date >= DATE '2025-01-01' AND ticket_issued_date <= DATE '2026-12-31' AND ordinance_law IN ('8-15-113','8-15-201(b)','8-15-205','8-17-21(5)','8-17-21(1)','8-17-21(7)','8-17-21(8)','8-15-37','8-15-39(a)1','8-15-42(a)','8-15-206','8-15-209'))",
+     "local_range": {
+      "group": "wayne-blight",
+      "field": "parcel_id",
+      "ge": "2213"
+     },
      "map": {
       "tag": "parcel_id",
       "addr": "address",
