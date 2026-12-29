@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-29",
- "updated": "2026-12-29T19:44:28Z",
- "count": 41051,
- "hot": 4027,
+ "updated": "2026-12-29T20:07:34Z",
+ "count": 41052,
+ "hot": 4028,
  "leads": [
   {
    "tag": "47012",
@@ -4501,71 +4501,6 @@
    "last_sig": "2025-08-11"
   },
   {
-   "tag": "135895",
-   "cid": "135895",
-   "addr": "4145 FOREST AVE",
-   "zip": "",
-   "county": "Kansas City, MO",
-   "muni": "",
-   "owner": "Drummond Bill",
-   "careof": "",
-   "mail": "4145 FOREST",
-   "mail_city": "Kansas City",
-   "mail_state": "MO",
-   "mail_zip": "64110",
-   "occ": null,
-   "landuse": 1111,
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 8812,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MO",
-   "mkt": 8812,
-   "score": 65,
-   "why": [
-    "absentee",
-    "dangerous building case (city)",
-    "open nuisance case: weeds, trash or junk (city)"
-   ],
-   "signals": {
-    "dangerous": [
-     {
-      "sig": "dangerous",
-      "weight": 45,
-      "label": "dangerous building case (city)",
-      "tag": "135895",
-      "addr": "4145 FOREST AVE",
-      "case": "NPDDB-2025-00198",
-      "kind": "NPD - Dangerous Buildings",
-      "status": "In-Violation",
-      "opened": 1753431028000
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "open nuisance case: weeds, trash or junk (city)",
-      "tag": "135895",
-      "addr": "4145 FOREST AVE",
-      "case": "NPD-2021-02201",
-      "kind": "NPD - Property Violations",
-      "status": "In-Violation",
-      "opened": 1620726695000
-     }
-    ]
-   },
-   "as_of": "2026-12-29",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-07-25"
-  },
-  {
    "tag": "10988",
    "cid": "10988",
    "addr": "3200 E 12TH ST",
@@ -7972,7 +7907,7 @@
       "addr": "2700 E 78TH TER",
       "case": "NPD-2026-19468",
       "kind": "NPD - Property Violations",
-      "status": "Case Pending",
+      "status": "Pending Investigation",
       "opened": 1798477752000
      }
     ]
@@ -78936,6 +78871,57 @@
       "kind": "NPD - Property Violations",
       "status": "In-Violation",
       "opened": 1620737315000
+     }
+    ]
+   },
+   "as_of": "2026-12-29",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2021-05-11"
+  },
+  {
+   "tag": "135895",
+   "cid": "135895",
+   "addr": "4145 FOREST AVE",
+   "zip": "",
+   "county": "Kansas City, MO",
+   "muni": "",
+   "owner": "Drummond Bill",
+   "careof": "",
+   "mail": "4145 FOREST",
+   "mail_city": "Kansas City",
+   "mail_state": "MO",
+   "mail_zip": "64110",
+   "occ": null,
+   "landuse": 1111,
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 8812,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MO",
+   "mkt": 8812,
+   "score": 35,
+   "why": [
+    "absentee",
+    "open nuisance case: weeds, trash or junk (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "open nuisance case: weeds, trash or junk (city)",
+      "tag": "135895",
+      "addr": "4145 FOREST AVE",
+      "case": "NPD-2021-02201",
+      "kind": "NPD - Property Violations",
+      "status": "In-Violation",
+      "opened": 1620726695000
      }
     ]
    },
