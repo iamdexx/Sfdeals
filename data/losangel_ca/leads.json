@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T01:56:56Z",
+ "updated": "2026-12-30T05:05:20Z",
  "count": 78187,
  "hot": 42599,
  "leads": [
@@ -121448,6 +121448,75 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "4327019009",
+   "cid": "4327019009",
+   "addr": "1746 ENSLEY AVE",
+   "zip": "90024",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1820,
+   "year": 1926,
+   "value": 386384,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 386384,
+   "score": 63,
+   "why": [
+    "absentee",
+    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "taxdefault": [
+     {
+      "sig": "taxdefault",
+      "weight": 35,
+      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
+      "tag": "4327019009",
+      "addr": "",
+      "owed": 93698.6,
+      "since": "2024",
+      "defaults": "005"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "1746 ENSLEY AVE",
+      "zip": "90024",
+      "request": "Private Property Violation",
+      "opened": "2026-12-29T18:05:08.000",
+      "case": "06055343",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "2421030005",
    "cid": "2421030005",
    "addr": "10805 SARAH ST",
@@ -159116,56 +159185,6 @@
       "owed": 11104.62,
       "since": "2026",
       "defaults": "001"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-01-01"
-  },
-  {
-   "tag": "6287001021",
-   "cid": "6287001021",
-   "addr": "10248 PANGBORN AVE",
-   "zip": "90241",
-   "county": "Los Angeles County",
-   "muni": "Downey Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1642,
-   "year": 1953,
-   "value": 216648,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 216648,
-   "score": 55,
-   "why": [
-    "absentee",
-    "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)"
-   ],
-   "signals": {
-    "taxdefault": [
-     {
-      "sig": "taxdefault",
-      "weight": 35,
-      "label": "tax defaulted (on the Treasurer-Tax Collector's defaulted roll)",
-      "tag": "6287001021",
-      "addr": "",
-      "owed": 2238.67,
-      "since": "2026",
-      "defaults": "003"
      }
     ]
    },
