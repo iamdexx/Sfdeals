@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T19:14:23Z",
- "count": 127543,
- "hot": 4349,
+ "updated": "2026-12-30T07:31:53Z",
+ "count": 127545,
+ "hot": 4350,
  "leads": [
   {
    "tag": "0200524000100050000",
@@ -21388,6 +21388,51 @@
    "sale_price": 1025000,
    "home_state": "NY",
    "mkt": 955555,
+   "score": 55,
+   "why": [
+    "absentee",
+    "property taxes in arrears (town)"
+   ],
+   "signals": {
+    "arrears": [
+     {
+      "sig": "arrears",
+      "weight": 35,
+      "label": "property taxes in arrears (town)",
+      "value": "ARREARS"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "0200831000400021000",
+   "cid": "0200831000400021000",
+   "addr": "511 MONTAUK HWY",
+   "zip": "11940",
+   "county": "Suffolk County (Brookhaven)",
+   "muni": "East Moriches",
+   "owner": "KING CHARLES",
+   "careof": "",
+   "mail": "PO BOX 561",
+   "mail_city": "East Moriches",
+   "mail_state": "NY",
+   "mail_zip": "11940",
+   "occ": null,
+   "landuse": "220",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 810000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2024-06-11",
+   "sale_price": null,
+   "home_state": "NY",
+   "mkt": 810000,
    "score": 55,
    "why": [
     "absentee",
@@ -74448,52 +74493,6 @@
    "tags": []
   },
   {
-   "tag": "0200831000400021000",
-   "cid": "0200831000400021000",
-   "addr": "511 MONTAUK HWY",
-   "zip": "11940",
-   "county": "Suffolk County (Brookhaven)",
-   "muni": "East Moriches",
-   "owner": "SAYVILLE PROPERTIES INC",
-   "careof": "",
-   "mail": "10 SEAVIEW LN",
-   "mail_city": "Center Moriches",
-   "mail_state": "NY",
-   "mail_zip": "11934",
-   "occ": null,
-   "landuse": "220",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 810000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2024-06-11",
-   "sale_price": null,
-   "home_state": "NY",
-   "mkt": 810000,
-   "score": 40,
-   "why": [
-    "absentee",
-    "property taxes in arrears (town)",
-    "investor owned"
-   ],
-   "signals": {
-    "arrears": [
-     {
-      "sig": "arrears",
-      "weight": 35,
-      "label": "property taxes in arrears (town)",
-      "value": "ARREARS"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": []
-  },
-  {
    "tag": "0200617000300006001",
    "cid": "0200617000300006001",
    "addr": "512 SLEEPY HOLLOW DR",
@@ -77396,13 +77395,13 @@
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 600000,
+   "value": 644445,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "2024-04-19",
    "sale_price": 567000,
    "home_state": "NY",
-   "mkt": 600000,
+   "mkt": 644445,
    "score": 40,
    "why": [
     "prior year taxes unpaid (town)"
@@ -108145,8 +108144,8 @@
    "value": 933334,
    "tax_bal": 0,
    "vac_year": 0,
-   "sale_date": "2026-10-16",
-   "sale_price": null,
+   "sale_date": "2008-08-13",
+   "sale_price": 637540,
    "home_state": "NY",
    "mkt": 933334,
    "score": 35,
@@ -114372,5 +114371,7 @@
    "tags": []
   }
  ],
- "absentee_only": 123194
+ "absentee_only": 123195,
+ "stale_since": "2026-12-30T07:31:53Z",
+ "stale_reason": "heartbeat pull did not succeed (outcome=failure; failed, crashed or timed out)"
 }
