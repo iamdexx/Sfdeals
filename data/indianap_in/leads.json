@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T05:13:54Z",
- "count": 74193,
- "hot": 7969,
+ "updated": "2026-12-30T06:41:33Z",
+ "count": 74192,
+ "hot": 7968,
  "leads": [
   {
    "tag": "1016424",
@@ -90855,56 +90855,6 @@
    "last_sig": "2026-07-07"
   },
   {
-   "tag": "1088869",
-   "cid": "1088869",
-   "addr": "1415 N LINWOOD AVE",
-   "zip": "46201",
-   "county": "Marion County",
-   "muni": "Indianapolis",
-   "owner": "VICENTE, JUAN, , ,",
-   "careof": "",
-   "mail": "1415 N LINWOOD AVE",
-   "mail_city": "Indianapolis",
-   "mail_state": "IN",
-   "mail_zip": "46201",
-   "occ": null,
-   "landuse": "RES ONE FAMILY PLATTED LOT-510",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 109200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "IN",
-   "mkt": 109200,
-   "score": 45,
-   "why": [
-    "at county tax sale, owner can still redeem"
-   ],
-   "signals": {
-    "taxsale": [
-     {
-      "sig": "taxsale",
-      "weight": 45,
-      "label": "at county tax sale, owner can still redeem",
-      "tag": "1088869",
-      "addr": "",
-      "status": "Sold",
-      "tax_year": "2025 PAYABLE 2026",
-      "min_bid": 6970,
-      "status_date": 1783382400000
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-07"
-  },
-  {
    "tag": "1041702",
    "cid": "1041702",
    "addr": "1415 W 25TH ST",
@@ -138091,6 +138041,53 @@
       "tag": "1079381",
       "addr": "2824 WASHINGTON BLVD",
       "status": "Abandoned"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "9009762",
+   "cid": "9009762",
+   "addr": "2825 COLLIER ST",
+   "zip": "46241",
+   "county": "Marion County",
+   "muni": "Indianapolis",
+   "owner": "WHITE, CONNIE, , ,",
+   "careof": "",
+   "mail": "455 N BERWICK AVE",
+   "mail_city": "Indianapolis",
+   "mail_state": "IN",
+   "mail_zip": "46222",
+   "occ": null,
+   "landuse": "RES ONE FAMILY PLATTED LOT-510",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 54100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "IN",
+   "mkt": 54100,
+   "score": 40,
+   "why": [
+    "absentee",
+    "on the city abandoned and vacant list"
+   ],
+   "signals": {
+    "abandoned": [
+     {
+      "sig": "abandoned",
+      "weight": 20,
+      "label": "on the city abandoned and vacant list",
+      "tag": "9009762",
+      "addr": "2825 COLLIER ST",
+      "status": "Vacant"
      }
     ]
    },

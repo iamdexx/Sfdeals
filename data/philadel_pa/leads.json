@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T05:02:34Z",
- "count": 149749,
- "hot": 22717,
+ "updated": "2026-12-30T06:36:39Z",
+ "count": 149759,
+ "hot": 22725,
  "leads": [
   {
    "tag": "252456300",
@@ -12722,92 +12722,6 @@
    "score_raw": 120
   },
   {
-   "tag": "242083700",
-   "cid": "242083700",
-   "addr": "3426 WALLACE ST",
-   "zip": "19104",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "HAWES MARWAN",
-   "careof": "",
-   "mail": "1014 BORBECK AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19111",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1459,
-   "year": 1920,
-   "value": 129500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-09-11",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 129500,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "242083700",
-      "addr": "3426 WALLACE ST",
-      "case": "CF-2023-087706",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2023-08-28"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "242083700",
-      "addr": "3426 WALLACE ST",
-      "case": "CF-2026-110890",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1014556368&hash=711525AE1CFC5F82EB14ABE27722D3172AE97669B95FDF0BC943BAF739772030",
-      "date": "2026-08-20"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "242083700",
-      "addr": "3426 WALLACE ST",
-      "kind": "ROW 3 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29",
-   "score_raw": 120
-  },
-  {
    "tag": "243212100",
    "cid": "243212100",
    "addr": "3803 CAMBRIDGE ST",
@@ -17826,6 +17740,78 @@
       "tag": "871544680",
       "addr": "3320 KENSINGTON AVE",
       "kind": "ROW W-OFF/STR 2STY MASONR",
+      "date": "2026-12-29"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29",
+   "score_raw": 115
+  },
+  {
+   "tag": "242083700",
+   "cid": "242083700",
+   "addr": "3426 WALLACE ST",
+   "zip": "19104",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "HAWES MARWAN",
+   "careof": "",
+   "mail": "1014 BORBECK AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19111",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1459,
+   "year": 1920,
+   "value": 129500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-09-11",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 129500,
+   "score": 100,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "242083700",
+      "addr": "3426 WALLACE ST",
+      "case": "CF-2023-087706",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2023-08-28"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "242083700",
+      "addr": "3426 WALLACE ST",
+      "kind": "ROW 3 STY MASONRY",
       "date": "2026-12-29"
      }
     ],
@@ -28378,28 +28364,6 @@
       "label": "open vacant property violation (L&I)",
       "tag": "324080000",
       "addr": "2734 W MONTGOMERY AVE",
-      "case": "CF-2026-168580",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": null,
-      "date": "2026-12-21"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "324080000",
-      "addr": "2734 W MONTGOMERY AVE",
-      "case": "CF-2026-168580",
-      "kind": "VACANT & OPEN PROPERTIES",
-      "link": null,
-      "date": "2026-12-21"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "324080000",
-      "addr": "2734 W MONTGOMERY AVE",
       "case": "CF-2026-168586",
       "kind": "VACANT STRUCTURE & LAND",
       "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1038697060&hash=ABB30CB44EAB7B5A795E476070183B71645759C49571873055F41360C9102EC8",
@@ -29395,6 +29359,98 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "331316000",
       "addr": "3101 REACH ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29",
+   "score_raw": 105
+  },
+  {
+   "tag": "331324800",
+   "cid": "331324800",
+   "addr": "3148 G ST",
+   "zip": "19134",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "ADELEKHAN ADERONKE",
+   "careof": "",
+   "mail": "1412 MASSACHUSETTS AVE",
+   "mail_city": "Washington Dc",
+   "mail_state": "DC",
+   "mail_zip": "20003",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1120,
+   "year": 1920,
+   "value": 68300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2016-10-28",
+   "sale_price": 19000,
+   "home_state": "PA",
+   "mkt": 68300,
+   "score": 100,
+   "why": [
+    "absentee",
+    "out of state",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "331324800",
+      "addr": "3148 G ST",
+      "case": "CF-2025-135376",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947794703&hash=784E9A91468BC147506C2C936A146F93C2ED932FFEBC575EDB465F2574CA8FD3",
+      "date": "2025-12-19"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "331324800",
+      "addr": "3148 G ST",
+      "case": "CF-2025-135376",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947794703&hash=784E9A91468BC147506C2C936A146F93C2ED932FFEBC575EDB465F2574CA8FD3",
+      "date": "2025-12-19"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "331324800",
+      "addr": "3148 G ST",
+      "owed": 1766.65,
+      "years": 4,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "331324800",
+      "addr": "3148 G ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
@@ -37409,6 +37465,7 @@
    "why": [
     "absentee",
     "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
     "back taxes owed 3+ years, no payment plan (city list, June 2022)",
     "likely vacant building (city vacancy indicators)"
    ],
@@ -37422,6 +37479,52 @@
       "addr": "1952 W GODFREY AVE",
       "case": "CF-2026-038346",
       "kind": "UNSAFE STRUCTURE",
+      "date": "2026-04-21"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171288300",
+      "addr": "1952 W GODFREY AVE",
+      "case": "CF-2026-038346",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=984179038&hash=34134C0AC3C3C7EA615DAE335671C329BD13FF163F8CB341FF1B4C93AC57B7EF",
+      "date": "2026-04-21"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171288300",
+      "addr": "1952 W GODFREY AVE",
+      "case": "CF-2026-038346",
+      "kind": "EXTERIOR WALLS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=984179038&hash=34134C0AC3C3C7EA615DAE335671C329BD13FF163F8CB341FF1B4C93AC57B7EF",
+      "date": "2026-04-21"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171288300",
+      "addr": "1952 W GODFREY AVE",
+      "case": "CF-2026-038346",
+      "kind": "WOOD COMPONENTS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=984179038&hash=34134C0AC3C3C7EA615DAE335671C329BD13FF163F8CB341FF1B4C93AC57B7EF",
+      "date": "2026-04-21"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171288300",
+      "addr": "1952 W GODFREY AVE",
+      "case": "CF-2026-038346",
+      "kind": "ARCHITECT/ENGINEER SERVICES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=984179038&hash=34134C0AC3C3C7EA615DAE335671C329BD13FF163F8CB341FF1B4C93AC57B7EF",
       "date": "2026-04-21"
      }
     ],
@@ -42931,90 +43034,6 @@
       "tag": "243213700",
       "addr": "3835 CAMBRIDGE ST",
       "kind": "ROW 3 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "243052800",
-   "cid": "243052800",
-   "addr": "3836 FOLSOM ST",
-   "zip": "19104",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "PONDER ERIC",
-   "careof": "",
-   "mail": "3836 FOLSOM ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19104",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1026,
-   "year": 1925,
-   "value": 60500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2005-11-11",
-   "sale_price": 17500,
-   "home_state": "PA",
-   "mkt": 60500,
-   "score": 100,
-   "why": [
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "243052800",
-      "addr": "3836 FOLSOM ST",
-      "case": "668299",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2018-12-22"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "243052800",
-      "addr": "3836 FOLSOM ST",
-      "case": "CF-2025-137428",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=949997416&hash=18CCCB1C11E2C3CB45828776BADF8E6CFA9B9F7F2386AD66EEEF040544904B5A",
-      "date": "2025-12-29"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "243052800",
-      "addr": "3836 FOLSOM ST",
-      "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
     ],
@@ -53505,6 +53524,76 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "243052800",
+   "cid": "243052800",
+   "addr": "3836 FOLSOM ST",
+   "zip": "19104",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "PONDER ERIC",
+   "careof": "",
+   "mail": "3836 FOLSOM ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19104",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1026,
+   "year": 1925,
+   "value": 60500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2005-11-11",
+   "sale_price": 17500,
+   "home_state": "PA",
+   "mkt": 60500,
+   "score": 95,
+   "why": [
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "243052800",
+      "addr": "3836 FOLSOM ST",
+      "case": "668299",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2018-12-22"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "243052800",
+      "addr": "3836 FOLSOM ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "243220400",
    "cid": "243220400",
    "addr": "3862 W GIRARD AVE",
@@ -54675,6 +54764,140 @@
       "weight": 35,
       "label": "sealed or structurally compromised (assessor exterior condition)",
       "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "602020400",
+   "cid": "602020400",
+   "addr": "5124 RANSTEAD ST",
+   "zip": "19139",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "CINTRON REGINALD LAMONT",
+   "careof": "",
+   "mail": "1501 N UBER ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19121",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1050,
+   "year": 1925,
+   "value": 157600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2014-06-02",
+   "sale_price": 10000,
+   "home_state": "PA",
+   "mkt": 157600,
+   "score": 95,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2022-028901",
+      "kind": "ALTER INTERIOR PORTION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=926568387&hash=8A1936DF68347939E85E248BE4733E7048C753B07C97FA09E6A3B3D7F3B0DBC4",
+      "date": "2022-04-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2022-028901",
+      "kind": "INTERIOR DEMOLITION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=926568387&hash=8A1936DF68347939E85E248BE4733E7048C753B07C97FA09E6A3B3D7F3B0DBC4",
+      "date": "2022-04-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2022-028901",
+      "kind": "ALTER EXISTING PLUMBING",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=926568387&hash=8A1936DF68347939E85E248BE4733E7048C753B07C97FA09E6A3B3D7F3B0DBC4",
+      "date": "2022-04-06"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2024-003243",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
+      "date": "2024-01-11"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2024-003243",
+      "kind": "VACANT PROPERTIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
+      "date": "2024-01-11"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "case": "CF-2024-003243",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
+      "date": "2024-01-11"
+     }
+    ],
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "owed": 4185.05,
+      "years": 8,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "602020400",
+      "addr": "5124 RANSTEAD ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
      }
     ]
    },
@@ -71221,28 +71444,6 @@
       "label": "open vacant property violation (L&I)",
       "tag": "161104400",
       "addr": "2226 N BANCROFT ST",
-      "case": "CF-2026-156840",
-      "kind": "VACANT & OPEN PROPERTIES",
-      "link": null,
-      "date": "2026-11-20"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "161104400",
-      "addr": "2226 N BANCROFT ST",
-      "case": "CF-2026-156840",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": null,
-      "date": "2026-11-20"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "161104400",
-      "addr": "2226 N BANCROFT ST",
       "case": "CF-2026-156846",
       "kind": "VACANT STRUCTURE & LAND",
       "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1032935602&hash=26A29E31FAC4BB94BB3ACD806E0A9A6777AF8A0713DE54036F3628C4C1F48800",
@@ -79391,7 +79592,7 @@
       "addr": "1238 S SAINT BERNARD ST",
       "case": "CF-2026-032468",
       "kind": "VACANT & OPEN",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=979515787&hash=E909DFD7FC91A458ACD6579840DEE7335C25C22E1A62DEEA1370FD3A417CD2ED",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1039535911&hash=5B5F2086B907E0E74AABB45A82B0EB145E71E573670E0FCEB32CE91637CE1436",
       "date": "2026-04-08"
      }
     ],
@@ -116294,7 +116495,6 @@
    "why": [
     "absentee",
     "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
     "likely vacant building (city vacancy indicators)"
    ],
    "signals": {
@@ -116307,52 +116507,6 @@
       "addr": "2509 N REESE ST",
       "case": "CF-2023-109042",
       "kind": "UNSAFE STRUCTURE",
-      "date": "2023-10-18"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884343995",
-      "addr": "2509 N REESE ST",
-      "case": "CF-2023-109042",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855404150&hash=59439837607FD9D61A2A339FD76C4D6ABE751A8868CF495E35C4D9F812966E79",
-      "date": "2023-10-18"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884343995",
-      "addr": "2509 N REESE ST",
-      "case": "CF-2023-109042",
-      "kind": "ARCHITECT/ENGINEER SERVICES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855404150&hash=59439837607FD9D61A2A339FD76C4D6ABE751A8868CF495E35C4D9F812966E79",
-      "date": "2023-10-18"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884343995",
-      "addr": "2509 N REESE ST",
-      "case": "CF-2023-109042",
-      "kind": "EXTERIOR WALLS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855404150&hash=59439837607FD9D61A2A339FD76C4D6ABE751A8868CF495E35C4D9F812966E79",
-      "date": "2023-10-18"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884343995",
-      "addr": "2509 N REESE ST",
-      "case": "CF-2023-109042",
-      "kind": "ROOF DEFICIENCIES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855404150&hash=59439837607FD9D61A2A339FD76C4D6ABE751A8868CF495E35C4D9F812966E79",
       "date": "2023-10-18"
      }
     ],
@@ -126300,6 +126454,28 @@
       "label": "open vacant property violation (L&I)",
       "tag": "273146900",
       "addr": "5021 WOODLAND AVE",
+      "case": "CF-2026-170620",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": null,
+      "date": "2026-12-29"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "273146900",
+      "addr": "5021 WOODLAND AVE",
+      "case": "CF-2026-170620",
+      "kind": "VACANT & OPEN PROPERTIES",
+      "link": null,
+      "date": "2026-12-29"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "273146900",
+      "addr": "5021 WOODLAND AVE",
       "case": "CF-2025-003385",
       "kind": "VACANT STRUCTURE & LAND",
       "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855540080&hash=BF6D2C64D6E41C8C7F615BB68C01BE2D8C9BF52A6E1700CFB7ACDB035FF83B7D",
@@ -126315,17 +126491,6 @@
       "kind": "VACANT PROPERTIES- BLIGHTED CONDITION",
       "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855540080&hash=BF6D2C64D6E41C8C7F615BB68C01BE2D8C9BF52A6E1700CFB7ACDB035FF83B7D",
       "date": "2025-01-16"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "273146900",
-      "addr": "5021 WOODLAND AVE",
-      "case": "CF-2025-094797",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=911353905&hash=9EF591692BB896D01456A36F3C8885A2A332A5743E03191AED5D38B995B0A756",
-      "date": "2025-09-02"
      }
     ],
     "vacant_bldg": [
@@ -145988,7 +146153,6 @@
     "absentee",
     "out of state",
     "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
     "likely vacant building (city vacancy indicators)",
     "investor owned"
    ],
@@ -146002,41 +146166,6 @@
       "addr": "2227 N 21ST ST",
       "case": "621258",
       "kind": "UNSAFE STRUCTURE",
-      "date": "2018-02-06"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "162175800",
-      "addr": "2227 N 21ST ST",
-      "case": "621258",
-      "kind": "EXTERIOR STRUCT UNSAFE COND 7",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855309037&hash=3A8BF9A5C86E2DE9F299761F9A7F4F07E181AE33EA218DAAC9DFADA2D17290C1",
-      "date": "2018-02-06"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "162175800",
-      "addr": "2227 N 21ST ST",
-      "case": "621258",
-      "kind": "ARCHITECT/ENGINEER SERVICES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855309037&hash=3A8BF9A5C86E2DE9F299761F9A7F4F07E181AE33EA218DAAC9DFADA2D17290C1",
-      "date": "2018-02-06"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "162175800",
-      "addr": "2227 N 21ST ST",
-      "case": "621258",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855309037&hash=3A8BF9A5C86E2DE9F299761F9A7F4F07E181AE33EA218DAAC9DFADA2D17290C1",
       "date": "2018-02-06"
      }
     ],
@@ -147706,105 +147835,6 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "324080400",
       "addr": "2742 W MONTGOMERY AVE",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "071116100",
-   "cid": "071116100",
-   "addr": "2805 MUTTER ST",
-   "zip": "19133",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "PEREZ CHRISTIAN",
-   "careof": "",
-   "mail": "4739 TAMPA ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19120",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 840,
-   "year": 1935,
-   "value": 66600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-06-05",
-   "sale_price": 20000,
-   "home_state": "PA",
-   "mkt": 66600,
-   "score": 75,
-   "why": [
-    "absentee",
-    "L&I court case open against the owner",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "071116100",
-      "addr": "2805 MUTTER ST",
-      "case": "CF-2024-062674",
-      "kind": "RENTAL LICENSE- ONE & TWO FAMILY (R3)",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855453932&hash=6E24F0E424D4AE3ABB408AE6D06FB3502133779EE48667929493CEB9E0B2D359",
-      "date": "2024-06-14"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "071116100",
-      "addr": "2805 MUTTER ST",
-      "case": "CF-2024-062674",
-      "kind": "EXTERIOR STRUCTURE  IDENTIFICATION",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855453932&hash=6E24F0E424D4AE3ABB408AE6D06FB3502133779EE48667929493CEB9E0B2D359",
-      "date": "2024-06-14"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "071116100",
-      "addr": "2805 MUTTER ST",
-      "case": "CF-2026-162910",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": null,
-      "date": "2026-12-07"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "071116100",
-      "addr": "2805 MUTTER ST",
-      "case": "CF-2026-162910",
-      "kind": "VACANT & OPEN PROPERTIES",
-      "link": null,
-      "date": "2026-12-07"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "071116100",
-      "addr": "2805 MUTTER ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
@@ -149512,83 +149542,6 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "381217300",
       "addr": "3146 N 27TH ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "331324800",
-   "cid": "331324800",
-   "addr": "3148 G ST",
-   "zip": "19134",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "ADELEKHAN ADERONKE",
-   "careof": "",
-   "mail": "1412 MASSACHUSETTS AVE",
-   "mail_city": "Washington Dc",
-   "mail_state": "DC",
-   "mail_zip": "20003",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1120,
-   "year": 1920,
-   "value": 68300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2016-10-28",
-   "sale_price": 19000,
-   "home_state": "PA",
-   "mkt": 68300,
-   "score": 75,
-   "why": [
-    "absentee",
-    "out of state",
-    "open vacant property violation (L&I)",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "331324800",
-      "addr": "3148 G ST",
-      "case": "CF-2025-135376",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=947794703&hash=784E9A91468BC147506C2C936A146F93C2ED932FFEBC575EDB465F2574CA8FD3",
-      "date": "2025-12-19"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "331324800",
-      "addr": "3148 G ST",
-      "owed": 1766.65,
-      "years": 4,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "331324800",
-      "addr": "3148 G ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
@@ -167745,7 +167698,7 @@
       "addr": "195 W RAYMOND ST",
       "case": "CF-2025-046975",
       "kind": "EXTERIOR STRUCTURE WINDOWS, SKYLIGHTS DOOR FRAMES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=878272637&hash=9F2A65CBBACDEAB3B599E057D9F60A5431D1F20CF031392D5A2DFA0494DE33AB",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1039563041&hash=1BFB5BB22215CD1FD3FEB22A6267F9FB9395DE9E31100419C1E69165EB05336A",
       "date": "2025-05-22"
      }
     ],
@@ -170221,6 +170174,102 @@
       "weight": 25,
       "label": "vacant (assessor exterior condition)",
       "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "512072200",
+   "cid": "512072200",
+   "addr": "1715 S 53RD ST",
+   "zip": "19143",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "HOLLOMAN DENNIS",
+   "careof": "",
+   "mail": "8116 BUIST AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19153",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1260,
+   "year": 1925,
+   "value": 127600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1996-06-19",
+   "sale_price": 3,
+   "home_state": "PA",
+   "mkt": 127600,
+   "score": 70,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "512072200",
+      "addr": "1715 S 53RD ST",
+      "case": "CF-2025-124882",
+      "kind": "EXTERIOR STRUCTURE STAIRS, DECKS, PORCHES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=934591287&hash=A3E723BB3D9A5886A6348C3FC380FD2805898AD2CE8B4C54E71132953B612165",
+      "date": "2025-11-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "512072200",
+      "addr": "1715 S 53RD ST",
+      "case": "CF-2025-124882",
+      "kind": "EXTERIOR STRUCTURE HANDRAILS GUARDRAILS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=934591287&hash=A3E723BB3D9A5886A6348C3FC380FD2805898AD2CE8B4C54E71132953B612165",
+      "date": "2025-11-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "512072200",
+      "addr": "1715 S 53RD ST",
+      "case": "CF-2025-124882",
+      "kind": "EXTERIOR STRUCTURE PROTECTIVE TREATMENT",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=934591287&hash=A3E723BB3D9A5886A6348C3FC380FD2805898AD2CE8B4C54E71132953B612165",
+      "date": "2025-11-17"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "512072200",
+      "addr": "1715 S 53RD ST",
+      "case": "CF-2025-124882",
+      "kind": "EXTERIOR STRUCTURE WINDOWS, SKYLIGHTS DOOR FRAMES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=934591287&hash=A3E723BB3D9A5886A6348C3FC380FD2805898AD2CE8B4C54E71132953B612165",
+      "date": "2025-11-17"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "512072200",
+      "addr": "1715 S 53RD ST",
+      "kind": "ROW B/GAR 2STY MASONRY",
+      "date": "2026-12-29"
      }
     ]
    },
@@ -172983,6 +173032,80 @@
       "tag": "381294700",
       "addr": "2737 W SOMERSET ST",
       "kind": "ROW W/DET.GAR 3STY MASONR",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "071116100",
+   "cid": "071116100",
+   "addr": "2805 MUTTER ST",
+   "zip": "19133",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "PEREZ CHRISTIAN",
+   "careof": "",
+   "mail": "4739 TAMPA ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19120",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 840,
+   "year": 1935,
+   "value": 66600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-06-05",
+   "sale_price": 20000,
+   "home_state": "PA",
+   "mkt": 66600,
+   "score": 70,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "071116100",
+      "addr": "2805 MUTTER ST",
+      "case": "CF-2024-062674",
+      "kind": "RENTAL LICENSE- ONE & TWO FAMILY (R3)",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855453932&hash=6E24F0E424D4AE3ABB408AE6D06FB3502133779EE48667929493CEB9E0B2D359",
+      "date": "2024-06-14"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "071116100",
+      "addr": "2805 MUTTER ST",
+      "case": "CF-2024-062674",
+      "kind": "EXTERIOR STRUCTURE  IDENTIFICATION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855453932&hash=6E24F0E424D4AE3ABB408AE6D06FB3502133779EE48667929493CEB9E0B2D359",
+      "date": "2024-06-14"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "071116100",
+      "addr": "2805 MUTTER ST",
+      "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
     ]
@@ -197171,6 +197294,7 @@
    "score": 65,
    "why": [
     "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
     "open vacant property violation (L&I)",
     "likely vacant building (city vacancy indicators)"
    ],
@@ -197184,6 +197308,41 @@
       "addr": "2151 ELKINS AVE",
       "case": "CF-2025-110680",
       "kind": "UNSAFE STRUCTURE",
+      "date": "2025-10-07"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171092900",
+      "addr": "2151 ELKINS AVE",
+      "case": "CF-2025-110680",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1012715267&hash=D286B0F6767DE50C9E852F0FAA5A00F3B5E24A293D51BAAABDF0971D178C95D2",
+      "date": "2025-10-07"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171092900",
+      "addr": "2151 ELKINS AVE",
+      "case": "CF-2025-110680",
+      "kind": "ROOF DEFICIENCIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1012715267&hash=D286B0F6767DE50C9E852F0FAA5A00F3B5E24A293D51BAAABDF0971D178C95D2",
+      "date": "2025-10-07"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "171092900",
+      "addr": "2151 ELKINS AVE",
+      "case": "CF-2025-110680",
+      "kind": "STRUCTURAL DETERIORATION",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1012715267&hash=D286B0F6767DE50C9E852F0FAA5A00F3B5E24A293D51BAAABDF0971D178C95D2",
       "date": "2025-10-07"
      }
     ],
@@ -199390,28 +199549,6 @@
    ],
    "signals": {
     "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "871602000",
-      "addr": "2338 W HUNTING PARK AVE",
-      "case": "CF-2026-140005",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": null,
-      "date": "2026-10-15"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "871602000",
-      "addr": "2338 W HUNTING PARK AVE",
-      "case": "CF-2026-140005",
-      "kind": "VACANT & OPEN PROPERTIES",
-      "link": null,
-      "date": "2026-10-15"
-     },
      {
       "sig": "vacant_viol",
       "weight": 25,
@@ -205274,91 +205411,6 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "111419200",
       "addr": "3023 JUDSON ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "323013400",
-   "cid": "323013400",
-   "addr": "3026 EUCLID AVE",
-   "zip": "19121",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "ARNOLD DENNIS",
-   "careof": "",
-   "mail": "3026 EUCLID AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19121",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 832,
-   "year": 1915,
-   "value": 88400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2000-11-03",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 88400,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "323013400",
-      "addr": "3026 EUCLID AVE",
-      "case": "CF-2026-170046",
-      "kind": "VACANT & OPEN",
-      "date": "2026-12-26"
-     },
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "323013400",
-      "addr": "3026 EUCLID AVE",
-      "case": "CF-2026-170045",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2026-12-26"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "323013400",
-      "addr": "3026 EUCLID AVE",
-      "case": "CF-2026-170046",
-      "kind": "VACANT & OPEN",
-      "link": null,
-      "date": "2026-12-26"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "323013400",
-      "addr": "3026 EUCLID AVE",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
@@ -216859,104 +216911,6 @@
    "last_sig": "2026-12-29"
   },
   {
-   "tag": "602020400",
-   "cid": "602020400",
-   "addr": "5124 RANSTEAD ST",
-   "zip": "19139",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "CINTRON REGINALD LAMONT",
-   "careof": "",
-   "mail": "1501 N UBER ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19121",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1050,
-   "year": 1925,
-   "value": 157600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2014-06-02",
-   "sale_price": 10000,
-   "home_state": "PA",
-   "mkt": 157600,
-   "score": 65,
-   "why": [
-    "absentee",
-    "open vacant property violation (L&I)",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "602020400",
-      "addr": "5124 RANSTEAD ST",
-      "case": "CF-2024-003243",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
-      "date": "2024-01-11"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "602020400",
-      "addr": "5124 RANSTEAD ST",
-      "case": "CF-2024-003243",
-      "kind": "VACANT PROPERTIES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
-      "date": "2024-01-11"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "602020400",
-      "addr": "5124 RANSTEAD ST",
-      "case": "CF-2024-003243",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855414305&hash=9DD856DB1BF58DACC87CB04BBEDAF2EB20BA975B8187288BEA364239AED0B5DC",
-      "date": "2024-01-11"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "602020400",
-      "addr": "5124 RANSTEAD ST",
-      "owed": 4185.05,
-      "years": 8,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "602020400",
-      "addr": "5124 RANSTEAD ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
    "tag": "602020500",
    "cid": "602020500",
    "addr": "5126 RANSTEAD ST",
@@ -217944,81 +217898,6 @@
       "label": "likely vacant building (city vacancy indicators)",
       "tag": "511143400",
       "addr": "5227 FLORENCE AVE",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "511158600",
-   "cid": "511158600",
-   "addr": "5228 BEAUMONT ST",
-   "zip": "19143",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "CARR SARAH",
-   "careof": "",
-   "mail": "5228 BEAUMONT ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19143",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1024,
-   "year": 1925,
-   "value": 139800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2000-07-26",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 139800,
-   "score": 65,
-   "why": [
-    "unsafe structure, open L&I case",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "511158600",
-      "addr": "5228 BEAUMONT ST",
-      "case": "CF-2026-169995",
-      "kind": "VACANT & OPEN",
-      "date": "2026-12-25"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "511158600",
-      "addr": "5228 BEAUMONT ST",
-      "case": "CF-2026-169995",
-      "kind": "VACANT & OPEN",
-      "link": null,
-      "date": "2026-12-25"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "511158600",
-      "addr": "5228 BEAUMONT ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
      }
@@ -223863,7 +223742,77 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "592271200",
+   "cid": "592271200",
+   "addr": "6023 ROSS ST",
+   "zip": "19144",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "JOHNSON JENNIFER",
+   "careof": "",
+   "mail": "6023 ROSS ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19144",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1280,
+   "year": 1925,
+   "value": 158700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1998-01-23",
+   "sale_price": 43000,
+   "home_state": "PA",
+   "mkt": 158700,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "vacant (assessor exterior condition)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "592271200",
+      "addr": "6023 ROSS ST",
+      "case": "614203",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2017-12-04"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "592271200",
+      "addr": "6023 ROSS ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "vacant_cond": [
+     {
+      "sig": "vacant_cond",
+      "weight": 25,
+      "label": "vacant (assessor exterior condition)",
+      "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
   }
  ],
- "absentee_only": 127032
+ "absentee_only": 127034
 }
