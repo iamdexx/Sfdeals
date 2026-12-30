@@ -1,71 +1,9 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T07:24:35Z",
+ "updated": "2026-12-30T19:07:19Z",
  "count": 32703,
  "hot": 607,
  "leads": [
-  {
-   "tag": "1001428000",
-   "cid": "1001428000",
-   "addr": "16 COPENGER ST",
-   "zip": "02120",
-   "county": "Suffolk County",
-   "muni": "Roxbury Crossing",
-   "owner": "HUANG XIAOLAN",
-   "careof": "",
-   "mail": "118 HIGHLAND ST",
-   "mail_city": "Boston",
-   "mail_state": "MA",
-   "mail_zip": "02119",
-   "occ": null,
-   "landuse": "R2",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2700,
-   "year": 1935,
-   "value": 1230200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1230200,
-   "score": 55,
-   "why": [
-    "absentee",
-    "open housing complaint to city inspectors (311)",
-    "building condition fair (assessor)"
-   ],
-   "signals": {
-    "housing_complaint": [
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "16 COPENGER ST",
-      "zip": "02120",
-      "case": "BCS-00434901",
-      "kind": "Insufficient Heat",
-      "status": "In progress",
-      "opened": "2026-12-29 10:15:36.303+00",
-      "date": "2026-12-29"
-     }
-    ],
-    "condition_fair": [
-     {
-      "sig": "condition_fair",
-      "weight": 15,
-      "label": "building condition fair (assessor)",
-      "value": "F - Fair"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
   {
    "tag": "1400051000",
    "cid": "1400051000",
@@ -333,11 +271,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00399140",
+      "case": "BCS-00405750",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-23 13:00:54.105+00",
-      "date": "2026-11-23"
+      "opened": "2026-11-30 15:22:46.627+00",
+      "date": "2026-11-30"
      },
      {
       "sig": "unsafe",
@@ -346,11 +284,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00405750",
+      "case": "BCS-00399140",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-30 15:22:46.627+00",
-      "date": "2026-11-30"
+      "opened": "2026-11-23 13:00:54.105+00",
+      "date": "2026-11-23"
      }
     ]
    },
@@ -3215,6 +3153,51 @@
    "sale_price": null,
    "home_state": "MA",
    "mkt": 521300,
+   "score": 35,
+   "why": [
+    "absentee",
+    "building condition fair (assessor)"
+   ],
+   "signals": {
+    "condition_fair": [
+     {
+      "sig": "condition_fair",
+      "weight": 15,
+      "label": "building condition fair (assessor)",
+      "value": "F - Fair"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": []
+  },
+  {
+   "tag": "1001428000",
+   "cid": "1001428000",
+   "addr": "16 COPENGER ST",
+   "zip": "02120",
+   "county": "Suffolk County",
+   "muni": "Roxbury Crossing",
+   "owner": "HUANG XIAOLAN",
+   "careof": "",
+   "mail": "118 HIGHLAND ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02119",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2700,
+   "year": 1935,
+   "value": 1230200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1230200,
    "score": 35,
    "why": [
     "absentee",
@@ -6718,60 +6701,6 @@
    "last_sig": "2026-12-28"
   },
   {
-   "tag": "1503149000",
-   "cid": "1503149000",
-   "addr": "85 AUCKLAND ST",
-   "zip": "02125",
-   "county": "Suffolk County",
-   "muni": "Dorchester",
-   "owner": "85 AUCKLAND STREET REALTY  TRUST",
-   "careof": "",
-   "mail": "2 SUMMER ST",
-   "mail_city": "Natick",
-   "mail_state": "MA",
-   "mail_zip": "01760",
-   "occ": null,
-   "landuse": "R3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4002,
-   "year": 1910,
-   "value": 1763600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1763600,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open unsafe structure report to the city (311)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 25,
-      "label": "open unsafe structure report to the city (311)",
-      "tag": "",
-      "addr": "85 AUCKLAND ST",
-      "zip": "02125",
-      "case": "BCS-00434289",
-      "kind": "Unsafe Structure",
-      "status": "In progress",
-      "opened": "2026-12-28 18:21:57.872+00",
-      "date": "2026-12-28"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-28"
-  },
-  {
    "tag": "0201261000",
    "cid": "0201261000",
    "addr": "530 MEDFORD ST",
@@ -7202,6 +7131,114 @@
    "tags": []
   },
   {
+   "tag": "1700486000",
+   "cid": "1700486000",
+   "addr": "18 W TREMLETT ST",
+   "zip": "02124",
+   "county": "Suffolk County",
+   "muni": "Dorchester",
+   "owner": "PINE HILL REALTY TRUST",
+   "careof": "",
+   "mail": "730 E FIFTH ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02127",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3168,
+   "year": 1900,
+   "value": 1037000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1037000,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "18 W TREMLETT ST",
+      "zip": "02124",
+      "case": "BCS-00434941",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-29 10:37:27.163+00",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "1401220000",
+   "cid": "1401220000",
+   "addr": "31 BULLARD ST",
+   "zip": "02121",
+   "county": "Suffolk County",
+   "muni": "Dorchester",
+   "owner": "KNP HOME INC",
+   "careof": "",
+   "mail": "100 LOVEJOY WHARF",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02114",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3970,
+   "year": 1900,
+   "value": 972600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 972600,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "31 BULLARD ST",
+      "zip": "02121",
+      "case": "BCS-00434472",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-28 21:28:49.913+00",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-28"
+  },
+  {
    "tag": "0101638000",
    "cid": "0101638000",
    "addr": "951 SARATOGA ST",
@@ -7362,60 +7399,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-25"
-  },
-  {
-   "tag": "1702917000",
-   "cid": "1702917000",
-   "addr": "74 MORA ST",
-   "zip": "02124",
-   "county": "Suffolk County",
-   "muni": "Dorchester",
-   "owner": "74 MORA STREET LLC",
-   "careof": "",
-   "mail": "14 OLD MILL RD",
-   "mail_city": "Norfolk",
-   "mail_state": "MA",
-   "mail_zip": "02056",
-   "occ": null,
-   "landuse": "R3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4512,
-   "year": 1905,
-   "value": 995200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 995200,
-   "score": 25,
-   "why": [
-    "absentee",
-    "open housing complaint to city inspectors (311)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_complaint": [
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "74 MORA ST",
-      "zip": "02124",
-      "case": "BCS-00430702",
-      "kind": "Unsatisfactory Living Conditions",
-      "status": "Needs Reallocation",
-      "opened": "2026-12-24 02:09:22.597+00",
-      "date": "2026-12-24"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-24"
   },
   {
    "tag": "M165_096 422 210",

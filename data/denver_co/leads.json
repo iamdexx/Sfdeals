@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T07:36:20Z",
- "count": 37343,
- "hot": 6807,
+ "updated": "2026-12-30T19:19:04Z",
+ "count": 37345,
+ "hot": 6810,
  "leads": [
   {
    "tag": "0023409044000",
@@ -17750,6 +17750,80 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-01-06"
+  },
+  {
+   "tag": "0506213039000",
+   "cid": "0506213039000",
+   "addr": "1390 N WOLFF ST",
+   "zip": "80204",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "ESPELAND,MEGAN FAMILY TRUST",
+   "careof": "",
+   "mail": "8624 MARTIN LUTHER KING BLVD",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80238",
+   "occ": null,
+   "landuse": "RESIDENTIAL-ROWHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 811,
+   "year": 1952,
+   "value": 598700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-04",
+   "sale_price": 10,
+   "home_state": "CO",
+   "mkt": 598700,
+   "score": 35,
+   "why": [
+    "absentee",
+    "trash or junk in yard complaint (city inspectors, last 12 months)",
+    "overgrown weeds complaint (city inspectors, last 12 months)",
+    "quit claim transfer in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "trash": [
+     {
+      "sig": "trash",
+      "weight": 15,
+      "label": "trash or junk in yard complaint (city inspectors, last 12 months)",
+      "tag": "1390 N Wolff St",
+      "addr": "1390 N WOLFF ST",
+      "kind": "Outdoor Storage Violation",
+      "status": "Routed to Agency",
+      "opened": "3/28/2026 10:15:14 AM"
+     }
+    ],
+    "weeds": [
+     {
+      "sig": "weeds",
+      "weight": 10,
+      "label": "overgrown weeds complaint (city inspectors, last 12 months)",
+      "tag": "1390 N Wolff St",
+      "addr": "1390 N WOLFF ST",
+      "kind": "Weeds/Vegetation Violation",
+      "status": "Routed to Agency",
+      "opened": "5/20/2026 10:55:17 PM"
+     }
+    ],
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM",
+      "date": "2026-12-04"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-04"
   },
   {
    "tag": "0529321019000",
@@ -37835,53 +37909,6 @@
    "sale_price": null,
    "home_state": "CO",
    "mkt": 1592700,
-   "score": 35,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM",
-      "date": "2025-03-27"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-03-27"
-  },
-  {
-   "tag": "0128424090000",
-   "cid": "0128424090000",
-   "addr": "8624 E MARTIN LUTHER KING JR BLVD",
-   "zip": "",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "ESPELAND,LIANNE MARIE",
-   "careof": "",
-   "mail": "8624 MARTIN LUTHER KING BLVD",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80238",
-   "occ": null,
-   "landuse": "RESIDENTIAL-ROWHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1850,
-   "year": 2013,
-   "value": 763800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-03-27",
-   "sale_price": null,
-   "home_state": "CO",
-   "mkt": 763800,
    "score": 35,
    "why": [
     "absentee",
@@ -93397,6 +93424,54 @@
    "last_sig": "2026-12-04"
   },
   {
+   "tag": "0128424090000",
+   "cid": "0128424090000",
+   "addr": "8624 E MARTIN LUTHER KING JR BLVD",
+   "zip": "",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "HAUG,LIANNE TRUST",
+   "careof": "",
+   "mail": "8624 MARTIN LUTHER KING BLVD",
+   "mail_city": "Denver",
+   "mail_state": "CO",
+   "mail_zip": "80238",
+   "occ": null,
+   "landuse": "RESIDENTIAL-ROWHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1850,
+   "year": 2013,
+   "value": 763800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-12-04",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 763800,
+   "score": 20,
+   "why": [
+    "absentee",
+    "quit claim transfer in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM",
+      "date": "2026-12-04"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-04"
+  },
+  {
    "tag": "0221419004000",
    "cid": "0221419004000",
    "addr": "4120 N KALAMATH ST",
@@ -94441,6 +94516,54 @@
    "sale_price": 10,
    "home_state": "CO",
    "mkt": 416100,
+   "score": 20,
+   "why": [
+    "absentee",
+    "quit claim transfer in the last 2 years",
+    "investor owned"
+   ],
+   "signals": {
+    "quitclaim": [
+     {
+      "sig": "quitclaim",
+      "weight": 15,
+      "label": "quit claim transfer in the last 2 years",
+      "value": "QC: QUIT CLAIM",
+      "date": "2026-11-10"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-11-10"
+  },
+  {
+   "tag": "0506503056000",
+   "cid": "0506503056000",
+   "addr": "962 N NEWTON ST",
+   "zip": "",
+   "county": "Denver County",
+   "muni": "Denver",
+   "owner": "LIM,DS LIVING TRUST",
+   "careof": "",
+   "mail": "2473 S REVERE WAY",
+   "mail_city": "Aurora",
+   "mail_state": "CO",
+   "mail_zip": "80014",
+   "occ": null,
+   "landuse": "RESIDENTIAL-ROWHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 752,
+   "year": 1973,
+   "value": 352400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-11-10",
+   "sale_price": null,
+   "home_state": "CO",
+   "mkt": 352400,
    "score": 20,
    "why": [
     "absentee",
@@ -109946,10 +110069,10 @@
    "muni": "Denver",
    "owner": "ALCOTT PROPERTIES LLC",
    "careof": "",
-   "mail": "225 UNION BLVD",
-   "mail_city": "Lakewood",
+   "mail": "545 S ZUNI ST",
+   "mail_city": "Denver",
    "mail_state": "CO",
-   "mail_zip": "80228",
+   "mail_zip": "80223",
    "occ": null,
    "landuse": "SFR Grade C, D, or E, w/RK",
    "units": 1,
@@ -123363,103 +123486,7 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-05-28"
-  },
-  {
-   "tag": "0704317025000",
-   "cid": "0704317025000",
-   "addr": "4155 S ROSLYN ST",
-   "zip": "80237",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "4155 SOUTH ROSLYN LLC",
-   "careof": "",
-   "mail": "10931 E PROGRESS AVE",
-   "mail_city": "Englewood",
-   "mail_state": "CO",
-   "mail_zip": "80111",
-   "occ": null,
-   "landuse": "SFR Grade B",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2224,
-   "year": 1972,
-   "value": 730700,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-23",
-   "sale_price": 10,
-   "home_state": "CO",
-   "mkt": 730700,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM",
-      "date": "2025-05-23"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-05-23"
-  },
-  {
-   "tag": "0621328017000",
-   "cid": "0621328017000",
-   "addr": "7900 E JEWELL AVE",
-   "zip": "80231",
-   "county": "Denver County",
-   "muni": "Denver",
-   "owner": "RUIZ,FRANCESCA LIVING TRUST",
-   "careof": "",
-   "mail": "7370 E FLORIDA AVE",
-   "mail_city": "Denver",
-   "mail_state": "CO",
-   "mail_zip": "80231",
-   "occ": null,
-   "landuse": "SFR Grade C",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2200,
-   "year": 1996,
-   "value": 711200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2025-05-23",
-   "sale_price": 10,
-   "home_state": "CO",
-   "mkt": 711200,
-   "score": 20,
-   "why": [
-    "absentee",
-    "quit claim transfer in the last 2 years",
-    "investor owned"
-   ],
-   "signals": {
-    "quitclaim": [
-     {
-      "sig": "quitclaim",
-      "weight": 15,
-      "label": "quit claim transfer in the last 2 years",
-      "value": "QC: QUIT CLAIM",
-      "date": "2025-05-23"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-05-23"
   }
  ],
- "absentee_only": 30536
+ "absentee_only": 30535
 }

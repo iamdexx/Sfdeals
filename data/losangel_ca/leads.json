@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T07:30:28Z",
- "count": 78188,
+ "updated": "2026-12-30T19:14:53Z",
+ "count": 78191,
  "hot": 42599,
  "leads": [
   {
@@ -57606,6 +57606,92 @@
    "last_sig": "2026-09-02"
   },
   {
+   "tag": "5090031019",
+   "cid": "5090031019",
+   "addr": "687 LORRAINE BLVD",
+   "zip": "90005",
+   "county": "Los Angeles County",
+   "muni": "Los Angeles Ca",
+   "owner": "",
+   "careof": "",
+   "mail": "",
+   "mail_city": "",
+   "mail_state": "",
+   "mail_zip": "",
+   "occ": "N",
+   "landuse": "Single",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 3933,
+   "year": 1933,
+   "value": 370000,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "CA",
+   "mkt": 370000,
+   "score": 75,
+   "why": [
+    "absentee",
+    "open LADBS code case (City of LA)",
+    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+    "311 report: private property violation or animal complaint, last 90 days (City of LA)"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open LADBS code case (City of LA)",
+      "tag": "",
+      "addr": "687 S LORRAINE BLVD",
+      "case": "1088068",
+      "case_type": "GENERAL",
+      "opened": "2026-06-25T00:00:00.000",
+      "zip": "90005-"
+     }
+    ],
+    "foreclosure_registry": [
+     {
+      "sig": "foreclosure_registry",
+      "weight": 30,
+      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
+      "tag": "5090031019",
+      "addr": "687 S LORRAINE BLVD",
+      "zip": "90005",
+      "since": "2026-02-10T00:00:00.000",
+      "kind": "Single Family",
+      "lender": "Kiavi Funding Inc",
+      "units_max": 4,
+      "units_min": 0
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [
+    "blight_311"
+   ],
+   "tag_info": {
+    "blight_311": [
+     {
+      "sig": "blight_311",
+      "weight": 8,
+      "label": "311 report: private property violation or animal complaint, last 90 days (City of LA)",
+      "tag": "",
+      "addr": "687 LORRAINE BLVD",
+      "zip": "90005",
+      "request": "Private Property Violation",
+      "opened": "2026-12-30T05:36:26.000",
+      "case": "06056319",
+      "tag_only": true
+     }
+    ]
+   },
+   "last_sig": "2026-12-30"
+  },
+  {
    "tag": "5581015013",
    "cid": "5581015013",
    "addr": "6105 MULHOLLAND HWY",
@@ -60853,73 +60939,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-07-01"
-  },
-  {
-   "tag": "5090031019",
-   "cid": "5090031019",
-   "addr": "687 LORRAINE BLVD",
-   "zip": "90005",
-   "county": "Los Angeles County",
-   "muni": "Los Angeles Ca",
-   "owner": "",
-   "careof": "",
-   "mail": "",
-   "mail_city": "",
-   "mail_state": "",
-   "mail_zip": "",
-   "occ": "N",
-   "landuse": "Single",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 3933,
-   "year": 1933,
-   "value": 370000,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "CA",
-   "mkt": 370000,
-   "score": 75,
-   "why": [
-    "absentee",
-    "open LADBS code case (City of LA)",
-    "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open LADBS code case (City of LA)",
-      "tag": "",
-      "addr": "687 S LORRAINE BLVD",
-      "case": "1088068",
-      "case_type": "GENERAL",
-      "opened": "2026-06-25T00:00:00.000",
-      "zip": "90005-"
-     }
-    ],
-    "foreclosure_registry": [
-     {
-      "sig": "foreclosure_registry",
-      "weight": 30,
-      "label": "registered by the lender with the City of LA foreclosure registry (check whether the bank already owns it)",
-      "tag": "5090031019",
-      "addr": "687 S LORRAINE BLVD",
-      "zip": "90005",
-      "since": "2026-02-10T00:00:00.000",
-      "kind": "Single Family",
-      "lender": "Kiavi Funding Inc",
-      "units_max": 4,
-      "units_min": 0
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-06-25"
   },
   {
    "tag": "5535006032",
@@ -159194,5 +159213,5 @@
    "last_sig": "2026-01-01"
   }
  ],
- "absentee_only": 35589
+ "absentee_only": 35592
 }
