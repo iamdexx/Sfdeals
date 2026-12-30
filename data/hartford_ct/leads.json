@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-30",
- "updated": "2026-12-30T06:38:01Z",
+ "updated": "2026-12-30T07:30:12Z",
  "count": 29758,
- "hot": 1241,
+ "hot": 1240,
  "leads": [
   {
    "tag": "204528154",
@@ -7518,6 +7518,97 @@
    "last_sig": "2024-05-24"
   },
   {
+   "tag": "226549157",
+   "cid": "226549157",
+   "addr": "185 SEYMOUR ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "ANTONIO HALL ASSETS GROUP LLC",
+   "careof": "",
+   "mail": "195-197 JEFFERSON ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06106",
+   "occ": null,
+   "landuse": "RESIDENTIAL THREE FAMILY",
+   "units": 3,
+   "sqft": null,
+   "res_sqft": 3996,
+   "year": 1890,
+   "value": 227300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2022-01-24",
+   "sale_price": 10,
+   "home_state": "CT",
+   "mkt": 227300,
+   "score": 65,
+   "why": [
+    "absentee",
+    "city blight survey found the building vacant",
+    "open blight case",
+    "open housing code violation",
+    "investor owned"
+   ],
+   "signals": {
+    "vacant": [
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "city blight survey found the building vacant",
+      "tag": "226549157",
+      "addr": "185 SEYMOUR ST",
+      "case": "BRT-SURVINSP-2024-000368",
+      "kind": "BRT Survey Inspection",
+      "status": "Vacant - In Violation",
+      "opened": "2024-02-29"
+     },
+     {
+      "sig": "vacant",
+      "weight": 30,
+      "label": "city blight survey found the building vacant",
+      "tag": "226549157",
+      "addr": "185 SEYMOUR ST",
+      "case": "BRT-SURVINSP-2025-000334",
+      "kind": "BRT Survey Inspection",
+      "status": "Vacant - In Violation - 2025",
+      "opened": "2025-03-31"
+     }
+    ],
+    "blight": [
+     {
+      "sig": "blight",
+      "weight": 30,
+      "label": "open blight case",
+      "tag": "226549157",
+      "addr": "185 SEYMOUR ST",
+      "case": "BRT-2025-000074",
+      "kind": "Blight Remediation Team",
+      "status": "Citation Issued",
+      "opened": "2025-06-11"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "226549157",
+      "addr": "185 SEYMOUR ST",
+      "case": "BLDG-CASE-26-000723",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "243243061",
    "cid": "243243061",
    "addr": "15 BELDEN ST",
@@ -8825,83 +8916,6 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-02-10"
-  },
-  {
-   "tag": "226549157",
-   "cid": "226549157",
-   "addr": "185 SEYMOUR ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "ANTONIO HALL ASSETS GROUP LLC",
-   "careof": "",
-   "mail": "195-197 JEFFERSON ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06106",
-   "occ": null,
-   "landuse": "RESIDENTIAL THREE FAMILY",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 3996,
-   "year": 1890,
-   "value": 227300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-01-24",
-   "sale_price": 10,
-   "home_state": "CT",
-   "mkt": 227300,
-   "score": 65,
-   "why": [
-    "absentee",
-    "city blight survey found the building vacant",
-    "open blight case",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant": [
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "city blight survey found the building vacant",
-      "tag": "226549157",
-      "addr": "185 SEYMOUR ST",
-      "case": "BRT-SURVINSP-2024-000368",
-      "kind": "BRT Survey Inspection",
-      "status": "Vacant - In Violation",
-      "opened": "2024-02-29"
-     },
-     {
-      "sig": "vacant",
-      "weight": 30,
-      "label": "city blight survey found the building vacant",
-      "tag": "226549157",
-      "addr": "185 SEYMOUR ST",
-      "case": "BRT-SURVINSP-2025-000334",
-      "kind": "BRT Survey Inspection",
-      "status": "Vacant - In Violation - 2025",
-      "opened": "2025-03-31"
-     }
-    ],
-    "blight": [
-     {
-      "sig": "blight",
-      "weight": 30,
-      "label": "open blight case",
-      "tag": "226549157",
-      "addr": "185 SEYMOUR ST",
-      "case": "BRT-2025-000074",
-      "kind": "Blight Remediation Team",
-      "status": "Citation Issued",
-      "opened": "2025-06-11"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2025-06-11"
   },
   {
    "tag": "229649029",
@@ -31490,6 +31504,70 @@
    "last_sig": "2026-08-20"
   },
   {
+   "tag": "112373079",
+   "cid": "112373079",
+   "addr": "977 W BLVD",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "BOMPART LAURIE",
+   "careof": "",
+   "mail": "977 W BLVD",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06105",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 3407,
+   "year": 1920,
+   "value": 275300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2007-05-31",
+   "sale_price": 284500,
+   "home_state": "CT",
+   "mkt": 275300,
+   "score": 40,
+   "why": [
+    "city ordered the building or a unit vacated",
+    "open housing code violation"
+   ],
+   "signals": {
+    "vacate": [
+     {
+      "sig": "vacate",
+      "weight": 40,
+      "label": "city ordered the building or a unit vacated",
+      "tag": "112373079",
+      "addr": "979 W BLVD",
+      "case": "HCE-VACATE-2026-000217",
+      "kind": "Vacate",
+      "status": "Issued",
+      "opened": "2026-12-21"
+     }
+    ],
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "112373079",
+      "addr": "977 W BLVD",
+      "case": "BLDG-CASE-26-000722",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-30",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "151148060",
    "cid": "151148060",
    "addr": "45 SHARON ST",
@@ -31610,56 +31688,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-28"
-  },
-  {
-   "tag": "112373079",
-   "cid": "112373079",
-   "addr": "977 W BLVD",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "BOMPART LAURIE",
-   "careof": "",
-   "mail": "977 W BLVD",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06105",
-   "occ": null,
-   "landuse": "RESIDENTIAL TWO FAMILY",
-   "units": 2,
-   "sqft": null,
-   "res_sqft": 3407,
-   "year": 1920,
-   "value": 275300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2007-05-31",
-   "sale_price": 284500,
-   "home_state": "CT",
-   "mkt": 275300,
-   "score": 40,
-   "why": [
-    "city ordered the building or a unit vacated"
-   ],
-   "signals": {
-    "vacate": [
-     {
-      "sig": "vacate",
-      "weight": 40,
-      "label": "city ordered the building or a unit vacated",
-      "tag": "112373079",
-      "addr": "979 W BLVD",
-      "case": "HCE-VACATE-2026-000217",
-      "kind": "Vacate",
-      "status": "Issued",
-      "opened": "2026-12-21"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-21"
   },
   {
    "tag": "217154009",
@@ -44630,7 +44658,7 @@
       "addr": "38 PROSPECT AVE",
       "case": "HCE-NUC-2026-001869",
       "kind": "Non-Urgent Case",
-      "status": "NOV Issued",
+      "status": "Citation Issued",
       "opened": "2026-11-05"
      }
     ]
@@ -45373,58 +45401,6 @@
       "kind": "BRT Survey Inspection",
       "status": "In Violation",
       "opened": "2026-06-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-30",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-07-01"
-  },
-  {
-   "tag": "225432051",
-   "cid": "225432051",
-   "addr": "98 RUSS ST",
-   "zip": "",
-   "county": "Capitol Planning Region (Hartford)",
-   "muni": "",
-   "owner": "E&A RENTALS LLC",
-   "careof": "",
-   "mail": "227 SARGEANT ST",
-   "mail_city": "Hartford",
-   "mail_state": "CT",
-   "mail_zip": "06105",
-   "occ": null,
-   "landuse": "RESIDENTIAL THREE FAMILY",
-   "units": 3,
-   "sqft": null,
-   "res_sqft": 4671,
-   "year": 1890,
-   "value": 289500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-12-03",
-   "sale_price": 395000,
-   "home_state": "CT",
-   "mkt": 289500,
-   "score": 30,
-   "why": [
-    "absentee",
-    "open housing code violation",
-    "investor owned"
-   ],
-   "signals": {
-    "code": [
-     {
-      "sig": "code",
-      "weight": 25,
-      "label": "open housing code violation",
-      "tag": "225432051",
-      "addr": "98 RUSS ST",
-      "case": "HCE-NUC-2026-001066",
-      "kind": "Non-Urgent Case",
-      "status": "Citation Issued",
-      "opened": "2026-07-01"
      }
     ]
    },
@@ -68007,5 +67983,5 @@
    "tags": []
   }
  ],
- "absentee_only": 28517
+ "absentee_only": 28518
 }
