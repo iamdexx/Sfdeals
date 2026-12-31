@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-31",
- "updated": "2026-12-31T01:25:08Z",
- "count": 149758,
- "hot": 22725,
+ "updated": "2026-12-31T05:05:13Z",
+ "count": 149764,
+ "hot": 22727,
  "leads": [
   {
    "tag": "252456300",
@@ -23463,6 +23463,104 @@
    "score_raw": 110
   },
   {
+   "tag": "884342025",
+   "cid": "884342025",
+   "addr": "4945-51 WAKEFIELD ST",
+   "zip": "19144",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "UNITED FOR A BETTER COMMUNITY DEVELOPMEN",
+   "careof": "",
+   "mail": "330 E PRICE ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19144",
+   "occ": null,
+   "landuse": "LOFT (INDUSTRIAL)",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 9545,
+   "year": 1920,
+   "value": 381800,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2020-10-30",
+   "sale_price": 145000,
+   "home_state": "PA",
+   "mkt": 381800,
+   "score": 100,
+   "why": [
+    "absentee",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "EXTERIOR STRUCTURE ROOF DRAINAGE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "case": "CF-2021-097650",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
+      "date": "2021-10-05"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884342025",
+      "addr": "4945-51 WAKEFIELD ST",
+      "kind": "IND. LGHT MFG MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29",
+   "score_raw": 110
+  },
+  {
    "tag": "871517790",
    "cid": "871517790",
    "addr": "5014 GERMANTOWN AVE",
@@ -40627,7 +40725,7 @@
       "sig": "court",
       "weight": 30,
       "label": "L&I court case open against the owner",
-      "tag": "884000207",
+      "tag": "871512100",
       "addr": "2836 KENSINGTON AVE",
       "case": "CF-2022-125963",
       "kind": "UNSAFE STRUCTURE",
@@ -40638,7 +40736,7 @@
       "sig": "court",
       "weight": 30,
       "label": "L&I court case open against the owner",
-      "tag": "884000207",
+      "tag": "871512100",
       "addr": "2836 KENSINGTON AVE",
       "case": "CF-2022-125963",
       "kind": "EXTERIOR WALLS",
@@ -44783,78 +44881,6 @@
       "tag": "441236310",
       "addr": "4924 OLIVE ST",
       "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "884350865",
-   "cid": "884350865",
-   "addr": "4929 LANCASTER AVE",
-   "zip": "19131",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "HAYE PROPERTY GROUP LLC",
-   "careof": "",
-   "mail": "4901 MERION AVE",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19131",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1342,
-   "year": 1924,
-   "value": 53600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-07-14",
-   "sale_price": 600000,
-   "home_state": "PA",
-   "mkt": 53600,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884350865",
-      "addr": "4929 LANCASTER AVE",
-      "case": "CF-2024-128786",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2024-12-20"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884350865",
-      "addr": "4929 LANCASTER AVE",
-      "kind": "IND.WHSE MASONRY",
       "date": "2026-12-29"
      }
     ],
@@ -76801,92 +76827,6 @@
    "last_sig": "2026-12-29"
   },
   {
-   "tag": "041270800",
-   "cid": "041270800",
-   "addr": "5516 JEFFERSON ST",
-   "zip": "19131",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "LOURTRON VENTURES LLC",
-   "careof": "",
-   "mail": "30 S 15TH ST STE 1550",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19102",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1344,
-   "year": 1925,
-   "value": 143900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2026-05-13",
-   "sale_price": 24000,
-   "home_state": "PA",
-   "mkt": 143900,
-   "score": 85,
-   "why": [
-    "absentee",
-    "open vacant property violation (L&I)",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "041270800",
-      "addr": "5516 JEFFERSON ST",
-      "case": "CF-2024-117226",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855521119&hash=24E9AFE4B335AB40DC6F621B306DF03758489799F8A2ED947718581A8CAAF5A8",
-      "date": "2024-11-04"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "41270800",
-      "addr": "5516 JEFFERSON ST",
-      "owed": 737.6800000000001,
-      "years": 3,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "041270800",
-      "addr": "5516 JEFFERSON ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
    "tag": "122271800",
    "cid": "122271800",
    "addr": "5541 SPRAGUE ST",
@@ -91681,99 +91621,6 @@
    "last_sig": "2024-04-29"
   },
   {
-   "tag": "884344970",
-   "cid": "884344970",
-   "addr": "1035 ARROTT ST",
-   "zip": "19124",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "RACHUBA DEBORAH G",
-   "careof": "",
-   "mail": "169 JUSTICE DR",
-   "mail_city": "Newtown Pa",
-   "mail_state": "PA",
-   "mail_zip": "18940",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2182,
-   "year": 1922,
-   "value": 149400,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-10-30",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 149400,
-   "score": 85,
-   "why": [
-    "absentee",
-    "L&I court case open against the owner",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884344970",
-      "addr": "1035 ARROTT ST",
-      "case": "CF-2024-015314",
-      "kind": "ROOF TRUSSES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855420531&hash=CCB435E67A2B8315EAE0411CC4B1AEDA3264F1B3107528B56514111E95C886BB",
-      "date": "2024-02-28"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884344970",
-      "addr": "1035 ARROTT ST",
-      "case": "CF-2024-015314",
-      "kind": "INTERIOR SEPERATIONS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855420531&hash=CCB435E67A2B8315EAE0411CC4B1AEDA3264F1B3107528B56514111E95C886BB",
-      "date": "2024-02-28"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884344970",
-      "addr": "1035 ARROTT ST",
-      "case": "CF-2024-015314",
-      "kind": "NEW WINDOW/DOOR",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855420531&hash=CCB435E67A2B8315EAE0411CC4B1AEDA3264F1B3107528B56514111E95C886BB",
-      "date": "2024-02-28"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884344970",
-      "addr": "1035 ARROTT ST",
-      "case": "CF-2024-015314",
-      "kind": "ALTER EXTERIOR PORTION",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855420531&hash=CCB435E67A2B8315EAE0411CC4B1AEDA3264F1B3107528B56514111E95C886BB",
-      "date": "2024-02-28"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2024-02-28"
-  },
-  {
    "tag": "871111550",
    "cid": "871111550",
    "addr": "4511 FRANKFORD AVE",
@@ -94214,101 +94061,6 @@
       "addr": "1734 BRILL ST",
       "kind": "ROW 2 STY MASONRY",
       "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "441085800",
-   "cid": "441085800",
-   "addr": "18 DEARBORN ST",
-   "zip": "19139",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "DERRELL SHIRLEY",
-   "careof": "",
-   "mail": "18 DEARBORN ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19139",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 900,
-   "year": 1925,
-   "value": 98900,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1986-04-18",
-   "sale_price": 5000,
-   "home_state": "PA",
-   "mkt": 98900,
-   "score": 80,
-   "why": [
-    "open vacant property violation (L&I)",
-    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "441085800",
-      "addr": "18 DEARBORN ST",
-      "case": "CF-2026-142049",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1026774884&hash=C2B43A27E3BF1A3349CCA659D35CFF295777BCD692E0E271B819227126726C9C",
-      "date": "2026-10-20"
-     },
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "441085800",
-      "addr": "18 DEARBORN ST",
-      "case": "CF-2026-142049",
-      "kind": "VACANT & OPEN PROPERTIES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1026774884&hash=C2B43A27E3BF1A3349CCA659D35CFF295777BCD692E0E271B819227126726C9C",
-      "date": "2026-10-20"
-     }
-    ],
-    "taxdelq": [
-     {
-      "sig": "taxdelq",
-      "weight": 20,
-      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
-      "tag": "441085800",
-      "addr": "18 DEARBORN ST",
-      "owed": 1019.3000000000001,
-      "years": 3,
-      "sheriff": "N"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "441085800",
-      "addr": "18 DEARBORN ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
      }
     ]
    },
@@ -123392,78 +123144,6 @@
    "last_sig": "2026-12-29"
   },
   {
-   "tag": "242028500",
-   "cid": "242028500",
-   "addr": "3851 BRANDYWINE ST",
-   "zip": "19104",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "DUBOSE CARLTON M",
-   "careof": "",
-   "mail": "519 N 39TH ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19104",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 924,
-   "year": 1930,
-   "value": 104600,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "1996-12-12",
-   "sale_price": 1,
-   "home_state": "PA",
-   "mkt": 104600,
-   "score": 80,
-   "why": [
-    "absentee",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "242028500",
-      "addr": "3851 BRANDYWINE ST",
-      "case": "CF-2025-137283",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=949907282&hash=00D5BC3658D31B4A45C5C11CC58B378DFFF621DB2222D00AAC19A19FCF616D73",
-      "date": "2025-12-29"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "242028500",
-      "addr": "3851 BRANDYWINE ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
    "tag": "242029500",
    "cid": "242029500",
    "addr": "3871 BRANDYWINE ST",
@@ -138529,6 +138209,76 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "441085800",
+   "cid": "441085800",
+   "addr": "18 DEARBORN ST",
+   "zip": "19139",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "DERRELL SHIRLEY",
+   "careof": "",
+   "mail": "18 DEARBORN ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19139",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 900,
+   "year": 1925,
+   "value": 98900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1986-04-18",
+   "sale_price": 5000,
+   "home_state": "PA",
+   "mkt": 98900,
+   "score": 75,
+   "why": [
+    "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "taxdelq": [
+     {
+      "sig": "taxdelq",
+      "weight": 20,
+      "label": "back taxes owed 3+ years, no payment plan (city list, June 2022)",
+      "tag": "441085800",
+      "addr": "18 DEARBORN ST",
+      "owed": 1019.3000000000001,
+      "years": 3,
+      "sheriff": "N"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "441085800",
+      "addr": "18 DEARBORN ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 3,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "281108400",
    "cid": "281108400",
    "addr": "2418 N 28TH ST",
@@ -151753,6 +151503,64 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "242028500",
+   "cid": "242028500",
+   "addr": "3851 BRANDYWINE ST",
+   "zip": "19104",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "DUBOSE CARLTON M",
+   "careof": "",
+   "mail": "519 N 39TH ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19104",
+   "occ": null,
+   "landuse": "ROW TYPICAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 924,
+   "year": 1930,
+   "value": 104600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1996-12-12",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 104600,
+   "score": 75,
+   "why": [
+    "absentee",
+    "likely vacant building (city vacancy indicators)",
+    "sealed or structurally compromised (assessor exterior condition)"
+   ],
+   "signals": {
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "242028500",
+      "addr": "3851 BRANDYWINE ST",
+      "kind": "ROW 2 STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "sealed": [
+     {
+      "sig": "sealed",
+      "weight": 35,
+      "label": "sealed or structurally compromised (assessor exterior condition)",
+      "value": "7"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "243023610",
    "cid": "243023610",
    "addr": "3866 OLIVE ST",
@@ -153789,94 +153597,6 @@
       "tag": "232436100",
       "addr": "4830-32 GRISCOM ST",
       "kind": "S/D W DET GAR 2 STY MASON",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "884342025",
-   "cid": "884342025",
-   "addr": "4945-51 WAKEFIELD ST",
-   "zip": "19144",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "UNITED FOR A BETTER COMMUNITY DEVELOPMEN",
-   "careof": "",
-   "mail": "330 E PRICE ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19144",
-   "occ": null,
-   "landuse": "LOFT (INDUSTRIAL)",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 9545,
-   "year": 1920,
-   "value": 381800,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2020-10-30",
-   "sale_price": 145000,
-   "home_state": "PA",
-   "mkt": 381800,
-   "score": 75,
-   "why": [
-    "absentee",
-    "L&I court case open against the owner",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)"
-   ],
-   "signals": {
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "EXTERIOR STRUCTURE ROOF DRAINAGE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     }
-    ],
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "case": "CF-2021-097650",
-      "kind": "VACANT STRUCTURE LICENSE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855340622&hash=FBAD65C946594F2F1B4558B618DD0D5B1AACE23814F098C3A0F05DB3554C5256",
-      "date": "2021-10-05"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "884342025",
-      "addr": "4945-51 WAKEFIELD ST",
-      "kind": "IND. LGHT MFG MASONRY",
       "date": "2026-12-29"
      }
     ]
@@ -185452,6 +185172,202 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "344330000",
+   "cid": "344330000",
+   "addr": "1229 ATWOOD RD",
+   "zip": "19151",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "LABOUBE JAMES",
+   "careof": "",
+   "mail": "1229 ATWOOD RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19151",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1262,
+   "year": 1925,
+   "value": 200600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2002-07-03",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 200600,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "344330000",
+      "addr": "1229 ATWOOD RD",
+      "case": "CF-2023-111599",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2023-10-25"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "344330000",
+      "addr": "1229 ATWOOD RD",
+      "case": "CF-2026-171477",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": null,
+      "date": "2026-12-30"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "344330000",
+      "addr": "1229 ATWOOD RD",
+      "case": "CF-2026-171477",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": null,
+      "date": "2026-12-30"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "344330000",
+      "addr": "1229 ATWOOD RD",
+      "kind": "ROW B/GAR 2STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
+   "tag": "783655500",
+   "cid": "783655500",
+   "addr": "623-39 N 39TH ST",
+   "zip": "19104",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "MANTUA HAVERFORD COMMUNIT",
+   "careof": "",
+   "mail": "623-39 N 39TH ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19104",
+   "occ": null,
+   "landuse": "CULTURAL FACILITIES",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 23338,
+   "year": 1965,
+   "value": 802700,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2013-02-21",
+   "sale_price": 1,
+   "home_state": "PA",
+   "mkt": 802700,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2025-061915",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2025-06-23"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2025-061915",
+      "kind": "STRUCTURAL REPAIR",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=888569283&hash=66FA8591F1290D181C3F4F8F58A18462ABCA0D0631481F412B83AB9AD7640176",
+      "date": "2025-06-23"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2025-061915",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=888569283&hash=66FA8591F1290D181C3F4F8F58A18462ABCA0D0631481F412B83AB9AD7640176",
+      "date": "2025-06-23"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2025-061915",
+      "kind": "ROOF DEFICIENCIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=888569283&hash=66FA8591F1290D181C3F4F8F58A18462ABCA0D0631481F412B83AB9AD7640176",
+      "date": "2025-06-23"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2025-061915",
+      "kind": "ARCHITECT/ENGINEER SERVICES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=888569283&hash=66FA8591F1290D181C3F4F8F58A18462ABCA0D0631481F412B83AB9AD7640176",
+      "date": "2025-06-23"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "783655500",
+      "addr": "623-39 N 39TH ST",
+      "case": "CF-2026-171514",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": null,
+      "date": "2026-12-30"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
    "tag": "602150600",
    "cid": "602150600",
    "addr": "10 S 50TH ST",
@@ -196917,79 +196833,6 @@
    "last_sig": "2026-12-29"
   },
   {
-   "tag": "202128900",
-   "cid": "202128900",
-   "addr": "2145 N DARIEN ST",
-   "zip": "19122",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "TCS ANIKA HOMES ACQUISITIONS 4 LLC",
-   "careof": "",
-   "mail": "107 S 2ND ST 3RD FL",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19106",
-   "occ": null,
-   "landuse": "ROW TYPICAL",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 810,
-   "year": 1920,
-   "value": 59100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2021-08-13",
-   "sale_price": 358000,
-   "home_state": "PA",
-   "mkt": 59100,
-   "score": 65,
-   "why": [
-    "absentee",
-    "open vacant property violation (L&I)",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_viol": [
-     {
-      "sig": "vacant_viol",
-      "weight": 25,
-      "label": "open vacant property violation (L&I)",
-      "tag": "202128900",
-      "addr": "2145 N DARIEN ST",
-      "case": "CF-2026-106561",
-      "kind": "VACANT STRUCTURE & LAND",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1013145982&hash=2952DBE8AD49DDED2A67EFC5632802C3520FABE7CFB97D7E16F9CC715F35F0A3",
-      "date": "2026-08-13"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "202128900",
-      "addr": "2145 N DARIEN ST",
-      "kind": "ROW 2 STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
    "tag": "221092600",
    "cid": "221092600",
    "addr": "215 E UPSAL ST",
@@ -201706,6 +201549,7 @@
    "score": 65,
    "why": [
     "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
     "open vacant property violation (L&I)",
     "likely vacant building (city vacancy indicators)"
    ],
@@ -201719,6 +201563,30 @@
       "addr": "256 WIDENER ST",
       "case": "CF-2026-087109",
       "kind": "UNSAFE STRUCTURE",
+      "date": "2026-07-14"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "612110600",
+      "addr": "256 WIDENER ST",
+      "case": "CF-2026-087109",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1007332242&hash=8AFD771EA49C1F907F8159C3A6B5217BF7B7265861F46B9969B7F6FE7BCDEC0F",
+      "date": "2026-07-14"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "612110600",
+      "addr": "256 WIDENER ST",
+      "case": "CF-2026-087109",
+      "kind": "ROOF DEFICIENCIES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1007332242&hash=8AFD771EA49C1F907F8159C3A6B5217BF7B7265861F46B9969B7F6FE7BCDEC0F",
       "date": "2026-07-14"
      }
     ],
@@ -215740,6 +215608,69 @@
    "last_sig": "2026-12-29"
   },
   {
+   "tag": "884350865",
+   "cid": "884350865",
+   "addr": "4929 LANCASTER AVE",
+   "zip": "19131",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "HAYE PROPERTY GROUP LLC",
+   "careof": "",
+   "mail": "4901 MERION AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19131",
+   "occ": null,
+   "landuse": "WAREHOUSE",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1342,
+   "year": 1924,
+   "value": 53600,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2026-07-14",
+   "sale_price": 600000,
+   "home_state": "PA",
+   "mkt": 53600,
+   "score": 65,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "likely vacant building (city vacancy indicators)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "884350865",
+      "addr": "4929 LANCASTER AVE",
+      "case": "CF-2024-128786",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2024-12-20"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884350865",
+      "addr": "4929 LANCASTER AVE",
+      "kind": "IND.WHSE MASONRY",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "422462000",
    "cid": "422462000",
    "addr": "4940 N 4TH ST",
@@ -223841,7 +223772,139 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-29"
+  },
+  {
+   "tag": "493111400",
+   "cid": "493111400",
+   "addr": "6024 N MARVINE ST",
+   "zip": "19141",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "6330 NORTH BROAD LLC",
+   "careof": "",
+   "mail": "6330 N BROAD ST",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19141",
+   "occ": null,
+   "landuse": "ROW PORCH FRONT",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1190,
+   "year": 1935,
+   "value": 159300,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2017-12-12",
+   "sale_price": 40000,
+   "home_state": "PA",
+   "mkt": 159300,
+   "score": 65,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "likely vacant building (city vacancy indicators)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2025-034707",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2025-04-29"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2024-027781",
+      "kind": "WASTE ACCUMULATION PROHIBITED\r\n",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
+      "date": "2024-04-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2024-027781",
+      "kind": "EXTERIOR STRUCTURE STAIRS, DECKS, PORCHES",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
+      "date": "2024-04-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2024-027781",
+      "kind": "EXTERIOR AREA MOTOR VEHICLE WITHIN THE PROPERTY LINE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
+      "date": "2024-04-06"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2025-034707",
+      "kind": "UNSAFE STRUCTURE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
+      "date": "2025-04-29"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2025-034707",
+      "kind": "EXTERIOR LIMIT STATE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
+      "date": "2025-04-29"
+     },
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "case": "CF-2025-034707",
+      "kind": "DECKS, BALCONIES, & EXTERIOR STAIRS",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
+      "date": "2025-04-29"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "493111400",
+      "addr": "6024 N MARVINE ST",
+      "kind": "ROW B/GAR 2STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-29"
   }
  ],
- "absentee_only": 127033
+ "absentee_only": 127037
 }
