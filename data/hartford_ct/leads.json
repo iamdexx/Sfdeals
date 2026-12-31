@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-31",
- "updated": "2026-12-31T06:27:59Z",
- "count": 29757,
- "hot": 1239,
+ "updated": "2026-12-31T07:31:54Z",
+ "count": 29758,
+ "hot": 1240,
  "leads": [
   {
    "tag": "204528154",
@@ -21069,6 +21069,57 @@
    "last_sig": "2026-10-10"
   },
   {
+   "tag": "198215121",
+   "cid": "198215121",
+   "addr": "402 SIGOURNEY ST",
+   "zip": "",
+   "county": "Capitol Planning Region (Hartford)",
+   "muni": "",
+   "owner": "DIAZ ELIZABETH M",
+   "careof": "",
+   "mail": "404-404 SIGOURNEY ST",
+   "mail_city": "Hartford",
+   "mail_state": "CT",
+   "mail_zip": "06112",
+   "occ": null,
+   "landuse": "RESIDENTIAL TWO FAMILY",
+   "units": 2,
+   "sqft": null,
+   "res_sqft": 4840,
+   "year": 1915,
+   "value": 300900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2023-07-26",
+   "sale_price": 325000,
+   "home_state": "CT",
+   "mkt": 300900,
+   "score": 45,
+   "why": [
+    "absentee",
+    "open housing code violation"
+   ],
+   "signals": {
+    "code": [
+     {
+      "sig": "code",
+      "weight": 25,
+      "label": "open housing code violation",
+      "tag": "198215121",
+      "addr": "402 SIGOURNEY ST",
+      "case": "BLDG-CASE-26-000600",
+      "kind": "Building Code Case",
+      "status": "In Violation",
+      "opened": "2026-10-10"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-10-10"
+  },
+  {
    "tag": "277805115",
    "cid": "277805115",
    "addr": "18 MC LEAN ST",
@@ -31487,6 +31538,7 @@
    "score": 40,
    "why": [
     "city ordered the building or a unit vacated",
+    "city posted the building unfit to live in",
     "open housing code violation"
    ],
    "signals": {
@@ -31501,6 +31553,19 @@
       "kind": "Vacate",
       "status": "Issued",
       "opened": "2026-12-21"
+     }
+    ],
+    "placard": [
+     {
+      "sig": "placard",
+      "weight": 40,
+      "label": "city posted the building unfit to live in",
+      "tag": "112373079",
+      "addr": "979 W BLVD",
+      "case": "HCE-PLAC-2026-000074",
+      "kind": "Placard",
+      "status": "Issued",
+      "opened": "2026-12-29"
      }
     ],
     "code": [
