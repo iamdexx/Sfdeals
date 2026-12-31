@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-31",
- "updated": "2026-12-31T05:05:13Z",
- "count": 149764,
- "hot": 22727,
+ "updated": "2026-12-31T06:33:25Z",
+ "count": 149766,
+ "hot": 22731,
  "leads": [
   {
    "tag": "252456300",
@@ -40673,103 +40673,6 @@
    "last_sig": "2026-12-29"
   },
   {
-   "tag": "884000207",
-   "cid": "884000207",
-   "addr": "2836 KENSINGTON AVE",
-   "zip": "19134",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "METROPOLY LLC",
-   "careof": "",
-   "mail": "1626 FITZWATER ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19146",
-   "occ": null,
-   "landuse": "WAREHOUSE",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 900,
-   "year": 1935,
-   "value": 58500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2022-10-25",
-   "sale_price": 27500,
-   "home_state": "PA",
-   "mkt": 58500,
-   "score": 100,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "likely vacant building (city vacancy indicators)",
-    "sealed or structurally compromised (assessor exterior condition)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "884000207",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2022-12-27"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "case": "CF-2022-125963",
-      "kind": "EXTERIOR WALLS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855373953&hash=9EC227AEA43C04674FE6C1B858BA9FF1EB13BF69BD9603C5F96AD2677AD9E207",
-      "date": "2022-12-27"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "871512100",
-      "addr": "2836 KENSINGTON AVE",
-      "kind": null,
-      "date": "2026-12-29"
-     }
-    ],
-    "sealed": [
-     {
-      "sig": "sealed",
-      "weight": 35,
-      "label": "sealed or structurally compromised (assessor exterior condition)",
-      "value": "7"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 3,
-   "tags": [],
-   "last_sig": "2026-12-29"
-  },
-  {
    "tag": "323116800",
    "cid": "323116800",
    "addr": "2906 DIAMOND ST",
@@ -80457,7 +80360,7 @@
       "tag": "252128200",
       "addr": "1843 E MONMOUTH ST",
       "case": "CF-2022-006136",
-      "kind": "VACANT & OPEN",
+      "kind": "UNSAFE STRUCTURE",
       "date": "2022-01-25"
      },
      {
@@ -80467,7 +80370,7 @@
       "tag": "252128200",
       "addr": "1843 E MONMOUTH ST",
       "case": "CF-2022-006136",
-      "kind": "UNSAFE STRUCTURE",
+      "kind": "VACANT & OPEN",
       "date": "2022-01-25"
      }
     ],
@@ -167952,6 +167855,117 @@
    "last_sig": "2026-07-15"
   },
   {
+   "tag": "884191810",
+   "cid": "884191810",
+   "addr": "2440 E VENANGO ST",
+   "zip": "19134",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "HLS NEW INVESTMENT LLC",
+   "careof": "",
+   "mail": "300 E ALLEGHENY AVE",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19134",
+   "occ": null,
+   "landuse": "LOFT (INDUSTRIAL)",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 50851,
+   "year": 1930,
+   "value": 2288200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "2018-08-29",
+   "sale_price": 2450000,
+   "home_state": "PA",
+   "mkt": 2288200,
+   "score": 70,
+   "why": [
+    "absentee",
+    "unsafe structure, open L&I case",
+    "L&I court case open against the owner",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)",
+    "vacant (assessor exterior condition)",
+    "investor owned"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "884191810",
+      "addr": "2440 E VENANGO ST",
+      "case": "CF-2026-171168",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-30"
+     }
+    ],
+    "court": [
+     {
+      "sig": "court",
+      "weight": 30,
+      "label": "L&I court case open against the owner",
+      "tag": "884191810",
+      "addr": "2440 E VENANGO ST",
+      "case": "CF-2025-135691",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=945470748&hash=666C9BEFCF8F3BC9CB91E8C1A53B63AF5B02CCAA0C76A99340F1A6D180024E01",
+      "date": "2025-12-20"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884191810",
+      "addr": "2440 E VENANGO ST",
+      "case": "CF-2025-135691",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=945470748&hash=666C9BEFCF8F3BC9CB91E8C1A53B63AF5B02CCAA0C76A99340F1A6D180024E01",
+      "date": "2025-12-20"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "884191810",
+      "addr": "2440 E VENANGO ST",
+      "case": "CF-2025-135693",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=948334036&hash=5A9D31518314581736ADEA02499E75D4ADD5DBEB6D20B3218F26DC14A9E7DF53",
+      "date": "2025-12-20"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "884191810",
+      "addr": "2440 E VENANGO ST",
+      "kind": "IND.WHSE MASONRY",
+      "date": "2026-12-29"
+     }
+    ],
+    "vacant_cond": [
+     {
+      "sig": "vacant_cond",
+      "weight": 25,
+      "label": "vacant (assessor exterior condition)",
+      "value": "6"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
    "tag": "344252700",
    "cid": "344252700",
    "addr": "1008 N 64TH ST",
@@ -185248,6 +185262,114 @@
       "tag": "344330000",
       "addr": "1229 ATWOOD RD",
       "kind": "ROW B/GAR 2STY MASONRY",
+      "date": "2026-12-29"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
+   "tag": "652007000",
+   "cid": "652007000",
+   "addr": "4204 WELSH RD",
+   "zip": "19136",
+   "county": "Philadelphia County",
+   "muni": "",
+   "owner": "SMITH WILLIAM J JR",
+   "careof": "",
+   "mail": "4204 WELSH RD",
+   "mail_city": "Philadelphia Pa",
+   "mail_state": "PA",
+   "mail_zip": "19136",
+   "occ": null,
+   "landuse": "TWIN CONVENTIONAL",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1350,
+   "year": 1945,
+   "value": 199100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "1960-04-14",
+   "sale_price": 39600,
+   "home_state": "PA",
+   "mkt": 199100,
+   "score": 65,
+   "why": [
+    "unsafe structure, open L&I case",
+    "open vacant property violation (L&I)",
+    "likely vacant building (city vacancy indicators)"
+   ],
+   "signals": {
+    "unsafe": [
+     {
+      "sig": "unsafe",
+      "weight": 40,
+      "label": "unsafe structure, open L&I case",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "case": "CF-2026-171483",
+      "kind": "UNSAFE STRUCTURE",
+      "date": "2026-12-30"
+     }
+    ],
+    "vacant_viol": [
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "case": "CF-2026-147178",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1028718909&hash=F074FE90DA791AA399B1534CBE87CC01E6C598D1CC0FE070B0829D9BFB399F02",
+      "date": "2026-10-29"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "case": "CF-2026-147178",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=1028718909&hash=F074FE90DA791AA399B1534CBE87CC01E6C598D1CC0FE070B0829D9BFB399F02",
+      "date": "2026-10-29"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "case": "CF-2024-040632",
+      "kind": "VACANT STRUCTURE & LAND",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855537537&hash=6ADAF48D3502D02FFCA69A603E315FD37EDE1C2DD17D3A8C0751FF0EF3F49986",
+      "date": "2024-05-06"
+     },
+     {
+      "sig": "vacant_viol",
+      "weight": 25,
+      "label": "open vacant property violation (L&I)",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "case": "CF-2024-040632",
+      "kind": "VACANT STRUCTURE LICENSE",
+      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855537537&hash=6ADAF48D3502D02FFCA69A603E315FD37EDE1C2DD17D3A8C0751FF0EF3F49986",
+      "date": "2024-05-06"
+     }
+    ],
+    "vacant_bldg": [
+     {
+      "sig": "vacant_bldg",
+      "weight": 20,
+      "label": "likely vacant building (city vacancy indicators)",
+      "tag": "652007000",
+      "addr": "4204 WELSH RD",
+      "kind": "SEMI/DET 2.5   STY FRAME",
       "date": "2026-12-29"
      }
     ]
@@ -223772,139 +223894,7 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2026-12-29"
-  },
-  {
-   "tag": "493111400",
-   "cid": "493111400",
-   "addr": "6024 N MARVINE ST",
-   "zip": "19141",
-   "county": "Philadelphia County",
-   "muni": "",
-   "owner": "6330 NORTH BROAD LLC",
-   "careof": "",
-   "mail": "6330 N BROAD ST",
-   "mail_city": "Philadelphia Pa",
-   "mail_state": "PA",
-   "mail_zip": "19141",
-   "occ": null,
-   "landuse": "ROW PORCH FRONT",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 1190,
-   "year": 1935,
-   "value": 159300,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "2017-12-12",
-   "sale_price": 40000,
-   "home_state": "PA",
-   "mkt": 159300,
-   "score": 65,
-   "why": [
-    "absentee",
-    "unsafe structure, open L&I case",
-    "L&I court case open against the owner",
-    "likely vacant building (city vacancy indicators)",
-    "investor owned"
-   ],
-   "signals": {
-    "unsafe": [
-     {
-      "sig": "unsafe",
-      "weight": 40,
-      "label": "unsafe structure, open L&I case",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2025-034707",
-      "kind": "UNSAFE STRUCTURE",
-      "date": "2025-04-29"
-     }
-    ],
-    "court": [
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2024-027781",
-      "kind": "WASTE ACCUMULATION PROHIBITED\r\n",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
-      "date": "2024-04-06"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2024-027781",
-      "kind": "EXTERIOR STRUCTURE STAIRS, DECKS, PORCHES",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
-      "date": "2024-04-06"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2024-027781",
-      "kind": "EXTERIOR AREA MOTOR VEHICLE WITHIN THE PROPERTY LINE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=855427039&hash=961D76ACF66E0981C07120E0080409E102856065582B3E9B582A9034487908B3",
-      "date": "2024-04-06"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2025-034707",
-      "kind": "UNSAFE STRUCTURE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
-      "date": "2025-04-29"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2025-034707",
-      "kind": "EXTERIOR LIMIT STATE",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
-      "date": "2025-04-29"
-     },
-     {
-      "sig": "court",
-      "weight": 30,
-      "label": "L&I court case open against the owner",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "case": "CF-2025-034707",
-      "kind": "DECKS, BALCONIES, & EXTERIOR STAIRS",
-      "link": "https://eclipse.phila.gov/phillylmsprod/pub/ws/DocumentDownload/download?documentId=869530259&hash=737D9BD7B8694AC6E6F3321656CA83C2C669BA0DC199B248EE185550AF99B4CB",
-      "date": "2025-04-29"
-     }
-    ],
-    "vacant_bldg": [
-     {
-      "sig": "vacant_bldg",
-      "weight": 20,
-      "label": "likely vacant building (city vacancy indicators)",
-      "tag": "493111400",
-      "addr": "6024 N MARVINE ST",
-      "kind": "ROW B/GAR 2STY MASONRY",
-      "date": "2026-12-29"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 2,
-   "tags": [],
-   "last_sig": "2026-12-29"
   }
  ],
- "absentee_only": 127037
+ "absentee_only": 127035
 }
