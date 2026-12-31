@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-31",
- "updated": "2026-12-31T07:33:25Z",
- "count": 64489,
- "hot": 3631,
+ "updated": "2026-12-31T19:39:21Z",
+ "count": 64477,
+ "hot": 3629,
  "leads": [
   {
    "tag": "119041240",
@@ -86,6 +86,73 @@
    "nfam": 2,
    "tags": [],
    "last_sig": "2025-08-08"
+  },
+  {
+   "tag": "11621283B",
+   "cid": "11621283B",
+   "addr": "940 W GRANDVIEW LN",
+   "zip": "85745",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "CUEVA LIAM",
+   "careof": "",
+   "mail": "1124 E 26TH ST",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85713",
+   "occ": null,
+   "landuse": "0111",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 83384,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 83384,
+   "score": 75,
+   "why": [
+    "absentee",
+    "vacant or neglected building case (city)",
+    "housing or building code case (city)"
+   ],
+   "signals": {
+    "vacant_case": [
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant or neglected building case (city)",
+      "tag": "CE-VIO1126-04841",
+      "addr": "940 W GRANDVIEW LN",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-11-29",
+      "note": "TFD/ house fire. ",
+      "parcel": "11621283B"
+     }
+    ],
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1126-04841",
+      "addr": "940 W GRANDVIEW LN",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-11-29",
+      "note": "TFD/ house fire. ",
+      "parcel": "11621283B"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-11-29"
   },
   {
    "tag": "11616184A",
@@ -501,6 +568,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO0425-01674",
+      "addr": "2813 E 22ND ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-04-23",
+      "note": "PMMULT : Overgrown weeds and trash scattered on the property",
+      "parcel": "12906494A"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0226-00875",
       "addr": "2813 E 22ND ST",
       "kind": null,
@@ -519,18 +598,6 @@
       "status": "Notice of Violation",
       "date": "2026-02-22",
       "note": "TFD--  House Fire / PMMULT: In the backyard there is trash and homeless people camping 2/19/26",
-      "parcel": "12906494A"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0425-01674",
-      "addr": "2813 E 22ND ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-04-23",
-      "note": "PMMULT : Overgrown weeds and trash scattered on the property",
       "parcel": "12906494A"
      }
     ]
@@ -673,7 +740,7 @@
       "tag": "CE-VIO1226-05084",
       "addr": "838 S KROEGER LN",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2026-12-24",
       "note": "RVAC//The house has been boarded up and is falling apart.",
       "parcel": "116231630"
@@ -687,7 +754,7 @@
       "tag": "CE-VIO1226-05084",
       "addr": "838 S KROEGER LN",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2026-12-24",
       "note": "RVAC//The house has been boarded up and is falling apart.",
       "parcel": "116231630"
@@ -1029,24 +1096,24 @@
       "sig": "vacant_case",
       "weight": 30,
       "label": "vacant or neglected building case (city)",
-      "tag": "CE-VIO0125-00213",
-      "addr": "1456 E HEDRICK DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-14",
-      "note": "RVAC / Vacant dilapidated structure with weeds in front yard",
-      "parcel": "11307186A"
-     },
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant or neglected building case (city)",
       "tag": "CE-VIO0726-02857",
       "addr": "1456 E HEDRICK DR",
       "kind": null,
       "status": "Citation",
       "date": "2026-07-09",
       "note": "VANS- Boarded, dilapidated single family residence",
+      "parcel": "11307186A"
+     },
+     {
+      "sig": "vacant_case",
+      "weight": 30,
+      "label": "vacant or neglected building case (city)",
+      "tag": "CE-VIO0125-00213",
+      "addr": "1456 E HEDRICK DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-14",
+      "note": "RVAC / Vacant dilapidated structure with weeds in front yard",
       "parcel": "11307186A"
      }
     ],
@@ -1576,24 +1643,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01502",
-      "addr": "10136 E AXE HANDLE CT",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-04-02",
-      "note": "ENVI / Swimming pool is green and infested with mosquitoes",
-      "parcel": "133541060"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02958",
       "addr": "10136 E AXE HANDLE CT",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-14",
       "note": "ENVI/Vacant house with green algae filled pool.",
+      "parcel": "133541060"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01502",
+      "addr": "10136 E AXE HANDLE CT",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-04-02",
+      "note": "ENVI / Swimming pool is green and infested with mosquitoes",
       "parcel": "133541060"
      }
     ]
@@ -4720,24 +4787,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00333",
-      "addr": "541 N MEDFORD DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-22",
-      "note": "RVAC : Overgrown weeds and inoperable white car in the drive way that has been there for years",
-      "parcel": "133281620"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04753",
       "addr": "541 N MEDFORD DR",
       "kind": null,
       "status": "Assigned",
       "date": "2026-11-20",
       "note": "PMMULT/Weeds and insect issues, and most importantly looks like the carport is going to collapse, the support beams are crooked. ",
+      "parcel": "133281620"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00333",
+      "addr": "541 N MEDFORD DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-22",
+      "note": "RVAC : Overgrown weeds and inoperable white car in the drive way that has been there for years",
       "parcel": "133281620"
      }
     ]
@@ -5428,24 +5495,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04931",
-      "addr": "2001 S LONGFELLOW PL",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-11-10",
-      "note": "JMV / Referred to TPD Operations Division Midtown / Gray Pontiac, white odyssey, black SUV all junked. Homeless trying to get into them daily.",
-      "parcel": "130181710"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05429",
       "addr": "2001 S LONGFELLOW PL",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-12-19",
       "note": "PMMULT/RVAC: nuisance property with trespassing and possible illegal occupation in vacant house; JMVs and refuse on property (TPD)",
+      "parcel": "130181710"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04931",
+      "addr": "2001 S LONGFELLOW PL",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-11-10",
+      "note": "JMV / Referred to TPD Operations Division Midtown / Gray Pontiac, white odyssey, black SUV all junked. Homeless trying to get into them daily.",
       "parcel": "130181710"
      }
     ]
@@ -5561,7 +5628,7 @@
       "tag": "CE-VIO1226-05105",
       "addr": "6840 E HAWTHORNE CI",
       "kind": null,
-      "status": "Received",
+      "status": "Assigned",
       "date": "2026-12-28",
       "note": "RWOP: Shipping container on the driveway with no permit ",
       "parcel": "13319143A"
@@ -5914,18 +5981,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04888",
-      "addr": "7617 E LERMA PL",
-      "kind": null,
-      "status": "Closed - Administrative",
-      "date": "2025-11-05",
-      "note": "WEEDS/ BACK AND FRONT OF PROPERTY FULL OF WEEDS UP TO THE KNEES.",
-      "parcel": "135090780"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02420",
       "addr": "7617 E LERMA PL",
       "kind": null,
@@ -5944,6 +5999,18 @@
       "status": "Notice of Violation",
       "date": "2026-12-08",
       "note": "Grass, weeds and overgrowth of vegetation throughout the house, trash, debris and inoperable red Dodge on the driveway.",
+      "parcel": "135090780"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04888",
+      "addr": "7617 E LERMA PL",
+      "kind": null,
+      "status": "Closed - Administrative",
+      "date": "2025-11-05",
+      "note": "WEEDS/ BACK AND FRONT OF PROPERTY FULL OF WEEDS UP TO THE KNEES.",
       "parcel": "135090780"
      }
     ]
@@ -6058,24 +6125,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04842",
-      "addr": "830 N 7TH AVE",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-11-30",
-      "note": "PMMULT / Some windows are boarded up with plywood, exposed exterior wood and walls unpainted, the whole exterior is unmaintained including the grounds.",
-      "parcel": "11703084E"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0226-00768",
       "addr": "830 N 7TH AVE",
       "kind": null,
       "status": "Referred",
       "date": "2026-02-12",
       "note": "PMMULT / Some windows are boarded up with plywood, exposed exterior wood and walls unpainted, the whole exterior is unmaintained including the grounds. Referred to CE-VIO1126-04842",
+      "parcel": "11703084E"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1126-04842",
+      "addr": "830 N 7TH AVE",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-11-30",
+      "note": "PMMULT / Some windows are boarded up with plywood, exposed exterior wood and walls unpainted, the whole exterior is unmaintained including the grounds.",
       "parcel": "11703084E"
      }
     ]
@@ -6704,9 +6771,9 @@
       "tag": "CE-VIO1026-04417",
       "addr": "1102 W SAINT MARYS RD",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2026-10-23",
-      "note": "WEEDS: Overgrown weeds in the front of the property ",
+      "note": "WEED - Overgrown weeds in the front of the property ",
       "parcel": "116170010"
      }
     ]
@@ -7020,7 +7087,7 @@
       "tag": "CE-VIO1026-04136",
       "addr": "2226 N CAMILLA BL",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-10-02",
       "note": "RWOP / Carport being built, was unable to find permit online\n",
       "parcel": "12215193A"
@@ -8358,24 +8425,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03844",
-      "addr": "8360 E WRIGHTSTOWN RD",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-08",
-      "note": "PMMULT / multiple bags are placed around the building, people are coming and going, emergency vehicles are constantly coming and going as well..",
-      "parcel": "133071080"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-04036",
+      "tag": "CE-VIO1025-04441",
       "addr": "8360 E WRIGHTSTOWN RD",
       "kind": null,
       "status": "Referred",
-      "date": "2025-09-17",
-      "note": "(Received via phone call) : Accumulation of trash in the front yard, the wind is starting to blow the trash into neighboring properties",
+      "date": "2025-10-08",
+      "note": "JMV / Referred to TPD Operations Division East / Black Lincoln with broken windows covered with tarp parked on the street. The vehicle does not have a license plate, there is a white car parked very closely so the license plate cannot be seen",
       "parcel": "133071080"
      },
      {
@@ -8406,12 +8461,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1025-04441",
+      "tag": "CE-VIO0925-03844",
+      "addr": "8360 E WRIGHTSTOWN RD",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-08",
+      "note": "PMMULT / multiple bags are placed around the building, people are coming and going, emergency vehicles are constantly coming and going as well..",
+      "parcel": "133071080"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-04036",
       "addr": "8360 E WRIGHTSTOWN RD",
       "kind": null,
       "status": "Referred",
-      "date": "2025-10-08",
-      "note": "JMV / Referred to TPD Operations Division East / Black Lincoln with broken windows covered with tarp parked on the street. The vehicle does not have a license plate, there is a white car parked very closely so the license plate cannot be seen",
+      "date": "2025-09-17",
+      "note": "(Received via phone call) : Accumulation of trash in the front yard, the wind is starting to blow the trash into neighboring properties",
       "parcel": "133071080"
      }
     ]
@@ -9308,7 +9375,7 @@
    "zip": "85705",
    "county": "Pima County",
    "muni": "Tucson",
-   "owner": "CARRILLO JUAN B & MARGARITA E JT/RS",
+   "owner": "CARRILLO MARGARITA E",
    "careof": "",
    "mail": "305 W UNIVERSITY BLVD",
    "mail_city": "Tucson",
@@ -9365,24 +9432,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01479",
-      "addr": "305 W UNIVERSITY BL",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-04-02",
-      "note": "WASTE: Accumulation of dog feces on the property ",
-      "parcel": "117031830"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04531",
       "addr": "305 W UNIVERSITY BL",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-14",
       "note": "WASTE / dog feces everywhere",
+      "parcel": "117031830"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01479",
+      "addr": "305 W UNIVERSITY BL",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-04-02",
+      "note": "WASTE: Accumulation of dog feces on the property ",
       "parcel": "117031830"
      }
     ]
@@ -10875,24 +10942,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00893",
-      "addr": "8421 E HEATH CT",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-23",
-      "note": "JMV: JMV on the driveway ",
-      "parcel": "133073080"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1224-04955",
       "addr": "8421 E HEATH CT",
       "kind": null,
       "status": "Referred",
       "date": "2024-12-12",
       "note": "JMV: Referred to TPD Operations Division East / Inoperable Red Ford Mustang with cob webs on tires and Blue Chevy Cavalier with flat tires.",
+      "parcel": "133073080"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00893",
+      "addr": "8421 E HEATH CT",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-23",
+      "note": "JMV: JMV on the driveway ",
       "parcel": "133073080"
      }
     ]
@@ -11414,24 +11481,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03277",
-      "addr": "795 S CATALINA AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-08-04",
-      "note": "PMMULT : Up to 12 vehicles parked in the front yard, along with 2 gold carts, and a U-Haul storage container",
-      "parcel": "12619110B"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0126-00376",
       "addr": "795 S CATALINA AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-01-26",
       "note": "WEEDS: Overgrown weeds in the front yard",
+      "parcel": "12619110B"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03277",
+      "addr": "795 S CATALINA AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-08-04",
+      "note": "PMMULT : Up to 12 vehicles parked in the front yard, along with 2 gold carts, and a U-Haul storage container",
       "parcel": "12619110B"
      }
     ]
@@ -12026,24 +12093,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04930",
-      "addr": "3049 N PARK AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-10",
-      "note": "WEEDS: Constant multiple weeds at this property on the corner of park and Hedrick. It is impeding on vision and driving ability.",
-      "parcel": "11308257A"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05516",
       "addr": "3049 N PARK AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-12-29",
       "note": "PMMULT: Unmaintained palm with hanging fronds; peeling north wall",
+      "parcel": "11308257A"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04930",
+      "addr": "3049 N PARK AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-10",
+      "note": "WEEDS: Constant multiple weeds at this property on the corner of park and Hedrick. It is impeding on vision and driving ability.",
       "parcel": "11308257A"
      }
     ]
@@ -12157,73 +12224,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-12-26"
-  },
-  {
-   "tag": "141153130",
-   "cid": "141153130",
-   "addr": "8103 S SUNNY SKY PL",
-   "zip": "85747",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "ZHOU XIAOMIN",
-   "careof": "",
-   "mail": "4729 E SUNRISE DR",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85718",
-   "occ": null,
-   "landuse": "0133",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 253597,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 253597,
-   "score": 45,
-   "why": [
-    "absentee",
-    "housing or building code case (city)",
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO1224-05179",
-      "addr": "8103 S SUNNY SKY PL",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2024-12-31",
-      "note": "EMERGENCY / TPD on scene requesting CE for inspection in regard to Standard of Living.",
-      "parcel": "141153130"
-     }
-    ],
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1225-05443",
-      "addr": "8103 S SUNNY SKY PL",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-12-22",
-      "note": "PMMULT: Home is in poor condition, currently has a \"Do Not Enter - Unsafe to Occupy\" sign from 2024",
-      "parcel": "141153130"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-12-22"
   },
   {
    "tag": "11206126A",
@@ -12381,24 +12381,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03883",
-      "addr": "2263 E CALLE ALTA VISTA",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-09",
-      "note": "TREES / Unmaintained palms with hanging fronds",
-      "parcel": "11206126B"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05343",
       "addr": "2263 E CALLE ALTA VISTA",
       "kind": null,
       "status": "Referred",
       "date": "2025-12-12",
       "note": "TREES/ NEGLICTED PALM TREE FRONDS",
+      "parcel": "11206126B"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03883",
+      "addr": "2263 E CALLE ALTA VISTA",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-09",
+      "note": "TREES / Unmaintained palms with hanging fronds",
       "parcel": "11206126B"
      }
     ]
@@ -18928,24 +18928,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0223-01783",
-      "addr": "4402 E SENECA ST",
-      "kind": null,
-      "status": "Court Hearing",
-      "date": "2023-02-07",
-      "note": "ZRES /  Repair or resale business out of home, storing washers, dryers, and AC units in the front yard",
-      "parcel": "122070560"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01092",
       "addr": "4402 E SENECA ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-05",
       "note": "WASTE: Property is covered in dog feces",
+      "parcel": "122070560"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0223-01783",
+      "addr": "4402 E SENECA ST",
+      "kind": null,
+      "status": "Court Hearing",
+      "date": "2023-02-07",
+      "note": "ZRES /  Repair or resale business out of home, storing washers, dryers, and AC units in the front yard",
       "parcel": "122070560"
      }
     ]
@@ -19487,31 +19487,31 @@
    "last_sig": "2022-11-07"
   },
   {
-   "tag": "110033380",
-   "cid": "110033380",
-   "addr": "4282 E RIVER FALLS DR",
-   "zip": "85712",
+   "tag": "130031280",
+   "cid": "130031280",
+   "addr": "2657 E KESWICK CI",
+   "zip": "85713",
    "county": "Pima County",
    "muni": "Tucson",
-   "owner": "FAZLOLLAH PETER",
+   "owner": "NUANEZ MICHAEL A",
    "careof": "",
-   "mail": "3899 N BEAR CANYON RD",
+   "mail": "2657 E KESWICK CIR",
    "mail_city": "Tucson",
    "mail_state": "AZ",
-   "mail_zip": "85749",
+   "mail_zip": "85713",
    "occ": null,
    "landuse": "0131",
    "units": 1,
    "sqft": null,
    "res_sqft": null,
    "year": null,
-   "value": 243339,
+   "value": 232149,
    "tax_bal": 0,
    "vac_year": 0,
    "sale_date": "",
    "sale_price": null,
    "home_state": "AZ",
-   "mkt": 243339,
+   "mkt": 232149,
    "score": 35,
    "why": [
     "absentee",
@@ -19523,20 +19523,20 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1226-05106",
-      "addr": "4282 E RIVER FALLS DR",
+      "tag": "CE-VIO1226-05111",
+      "addr": "2657 E KESWICK CI",
       "kind": null,
-      "status": "Received",
-      "date": "2026-12-28",
-      "note": "ENVI: Vacant home has swarming bees in tree located in the front yard ",
-      "parcel": "110033380"
+      "status": "Assigned",
+      "date": "2026-12-29",
+      "note": "JMV// WHITE SEDAN AND WHITE MINIVAN ARE JUNKED AND INOPERABLE IN FRONT OF THE HOUSE WITH PEOPLE LIVING IN THEM",
+      "parcel": "130031280"
      }
     ]
    },
    "as_of": "2026-12-31",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-28"
+   "last_sig": "2026-12-29"
   },
   {
    "tag": "123122270",
@@ -19587,24 +19587,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1226-05067",
-      "addr": "1231 E GRANT RD",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-12-22",
-      "note": "JMV / abandoned vehicle (Honda Accord) x2 years",
-      "parcel": "123122270"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02546",
       "addr": "1231 E GRANT RD",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-06-14",
       "note": "RMIN / rat infestation in this house. Renter will allow access to the inside. Please see NOTES.",
+      "parcel": "123122270"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-05067",
+      "addr": "1231 E GRANT RD",
+      "kind": null,
+      "status": "Courtesy Notice",
+      "date": "2026-12-22",
+      "note": "JMV / abandoned vehicle (Honda Accord) x2 years",
       "parcel": "123122270"
      },
      {
@@ -19718,7 +19718,7 @@
       "tag": "CE-VIO1226-05022",
       "addr": "5645 E 28TH ST",
       "kind": null,
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "date": "2026-12-17",
       "note": "RSTOR: In the backyard there is excessive storage, JMV, and unhoused individuals living in the backyard ",
       "parcel": "13109194A"
@@ -20323,24 +20323,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00030",
-      "addr": "2514 E WARWICK VISTA",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-01-06",
-      "note": "JMV: Referred to TPD Operations Division Midtown / Inoperable school bus with paint damage in front of property",
-      "parcel": "130031370"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1226-04891",
       "addr": "2514 E WARWICK VISTA",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-12-03",
       "note": "RSTOR- Front yard and side of house filled with excessive storage and trash.",
+      "parcel": "130031370"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00030",
+      "addr": "2514 E WARWICK VISTA",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-01-06",
+      "note": "JMV: Referred to TPD Operations Division Midtown / Inoperable school bus with paint damage in front of property",
       "parcel": "130031370"
      }
     ]
@@ -20387,24 +20387,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04861",
-      "addr": "125 N 3RD AVE",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-11-30",
-      "note": "WEEDS/Overgrown weeds and trash including stacks of weathered cardboard on front side and back yard. ",
-      "parcel": "117063110"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01029",
       "addr": "125 N 3RD AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-02",
       "note": "WEEDS: Overgrown weeds in the front and back yard ",
+      "parcel": "117063110"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1126-04861",
+      "addr": "125 N 3RD AVE",
+      "kind": null,
+      "status": "Courtesy Notice",
+      "date": "2026-11-30",
+      "note": "WEEDS/Overgrown weeds and trash including stacks of weathered cardboard on front side and back yard. ",
       "parcel": "117063110"
      }
     ]
@@ -20568,24 +20568,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04995",
-      "addr": "3224 S EASTVIEW AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-14",
-      "note": "Weeds: Overgrown weeds in front",
-      "parcel": "136335990"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04784",
       "addr": "3224 S EASTVIEW AVE",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-11-23",
       "note": "WEEDS/ Weeds on the property",
+      "parcel": "136335990"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04995",
+      "addr": "3224 S EASTVIEW AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-14",
+      "note": "Weeds: Overgrown weeds in front",
       "parcel": "136335990"
      }
     ]
@@ -20788,24 +20788,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0525-02104",
-      "addr": "2017 E RENNOC SV",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-05-15",
-      "note": "PMMULT : Overgrown weeds and debris in the alley",
-      "parcel": "112060960"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04721",
       "addr": "2017 E RENNOC SV",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-11-18",
       "note": "PMMULT: Dilapidated rear fence; dead brush in rear",
+      "parcel": "112060960"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0525-02104",
+      "addr": "2017 E RENNOC SV",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-05-15",
+      "note": "PMMULT : Overgrown weeds and debris in the alley",
       "parcel": "112060960"
      }
     ]
@@ -20864,6 +20864,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO1126-04722",
+      "addr": "2025 E RENNOC SV",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-11-18",
+      "note": "PMMULT: Weeds in rear; dead palm fronds in rear",
+      "parcel": "112060950"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0525-02103",
       "addr": "2025 E RENNOC SV",
       "kind": null,
@@ -20882,18 +20894,6 @@
       "status": "Referred",
       "date": "2024-12-03",
       "note": "JMV / Refer to TPD Midtown / White Hyundai Sonata sedan in the front yard with its missing door covered up with plastic",
-      "parcel": "112060950"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04722",
-      "addr": "2025 E RENNOC SV",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-11-18",
-      "note": "PMMULT: Weeds in rear; dead palm fronds in rear",
       "parcel": "112060950"
      }
     ]
@@ -20940,24 +20940,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-05177",
-      "addr": "241 S CHERRY AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-26",
-      "note": "WEEDS: Overgrown weeds in the front",
-      "parcel": "124110640"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04720",
       "addr": "241 S CHERRY AVE",
       "kind": null,
       "status": "Assigned",
       "date": "2026-11-18",
       "note": "WEEDS: Overgrown weeds in the front yard ",
+      "parcel": "124110640"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-05177",
+      "addr": "241 S CHERRY AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-26",
+      "note": "WEEDS: Overgrown weeds in the front",
       "parcel": "124110640"
      }
     ]
@@ -21435,7 +21435,7 @@
       "tag": "CE-VIO1126-04546",
       "addr": "5734 S MORRIS BL",
       "kind": null,
-      "status": "Compliance Plan",
+      "status": "Notice of Violation",
       "date": "2026-11-05",
       "note": "PMMULT / abandoned home, RV parked out front running cords from other homes to the RV, trash and debris ",
       "parcel": "140230260"
@@ -21484,24 +21484,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00918",
-      "addr": "1600 E MILES ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-23",
-      "note": "PMMULT: Weeds and trash on the property ",
-      "parcel": "124110760"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04541",
       "addr": "1600 E MILES ST",
       "kind": null,
       "status": "Assigned",
       "date": "2026-11-04",
       "note": "PMMULT: Trash and weeds in the front yard ",
+      "parcel": "124110760"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00918",
+      "addr": "1600 E MILES ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-23",
+      "note": "PMMULT: Weeds and trash on the property ",
       "parcel": "124110760"
      }
     ]
@@ -23223,7 +23223,7 @@
       "tag": "CE-VIO0926-03781",
       "addr": "5646 E 21ST ST",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Citation",
       "date": "2026-09-10",
       "note": "JMV/Address has an overflow of cars, some not operational, and \"junk\" on the property.",
       "parcel": "12806097B"
@@ -25224,6 +25224,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO0726-02928",
+      "addr": "7289 E MARIGOLD CI",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-07-13",
+      "note": "PMMULT: Huge tree overhanging the street, yard has tall weeds and overgrown, carport is full of stuff. Repeat offender.\n",
+      "parcel": "136383160"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0125-00052",
       "addr": "7289 E MARIGOLD CI",
       "kind": null,
@@ -25242,18 +25254,6 @@
       "status": "Closed - Resolved",
       "date": "2025-08-12",
       "note": "PMMULT : The carport has excessive storage and there is an overgrown tree that is growing into the street",
-      "parcel": "136383160"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0726-02928",
-      "addr": "7289 E MARIGOLD CI",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-07-13",
-      "note": "PMMULT: Huge tree overhanging the street, yard has tall weeds and overgrown, carport is full of stuff. Repeat offender.\n",
       "parcel": "136383160"
      }
     ]
@@ -25909,24 +25909,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-05140",
-      "addr": "1231 N SHERRY AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-11-24",
-      "note": "JMV / Referred to TPD Operations Division Midtown / Pontiac Sunbird. Color is maroon. Condition: flat tires, vandalism of windows. Vehicle is parked facing North, on Willard. Car is adjacent to owner's house. Intersection of Willard and Sherry.",
-      "parcel": "121120810"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02579",
       "addr": "1231 N SHERRY AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-06-16",
       "note": "JMV: Maroon Pontiac Firebird. AZBJM9713. Tires flat. Passenger window broken.\n",
+      "parcel": "121120810"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-05140",
+      "addr": "1231 N SHERRY AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-11-24",
+      "note": "JMV / Referred to TPD Operations Division Midtown / Pontiac Sunbird. Color is maroon. Condition: flat tires, vandalism of windows. Vehicle is parked facing North, on Willard. Car is adjacent to owner's house. Intersection of Willard and Sherry.",
       "parcel": "121120810"
      }
     ]
@@ -26089,24 +26089,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0626-02472",
-      "addr": "1121 N 2ND AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-06-09",
-      "note": "RSTOR/Fence falling over and overflowing with scrap metal and trash.",
-      "parcel": "115043770"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04550",
       "addr": "1121 N 2ND AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-15",
       "note": "DILAP : Dilapidated front wall poses hazard and has no mortar. No permit",
+      "parcel": "115043770"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0626-02472",
+      "addr": "1121 N 2ND AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-06-09",
+      "note": "RSTOR/Fence falling over and overflowing with scrap metal and trash.",
       "parcel": "115043770"
      }
     ]
@@ -27567,24 +27567,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-04111",
-      "addr": "1901 E LIND RD",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-19",
-      "note": "(Received via email) : Weeds on property and abutting street",
-      "parcel": "113060490"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0426-01912",
       "addr": "1901 E LIND RD",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-04-30",
       "note": "TREES: Large dead pine tree at north side of parcel ",
+      "parcel": "113060490"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-04111",
+      "addr": "1901 E LIND RD",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-19",
+      "note": "(Received via email) : Weeds on property and abutting street",
       "parcel": "113060490"
      }
     ]
@@ -28707,6 +28707,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "T22DV00255",
+      "addr": "6925 E PRINCETON DR",
+      "kind": null,
+      "status": "Citation",
+      "date": "2022-01-12",
+      "note": "Block wall belongs to neighbor, and not a common wall: Overgrown weeds,trees, bushes! Old cars, cans and junk",
+      "parcel": "134261610"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01437",
       "addr": "6925 E PRINCETON DR",
       "kind": null,
@@ -28725,18 +28737,6 @@
       "status": "Referred",
       "date": "2025-08-18",
       "note": "RVAC : Abandoned home has trash throughout the property and the home is not in a good condition",
-      "parcel": "134261610"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "T22DV00255",
-      "addr": "6925 E PRINCETON DR",
-      "kind": null,
-      "status": "Citation",
-      "date": "2022-01-12",
-      "note": "Block wall belongs to neighbor, and not a common wall: Overgrown weeds,trees, bushes! Old cars, cans and junk",
       "parcel": "134261610"
      }
     ]
@@ -29796,12 +29796,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00929",
+      "tag": "CE-VIO1224-04795",
       "addr": "2020 E GLENN ST",
       "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-23",
-      "note": "TREES / Tree on east side extending into ROW",
+      "status": "Referred",
+      "date": "2024-12-03",
+      "note": "JMV / Refer to TPD Midtown / Ford F250 pickup truck, a Hyundai Accent, Acura RSX. and Toyota Yaris",
       "parcel": "112060230"
      },
      {
@@ -29820,12 +29820,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1224-04795",
+      "tag": "CE-VIO0226-00929",
       "addr": "2020 E GLENN ST",
       "kind": null,
-      "status": "Referred",
-      "date": "2024-12-03",
-      "note": "JMV / Refer to TPD Midtown / Ford F250 pickup truck, a Hyundai Accent, Acura RSX. and Toyota Yaris",
+      "status": "Closed - Resolved",
+      "date": "2026-02-23",
+      "note": "TREES / Tree on east side extending into ROW",
       "parcel": "112060230"
      }
     ]
@@ -30508,24 +30508,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00694",
-      "addr": "7216 E EASTVIEW DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-09",
-      "note": "PMMULT: Overgrown weeds and excessive storage in the back yard",
-      "parcel": "135081800"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1125-04946",
       "addr": "7216 E EASTVIEW DR",
       "kind": null,
       "status": "Referred",
       "date": "2025-11-10",
       "note": "REFS/WEEDS: Caller is reporting that the backyard of the address is filled with weeds and a lot of junk. Property has not been maintained for a couple of years now.",
+      "parcel": "135081800"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00694",
+      "addr": "7216 E EASTVIEW DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-09",
+      "note": "PMMULT: Overgrown weeds and excessive storage in the back yard",
       "parcel": "135081800"
      }
     ]
@@ -31248,24 +31248,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00045",
-      "addr": "307 N DESERT SV",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-06",
-      "note": "PMMULT : Accumulation of tires in the backyard",
-      "parcel": "126121230"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0126-00274",
       "addr": "307 N DESERT SV",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-01-20",
       "note": "WEED/ Excessive weed growth",
+      "parcel": "126121230"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00045",
+      "addr": "307 N DESERT SV",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-06",
+      "note": "PMMULT : Accumulation of tires in the backyard",
       "parcel": "126121230"
      },
      {
@@ -31804,6 +31804,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO1225-05548",
+      "addr": "2010 E CONNER SV",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-12-29",
+      "note": "MULT: Large dead pine branches pose falling hazard, overgrown weeds on east side of parcel; overgrown weeds in alleyway; dilapidated wood siding on southeast garage; replaced central HVAC unit without permit / overgrown weeds on SW corner of property (added on 1/16)",
+      "parcel": "112061010"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0525-02222",
       "addr": "2010 E CONNER SV",
       "kind": null,
@@ -31822,18 +31834,6 @@
       "status": "Closed - Resolved",
       "date": "2025-08-11",
       "note": "PMMULT : Overgrown buffelgrass in the alley and junked trailer in the front yard",
-      "parcel": "112061010"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1225-05548",
-      "addr": "2010 E CONNER SV",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-12-29",
-      "note": "MULT: Large dead pine branches pose falling hazard, overgrown weeds on east side of parcel; overgrown weeds in alleyway; dilapidated wood siding on southeast garage; replaced central HVAC unit without permit / overgrown weeds on SW corner of property (added on 1/16)",
       "parcel": "112061010"
      }
     ]
@@ -32232,6 +32232,58 @@
    "last_sig": "2025-12-22"
   },
   {
+   "tag": "141153130",
+   "cid": "141153130",
+   "addr": "8103 S SUNNY SKY PL",
+   "zip": "85747",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "ZHOU XIAOMIN",
+   "careof": "",
+   "mail": "4729 E SUNRISE DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85718",
+   "occ": null,
+   "landuse": "0133",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 253597,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 253597,
+   "score": 35,
+   "why": [
+    "absentee",
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1225-05443",
+      "addr": "8103 S SUNNY SKY PL",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-12-22",
+      "note": "PMMULT: Home is in poor condition, currently has a \"Do Not Enter - Unsafe to Occupy\" sign from 2024",
+      "parcel": "141153130"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2025-12-22"
+  },
+  {
    "tag": "10513119C",
    "cid": "10513119C",
    "addr": "302 E CALLE ARIZONA",
@@ -32512,24 +32564,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1225-05206",
-      "addr": "2043 E CALLE ALTA VISTA",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-12-01",
-      "note": "WEEDS / Overgrown weeds throughout",
-      "parcel": "112060240"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04395",
       "addr": "2043 E CALLE ALTA VISTA",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-06",
       "note": "WEEDS / overgrown weeds abutting street and alley",
+      "parcel": "112060240"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1225-05206",
+      "addr": "2043 E CALLE ALTA VISTA",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-12-01",
+      "note": "WEEDS / Overgrown weeds throughout",
       "parcel": "112060240"
      }
     ]
@@ -33368,24 +33420,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-04094",
-      "addr": "4833 E 2ND ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-18",
-      "note": "(Received via email) : The owners have a rooster on property. I previously reported this and they still have the rooster",
-      "parcel": "127051160"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02566",
       "addr": "4833 E 2ND ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-06-12",
       "note": "URBAG / Roosters in back yard of property",
+      "parcel": "127051160"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-04094",
+      "addr": "4833 E 2ND ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-18",
+      "note": "(Received via email) : The owners have a rooster on property. I previously reported this and they still have the rooster",
       "parcel": "127051160"
      }
     ]
@@ -33432,24 +33484,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1025-04706",
-      "addr": "1938 E COPPER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-10-24",
-      "note": "WEEDS / Overgrown weeds greater than 6 inches on east side of house",
-      "parcel": "112062150"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0425-01552",
       "addr": "1938 E COPPER ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-04-15",
       "note": "MULT / Garage in back of property, peeling roof and dilapidated wooden fence (blue) at Southeast corner, debris and refuse in alley back of property",
+      "parcel": "112062150"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1025-04706",
+      "addr": "1938 E COPPER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-10-24",
+      "note": "WEEDS / Overgrown weeds greater than 6 inches on east side of house",
       "parcel": "112062150"
      },
      {
@@ -38492,24 +38544,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0223-01741",
-      "addr": "2200 N ISABEL BL",
-      "kind": null,
-      "status": "Referred",
-      "date": "2023-02-06",
-      "note": "JMV / Referred to TPD Midtown / JMV in drive way on blocks, full trach container in front never picked up",
-      "parcel": "122081240"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02710",
       "addr": "2200 N ISABEL BL",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-06-24",
       "note": "REFS - Property with refuse, pile for brush and bulky for a pickup that isn't until 8/4/25.",
+      "parcel": "122081240"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0223-01741",
+      "addr": "2200 N ISABEL BL",
+      "kind": null,
+      "status": "Referred",
+      "date": "2023-02-06",
+      "note": "JMV / Referred to TPD Midtown / JMV in drive way on blocks, full trach container in front never picked up",
       "parcel": "122081240"
      }
     ]
@@ -47304,7 +47356,7 @@
       "tag": "CE-VIO1223-06778",
       "addr": "2607 N LA VERNE AVE",
       "kind": null,
-      "status": "Courtesy Notice",
+      "status": "Notice of Violation",
       "date": "2023-12-06",
       "note": "MULT - Fence built in the alley without permits and trash and debris in the alley. Connected to Case CE-VIO1023-06169",
       "parcel": "11007107A"
@@ -47419,59 +47471,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2023-10-17"
-  },
-  {
-   "tag": "106041060",
-   "cid": "106041060",
-   "addr": "309 E MOHAVE RD",
-   "zip": "85705",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "TUXEDO BOY VENTURES LLC",
-   "careof": "",
-   "mail": "6077 E 20TH ST",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85711",
-   "occ": null,
-   "landuse": "0181",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 278992,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 278992,
-   "score": 35,
-   "why": [
-    "absentee",
-    "vacant or neglected building case (city)",
-    "investor owned"
-   ],
-   "signals": {
-    "vacant_case": [
-     {
-      "sig": "vacant_case",
-      "weight": 30,
-      "label": "vacant or neglected building case (city)",
-      "tag": "CE-VIO1023-05947",
-      "addr": "309 E MOHAVE RD",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2023-10-09",
-      "note": "ZRES / High Priority / Property Condemned 04-23 Boards removed in back building Owner moved back in and renting out another unit",
-      "parcel": "106041060"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2023-10-09"
   },
   {
    "tag": "116172750",
@@ -50390,6 +50389,60 @@
    "last_sig": "2026-07-20"
   },
   {
+   "tag": "136175140",
+   "cid": "136175140",
+   "addr": "3733 S AVENIDA DE LAS PALMAS",
+   "zip": "85730",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "SIDDONS TROY B & WESTON CAPITAL GROUP CORP ATTN: IRIARTE ESTEBAN C TR",
+   "careof": "",
+   "mail": "3517 DERBY LN",
+   "mail_city": "Weston",
+   "mail_state": "FL",
+   "mail_zip": "33331",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 227931,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 227931,
+   "score": 30,
+   "why": [
+    "absentee",
+    "out of state",
+    "property upkeep case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0726-02915",
+      "addr": "3733 S AVENIDA DE LAS PALMAS",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-07-13",
+      "note": "TREES: Large 30' tall dead evergreen tree in front yard that is a fire and safety hazard.",
+      "parcel": "136175140"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-07-13"
+  },
+  {
    "tag": "124122570",
    "cid": "124122570",
    "addr": "1310 E 13TH ST",
@@ -51177,24 +51230,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0526-02101",
-      "addr": "2850 E GLENN ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-05-11",
-      "note": "RSTOR / Excessive outdoor storage and carport storage",
-      "parcel": "112072810"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0725-02859",
       "addr": "2850 E GLENN ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-07-03",
       "note": "PMMULT : Excessive outdoor storage, several JMVs, dead tree, and weeds in the alley",
+      "parcel": "112072810"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0526-02101",
+      "addr": "2850 E GLENN ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-05-11",
+      "note": "RSTOR / Excessive outdoor storage and carport storage",
       "parcel": "112072810"
      }
     ]
@@ -51758,24 +51811,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0326-01406",
-      "addr": "2249 E SILVER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-03-27",
-      "note": "RWOP/ Conversion of garage to living space was just framed in and is in progress now without permit",
-      "parcel": "112063570"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO0325-01028",
       "addr": "2249 E SILVER ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-03-10",
       "note": "MULT : Unpermitted structure in the backyard and overgrown weeds throughout the property",
+      "parcel": "112063570"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0326-01406",
+      "addr": "2249 E SILVER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-03-27",
+      "note": "RWOP/ Conversion of garage to living space was just framed in and is in progress now without permit",
       "parcel": "112063570"
      }
     ]
@@ -52724,24 +52777,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00278",
-      "addr": "3627 S SANTEE AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-01-20",
-      "note": "TREES: Dead cypress tree in front yard",
-      "parcel": "136175430"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04501",
       "addr": "3627 S SANTEE AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-13",
       "note": "TREES/ Three dead approximately 30' tall juniper trees in front yard close to house, which are fire / safety hazard.",
+      "parcel": "136175430"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0126-00278",
+      "addr": "3627 S SANTEE AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-01-20",
+      "note": "TREES: Dead cypress tree in front yard",
       "parcel": "136175430"
      }
     ]
@@ -54387,24 +54440,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0925-04086",
-      "addr": "328 E 12TH ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-18",
-      "note": "Neighbor complaining of a sewer smell coming from property.  According to ariel photos it appears that a bathroom has been added to the southeast corner of the home. approximately between  2012 and 2014. See photos in files.  Checked PRO, on permits listed for a bathroom.",
-      "parcel": "117062250"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO0625-02496",
       "addr": "328 E 12TH ST",
       "kind": null,
       "status": "Referred",
       "date": "2025-06-06",
       "note": "HPZ / Exterior plumbing vent emits sewer vapors directly into neighboring properties door and windows",
+      "parcel": "117062250"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0925-04086",
+      "addr": "328 E 12TH ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-18",
+      "note": "Neighbor complaining of a sewer smell coming from property.  According to ariel photos it appears that a bathroom has been added to the southeast corner of the home. approximately between  2012 and 2014. See photos in files.  Checked PRO, on permits listed for a bathroom.",
       "parcel": "117062250"
      }
     ]
@@ -54506,24 +54559,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-04041",
-      "addr": "7631 E POINCIANA DR",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-09-17",
-      "note": "(Received via email) : JMV / Referred to TPD Operations Division East / Mazda, Mazda 3, white color, parked at 7631 on Poinciana Dr, 85730. It’s against the flow of traffic on a curb (safety problem) and it has been there for months",
-      "parcel": "136285060"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0125-00031",
       "addr": "7631 E POINCIANA DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-01-06",
       "note": "REFS / Trash in front of property blocking sidewalk",
+      "parcel": "136285060"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-04041",
+      "addr": "7631 E POINCIANA DR",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-09-17",
+      "note": "(Received via email) : JMV / Referred to TPD Operations Division East / Mazda, Mazda 3, white color, parked at 7631 on Poinciana Dr, 85730. It’s against the flow of traffic on a curb (safety problem) and it has been there for months",
       "parcel": "136285060"
      }
     ]
@@ -54733,12 +54786,12 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0825-03424",
+      "tag": "CE-VIO0625-02573",
       "addr": "8032 E ROSEWOOD ST",
       "kind": null,
       "status": "Closed - Resolved",
-      "date": "2025-08-13",
-      "note": "RMIN : Tenant has not had hot water for a couple of weeks and the basement in the home is not cooling down properly, basement gets to 90 degrees at night",
+      "date": "2025-06-12",
+      "note": "RMIN:  No A/C and leak in the downstairs area",
       "parcel": "133270110"
      },
      {
@@ -54757,12 +54810,12 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0625-02573",
+      "tag": "CE-VIO0825-03424",
       "addr": "8032 E ROSEWOOD ST",
       "kind": null,
       "status": "Closed - Resolved",
-      "date": "2025-06-12",
-      "note": "RMIN:  No A/C and leak in the downstairs area",
+      "date": "2025-08-13",
+      "note": "RMIN : Tenant has not had hot water for a couple of weeks and the basement in the home is not cooling down properly, basement gets to 90 degrees at night",
       "parcel": "133270110"
      }
     ]
@@ -57633,7 +57686,7 @@
       "tag": "CE-VIO0325-01117",
       "addr": "120 W KELSO ST",
       "kind": null,
-      "status": "Courtesy Notice",
+      "status": "Notice of Violation",
       "date": "2025-03-14",
       "note": "RMIN / High Priority : Occupant lacks electric and water",
       "parcel": "107130750"
@@ -58394,24 +58447,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00275",
-      "addr": "2928 N CARDELL CI",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-01-17",
-      "note": "JMV / Refer to TPD South / Dark blue Jeep Cherokee SUV; expired registration on West side of property",
-      "parcel": "110065170"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1224-05163",
       "addr": "2928 N CARDELL CI",
       "kind": null,
       "status": "Referred",
       "date": "2024-12-31",
       "note": "JMV / Refer to TPD Midtown / Purple Nissan front bumper missing Lic# TRZ.",
+      "parcel": "110065170"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00275",
+      "addr": "2928 N CARDELL CI",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-01-17",
+      "note": "JMV / Refer to TPD South / Dark blue Jeep Cherokee SUV; expired registration on West side of property",
       "parcel": "110065170"
      }
     ]
@@ -59129,6 +59182,59 @@
    "last_sig": "2024-02-08"
   },
   {
+   "tag": "106041060",
+   "cid": "106041060",
+   "addr": "309 E MOHAVE RD",
+   "zip": "85705",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "TUXEDO BOY VENTURES LLC",
+   "careof": "",
+   "mail": "6077 E 20TH ST",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85711",
+   "occ": null,
+   "landuse": "0181",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 278992,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 278992,
+   "score": 30,
+   "why": [
+    "absentee",
+    "housing or building code case (city)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1023-05947",
+      "addr": "309 E MOHAVE RD",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2023-10-09",
+      "note": "ZRES / High Priority / Property Condemned 04-23 Boards removed in back building Owner moved back in and renting out another unit",
+      "parcel": "106041060"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2023-10-09"
+  },
+  {
    "tag": "131021020",
    "cid": "131021020",
    "addr": "5366 E ANDREW ST",
@@ -59556,6 +59662,69 @@
    "last_sig": "2016-08-09"
   },
   {
+   "tag": "137030650",
+   "cid": "137030650",
+   "addr": "5149 S ANNAPOLIS DR",
+   "zip": "85706",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "VALENZUELA ANA MARIA & BUELNA FRANCISCA MARTINA JT/RS",
+   "careof": "",
+   "mail": "5149 S ANNAPOLIS DR",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85706",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 187908,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 187908,
+   "score": 25,
+   "why": [
+    "housing or building code case (city)"
+   ],
+   "signals": {
+    "housing_case": [
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1226-05116",
+      "addr": "5149 S ANNAPOLIS DR",
+      "kind": null,
+      "status": "Received",
+      "date": "2026-12-29",
+      "note": "TFD- HSE FIRE",
+      "parcel": "137030650"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0925-04146",
+      "addr": "5149 S ANNAPOLIS DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-22",
+      "note": "(Received via email) : Adding additions to the house",
+      "parcel": "137030650"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "10604216B",
    "cid": "10604216B",
    "addr": "3330 N FONTANA AVE",
@@ -59711,7 +59880,7 @@
       "tag": "CE-VIO1226-05073",
       "addr": "354 W GREAT WHITE ST",
       "kind": null,
-      "status": "Received",
+      "status": "Assigned",
       "date": "2026-12-22",
       "note": "TPD Car in building",
       "parcel": "138133350"
@@ -60135,7 +60304,7 @@
       "tag": "CE-VIO1226-04879",
       "addr": "366 E ELVIRA RD",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2026-12-02",
       "note": "TFD-HSE FIRE #1",
       "parcel": "138170030"
@@ -60149,7 +60318,7 @@
       "tag": "CE-VIO1226-04879",
       "addr": "366 E ELVIRA RD",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2026-12-02",
       "note": "TFD-HSE FIRE #1",
       "parcel": "138170030"
@@ -60212,12 +60381,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04866",
+      "tag": "CE-VIO0325-00947",
       "addr": "2202 E VIRGINIA ST",
       "kind": null,
-      "status": "Citation",
-      "date": "2026-11-30",
-      "note": "ENVI/ WASPS nest on property. Property at the listed address alleged to have been vacant for a long time.",
+      "status": "Closed - Resolved",
+      "date": "2025-03-04",
+      "note": "TPD EMERGENCY CALL OUT-UNLIVIABLE CONDITIONS INSIDE DWELLING INCLUDING ELECTRICAL HAZARDS",
       "parcel": "140150220"
      },
      {
@@ -60236,12 +60405,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0325-00947",
+      "tag": "CE-VIO1126-04866",
       "addr": "2202 E VIRGINIA ST",
       "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-03-04",
-      "note": "TPD EMERGENCY CALL OUT-UNLIVIABLE CONDITIONS INSIDE DWELLING INCLUDING ELECTRICAL HAZARDS",
+      "status": "Citation",
+      "date": "2026-11-30",
+      "note": "ENVI/ WASPS nest on property. Property at the listed address alleged to have been vacant for a long time.",
       "parcel": "140150220"
      }
     ]
@@ -60392,7 +60561,7 @@
       "tag": "CE-VIO1126-04822",
       "addr": "858 E WATER ST",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-11-25",
       "note": "RWOP/ Property has no permit for the remodeling for the structural, mechanical and electrical that is happening at property. ",
       "parcel": "113092000"
@@ -61007,24 +61176,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04449",
-      "addr": "47 W 4TH ST",
-      "kind": null,
-      "status": "Closed - Administrative",
-      "date": "2026-10-27",
-      "note": "WEEDS / Excessive weeds on property",
-      "parcel": "117041350"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02619",
       "addr": "47 W 4TH ST",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-06-22",
       "note": "RVAC/ broken windows in the attic and the back of the house, pigeons entering and exiting broken fence panel. Excessive weeds on the property. ",
+      "parcel": "117041350"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1026-04449",
+      "addr": "47 W 4TH ST",
+      "kind": null,
+      "status": "Closed - Administrative",
+      "date": "2026-10-27",
+      "note": "WEEDS / Excessive weeds on property",
       "parcel": "117041350"
      }
     ]
@@ -62433,7 +62602,7 @@
    "zip": "85748",
    "county": "Pima County",
    "muni": "Tucson",
-   "owner": "SMITH CHERI MORROW",
+   "owner": "MORROW MELVYN L EST OF",
    "careof": "",
    "mail": "272 S SYCAMORE CREEK PL",
    "mail_city": "Tucson",
@@ -64586,24 +64755,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03982",
-      "addr": "9441 E 5TH ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-09-15",
-      "note": "JMV / Referred to TPD Operations Division East / Honda, odyssey, 9441 E 5th St 85710, hasn't been moved in over 2 1/2 weeks and is parked in front of an abandoned\nhouse.",
-      "parcel": "133411660"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02633",
       "addr": "9441 E 5TH ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-06-23",
       "note": "RWOP/ removed fence",
+      "parcel": "133411660"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03982",
+      "addr": "9441 E 5TH ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-09-15",
+      "note": "JMV / Referred to TPD Operations Division East / Honda, odyssey, 9441 E 5th St 85710, hasn't been moved in over 2 1/2 weeks and is parked in front of an abandoned\nhouse.",
       "parcel": "133411660"
      },
      {
@@ -64994,24 +65163,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0626-02543",
-      "addr": "2310 N NORTON AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2026-06-12",
-      "note": "RVAC: The home has junked cars, garbage, unhoused people intermittently, squatters intermittently, excess storage, weeds, work without permits (new section of fence possibly by homeless occupants)",
-      "parcel": "123052510"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0426-01822",
       "addr": "2310 N NORTON AVE",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-04-24",
       "note": "TPD-STANDARD OF LIVING\n",
+      "parcel": "123052510"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0626-02543",
+      "addr": "2310 N NORTON AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2026-06-12",
+      "note": "RVAC: The home has junked cars, garbage, unhoused people intermittently, squatters intermittently, excess storage, weeds, work without permits (new section of fence possibly by homeless occupants)",
       "parcel": "123052510"
      }
     ]
@@ -65703,7 +65872,7 @@
       "tag": "CE-VIO0325-01110",
       "addr": "2001 E COPPER ST",
       "kind": null,
-      "status": "Citation",
+      "status": "Court Hearing",
       "date": "2025-03-14",
       "note": "RWOP : Shed located in the utility easement, shed is possibly taller than 200 sq. ft.",
       "parcel": "112060630"
@@ -67593,6 +67762,18 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
+      "tag": "CE-VIO1125-05020",
+      "addr": "1219 N ARCADIA AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-11-17",
+      "note": "RWOP: The property repaved the entire driveway with brick, added in ground lighting, and rebuilt a section of the sidewalk near the driveway and front gate, and added 20 ft carport. The construction blocked the street and sidewalk for several weeks.",
+      "parcel": "121112850"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
       "tag": "CE-VIO0426-01481",
       "addr": "1219 N ARCADIA AVE",
       "kind": null,
@@ -67611,18 +67792,6 @@
       "status": "Received",
       "date": "2026-04-02",
       "note": "RWOP / The property owner is actively building on top of the existing unpermitted elevated second-story porch at the northwest corner of the lot. ",
-      "parcel": "121112850"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO1125-05020",
-      "addr": "1219 N ARCADIA AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-11-17",
-      "note": "RWOP: The property repaved the entire driveway with brick, added in ground lighting, and rebuilt a section of the sidewalk near the driveway and front gate, and added 20 ft carport. The construction blocked the street and sidewalk for several weeks.",
       "parcel": "121112850"
      }
     ],
@@ -67965,24 +68134,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "T22DV06032",
-      "addr": "1842 S ROCKY MOUNTAIN DR",
-      "kind": null,
-      "status": "Active",
-      "date": "2022-10-17",
-      "note": "structure erected in back yard possibly with no permits",
-      "parcel": "136073100"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO0326-01420",
       "addr": "1842 S ROCKY MOUNTAIN DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-27",
       "note": "RWOP/resident built fence on edge of sidewalk.",
+      "parcel": "136073100"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "T22DV06032",
+      "addr": "1842 S ROCKY MOUNTAIN DR",
+      "kind": null,
+      "status": "Active",
+      "date": "2022-10-17",
+      "note": "structure erected in back yard possibly with no permits",
       "parcel": "136073100"
      }
     ],
@@ -68210,24 +68379,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00914",
-      "addr": "101 E JACINTO ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2026-02-23",
-      "note": "RSTOR / : Visible excessive storage located in front yard, porch and most definitely over 25% of total lot area",
-      "parcel": "107131950"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01358",
       "addr": "101 E JACINTO ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-24",
       "note": "TPD- Unsanitary conditions",
+      "parcel": "107131950"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00914",
+      "addr": "101 E JACINTO ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2026-02-23",
+      "note": "RSTOR / : Visible excessive storage located in front yard, porch and most definitely over 25% of total lot area",
       "parcel": "107131950"
      }
     ]
@@ -68825,24 +68994,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1122-00120",
-      "addr": "6809 E CALLE ILEO",
-      "kind": null,
-      "status": "Referred",
-      "date": "2022-11-02",
-      "note": "Trash, junk vehicles",
-      "parcel": "135040960"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01134",
       "addr": "6809 E CALLE ILEO",
       "kind": null,
       "status": "Closed - City Abated",
       "date": "2026-03-10",
       "note": "WEED/ Overgrown weeds",
+      "parcel": "135040960"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1122-00120",
+      "addr": "6809 E CALLE ILEO",
+      "kind": null,
+      "status": "Referred",
+      "date": "2022-11-02",
+      "note": "Trash, junk vehicles",
       "parcel": "135040960"
      }
     ]
@@ -69854,24 +70023,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0226-00811",
-      "addr": "2802 E ELM ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-17",
-      "note": "WORK WITHOUT PERMITS-WALL",
-      "parcel": "123030370"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO1025-04432",
       "addr": "2802 E ELM ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-07",
       "note": "RWOP / a massive concrete block with stucco wall around the front of their property line (OWNER RECENTLY SOLD PROPERTY TO A NEW OWNER)",
+      "parcel": "123030370"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0226-00811",
+      "addr": "2802 E ELM ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-17",
+      "note": "WORK WITHOUT PERMITS-WALL",
       "parcel": "123030370"
      }
     ]
@@ -70034,18 +70203,6 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0226-00790",
-      "addr": "7590 E RIO VERDE DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-13",
-      "note": "RWOP: Interior walls removed, electrical circuits modified, removed, or added, plumbing, and exposed circuits",
-      "parcel": "114470230"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO0126-00515",
       "addr": "7590 E RIO VERDE DR",
       "kind": null,
@@ -70064,6 +70221,18 @@
       "status": "Closed - Resolved",
       "date": "2025-12-08",
       "note": "RWOP / possible interior demolition work being taken place, no permits; walls removed/added, etc. (see notes). Accumulation of refuse in driveway, including walls. \nVery likely there is no building permit",
+      "parcel": "114470230"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0226-00790",
+      "addr": "7590 E RIO VERDE DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-13",
+      "note": "RWOP: Interior walls removed, electrical circuits modified, removed, or added, plumbing, and exposed circuits",
       "parcel": "114470230"
      }
     ]
@@ -72926,24 +73095,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO1222-00807",
-      "addr": "2651 N 15TH AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2022-12-05",
-      "note": "REFERRED TO T20DV05472, case is in Court with citation # 6919700. RWOP / Remodeled house and Built a small house behind the main house",
-      "parcel": "107080830"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO1225-05519",
       "addr": "2651 N 15TH AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-12-29",
       "note": "MULT: Unmaintained palms with hanging fronds; unpermitted gazebo structure in front yard; outdoor storage; house numbering is missing",
+      "parcel": "107080830"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO1222-00807",
+      "addr": "2651 N 15TH AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2022-12-05",
+      "note": "REFERRED TO T20DV05472, case is in Court with citation # 6919700. RWOP / Remodeled house and Built a small house behind the main house",
       "parcel": "107080830"
      }
     ]
@@ -75407,24 +75576,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0125-00280",
-      "addr": "2243 E SPRING ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-01-17",
-      "note": "RWOP / Unpermitted accessory structure on east end of front yard",
-      "parcel": "112063960"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO0925-04195",
       "addr": "2243 E SPRING ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-09-23",
       "note": "RWOP : Unpermitted metal and fabric carport built in front yard",
+      "parcel": "112063960"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0125-00280",
+      "addr": "2243 E SPRING ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-01-17",
+      "note": "RWOP / Unpermitted accessory structure on east end of front yard",
       "parcel": "112063960"
      }
     ]
@@ -75433,57 +75602,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2025-09-23"
-  },
-  {
-   "tag": "137030650",
-   "cid": "137030650",
-   "addr": "5149 S ANNAPOLIS DR",
-   "zip": "85706",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "VALENZUELA ANA MARIA & BUELNA FRANCISCA MARTINA JT/RS",
-   "careof": "",
-   "mail": "5149 S ANNAPOLIS DR",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85706",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 187908,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 187908,
-   "score": 25,
-   "why": [
-    "housing or building code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO0925-04146",
-      "addr": "5149 S ANNAPOLIS DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-22",
-      "note": "(Received via email) : Adding additions to the house",
-      "parcel": "137030650"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2025-09-22"
   },
   {
    "tag": "112074230",
@@ -75758,7 +75876,7 @@
       "tag": "CE-VIO0925-03877",
       "addr": "404 N AVENIDA CARINA",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Inspections Complete",
       "date": "2025-09-09",
       "note": "DUMP / The owner, Veronica Escobar, has been dumping her construction waste in the alley behind her home at 404 N. Avenida Carina, Tucson, AZ. This has been going on for years, it is time for her to clean up her trash pile.",
       "parcel": "116141250"
@@ -77753,7 +77871,7 @@
       "tag": "CE-VIO0625-02543",
       "addr": "835 W CALLE ANTONIA",
       "kind": null,
-      "status": "Assigned",
+      "status": "Compliance Plan",
       "date": "2025-06-10",
       "note": "RMIN - Electrical exposed wires with electrical problems, locks on gate and no access through the front.",
       "parcel": "138060300"
@@ -78953,24 +79071,24 @@
       "sig": "housing_case",
       "weight": 25,
       "label": "housing or building code case (city)",
-      "tag": "CE-VIO0425-01687",
-      "addr": "243 N SIERRA VISTA DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-04-23",
-      "note": "RWOP - Complaint from District 6 Ward Office - A new corrugated metal fence with block wall foundation has been constructed at the rear of the property in what appears to be the rear utility easement",
-      "parcel": "123051550"
-     },
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
       "tag": "CE-VIO1224-04913",
       "addr": "243 N SIERRA VISTA DR",
       "kind": null,
       "status": "Referred",
       "date": "2024-12-10",
       "note": "REFERRED TO CASE CE-VIO0425-01687 - RWOP / Installed metal fence in alley extending property line blocking easement access",
+      "parcel": "123051550"
+     },
+     {
+      "sig": "housing_case",
+      "weight": 25,
+      "label": "housing or building code case (city)",
+      "tag": "CE-VIO0425-01687",
+      "addr": "243 N SIERRA VISTA DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-04-23",
+      "note": "RWOP - Complaint from District 6 Ward Office - A new corrugated metal fence with block wall foundation has been constructed at the rear of the property in what appears to be the rear utility easement",
       "parcel": "123051550"
      }
     ]
@@ -80507,7 +80625,7 @@
       "tag": "CE-VIO0225-00716",
       "addr": "2940 E MABEL ST",
       "kind": null,
-      "status": "Courtesy Notice",
+      "status": "Compliance Plan",
       "date": "2025-02-14",
       "note": "RWOP / Construction in back of property with no posted permit",
       "parcel": "123081510"
@@ -81672,108 +81790,6 @@
    "last_sig": "2024-12-31"
   },
   {
-   "tag": "136070140",
-   "cid": "136070140",
-   "addr": "1400 S BROWN AVE",
-   "zip": "85710",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "LEATHERMAN GARY E & JANINE D CP/RS",
-   "careof": "",
-   "mail": "1400 S BROWN AVE",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85710",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 343259,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 343259,
-   "score": 25,
-   "why": [
-    "housing or building code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO1224-05168",
-      "addr": "1400 S BROWN AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2024-12-31",
-      "note": "LIGHTS / Light fixture on south end of property in front yard located by a window with bars is shining horizontally into oncoming traffic and causing a nuisance to neighbors.",
-      "parcel": "136070140"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2024-12-31"
-  },
-  {
-   "tag": "133100940",
-   "cid": "133100940",
-   "addr": "8520 E BELLEVUE PL",
-   "zip": "85715",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "HAUSER CHRISTOPHER G & MONINA M CP/RS",
-   "careof": "",
-   "mail": "8520 E BELLEVUE PL",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85715",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 307723,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 307723,
-   "score": 25,
-   "why": [
-    "housing or building code case (city)"
-   ],
-   "signals": {
-    "housing_case": [
-     {
-      "sig": "housing_case",
-      "weight": 25,
-      "label": "housing or building code case (city)",
-      "tag": "CE-VIO1224-05157",
-      "addr": "8520 E BELLEVUE PL",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2024-12-31",
-      "note": "RWOP / Wooden structure being erected on top of home. two 6' 4x4 beams on top of carport.",
-      "parcel": "133100940"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2024-12-31"
-  },
-  {
    "tag": "138100070",
    "cid": "138100070",
    "addr": "5717 S 6TH AVE",
@@ -82745,24 +82761,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0723-04796",
-      "addr": "4040 E 17TH ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2023-07-27",
-      "note": "Trash and debris/Four J.M.V's/ storage though-out/weeds and obstruction will be issuing notice",
-      "parcel": "126172080"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "T21DV02475",
       "addr": "4040 E 17TH ST",
       "kind": null,
       "status": "Referred",
       "date": "2021-04-27",
       "note": ": Excessive storage and junk vehicles06/29/2022 M.R. per email submission 'property has refuse and an inoperable vehicle in front  blocking the sidewalk easement. Also has a trailer full of junk in front ofhouse'",
+      "parcel": "126172080"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0723-04796",
+      "addr": "4040 E 17TH ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2023-07-27",
+      "note": "Trash and debris/Four J.M.V's/ storage though-out/weeds and obstruction will be issuing notice",
       "parcel": "126172080"
      }
     ]
@@ -84061,48 +84077,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1224-04951",
-      "addr": "2709 N NORRIS AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2024-12-12",
-      "note": "JMV: Referred to TPD Operations Division Midtown / Inoperable Black Chevy Impala w/ flat tire and black tarp beneath on driveway.",
-      "parcel": "112060320"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1226-05080",
-      "addr": "2709 N NORRIS AVE",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-12-23",
-      "note": "WEEDS/ Weeds on West side of property \n",
-      "parcel": "112060320"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03670",
-      "addr": "2709 N NORRIS AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-08-27",
-      "note": "DILAP / Dilapidated rear patio cover",
-      "parcel": "112060320"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02872",
       "addr": "2709 N NORRIS AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-09",
       "note": "JMV / JMV white chevy monte carlo in front yard uncovered\n",
+      "parcel": "112060320"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1224-04951",
+      "addr": "2709 N NORRIS AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2024-12-12",
+      "note": "JMV: Referred to TPD Operations Division Midtown / Inoperable Black Chevy Impala w/ flat tire and black tarp beneath on driveway.",
       "parcel": "112060320"
      },
      {
@@ -84121,12 +84113,36 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-05080",
+      "addr": "2709 N NORRIS AVE",
+      "kind": null,
+      "status": "Courtesy Notice",
+      "date": "2026-12-23",
+      "note": "WEEDS/ Weeds on West side of property \n",
+      "parcel": "112060320"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04495",
       "addr": "2709 N NORRIS AVE",
       "kind": null,
       "status": "Referred",
       "date": "2025-10-13",
       "note": "JMV / Referred to TPD Operations Division Midtown; 2 JMVs not screened - 2000s black Chevy sedan and 2000s white Chevy coupe. Both have not moved in years. Repeat offender",
+      "parcel": "112060320"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03670",
+      "addr": "2709 N NORRIS AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-08-27",
+      "note": "DILAP / Dilapidated rear patio cover",
       "parcel": "112060320"
      }
     ]
@@ -84186,24 +84202,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0525-02199",
-      "addr": "802 E SENECA ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-05-20",
-      "note": "PMMULT / Excessive weeds; dilapidated rear block wall; unpermitted shed",
-      "parcel": "123140500"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0126-00285",
       "addr": "802 E SENECA ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-01-21",
       "note": "MULT: Excessive overgrown weeds throughout parcel; unpermitted front overhang; outdoor storage",
+      "parcel": "123140500"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0525-02199",
+      "addr": "802 E SENECA ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-05-20",
+      "note": "PMMULT / Excessive weeds; dilapidated rear block wall; unpermitted shed",
       "parcel": "123140500"
      }
     ]
@@ -84254,7 +84270,7 @@
       "tag": "CE-VIO1226-05005",
       "addr": "1826 E MITCHELL ST",
       "kind": null,
-      "status": "Courtesy Notice",
+      "status": "Notice of Violation",
       "date": "2026-12-16",
       "note": "WEEDS / Overgrown Weeds",
       "parcel": "11310034B"
@@ -84711,18 +84727,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03639",
-      "addr": "2734 N PLUMER AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-08-26",
-      "note": "TREES / Vegetation (tree branches) extending into the street",
-      "parcel": "112061330"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02447",
       "addr": "2734 N PLUMER AVE",
       "kind": null,
@@ -84738,9 +84742,21 @@
       "tag": "CE-VIO1126-04742",
       "addr": "2734 N PLUMER AVE",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-11-20",
       "note": "INSTOR / Storage in carport has returned\n",
+      "parcel": "112061330"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03639",
+      "addr": "2734 N PLUMER AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-08-26",
+      "note": "TREES / Vegetation (tree branches) extending into the street",
       "parcel": "112061330"
      }
     ]
@@ -84894,24 +84910,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-05176",
-      "addr": "203 S CHERRY AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-26",
-      "note": "WEEDS : Overgrown weeds in the front yard and side",
-      "parcel": "124110600"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04719",
       "addr": "203 S CHERRY AVE",
       "kind": null,
       "status": "Courtesy Notice",
       "date": "2026-11-18",
       "note": "WEEDS: Overgrown weeds in the front yard and on the side ",
+      "parcel": "124110600"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-05176",
+      "addr": "203 S CHERRY AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-26",
+      "note": "WEEDS : Overgrown weeds in the front yard and side",
       "parcel": "124110600"
      }
     ]
@@ -85395,24 +85411,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04434",
-      "addr": "4802 S CALLE MIURA",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-10-26",
-      "note": "WEEDS: Overgrown weeds on the property ",
-      "parcel": "132163900"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01014",
       "addr": "4802 S CALLE MIURA",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-02",
       "note": "PMMULT: Overgrown vegetation obstructing the view of drivers and there is also junk stored in the carport",
+      "parcel": "132163900"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1026-04434",
+      "addr": "4802 S CALLE MIURA",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-10-26",
+      "note": "WEEDS: Overgrown weeds on the property ",
       "parcel": "132163900"
      }
     ]
@@ -86315,24 +86331,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0425-01738",
-      "addr": "1401 N GOEBEL AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-04-25",
-      "note": "PMMULT / Empty bottles and trash being thrown over back wall alley and desert area back of property / Reference case CE-VIO0523-03725",
-      "parcel": "133101240"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0926-03912",
       "addr": "1401 N GOEBEL AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-09-18",
       "note": "ENVI / Unsecured pool. No gate around pool. Gate to back yard is broken and off it's hinges. Viewable from street.",
+      "parcel": "133101240"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0425-01738",
+      "addr": "1401 N GOEBEL AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-04-25",
+      "note": "PMMULT / Empty bottles and trash being thrown over back wall alley and desert area back of property / Reference case CE-VIO0523-03725",
       "parcel": "133101240"
      }
     ]
@@ -86539,24 +86555,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01464",
-      "addr": "4202 E IRVING CI",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-04-01",
-      "note": "WEEDS/ Overgrown weeds and grass covering front yard",
-      "parcel": "126062390"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0926-03895",
       "addr": "4202 E IRVING CI",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-09-17",
       "note": "WEEDS/ weeds on yard",
+      "parcel": "126062390"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01464",
+      "addr": "4202 E IRVING CI",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-04-01",
+      "note": "WEEDS/ Overgrown weeds and grass covering front yard",
       "parcel": "126062390"
      }
     ]
@@ -87288,24 +87304,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03305",
-      "addr": "2726 N GERONIMO AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-08-05",
-      "note": "PMMULT - JMVs on property along with outside storage and refuse.",
-      "parcel": "10715058A"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0826-03370",
       "addr": "2726 N GERONIMO AVE",
       "kind": null,
       "status": "Citation",
       "date": "2026-08-13",
       "note": "JMV: Front yard completely packed with vehicles\n",
+      "parcel": "10715058A"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03305",
+      "addr": "2726 N GERONIMO AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-08-05",
+      "note": "PMMULT - JMVs on property along with outside storage and refuse.",
       "parcel": "10715058A"
      }
     ]
@@ -88526,24 +88542,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0425-01700",
-      "addr": "1714 E GRANT RD",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-04-24",
-      "note": "MULT : There are three junked vehicles in the backyard one is tied to a tree, and the others have items stored inside. There's also excessive storage and refuse in the backyard.",
-      "parcel": "113110190"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02508",
       "addr": "1714 E GRANT RD",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-06-11",
       "note": "REFS / trash and debris in front and backyard ",
+      "parcel": "113110190"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0425-01700",
+      "addr": "1714 E GRANT RD",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-04-24",
+      "note": "MULT : There are three junked vehicles in the backyard one is tied to a tree, and the others have items stored inside. There's also excessive storage and refuse in the backyard.",
       "parcel": "113110190"
      }
     ]
@@ -89858,24 +89874,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0526-02009",
-      "addr": "420 E FAIRGROUND DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-05-05",
-      "note": "PMMULT / Excessive junk and debris in front and back yard/ Excessive exterior storage.",
-      "parcel": "120092770"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04624",
       "addr": "420 E FAIRGROUND DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-20",
       "note": "PMMULT / The yard looks like a junk lot.",
+      "parcel": "120092770"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0526-02009",
+      "addr": "420 E FAIRGROUND DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-05-05",
+      "note": "PMMULT / Excessive junk and debris in front and back yard/ Excessive exterior storage.",
       "parcel": "120092770"
      }
     ]
@@ -90424,24 +90440,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01469",
-      "addr": "2001 N CAMINO PIO DECIMO",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-04-01",
-      "note": "WEED/ Weeds overgrown in side yard and back alley. Right next to wash overgrown with buffelgrass",
-      "parcel": "133124450"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02569",
       "addr": "2001 N CAMINO PIO DECIMO",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-06-12",
       "note": "PMMULT / Overgrown Mesquite trees and vegetation on Southside of property blocking public sidewalk access",
+      "parcel": "133124450"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01469",
+      "addr": "2001 N CAMINO PIO DECIMO",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-04-01",
+      "note": "WEED/ Weeds overgrown in side yard and back alley. Right next to wash overgrown with buffelgrass",
       "parcel": "133124450"
      }
     ]
@@ -91573,24 +91589,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00817",
-      "addr": "4106 E FLOWER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-17",
-      "note": "PMMULT / Vacant property is site of multiple trespassers looting the storage sheds and piling refuse to at least 5 feet high. Flammable, unknown drums, Weeds in front of property.",
-      "parcel": "110071630"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0425-01753",
       "addr": "4106 E FLOWER ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-04-28",
       "note": "REFS - Possibly vacant home with refuse and is not maintained. Water terminated 3/16/22. NEW OWNERSHIP, RESTART PROCESS 10-22-25",
+      "parcel": "110071630"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00817",
+      "addr": "4106 E FLOWER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-17",
+      "note": "PMMULT / Vacant property is site of multiple trespassers looting the storage sheds and piling refuse to at least 5 feet high. Flammable, unknown drums, Weeds in front of property.",
       "parcel": "110071630"
      }
     ]
@@ -95591,18 +95607,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03836",
-      "addr": "402 E ROGER RD",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-05",
-      "note": "DUMP : Mattresses dumped in back alley. This is becoming a common occurrence here. Constant dumping is attracting homeless men to the area",
-      "parcel": "106010300"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0825-03576",
       "addr": "402 E ROGER RD",
       "kind": null,
@@ -95621,6 +95625,18 @@
       "status": "Closed - Resolved",
       "date": "2025-05-13",
       "note": "REFS / Mattress and other refuse dumped along N 4th Ave",
+      "parcel": "106010300"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03836",
+      "addr": "402 E ROGER RD",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-05",
+      "note": "DUMP : Mattresses dumped in back alley. This is becoming a common occurrence here. Constant dumping is attracting homeless men to the area",
       "parcel": "106010300"
      }
     ]
@@ -96210,24 +96226,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03637",
-      "addr": "6437 E CALLE BELLATRIX",
-      "kind": null,
-      "status": "Citation",
-      "date": "2025-08-26",
-      "note": "RSTOR / There is so much junk including inoperable vehicles and jet skis",
-      "parcel": "135021950"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1124-04416",
       "addr": "6437 E CALLE BELLATRIX",
       "kind": null,
       "status": "Citation",
       "date": "2024-11-05",
       "note": "PMMULT/trash and debris all around property also junk vehicles",
+      "parcel": "135021950"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03637",
+      "addr": "6437 E CALLE BELLATRIX",
+      "kind": null,
+      "status": "Citation",
+      "date": "2025-08-26",
+      "note": "RSTOR / There is so much junk including inoperable vehicles and jet skis",
       "parcel": "135021950"
      }
     ]
@@ -96646,24 +96662,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03387",
-      "addr": "1919 E SILVER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-08-11",
-      "note": "PMMULT : Unmaintained palm trees on the property and overgrown weeds / debris in the alley",
-      "parcel": "112062240"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0325-00962",
       "addr": "1919 E SILVER ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-03-06",
       "note": "MULT / Unpermitted accessory structure on northwest side of property, high weeds in front and back",
+      "parcel": "112062240"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03387",
+      "addr": "1919 E SILVER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-08-11",
+      "note": "PMMULT : Unmaintained palm trees on the property and overgrown weeds / debris in the alley",
       "parcel": "112062240"
      }
     ]
@@ -100860,7 +100876,7 @@
       "tag": "CE-VIO0125-00038",
       "addr": "5151 E CITRUS ST",
       "kind": null,
-      "status": "Citation",
+      "status": "Inspections Complete",
       "date": "2025-01-06",
       "note": "URBAG - Reports of rooster on property, NEW COMPLAINT: additional animals, rooster, and refuse",
       "parcel": "12109195A"
@@ -102687,6 +102703,81 @@
    "last_sig": "2017-09-05"
   },
   {
+   "tag": "112060450",
+   "cid": "112060450",
+   "addr": "2717 N PLUMER AVE",
+   "zip": "85719",
+   "county": "Pima County",
+   "muni": "Tucson",
+   "owner": "COHN-GILL GRETA L & DALE T CP/RS",
+   "careof": "",
+   "mail": "2717 N PLUMER AVE",
+   "mail_city": "Tucson",
+   "mail_state": "AZ",
+   "mail_zip": "85719",
+   "occ": null,
+   "landuse": "0131",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": null,
+   "year": null,
+   "value": 364174,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "AZ",
+   "mkt": 364174,
+   "score": 15,
+   "why": [
+    "property upkeep case (city)"
+   ],
+   "signals": {
+    "nuisance_case": [
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0225-00818",
+      "addr": "2717 N PLUMER AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-02-24",
+      "note": "PMMULT : The front yard has weeds, refuse, and dead tree stumps / The alley has overgrown weeds and trash debris",
+      "parcel": "112060450"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1226-05107",
+      "addr": "2717 N PLUMER AVE",
+      "kind": null,
+      "status": "Assigned",
+      "date": "2026-12-29",
+      "note": "WEED// Weeds facing street",
+      "parcel": "112060450"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-05171",
+      "addr": "2717 N PLUMER AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-26",
+      "note": "WEEDS: Dead vegetation in front yard (east side) and dead vegetation on west side of property (can be seen when standing from back of Conner Park)",
+      "parcel": "112060450"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-29"
+  },
+  {
    "tag": "112062670",
    "cid": "112062670",
    "addr": "2019 E WATER ST",
@@ -102737,7 +102828,7 @@
       "tag": "CE-VIO1226-05095",
       "addr": "2019 E WATER ST",
       "kind": null,
-      "status": "Received",
+      "status": "Assigned",
       "date": "2026-12-28",
       "note": "TREES / palm tree in front yard appears to be dead",
       "parcel": "112062670"
@@ -103016,7 +103107,7 @@
       "tag": "CE-VIO1226-05055",
       "addr": "1310 N BELVEDERE AVE",
       "kind": null,
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "date": "2026-12-21",
       "note": "REFS/Address has a large amount of trash in the back yard and it is attracting rodents/pests.",
       "parcel": "122120930"
@@ -103586,24 +103677,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-05052",
-      "addr": "8502 E VICKSBURG ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-17",
-      "note": "PMMULT / trash, debris, junk everywhere spread throughout the property",
-      "parcel": "133290270"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1226-04942",
       "addr": "8502 E VICKSBURG ST",
       "kind": null,
       "status": "Assigned",
       "date": "2026-12-08",
       "note": "PPMULT- This is a hoarder property with high fencing infront but everything can be seen in the back alley.\nThis year the property has been a massive breeding ground for mosquitos.",
+      "parcel": "133290270"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-05052",
+      "addr": "8502 E VICKSBURG ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-17",
+      "note": "PMMULT / trash, debris, junk everywhere spread throughout the property",
       "parcel": "133290270"
      }
     ]
@@ -103700,6 +103791,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO0725-03001",
+      "addr": "1943 E MITCHELL ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-07-15",
+      "note": "COURTCMP - PMMULT - Dilapidated property with cracked block wall facing alley posing a hazard, discoloration of paint/stucco on garage and broken garage door; 7-17-25: Per online report - also a dead eucalyptus tree on the SW corner of parcel.",
+      "parcel": "112060330"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0225-00787",
       "addr": "1943 E MITCHELL ST",
       "kind": null,
@@ -103724,30 +103827,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0725-03001",
-      "addr": "1943 E MITCHELL ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-07-15",
-      "note": "COURTCMP - PMMULT - Dilapidated property with cracked block wall facing alley posing a hazard, discoloration of paint/stucco on garage and broken garage door; 7-17-25: Per online report - also a dead eucalyptus tree on the SW corner of parcel.",
-      "parcel": "112060330"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00030",
-      "addr": "1943 E MITCHELL ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-01-05",
-      "note": "PMMULT: Overgrown weeds throughout the property and dilapidated/damaged garage door",
-      "parcel": "112060330"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1226-04877",
       "addr": "1943 E MITCHELL ST",
       "kind": null,
@@ -103766,6 +103845,18 @@
       "status": "Referred",
       "date": "2024-10-24",
       "note": "JMV / Refer to TPD Midtown / Green BMW on side of property, off E Mitchell St",
+      "parcel": "112060330"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0126-00030",
+      "addr": "1943 E MITCHELL ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-01-05",
+      "note": "PMMULT: Overgrown weeds throughout the property and dilapidated/damaged garage door",
       "parcel": "112060330"
      }
     ]
@@ -103976,18 +104067,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04847",
-      "addr": "4110 N 1ST AVE",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-11-30",
-      "note": "LIGHTS / Outdoor lighting code/light trespass and missing in motion sensor",
-      "parcel": "10820012G"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0126-00087",
       "addr": "4110 N 1ST AVE",
       "kind": null,
@@ -104006,6 +104085,18 @@
       "status": "Referred",
       "date": "2026-01-07",
       "note": "LIGHTS: Bright flood lights on the property with no covering",
+      "parcel": "10820012G"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1126-04847",
+      "addr": "4110 N 1ST AVE",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-11-30",
+      "note": "LIGHTS / Outdoor lighting code/light trespass and missing in motion sensor",
       "parcel": "10820012G"
      }
     ]
@@ -104309,7 +104400,7 @@
       "tag": "CE-VIO1126-04801",
       "addr": "1737 N CLOVERLAND AVE",
       "kind": null,
-      "status": "Assigned",
+      "status": "Courtesy Notice",
       "date": "2026-11-24",
       "note": "JMV: Up to 10 JMV's in the front yard, most of them have been there for 2 years ",
       "parcel": "121090940"
@@ -104432,24 +104523,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00044",
-      "addr": "1834 S JEFFERSON AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-01-06",
-      "note": "PMMULT/ Accumulation of trash, motorcycles, go-carts, tarps covering yard potential Fire Hazard",
-      "parcel": "131092220"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04775",
       "addr": "1834 S JEFFERSON AVE",
       "kind": null,
       "status": "Courtesy Notice",
       "date": "2026-11-23",
       "note": "MULT/Jmv's and overgrown vegetaion.",
+      "parcel": "131092220"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0126-00044",
+      "addr": "1834 S JEFFERSON AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-01-06",
+      "note": "PMMULT/ Accumulation of trash, motorcycles, go-carts, tarps covering yard potential Fire Hazard",
       "parcel": "131092220"
      }
     ]
@@ -104825,24 +104916,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03848",
-      "addr": "3929 N TYNDALL AVE",
-      "kind": null,
-      "status": "Closed - Administrative",
-      "date": "2025-09-08",
-      "note": "PMMULT / There are trees that have been cut down and left on the side, an HVAC unit is posted, there is also multiple vehicles that are on the property that appear to not work anymore.",
-      "parcel": "11303023B"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1126-04767",
       "addr": "3929 N TYNDALL AVE",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-11-20",
       "note": "RSTOR/2 open trailers, full of trash and household stuff.",
+      "parcel": "11303023B"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03848",
+      "addr": "3929 N TYNDALL AVE",
+      "kind": null,
+      "status": "Closed - Administrative",
+      "date": "2025-09-08",
+      "note": "PMMULT / There are trees that have been cut down and left on the side, an HVAC unit is posted, there is also multiple vehicles that are on the property that appear to not work anymore.",
       "parcel": "11303023B"
      }
     ]
@@ -105143,12 +105234,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03795",
+      "tag": "CE-VIO1126-04689",
       "addr": "10561 E CALLE DEL ESTE",
       "kind": null,
-      "status": "Referred",
-      "date": "2025-09-04",
-      "note": "JMV: Parked tour bus with groups of people living in and out of the bus, using ice chests to hold food and other belongings.",
+      "status": "Courtesy Notice",
+      "date": "2026-11-17",
+      "note": "PMMULT/Debris, trailers, Non-running cars, engine blocks, and a boat. Multiple people living on the property in the trailers and camping in the front yard.\n",
       "parcel": "133380690"
      },
      {
@@ -105167,12 +105258,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1126-04689",
+      "tag": "CE-VIO0925-03795",
       "addr": "10561 E CALLE DEL ESTE",
       "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-11-17",
-      "note": "PMMULT/Debris, trailers, Non-running cars, engine blocks, and a boat. Multiple people living on the property in the trailers and camping in the front yard.\n",
+      "status": "Referred",
+      "date": "2025-09-04",
+      "note": "JMV: Parked tour bus with groups of people living in and out of the bus, using ice chests to hold food and other belongings.",
       "parcel": "133380690"
      }
     ]
@@ -106058,30 +106149,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00750",
-      "addr": "815 S BEAN AVE",
-      "kind": null,
-      "status": "Referred",
-      "date": "2026-02-11",
-      "note": "Referred CE-VIO0325-01120 / WEEDS: There is refuse/garbage/solid waste at this residence creating a rodent hazard",
-      "parcel": "117080220"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00397",
-      "addr": "815 S BEAN AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-27",
-      "note": "RSTOR / Excessive outdoor storage in front yard and accumulation of storage in backyard visible from the street.",
-      "parcel": "117080220"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0325-01120",
       "addr": "815 S BEAN AVE",
       "kind": null,
@@ -106100,6 +106167,30 @@
       "status": "Notice of Violation",
       "date": "2026-11-10",
       "note": "extreme hoarding situation and multiplying car/vehicle situation",
+      "parcel": "117080220"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00397",
+      "addr": "815 S BEAN AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-27",
+      "note": "RSTOR / Excessive outdoor storage in front yard and accumulation of storage in backyard visible from the street.",
+      "parcel": "117080220"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00750",
+      "addr": "815 S BEAN AVE",
+      "kind": null,
+      "status": "Referred",
+      "date": "2026-02-11",
+      "note": "Referred CE-VIO0325-01120 / WEEDS: There is refuse/garbage/solid waste at this residence creating a rodent hazard",
       "parcel": "117080220"
      }
     ]
@@ -106973,18 +107064,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04468",
-      "addr": "8760 E PLACITA PLAYA",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-10-28",
-      "note": "REFS/Property in the front yard they have a lot of construction debris and is getting bigger.",
-      "parcel": "133051170"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0325-00909",
       "addr": "8760 E PLACITA PLAYA",
       "kind": null,
@@ -107003,6 +107082,18 @@
       "status": "Closed - Resolved",
       "date": "2026-03-05",
       "note": "JMV: 3  inoperable vehicles in driveway",
+      "parcel": "133051170"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1026-04468",
+      "addr": "8760 E PLACITA PLAYA",
+      "kind": null,
+      "status": "Courtesy Notice",
+      "date": "2026-10-28",
+      "note": "REFS/Property in the front yard they have a lot of construction debris and is getting bigger.",
       "parcel": "133051170"
      }
     ]
@@ -107162,24 +107253,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04428",
-      "addr": "7416 E 35TH ST",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-10-26",
-      "note": "storage in carport not allowing two vehicles to be stored, grass and weeds in the front and sidewalks.",
-      "parcel": "135103970"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04616",
       "addr": "7416 E 35TH ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-20",
       "note": "WEEDS / Overgrown vegetation over a foot tall",
+      "parcel": "135103970"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1026-04428",
+      "addr": "7416 E 35TH ST",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-10-26",
+      "note": "storage in carport not allowing two vehicles to be stored, grass and weeds in the front and sidewalks.",
       "parcel": "135103970"
      }
     ]
@@ -107276,24 +107367,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04442",
-      "addr": "7649 E LERMA PL",
-      "kind": null,
-      "status": "Notice of Violation",
-      "date": "2026-10-26",
-      "note": "WEEDS: Vegetation on front yard overgrowing into sidewalk",
-      "parcel": "135090740"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0625-02495",
       "addr": "7649 E LERMA PL",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-06-06",
       "note": "PMMULT - Trash/debris and weeds all over the property especially in the alley, as neighbors witnessed them throwing over the fence. Also possibly storing things in the front yard.",
+      "parcel": "135090740"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1026-04442",
+      "addr": "7649 E LERMA PL",
+      "kind": null,
+      "status": "Notice of Violation",
+      "date": "2026-10-26",
+      "note": "WEEDS: Vegetation on front yard overgrowing into sidewalk",
       "parcel": "135090740"
      }
     ]
@@ -108053,24 +108144,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00245",
-      "addr": "1502 N PLAZA DE LIRIOS",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-16",
-      "note": "RSTOR / Excessive outside storage construction flat bed, and construction materials in front of property",
-      "parcel": "116061590"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1026-04385",
       "addr": "1502 N PLAZA DE LIRIOS",
       "kind": null,
       "status": "Assigned",
       "date": "2026-10-21",
       "note": "RSTOR / construction material laying on a flat bed parked in the front of the home ",
+      "parcel": "116061590"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00245",
+      "addr": "1502 N PLAZA DE LIRIOS",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-16",
+      "note": "RSTOR / Excessive outside storage construction flat bed, and construction materials in front of property",
       "parcel": "116061590"
      }
     ]
@@ -108320,24 +108411,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00582",
-      "addr": "3025 N PALO VERDE AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-04",
-      "note": "PMMULT / Electrical wiring over roof. There’s also been a full fridge sitting on front porch for months",
-      "parcel": "11105167A"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0725-02840",
       "addr": "3025 N PALO VERDE AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-07-02",
       "note": "RSTOR : Excessive outdoor storage surrounding property, refuse extending into neighboring properties. Ongoing issue.",
+      "parcel": "11105167A"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00582",
+      "addr": "3025 N PALO VERDE AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-04",
+      "note": "PMMULT / Electrical wiring over roof. There’s also been a full fridge sitting on front porch for months",
       "parcel": "11105167A"
      },
      {
@@ -108560,12 +108651,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0624-02120",
+      "tag": "CE-VIO0726-02763",
       "addr": "510 N CHEROKEE AVE",
       "kind": null,
-      "status": "Referred",
-      "date": "2024-06-03",
-      "note": "JMV / Refer to TPD West / Navy Blue Honda Civic with front end damage and smashed windshield",
+      "status": "Closed - Administrative",
+      "date": "2026-07-01",
+      "note": "ZRES: Automotive work being done at the property. Cars are being torn apart, there are engines and axels in the front yard. \nFor Documentation and tracking purposes, this case is going to be combined with CE-VIO1026-04328 which was an initial complaint at the same address regarding the roofing and debris. ",
       "parcel": "11612474C"
      },
      {
@@ -108584,64 +108675,13 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0726-02763",
+      "tag": "CE-VIO0624-02120",
       "addr": "510 N CHEROKEE AVE",
       "kind": null,
-      "status": "Closed - Administrative",
-      "date": "2026-07-01",
-      "note": "ZRES: Automotive work being done at the property. Cars are being torn apart, there are engines and axels in the front yard. \nFor Documentation and tracking purposes, this case is going to be combined with CE-VIO1026-04328 which was an initial complaint at the same address regarding the roofing and debris. ",
+      "status": "Referred",
+      "date": "2024-06-03",
+      "note": "JMV / Refer to TPD West / Navy Blue Honda Civic with front end damage and smashed windshield",
       "parcel": "11612474C"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-10-19"
-  },
-  {
-   "tag": "134240150",
-   "cid": "134240150",
-   "addr": "626 S GRINNELL AVE",
-   "zip": "85710",
-   "county": "Pima County",
-   "muni": "Tucson",
-   "owner": "DE ZETINO ALICIA ISABEL",
-   "careof": "",
-   "mail": "626 S GRINNELL AVE",
-   "mail_city": "Tucson",
-   "mail_state": "AZ",
-   "mail_zip": "85710",
-   "occ": null,
-   "landuse": "0131",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": null,
-   "year": null,
-   "value": 246734,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "AZ",
-   "mkt": 246734,
-   "score": 15,
-   "why": [
-    "property upkeep case (city)"
-   ],
-   "signals": {
-    "nuisance_case": [
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1026-04342",
-      "addr": "626 S GRINNELL AVE",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-10-19",
-      "note": "REFS / Neighbor has garbage piled up on the side of his house and it keeps blowing in our yard and the street\n",
-      "parcel": "134240150"
      }
     ]
    },
@@ -109274,7 +109314,7 @@
       "tag": "CE-VIO1026-04292",
       "addr": "9421 E 39TH ST",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-10-14",
       "note": "WEEDS/ weeds & palm tree fronds",
       "parcel": "136330940"
@@ -109460,12 +109500,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03872",
+      "tag": "CE-VIO0726-02854",
       "addr": "2502 E ALLEN RD",
       "kind": null,
-      "status": "Referred",
-      "date": "2025-09-09",
-      "note": "JMV / Referred to TPD Operations Division Midtown\n***REPEAT OFFENDER DATING BACK TO 2016 WITH COURT ORDERED ABATEMENT***\n*Currently present violations include 5 JMVs: Off-white/tan Volkswagen Beetle in yard along Allen (broken window and\nhood); Tan Ford Freestyle SUV parked against southwest perimeter wall (flat tire, mechanically inoperable); Green Ford\nSaleen Mustang (Flat tire); Grey Dodge Journey (Mechanically inoperable); Black Motorcycle in carport (Mechanically\ninoperable)\n*Violation of Tucson City Code Sec. 16-13(h)(4): Outdoor storage on residential property prohibited in an open covered\nporch that is visible from beyond the boundaries of the lot",
+      "status": "Closed - Resolved",
+      "date": "2026-07-09",
+      "note": "JMV: Green Ford Saleen Mustang (Flat tires, hasn't moved in months, rotors all rusted), Off-white/tan Volkswagen Beetle (flat tires, broken window and hood)",
       "parcel": "112010380"
      },
      {
@@ -109484,12 +109524,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0726-02854",
+      "tag": "CE-VIO0925-03872",
       "addr": "2502 E ALLEN RD",
       "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-07-09",
-      "note": "JMV: Green Ford Saleen Mustang (Flat tires, hasn't moved in months, rotors all rusted), Off-white/tan Volkswagen Beetle (flat tires, broken window and hood)",
+      "status": "Referred",
+      "date": "2025-09-09",
+      "note": "JMV / Referred to TPD Operations Division Midtown\n***REPEAT OFFENDER DATING BACK TO 2016 WITH COURT ORDERED ABATEMENT***\n*Currently present violations include 5 JMVs: Off-white/tan Volkswagen Beetle in yard along Allen (broken window and\nhood); Tan Ford Freestyle SUV parked against southwest perimeter wall (flat tire, mechanically inoperable); Green Ford\nSaleen Mustang (Flat tire); Grey Dodge Journey (Mechanically inoperable); Black Motorcycle in carport (Mechanically\ninoperable)\n*Violation of Tucson City Code Sec. 16-13(h)(4): Outdoor storage on residential property prohibited in an open covered\nporch that is visible from beyond the boundaries of the lot",
       "parcel": "112010380"
      }
     ]
@@ -110417,7 +110457,7 @@
       "tag": "CE-VIO1026-04219",
       "addr": "3534 S CALEXICO AVE",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-10-07",
       "note": "PMMULT/ The neighbor has overgrown weeds and garbage/trash in his front yard. This attracts bugs and wild animals. He needs to\nclean up his property.",
       "parcel": "136175010"
@@ -111827,24 +111867,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-04291",
-      "addr": "2717 E CROYDEN ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-29",
-      "note": "WEEDS / Weeds in front yard over 6 inches tall",
-      "parcel": "129023070"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0926-04082",
       "addr": "2717 E CROYDEN ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-09-28",
       "note": "WEEDS: Weeds over 6 inches in front yard",
+      "parcel": "129023070"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-04291",
+      "addr": "2717 E CROYDEN ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-29",
+      "note": "WEEDS / Weeds in front yard over 6 inches tall",
       "parcel": "129023070"
      }
     ]
@@ -112412,24 +112452,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00873",
-      "addr": "2022 S TREE MOSS AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-19",
-      "note": "WEEDS / weeds",
-      "parcel": "135070580"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0926-04007",
       "addr": "2022 S TREE MOSS AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-09-23",
       "note": "WEEDS / Weeds",
+      "parcel": "135070580"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00873",
+      "addr": "2022 S TREE MOSS AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-19",
+      "note": "WEEDS / weeds",
       "parcel": "135070580"
      }
     ]
@@ -112475,24 +112515,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0326-01285",
-      "addr": "2343 S TREE MOSS AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-03-18",
-      "note": "WEEDS: Overgrown weeds",
-      "parcel": "135071050"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02890",
       "addr": "2343 S TREE MOSS AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-10",
       "note": "WEEDS / Weeds",
+      "parcel": "135071050"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0326-01285",
+      "addr": "2343 S TREE MOSS AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-03-18",
+      "note": "WEEDS: Overgrown weeds",
       "parcel": "135071050"
      },
      {
@@ -113699,21 +113739,9 @@
       "tag": "CE-VIO0526-02034",
       "addr": "1819 S AVENIDA SIRIO",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-05-07",
       "note": "PMMULT/  junk in the front yard along with two Toyota Prius and a Volkswagen Jetta not running",
-      "parcel": "135040440"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04956",
-      "addr": "1819 S AVENIDA SIRIO",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-12",
-      "note": "PMMULT/\nThere has been a broken down retaining wall for over six months. There is direct access to the pool from the alley.",
       "parcel": "135040440"
      },
      {
@@ -113726,6 +113754,18 @@
       "status": "Closed - Resolved",
       "date": "2026-09-17",
       "note": "ENVI: The pool is not fenced and is accessible from the alley",
+      "parcel": "135040440"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04956",
+      "addr": "1819 S AVENIDA SIRIO",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-12",
+      "note": "PMMULT/\nThere has been a broken down retaining wall for over six months. There is direct access to the pool from the alley.",
       "parcel": "135040440"
      }
     ]
@@ -113999,24 +114039,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01463",
-      "addr": "8501 E FAIRMOUNT PL",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-04-01",
-      "note": "WEED/ Weeds in front and side yard on both sides of house.",
-      "parcel": "133100360"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0926-03871",
       "addr": "8501 E FAIRMOUNT PL",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-09-16",
       "note": "WEEDS/Front and side yard is overgrown with weeds.",
+      "parcel": "133100360"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01463",
+      "addr": "8501 E FAIRMOUNT PL",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-04-01",
+      "note": "WEED/ Weeds in front and side yard on both sides of house.",
       "parcel": "133100360"
      }
     ]
@@ -116261,24 +116301,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03797",
-      "addr": "2721 S JAGUAR RD",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-04",
-      "note": "WEEDS / Overgrown weeds in the front yard",
-      "parcel": "136202520"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0826-03621",
       "addr": "2721 S JAGUAR RD",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-08-28",
       "note": "PMMULT: The fence has been down for about a month now. The weeds are so aggressive in the backyard and piles of dead weeds in the backyard.",
+      "parcel": "136202520"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03797",
+      "addr": "2721 S JAGUAR RD",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-04",
+      "note": "WEEDS / Overgrown weeds in the front yard",
       "parcel": "136202520"
      }
     ]
@@ -117011,24 +117051,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0826-03511",
-      "addr": "2910 E CROYDEN ST",
-      "kind": null,
-      "status": "Citation",
-      "date": "2026-08-24",
-      "note": "WEEDS/weeds",
-      "parcel": "129023250"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0126-00458",
       "addr": "2910 E CROYDEN ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-01-27",
       "note": "WEEDS / Weeds in front yard over 6 inches tall",
+      "parcel": "129023250"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0826-03511",
+      "addr": "2910 E CROYDEN ST",
+      "kind": null,
+      "status": "Citation",
+      "date": "2026-08-24",
+      "note": "WEEDS/weeds",
       "parcel": "129023250"
      }
     ]
@@ -117179,7 +117219,7 @@
       "tag": "CE-VIO0826-03508",
       "addr": "5416 S ALASKA DR",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Citation",
       "date": "2026-08-24",
       "note": "PMMULT / Unsanitary living conditions in the front and backyard. There is ripped bags of trash and waste from the abandoned dogs on the property. ",
       "parcel": "137101100"
@@ -117227,6 +117267,18 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
+      "tag": "CE-VIO0826-03478",
+      "addr": "1435 N CAMINO SECO",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-08-21",
+      "note": "WEEDS / weeds over 12 and also alley",
+      "parcel": "133100350"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
       "tag": "CE-VIO0925-03971",
       "addr": "1435 N CAMINO SECO",
       "kind": null,
@@ -117245,18 +117297,6 @@
       "status": "Active",
       "date": "2022-07-01",
       "note": "excessive storage, property owner stores everything out front",
-      "parcel": "133100350"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
-      "tag": "CE-VIO0826-03478",
-      "addr": "1435 N CAMINO SECO",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-08-21",
-      "note": "WEEDS / weeds over 12 and also alley",
       "parcel": "133100350"
      }
     ]
@@ -118052,24 +118092,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00974",
-      "addr": "5209 E 23RD ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-26",
-      "note": "WEEDS/ weeds",
-      "parcel": "131030160"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0826-03448",
       "addr": "5209 E 23RD ST",
       "kind": null,
       "status": "Citation",
       "date": "2026-08-19",
       "note": "WEEDS: Overgrown weeds in the front yard ",
+      "parcel": "131030160"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00974",
+      "addr": "5209 E 23RD ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-26",
+      "note": "WEEDS/ weeds",
       "parcel": "131030160"
      }
     ]
@@ -118883,7 +118923,7 @@
       "tag": "CE-VIO0826-03300",
       "addr": "8852 E VICKSBURG ST",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Closed - Resolved",
       "date": "2026-08-08",
       "note": "JMV / 2 vehicles, one that hasn’t been moved for over 30 years and the other one at least 20 years. The SUV parked in the driveway has at least 2 flat tires",
       "parcel": "133300110"
@@ -119720,24 +119760,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00876",
-      "addr": "4911 S RIVER RUN DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-19",
-      "note": "WEEDS: High weeds in the front yard ",
-      "parcel": "137315170"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-03202",
       "addr": "4911 S RIVER RUN DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-31",
       "note": "WEEDS: Overgrown weeds on the property ",
+      "parcel": "137315170"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00876",
+      "addr": "4911 S RIVER RUN DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-19",
+      "note": "WEEDS: High weeds in the front yard ",
       "parcel": "137315170"
      }
     ]
@@ -120914,18 +120954,6 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0225-00728",
-      "addr": "1920 E SILVER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-02-14",
-      "note": "PMMULT : Blue tarp covering roof and overgrown weeds surrounding the property",
-      "parcel": "112062300"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04634",
       "addr": "1920 E SILVER ST",
       "kind": null,
@@ -120938,12 +120966,12 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00206",
+      "tag": "CE-VIO0225-00728",
       "addr": "1920 E SILVER ST",
       "kind": null,
       "status": "Closed - Resolved",
-      "date": "2026-01-14",
-      "note": "WEED/ Overgrown weeds on west and north sides of parcel",
+      "date": "2025-02-14",
+      "note": "PMMULT : Blue tarp covering roof and overgrown weeds surrounding the property",
       "parcel": "112062300"
      },
      {
@@ -120956,6 +120984,18 @@
       "status": "Closed - Resolved",
       "date": "2026-07-15",
       "note": "WEEDS / Weeds on west side",
+      "parcel": "112062300"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0126-00206",
+      "addr": "1920 E SILVER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-01-14",
+      "note": "WEED/ Overgrown weeds on west and north sides of parcel",
       "parcel": "112062300"
      }
     ]
@@ -121358,24 +121398,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0225-00598",
-      "addr": "2500 W CALLE PADILLA",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-02-07",
-      "note": "PMMULT / Multiple JMV uncovered 2+ years, excessive outdoor storage, debris and refuse in yard.",
-      "parcel": "116262070"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02892",
       "addr": "2500 W CALLE PADILLA",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-10",
       "note": "PMMULT / multiple junk cars, front yard has weeds and trash. Boat and trailers have been stored in the front yard for years.\nBlack Dodge ram with flat tires and hasn't moved in years. Grey Dodge Durango also hasn't moved in years. Ward 1 was\nin the neighborhood and suggested using code enforcement.\n",
+      "parcel": "116262070"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0225-00598",
+      "addr": "2500 W CALLE PADILLA",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-02-07",
+      "note": "PMMULT / Multiple JMV uncovered 2+ years, excessive outdoor storage, debris and refuse in yard.",
       "parcel": "116262070"
      }
     ]
@@ -121649,24 +121689,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1225-05327",
-      "addr": "3214 S BELMAR AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-12-11",
-      "note": "JMV/ ABOUT 12 VEHICLES PARKE ON YARD OUTSIDE OF PROPERTY AND IN BETWEEN PROPERTY AND SIDEWALK IMPEDING TRAFFIC",
-      "parcel": "11901081B"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02847",
       "addr": "3214 S BELMAR AVE",
       "kind": null,
       "status": "Assigned",
       "date": "2026-07-08",
       "note": "MULT - Work with out permits garage transitioned to carport with electrical outlets added, property is running a business at night, over 14 cars (some running/not working) parked throughout the property, blocking walking path for pedestrians walking from near by school. ",
+      "parcel": "11901081B"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1225-05327",
+      "addr": "3214 S BELMAR AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-12-11",
+      "note": "JMV/ ABOUT 12 VEHICLES PARKE ON YARD OUTSIDE OF PROPERTY AND IN BETWEEN PROPERTY AND SIDEWALK IMPEDING TRAFFIC",
       "parcel": "11901081B"
      }
     ]
@@ -121763,24 +121803,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0125-00297",
-      "addr": "2201 E SILVER ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-01-21",
-      "note": "PMMULT : Excessive storage in the front yard, dead palm tree and dead tree in the front yard, and overgrown weeds in the alley",
-      "parcel": "112063510"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02833",
       "addr": "2201 E SILVER ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-07-07",
       "note": "TREES / Trees need trimming that are on west side of property and interfering with traffic on N Plumer Ave.",
+      "parcel": "112063510"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0125-00297",
+      "addr": "2201 E SILVER ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-01-21",
+      "note": "PMMULT : Excessive storage in the front yard, dead palm tree and dead tree in the front yard, and overgrown weeds in the alley",
       "parcel": "112063510"
      }
     ]
@@ -121979,24 +122019,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0825-03259",
-      "addr": "9216 E BAKER ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2025-08-01",
-      "note": "JMV / Referred to TPD Operations Division East / Black Toyota Highlander with a dented front with a wire holding it together",
-      "parcel": "133412510"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0726-02834",
       "addr": "9216 E BAKER ST",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-07-07",
       "note": "JMV/ Inoperable Black Toyota Highlander on property.",
+      "parcel": "133412510"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0825-03259",
+      "addr": "9216 E BAKER ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2025-08-01",
+      "note": "JMV / Referred to TPD Operations Division East / Black Toyota Highlander with a dented front with a wire holding it together",
       "parcel": "133412510"
      },
      {
@@ -123200,24 +123240,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0626-02682",
-      "addr": "761 W CALLE MEDINA",
-      "kind": null,
-      "status": "Courtesy Notice",
-      "date": "2026-06-26",
-      "note": "PMMULT - Trash, weeds, tree branches, and appliances throughout back yard",
-      "parcel": "138230450"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05467",
       "addr": "761 W CALLE MEDINA",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-12-23",
       "note": "REFS: Thrash, weeds, cut down trees and dog feces throughout the yard",
+      "parcel": "138230450"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0626-02682",
+      "addr": "761 W CALLE MEDINA",
+      "kind": null,
+      "status": "Courtesy Notice",
+      "date": "2026-06-26",
+      "note": "PMMULT - Trash, weeds, tree branches, and appliances throughout back yard",
       "parcel": "138230450"
      }
     ]
@@ -124256,24 +124296,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "T22DV05758",
-      "addr": "8915 E 5TH ST",
-      "kind": null,
-      "status": "Active",
-      "date": "2022-10-05",
-      "note": "Failure to respond to Weeds Protocol work order still in violation/ Excessice Weeds",
-      "parcel": "133352140"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02532",
       "addr": "8915 E 5TH ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-06-12",
       "note": "ENVI/address has an unmaintained swimming pool that smells bad and spawns a large number of mosquitos.",
+      "parcel": "133352140"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "T22DV05758",
+      "addr": "8915 E 5TH ST",
+      "kind": null,
+      "status": "Active",
+      "date": "2022-10-05",
+      "note": "Failure to respond to Weeds Protocol work order still in violation/ Excessice Weeds",
       "parcel": "133352140"
      }
     ]
@@ -125033,24 +125073,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1024-03985",
-      "addr": "6333 E CALLE CASTOR",
-      "kind": null,
-      "status": "Referred",
-      "date": "2024-10-01",
-      "note": "JMV / Refer to TPD East / White Ford Utility Truck (Exp. tags) parked opposite of ROW in front of property",
-      "parcel": "135022520"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0626-02392",
       "addr": "6333 E CALLE CASTOR",
       "kind": null,
       "status": "Notice of Violation",
       "date": "2026-06-03",
       "note": "PMMULT: The front yard and porch is filled with ATV's and junk\n",
+      "parcel": "135022520"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1024-03985",
+      "addr": "6333 E CALLE CASTOR",
+      "kind": null,
+      "status": "Referred",
+      "date": "2024-10-01",
+      "note": "JMV / Refer to TPD East / White Ford Utility Truck (Exp. tags) parked opposite of ROW in front of property",
       "parcel": "135022520"
      }
     ]
@@ -126116,24 +126156,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0526-02193",
-      "addr": "2011 E SPRING ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-05-19",
-      "note": "TREE/ long palm fronds ",
-      "parcel": "112063240"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0725-02986",
       "addr": "2011 E SPRING ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-07-14",
       "note": "PMMULT : Unmaintained palm trees with hanging fronds and weeds in the alley",
+      "parcel": "112063240"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0526-02193",
+      "addr": "2011 E SPRING ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-05-19",
+      "note": "TREE/ long palm fronds ",
       "parcel": "112063240"
      }
     ]
@@ -126293,24 +126333,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00941",
-      "addr": "8962 E MILLETT DR",
-      "kind": null,
-      "status": "Referred",
-      "date": "2026-02-24",
-      "note": "WEEDS: Overgrown weeds in the front back ",
-      "parcel": "134042950"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0525-02272",
       "addr": "8962 E MILLETT DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-05-23",
       "note": "PMMULT : The front yard has a mesquite tree that is overhanging into the sidewalk and overgrown weeds",
+      "parcel": "134042950"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00941",
+      "addr": "8962 E MILLETT DR",
+      "kind": null,
+      "status": "Referred",
+      "date": "2026-02-24",
+      "note": "WEEDS: Overgrown weeds in the front back ",
       "parcel": "134042950"
      }
     ]
@@ -128279,24 +128319,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "T22DV05296",
-      "addr": "9765 E SHILOH ST",
-      "kind": null,
-      "status": "Referred",
-      "date": "2022-09-13",
-      "note": "Excessive storage in front of property visible from road",
-      "parcel": "133361150"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0426-01811",
       "addr": "9765 E SHILOH ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-04-24",
       "note": "WEEDS: Excessive weeds on property **ADDITIONAL COMPLAINT (10/30/2026):  Placed corrugated metal sheets over an existing wrought iron fence. The original fence was of an open construction, which did not interfere with sight visibility at the intersection; however, the addition of corrugated metal sheets has now made the fence opaque and there is now a possibly sight visibility triangle issue. No zoning compliance review was conducted prior to addition of the metal sheets.**",
+      "parcel": "133361150"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "T22DV05296",
+      "addr": "9765 E SHILOH ST",
+      "kind": null,
+      "status": "Referred",
+      "date": "2022-09-13",
+      "note": "Excessive storage in front of property visible from road",
       "parcel": "133361150"
      }
     ]
@@ -128393,24 +128433,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00915",
-      "addr": "3321 N LOS ALTOS AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-23",
-      "note": "PMMULT: Accumulation of trash in the front yard that is spilling into the outside of the properties fence.",
-      "parcel": "10604204C"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0426-01771",
       "addr": "3321 N LOS ALTOS AVE",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-04-23",
       "note": "REFS: Garbage and junk out in the front yard ",
+      "parcel": "10604204C"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00915",
+      "addr": "3321 N LOS ALTOS AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-23",
+      "note": "PMMULT: Accumulation of trash in the front yard that is spilling into the outside of the properties fence.",
       "parcel": "10604204C"
      }
     ]
@@ -130302,24 +130342,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0426-01516",
-      "addr": "1941 E WYOMING ST",
-      "kind": null,
-      "status": "Citation",
-      "date": "2026-04-03",
-      "note": "REFS/trash and junk in front of home.",
-      "parcel": "140130890"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05575",
       "addr": "1941 E WYOMING ST",
       "kind": null,
       "status": "Referred",
       "date": "2025-12-30",
       "note": "RSTOR: Excessive storage in the front yard and carport\nREFER to CE-VIO0426-01516",
+      "parcel": "140130890"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0426-01516",
+      "addr": "1941 E WYOMING ST",
+      "kind": null,
+      "status": "Citation",
+      "date": "2026-04-03",
+      "note": "REFS/trash and junk in front of home.",
       "parcel": "140130890"
      }
     ]
@@ -130899,24 +130939,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO1125-04890",
-      "addr": "2530 S CALLE CORDOVA",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-11-05",
-      "note": "TREES: Overgrown tree or bush on the corner of the home that is blocking drivers visibility",
-      "parcel": "135101730"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01410",
       "addr": "2530 S CALLE CORDOVA",
       "kind": null,
       "status": "Court Hearing",
       "date": "2026-03-27",
       "note": "PMMULT/ Overgrown weeds, excessive storage and excessive refuse",
+      "parcel": "135101730"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO1125-04890",
+      "addr": "2530 S CALLE CORDOVA",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-11-05",
+      "note": "TREES: Overgrown tree or bush on the corner of the home that is blocking drivers visibility",
       "parcel": "135101730"
      },
      {
@@ -131442,24 +131482,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0925-03941",
-      "addr": "2534 W CALLE PADILLA",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-09-11",
-      "note": "WEEDS / overgrown weeds in front yard",
-      "parcel": "116262110"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0326-01364",
       "addr": "2534 W CALLE PADILLA",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2026-03-24",
       "note": "WEEDS/ weeds ",
+      "parcel": "116262110"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0925-03941",
+      "addr": "2534 W CALLE PADILLA",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-09-11",
+      "note": "WEEDS / overgrown weeds in front yard",
       "parcel": "116262110"
      }
     ]
@@ -133800,7 +133840,7 @@
       "tag": "CE-VIO0326-01017",
       "addr": "8403 E 23RD ST",
       "kind": null,
-      "status": "Notice of Violation",
+      "status": "Citation",
       "date": "2026-03-02",
       "note": "ZRES: Running a mechanical business from the property, vehicles in the front yard, and large structure added to the backyard with no setbacks and no permit ",
       "parcel": "136350070"
@@ -134664,24 +134704,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00847",
-      "addr": "1551 N PLAZA DE LIRIOS",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-18",
-      "note": "REFS: Piles of dirt being dumped in front of the property ",
-      "parcel": "116061620"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0125-00442",
       "addr": "1551 N PLAZA DE LIRIOS",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-01-30",
       "note": "PMMULT : Tree trimmings in front of property",
+      "parcel": "116061620"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00847",
+      "addr": "1551 N PLAZA DE LIRIOS",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-18",
+      "note": "REFS: Piles of dirt being dumped in front of the property ",
       "parcel": "116061620"
      }
     ]
@@ -135696,24 +135736,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00726",
-      "addr": "8059 S OLD CANYON AVE",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-10",
-      "note": "WEEDS: Overgrown vegetation on the property",
-      "parcel": "141280480"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1224-04967",
       "addr": "8059 S OLD CANYON AVE",
       "kind": null,
       "status": "Referred",
       "date": "2024-12-13",
       "note": "JMV: Referred to TPD Operations Division East / Silver Hyundai Elantra on curb with flat tires",
+      "parcel": "141280480"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00726",
+      "addr": "8059 S OLD CANYON AVE",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-10",
+      "note": "WEEDS: Overgrown vegetation on the property",
       "parcel": "141280480"
      }
     ]
@@ -135861,24 +135901,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00707",
-      "addr": "2901 E 26TH ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-09",
-      "note": "RSTOR / STORAGE: Visible or excessive storage located in front yard, porch, or carport, or over 25% of total lot area",
-      "parcel": "130021450"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0125-00406",
       "addr": "2901 E 26TH ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-01-28",
       "note": "RSTOR : Excessive outdoor storage in the front yard",
+      "parcel": "130021450"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00707",
+      "addr": "2901 E 26TH ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-09",
+      "note": "RSTOR / STORAGE: Visible or excessive storage located in front yard, porch, or carport, or over 25% of total lot area",
       "parcel": "130021450"
      }
     ]
@@ -135975,24 +136015,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0226-00702",
-      "addr": "7016 E LUANA DR",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2026-02-09",
-      "note": "WEEDS: Overgrown weeds in the front yard",
-      "parcel": "133223830"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO0825-03536",
       "addr": "7016 E LUANA DR",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-08-20",
       "note": "REFS : Palm tree trimmings in the alley",
+      "parcel": "133223830"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0226-00702",
+      "addr": "7016 E LUANA DR",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2026-02-09",
+      "note": "WEEDS: Overgrown weeds in the front yard",
       "parcel": "133223830"
      }
     ]
@@ -136152,24 +136192,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0525-02138",
-      "addr": "2227 E SPRING ST",
-      "kind": null,
-      "status": "Closed - Resolved",
-      "date": "2025-05-16",
-      "note": "PMMULT : Overgrown weeds and debris in the alley",
-      "parcel": "112063980"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1225-05403",
       "addr": "2227 E SPRING ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-12-19",
       "note": "JMV / White 1970s Plymouth JMV has not moved in many years from front yard, appears inoperable",
+      "parcel": "112063980"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0525-02138",
+      "addr": "2227 E SPRING ST",
+      "kind": null,
+      "status": "Closed - Resolved",
+      "date": "2025-05-16",
+      "note": "PMMULT : Overgrown weeds and debris in the alley",
       "parcel": "112063980"
      }
     ]
@@ -137655,24 +137695,24 @@
       "sig": "nuisance_case",
       "weight": 15,
       "label": "property upkeep case (city)",
-      "tag": "CE-VIO0126-00455",
-      "addr": "2909 E CROYDEN ST",
-      "kind": null,
-      "status": "Assigned",
-      "date": "2026-01-27",
-      "note": "WEEDS / Weeds in front yard over 6 inches tall",
-      "parcel": "129023180"
-     },
-     {
-      "sig": "nuisance_case",
-      "weight": 15,
-      "label": "property upkeep case (city)",
       "tag": "CE-VIO1025-04423",
       "addr": "2909 E CROYDEN ST",
       "kind": null,
       "status": "Closed - Resolved",
       "date": "2025-10-07",
       "note": "WEEDS : Front yard weeds over 6 inches",
+      "parcel": "129023180"
+     },
+     {
+      "sig": "nuisance_case",
+      "weight": 15,
+      "label": "property upkeep case (city)",
+      "tag": "CE-VIO0126-00455",
+      "addr": "2909 E CROYDEN ST",
+      "kind": null,
+      "status": "Assigned",
+      "date": "2026-01-27",
+      "note": "WEEDS / Weeds in front yard over 6 inches tall",
       "parcel": "129023180"
      }
     ]
@@ -138001,5 +138041,5 @@
    "last_sig": "2026-01-26"
   }
  ],
- "absentee_only": 60858
+ "absentee_only": 60848
 }

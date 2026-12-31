@@ -1,9 +1,71 @@
 {
  "as_of": "2026-12-31",
- "updated": "2026-12-31T07:28:54Z",
+ "updated": "2026-12-31T19:34:48Z",
  "count": 32703,
- "hot": 607,
+ "hot": 609,
  "leads": [
+  {
+   "tag": "1001428000",
+   "cid": "1001428000",
+   "addr": "16 COPENGER ST",
+   "zip": "02120",
+   "county": "Suffolk County",
+   "muni": "Roxbury Crossing",
+   "owner": "HUANG XIAOLAN",
+   "careof": "",
+   "mail": "118 HIGHLAND ST",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02119",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2700,
+   "year": 1935,
+   "value": 1230200,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1230200,
+   "score": 55,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "building condition fair (assessor)"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "16 COPENGER ST",
+      "zip": "02120",
+      "case": "BCS-00437121",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-31 01:32:49.826+00",
+      "date": "2026-12-31"
+     }
+    ],
+    "condition_fair": [
+     {
+      "sig": "condition_fair",
+      "weight": 15,
+      "label": "building condition fair (assessor)",
+      "value": "F - Fair"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 2,
+   "tags": [],
+   "last_sig": "2026-12-31"
+  },
   {
    "tag": "1400051000",
    "cid": "1400051000",
@@ -271,11 +333,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00405750",
+      "case": "BCS-00399140",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-30 15:22:46.627+00",
-      "date": "2026-11-30"
+      "opened": "2026-11-23 18:00:54.105+00",
+      "date": "2026-11-23"
      },
      {
       "sig": "unsafe",
@@ -284,11 +346,11 @@
       "tag": "",
       "addr": "16 CALTHA RD",
       "zip": "02135",
-      "case": "BCS-00399140",
+      "case": "BCS-00405750",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-11-23 13:00:54.105+00",
-      "date": "2026-11-23"
+      "opened": "2026-11-30 20:22:46.627+00",
+      "date": "2026-11-30"
      }
     ]
    },
@@ -1476,6 +1538,59 @@
    "tags": []
   },
   {
+   "tag": "0600644000",
+   "cid": "0600644000",
+   "addr": "170 W SIXTH ST",
+   "zip": "02127",
+   "county": "Suffolk County",
+   "muni": "South Boston",
+   "owner": "LASOFF MARK",
+   "careof": "",
+   "mail": "66 GREENWOOD LN",
+   "mail_city": "Waltham",
+   "mail_state": "MA",
+   "mail_zip": "02451",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2272,
+   "year": 1890,
+   "value": 1256400,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1256400,
+   "score": 40,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "170 W SIXTH ST",
+      "zip": "02127",
+      "case": "BCS-00436540",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-30 17:14:56.878+00",
+      "date": "2026-12-30"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
    "tag": "1700041000",
    "cid": "1700041000",
    "addr": "27 GAYLORD ST",
@@ -1518,68 +1633,15 @@
       "case": "BCS-00434393",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-28 19:48:46.308+00",
-      "date": "2026-12-28"
+      "opened": "2026-12-29 00:48:46.308+00",
+      "date": "2026-12-29"
      }
     ]
    },
    "as_of": "2026-12-31",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-28"
-  },
-  {
-   "tag": "1700490000",
-   "cid": "1700490000",
-   "addr": "513 WASHINGTON ST",
-   "zip": "02124",
-   "county": "Suffolk County",
-   "muni": "Dorchester",
-   "owner": "TAN JINLONG",
-   "careof": "",
-   "mail": "660 LIBERTY ST",
-   "mail_city": "Braintree",
-   "mail_state": "MA",
-   "mail_zip": "02184",
-   "occ": null,
-   "landuse": "R3",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 4392,
-   "year": 1905,
-   "value": 1151100,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1151100,
-   "score": 40,
-   "why": [
-    "absentee",
-    "open housing complaint to city inspectors (311)"
-   ],
-   "signals": {
-    "housing_complaint": [
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "513 WASHINGTON ST",
-      "zip": "02124",
-      "case": "BCS-00415081",
-      "kind": "Unsatisfactory Living Conditions",
-      "status": "In progress",
-      "opened": "2026-12-08 18:11:07.859+00",
-      "date": "2026-12-08"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-08"
+   "last_sig": "2026-12-29"
   },
   {
    "tag": "0802457000",
@@ -1624,7 +1686,7 @@
       "case": "BCS-00405862",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-11-30 16:20:39.547+00",
+      "opened": "2026-11-30 21:20:39.547+00",
       "date": "2026-11-30"
      }
     ]
@@ -3153,51 +3215,6 @@
    "sale_price": null,
    "home_state": "MA",
    "mkt": 521300,
-   "score": 35,
-   "why": [
-    "absentee",
-    "building condition fair (assessor)"
-   ],
-   "signals": {
-    "condition_fair": [
-     {
-      "sig": "condition_fair",
-      "weight": 15,
-      "label": "building condition fair (assessor)",
-      "value": "F - Fair"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": []
-  },
-  {
-   "tag": "1001428000",
-   "cid": "1001428000",
-   "addr": "16 COPENGER ST",
-   "zip": "02120",
-   "county": "Suffolk County",
-   "muni": "Roxbury Crossing",
-   "owner": "HUANG XIAOLAN",
-   "careof": "",
-   "mail": "118 HIGHLAND ST",
-   "mail_city": "Boston",
-   "mail_state": "MA",
-   "mail_zip": "02119",
-   "occ": null,
-   "landuse": "R2",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2700,
-   "year": 1935,
-   "value": 1230200,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1230200,
    "score": 35,
    "why": [
     "absentee",
@@ -6582,7 +6599,7 @@
       "case": "BCS-00434646",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-12-29 07:30:21.637+00",
+      "opened": "2026-12-29 12:30:21.637+00",
       "date": "2026-12-29"
      }
     ]
@@ -6636,7 +6653,7 @@
       "case": "BCS-00434769",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-12-29 09:09:32.116988+00",
+      "opened": "2026-12-29 14:09:32.116988+00",
       "date": "2026-12-29"
      }
     ]
@@ -6690,7 +6707,7 @@
       "case": "BCS-00433636",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-12-28 12:15:14.185+00",
+      "opened": "2026-12-28 17:15:14.185+00",
       "date": "2026-12-28"
      }
     ]
@@ -6744,7 +6761,7 @@
       "case": "BCS-00413737",
       "kind": "Unsafe Structure",
       "status": "In progress",
-      "opened": "2026-12-07 15:26:57.522+00",
+      "opened": "2026-12-07 20:26:57.522+00",
       "date": "2026-12-07"
      }
     ]
@@ -7131,6 +7148,181 @@
    "tags": []
   },
   {
+   "tag": "1403460000",
+   "cid": "1403460000",
+   "addr": "21 WILDWOOD ST",
+   "zip": "02124",
+   "county": "Suffolk County",
+   "muni": "Dorchester",
+   "owner": "BROOKFORD INVESTMENTS LLC",
+   "careof": "",
+   "mail": "27 BLAKELY CIR",
+   "mail_city": "Randolph",
+   "mail_state": "MA",
+   "mail_zip": "02368",
+   "occ": null,
+   "landuse": "R3",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 4731,
+   "year": 1910,
+   "value": 1042900,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1042900,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "21 WILDWOOD ST",
+      "zip": "02124",
+      "case": "BCS-00437427",
+      "kind": "Insufficient Heat",
+      "status": "In progress",
+      "opened": "2026-12-31 15:07:38.651+00",
+      "date": "2026-12-31"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-31"
+  },
+  {
+   "tag": "1102054000",
+   "cid": "1102054000",
+   "addr": "46 HAVERFORD ST",
+   "zip": "02130",
+   "county": "Suffolk County",
+   "muni": "Jamaica Plain",
+   "owner": "STARLIGHT TREMONT LLC",
+   "careof": "",
+   "mail": "210 WHITEWOOD AVE",
+   "mail_city": "Westwood",
+   "mail_state": "MA",
+   "mail_zip": "02090",
+   "occ": null,
+   "landuse": "R2",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 1426,
+   "year": 1900,
+   "value": 660100,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 660100,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "46 HAVERFORD ST",
+      "zip": "02130",
+      "case": "BCS-00436625",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-30 18:15:45.656+00",
+      "date": "2026-12-30"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
+   "tag": "2007564000",
+   "cid": "2007564000",
+   "addr": "61 BROOK FARM RD",
+   "zip": "02132",
+   "county": "Suffolk County",
+   "muni": "West Roxbury",
+   "owner": "61 BROOK FARM ROAD REALTY TRUST",
+   "careof": "",
+   "mail": "98 ROBIN WOOD AVE",
+   "mail_city": "Boston",
+   "mail_state": "MA",
+   "mail_zip": "02130",
+   "occ": null,
+   "landuse": "R1",
+   "units": 1,
+   "sqft": null,
+   "res_sqft": 2947,
+   "year": 1955,
+   "value": 1222500,
+   "tax_bal": 0,
+   "vac_year": 0,
+   "sale_date": "",
+   "sale_price": null,
+   "home_state": "MA",
+   "mkt": 1222500,
+   "score": 25,
+   "why": [
+    "absentee",
+    "open housing complaint to city inspectors (311)",
+    "investor owned"
+   ],
+   "signals": {
+    "housing_complaint": [
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "61 BROOK FARM RD",
+      "zip": "02132",
+      "case": "BCS-00431634",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-25 15:05:25.927+00",
+      "date": "2026-12-25"
+     },
+     {
+      "sig": "housing_complaint",
+      "weight": 20,
+      "label": "open housing complaint to city inspectors (311)",
+      "tag": "",
+      "addr": "61 BROOK FARM RD",
+      "zip": "02132",
+      "case": "BCS-00436740",
+      "kind": "Unsatisfactory Living Conditions",
+      "status": "In progress",
+      "opened": "2026-12-30 19:23:56.144+00",
+      "date": "2026-12-30"
+     }
+    ]
+   },
+   "as_of": "2026-12-31",
+   "nfam": 1,
+   "tags": [],
+   "last_sig": "2026-12-30"
+  },
+  {
    "tag": "1700486000",
    "cid": "1700486000",
    "addr": "18 W TREMLETT ST",
@@ -7174,7 +7366,7 @@
       "case": "BCS-00434941",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-29 10:37:27.163+00",
+      "opened": "2026-12-29 15:37:27.163+00",
       "date": "2026-12-29"
      }
     ]
@@ -7228,15 +7420,15 @@
       "case": "BCS-00434472",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-28 21:28:49.913+00",
-      "date": "2026-12-28"
+      "opened": "2026-12-29 02:28:49.913+00",
+      "date": "2026-12-29"
      }
     ]
    },
    "as_of": "2026-12-31",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-28"
+   "last_sig": "2026-12-29"
   },
   {
    "tag": "0101638000",
@@ -7282,7 +7474,7 @@
       "case": "BCS-00433720",
       "kind": "Unsatisfactory Living Conditions",
       "status": "In progress",
-      "opened": "2026-12-28 13:13:48.571+00",
+      "opened": "2026-12-28 18:13:48.571+00",
       "date": "2026-12-28"
      }
     ]
@@ -7291,60 +7483,6 @@
    "nfam": 1,
    "tags": [],
    "last_sig": "2026-12-28"
-  },
-  {
-   "tag": "2007564000",
-   "cid": "2007564000",
-   "addr": "61 BROOK FARM RD",
-   "zip": "02132",
-   "county": "Suffolk County",
-   "muni": "West Roxbury",
-   "owner": "61 BROOK FARM ROAD REALTY TRUST",
-   "careof": "",
-   "mail": "98 ROBIN WOOD AVE",
-   "mail_city": "Boston",
-   "mail_state": "MA",
-   "mail_zip": "02130",
-   "occ": null,
-   "landuse": "R1",
-   "units": 1,
-   "sqft": null,
-   "res_sqft": 2947,
-   "year": 1955,
-   "value": 1222500,
-   "tax_bal": 0,
-   "vac_year": 0,
-   "sale_date": "",
-   "sale_price": null,
-   "home_state": "MA",
-   "mkt": 1222500,
-   "score": 25,
-   "why": [
-    "absentee",
-    "open housing complaint to city inspectors (311)",
-    "investor owned"
-   ],
-   "signals": {
-    "housing_complaint": [
-     {
-      "sig": "housing_complaint",
-      "weight": 20,
-      "label": "open housing complaint to city inspectors (311)",
-      "tag": "",
-      "addr": "61 BROOK FARM RD",
-      "zip": "02132",
-      "case": "BCS-00431634",
-      "kind": "Unsatisfactory Living Conditions",
-      "status": "In progress",
-      "opened": "2026-12-25 10:05:25.927+00",
-      "date": "2026-12-25"
-     }
-    ]
-   },
-   "as_of": "2026-12-31",
-   "nfam": 1,
-   "tags": [],
-   "last_sig": "2026-12-25"
   },
   {
    "tag": "1000629000",
@@ -7390,15 +7528,15 @@
       "case": "BCS-00431913",
       "kind": "Insufficient Heat",
       "status": "In progress",
-      "opened": "2026-12-25 20:09:28.446+00",
-      "date": "2026-12-25"
+      "opened": "2026-12-26 01:09:28.446+00",
+      "date": "2026-12-26"
      }
     ]
    },
    "as_of": "2026-12-31",
    "nfam": 1,
    "tags": [],
-   "last_sig": "2026-12-25"
+   "last_sig": "2026-12-26"
   },
   {
    "tag": "M165_096 422 210",
@@ -27248,5 +27386,5 @@
    "tags": []
   }
  ],
- "absentee_only": 32096
+ "absentee_only": 32094
 }
